@@ -1,0 +1,27 @@
+# Fixed configuration (1pf|OHOL|WFQ-pdb|FIFO|late|none) on dqn7's 8 held-out stories (R.held_out_stories(8), 384 windows), 6 Nov 18:25
+beta 0.2 fixed held-out penalty 35.8 n windows 384
+beta 0.5 fixed held-out penalty 47.2 n windows 384
+beta 0 fixed held-out penalty 28.3 n windows 384
+
+# trainers' own best held-out penalty per run (last log line, same 8 stories)
+dqn_b0.2_pcflate_pcf_s0      steps 98304 penalty 40.3 (best 34.2) 
+dqn_b0.2_pcflate_pcf_s1      steps 24576 penalty 36.5 (best 36.5) 
+dqn_b0.2_pcf_s0              steps 294912 penalty 49.0 (best 47.4) 
+dqn_b0.2_pcf_s1              steps 294912 penalty 54.0 (best 45.3) 
+dqn_b0.2_pcf_s2              steps 294912 penalty 49.4 (best 45.9) 
+dqn_b0.2_upf_s0              steps 294912 penalty 84.1 (best 50.7) 
+dqn_b0.2_upf_s1              steps 294912 penalty 73.5 (best 34.6) 
+dqn_b0.2_upf_s2              steps 294912 penalty 45.3 (best 35.8) 
+dqn_b0.5_pcf_s1              steps 294912 penalty 74.1 (best 69.4) 
+dqn_b0.5_pcf_s2              steps 294912 penalty 71.8 (best 71.5) 
+dqn_b0.5_upf_s1              steps 294912 penalty 54.9 (best 51.4) 
+dqn_b0.5_upf_s2              steps 294912 penalty 89.9 (best 60.3) 
+dqn_b0.2_pcflate_pcf_s2      
+dqn_b0.5_pcf_s0              steps 245760 penalty 78.1 (best 74.3) 
+dqn_b0.5_upf_s0              steps 221184 penalty 61.2 (best 56.7) 
+dqn_b0_pcf_s0                steps 294912 penalty 28.4 (best 25.7) 
+dqn_b0_pcf_s1                steps 245760 penalty 25.1 (best 24.5) 
+dqn_b0_pcf_s2                steps 245760 penalty 28.3 (best 25.3) 
+dqn_b0_upf_s0                steps 270336 penalty 34.6 (best 31.2) 
+dqn_b0_upf_s1                steps 221184 penalty 39.9 (best 24.2) 
+dqn_b0_upf_s2                steps 221184 penalty 36.0 (best 36.0) 

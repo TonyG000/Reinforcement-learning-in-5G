@@ -1,0 +1,3182 @@
+{
+ "FQI RL-UPF (gamma 0.9, 3 seeds)": {
+  "testbed": [
+   32.81650430127127,
+   [
+    19.69173178664544,
+    53.223525900478904
+   ],
+   62.333333333333336,
+   30090.0
+  ],
+  "gen": [
+   35.19461503904023,
+   [
+    25.660011823156175,
+    49.01793058707297
+   ],
+   64.95555555555556,
+   30095.744444444445
+  ],
+  "per_policy": {
+   "FQI RL-UPF seed0": {
+    "gaming-heavy": {
+     "excess": 61.502552563958325,
+     "penalty": 106.91068882470607,
+     "switches": 45,
+     "flushed": 19359
+    },
+    "video-heavy": {
+     "excess": 53.49434533762129,
+     "penalty": 85.98243410961119,
+     "switches": 88,
+     "flushed": 40582
+    },
+    "balanced": {
+     "excess": 66.58192108279835,
+     "penalty": 101.37893347900064,
+     "switches": 58,
+     "flushed": 26589
+    },
+    "voice-video": {
+     "excess": 31.31528461753767,
+     "penalty": 57.08049394977225,
+     "switches": 71,
+     "flushed": 29942
+    },
+    "gen00": {
+     "excess": 24.65357613032957,
+     "penalty": 48.87080259915627,
+     "switches": 76,
+     "flushed": 30978
+    },
+    "gen01": {
+     "excess": 51.507803220656506,
+     "penalty": 100.60630824913018,
+     "switches": 42,
+     "flushed": 14421
+    },
+    "gen02": {
+     "excess": 106.20889130967923,
+     "penalty": 130.3423606259848,
+     "switches": 45,
+     "flushed": 17109
+    },
+    "gen03": {
+     "excess": 71.75950968040942,
+     "penalty": 104.84760531581254,
+     "switches": 59,
+     "flushed": 14546
+    },
+    "gen04": {
+     "excess": 40.22765622194222,
+     "penalty": 74.86858656670638,
+     "switches": 41,
+     "flushed": 15973
+    },
+    "gen05": {
+     "excess": 13.14101975279837,
+     "penalty": 25.78941153263804,
+     "switches": 91,
+     "flushed": 47979
+    },
+    "gen06": {
+     "excess": 35.48443314248679,
+     "penalty": 73.94579853817281,
+     "switches": 61,
+     "flushed": 29393
+    },
+    "gen07": {
+     "excess": 17.840416503783505,
+     "penalty": 50.37623054572862,
+     "switches": 73,
+     "flushed": 33504
+    },
+    "gen08": {
+     "excess": 49.55751121717639,
+     "penalty": 77.4351767417645,
+     "switches": 67,
+     "flushed": 30126
+    },
+    "gen09": {
+     "excess": 22.283405835710855,
+     "penalty": 38.59283406945035,
+     "switches": 46,
+     "flushed": 17111
+    },
+    "gen10": {
+     "excess": 72.64382463641265,
+     "penalty": 121.78094233408655,
+     "switches": 63,
+     "flushed": 27563
+    },
+    "gen11": {
+     "excess": 44.84516636371341,
+     "penalty": 77.3824288062331,
+     "switches": 63,
+     "flushed": 19199
+    },
+    "gen12": {
+     "excess": 90.53685345453212,
+     "penalty": 104.87922343429454,
+     "switches": 59,
+     "flushed": 21407
+    },
+    "gen13": {
+     "excess": 92.12073404040024,
+     "penalty": 113.6401731099395,
+     "switches": 46,
+     "flushed": 12382
+    },
+    "gen14": {
+     "excess": 8.348665893007603,
+     "penalty": 26.938684954504176,
+     "switches": 52,
+     "flushed": 22734
+    },
+    "gen15": {
+     "excess": 91.97291041201797,
+     "penalty": 120.02995145168883,
+     "switches": 80,
+     "flushed": 31178
+    },
+    "gen16": {
+     "excess": 115.33751541441242,
+     "penalty": 125.98619592280393,
+     "switches": 66,
+     "flushed": 14402
+    },
+    "gen17": {
+     "excess": 70.54992749177251,
+     "penalty": 105.11857957518687,
+     "switches": 44,
+     "flushed": 12521
+    },
+    "gen18": {
+     "excess": 51.93267486874689,
+     "penalty": 110.1072862870233,
+     "switches": 69,
+     "flushed": 29726
+    },
+    "gen19": {
+     "excess": 17.09268607231061,
+     "penalty": 40.753833079272326,
+     "switches": 74,
+     "flushed": 33439
+    },
+    "gen20": {
+     "excess": 62.51456719891145,
+     "penalty": 91.71157234083763,
+     "switches": 53,
+     "flushed": 20820
+    },
+    "gen21": {
+     "excess": 92.8692458769648,
+     "penalty": 102.48011690921363,
+     "switches": 53,
+     "flushed": 15290
+    },
+    "gen22": {
+     "excess": 6.378131466228196,
+     "penalty": 33.461157867251465,
+     "switches": 73,
+     "flushed": 34565
+    },
+    "gen23": {
+     "excess": 41.94544959274842,
+     "penalty": 57.04201240388845,
+     "switches": 69,
+     "flushed": 26645
+    },
+    "gen24": {
+     "excess": 24.40186890350086,
+     "penalty": 44.193053579123216,
+     "switches": 70,
+     "flushed": 34505
+    },
+    "gen25": {
+     "excess": 67.2551936846631,
+     "penalty": 111.56569945082589,
+     "switches": 53,
+     "flushed": 21890
+    },
+    "gen26": {
+     "excess": 19.97530011883483,
+     "penalty": 38.4959546653482,
+     "switches": 91,
+     "flushed": 41825
+    },
+    "gen27": {
+     "excess": 30.94223086219645,
+     "penalty": 46.87863557891876,
+     "switches": 51,
+     "flushed": 12897
+    },
+    "gen28": {
+     "excess": 20.252473579907882,
+     "penalty": 39.210114518321426,
+     "switches": 68,
+     "flushed": 21124
+    },
+    "gen29": {
+     "excess": 15.958274665933763,
+     "penalty": 31.87944438674214,
+     "switches": 66,
+     "flushed": 23955
+    }
+   },
+   "FQI RL-UPF seed1": {
+    "gaming-heavy": {
+     "excess": 24.87008547383053,
+     "penalty": 70.27822173457828,
+     "switches": 107,
+     "flushed": 60606
+    },
+    "video-heavy": {
+     "excess": 8.419166104115446,
+     "penalty": 40.90725487610536,
+     "switches": 66,
+     "flushed": 31262
+    },
+    "balanced": {
+     "excess": 50.359189159110684,
+     "penalty": 85.15620155531299,
+     "switches": 73,
+     "flushed": 35903
+    },
+    "voice-video": {
+     "excess": 18.488580129701198,
+     "penalty": 44.25378946193577,
+     "switches": 81,
+     "flushed": 40736
+    },
+    "gen00": {
+     "excess": 28.90409675025622,
+     "penalty": 53.12132321908292,
+     "switches": 70,
+     "flushed": 33097
+    },
+    "gen01": {
+     "excess": 26.41903258324606,
+     "penalty": 75.51753761171972,
+     "switches": 92,
+     "flushed": 41595
+    },
+    "gen02": {
+     "excess": 53.194257326571616,
+     "penalty": 77.3277266428772,
+     "switches": 112,
+     "flushed": 73522
+    },
+    "gen03": {
+     "excess": 38.97729577088704,
+     "penalty": 72.06539140629015,
+     "switches": 65,
+     "flushed": 26441
+    },
+    "gen04": {
+     "excess": 24.790640813876568,
+     "penalty": 59.43157115864072,
+     "switches": 91,
+     "flushed": 46536
+    },
+    "gen05": {
+     "excess": 14.625122020108137,
+     "penalty": 27.273513799947803,
+     "switches": 86,
+     "flushed": 50101
+    },
+    "gen06": {
+     "excess": 18.357381886128525,
+     "penalty": 56.81874728181456,
+     "switches": 72,
+     "flushed": 38105
+    },
+    "gen07": {
+     "excess": 49.22757733595572,
+     "penalty": 81.76339137790083,
+     "switches": 101,
+     "flushed": 64000
+    },
+    "gen08": {
+     "excess": 69.59991434742354,
+     "penalty": 97.47757987201165,
+     "switches": 92,
+     "flushed": 49636
+    },
+    "gen09": {
+     "excess": 18.485191813691266,
+     "penalty": 34.79462004743077,
+     "switches": 43,
+     "flushed": 24443
+    },
+    "gen10": {
+     "excess": 13.022442665363087,
+     "penalty": 62.15956036303696,
+     "switches": 66,
+     "flushed": 31644
+    },
+    "gen11": {
+     "excess": 25.610059344425053,
+     "penalty": 58.147321786944744,
+     "switches": 95,
+     "flushed": 52424
+    },
+    "gen12": {
+     "excess": 23.060224725786973,
+     "penalty": 37.4025947055494,
+     "switches": 67,
+     "flushed": 28259
+    },
+    "gen13": {
+     "excess": 72.10772322264123,
+     "penalty": 93.62716229218049,
+     "switches": 80,
+     "flushed": 48704
+    },
+    "gen14": {
+     "excess": 43.231070429888604,
+     "penalty": 61.821089491385166,
+     "switches": 82,
+     "flushed": 44526
+    },
+    "gen15": {
+     "excess": 20.401898621170446,
+     "penalty": 48.458939660841274,
+     "switches": 91,
+     "flushed": 40383
+    },
+    "gen16": {
+     "excess": 54.462536492000076,
+     "penalty": 65.11121700039159,
+     "switches": 92,
+     "flushed": 39653
+    },
+    "gen17": {
+     "excess": 35.2441040798046,
+     "penalty": 69.81275616321892,
+     "switches": 108,
+     "flushed": 45750
+    },
+    "gen18": {
+     "excess": 15.925212602780281,
+     "penalty": 74.09982402105669,
+     "switches": 64,
+     "flushed": 29910
+    },
+    "gen19": {
+     "excess": 7.760636636746282,
+     "penalty": 31.421783643708,
+     "switches": 59,
+     "flushed": 31054
+    },
+    "gen20": {
+     "excess": 50.295820178753615,
+     "penalty": 79.49282532067978,
+     "switches": 107,
+     "flushed": 54709
+    },
+    "gen21": {
+     "excess": 20.10573698395915,
+     "penalty": 29.716608016208003,
+     "switches": 63,
+     "flushed": 23288
+    },
+    "gen22": {
+     "excess": 9.12056906343717,
+     "penalty": 36.20359546446044,
+     "switches": 62,
+     "flushed": 33278
+    },
+    "gen23": {
+     "excess": 23.789271687866556,
+     "penalty": 38.88583449900659,
+     "switches": 70,
+     "flushed": 39271
+    },
+    "gen24": {
+     "excess": 29.281181946432792,
+     "penalty": 49.072366622055156,
+     "switches": 69,
+     "flushed": 39443
+    },
+    "gen25": {
+     "excess": 30.895763790861285,
+     "penalty": 75.2062695570241,
+     "switches": 100,
+     "flushed": 50457
+    },
+    "gen26": {
+     "excess": 19.36380153079792,
+     "penalty": 37.88445607731129,
+     "switches": 74,
+     "flushed": 42676
+    },
+    "gen27": {
+     "excess": 38.177344104164526,
+     "penalty": 54.11374882088683,
+     "switches": 71,
+     "flushed": 43130
+    },
+    "gen28": {
+     "excess": 23.11747009703748,
+     "penalty": 42.07511103545102,
+     "switches": 82,
+     "flushed": 44861
+    },
+    "gen29": {
+     "excess": 29.623702354684653,
+     "penalty": 45.54487207549303,
+     "switches": 70,
+     "flushed": 34883
+    }
+   },
+   "FQI RL-UPF seed2": {
+    "gaming-heavy": {
+     "excess": 23.368605290284886,
+     "penalty": 68.77674155103264,
+     "switches": 41,
+     "flushed": 20824
+    },
+    "video-heavy": {
+     "excess": 8.383629905140124,
+     "penalty": 40.87171867713004,
+     "switches": 21,
+     "flushed": 8903
+    },
+    "balanced": {
+     "excess": 11.599844814703856,
+     "penalty": 46.39685721090614,
+     "switches": 43,
+     "flushed": 21565
+    },
+    "voice-video": {
+     "excess": 35.4148471364529,
+     "penalty": 61.180056468687475,
+     "switches": 54,
+     "flushed": 24809
+    },
+    "gen00": {
+     "excess": 4.285197857782901,
+     "penalty": 28.502424326609603,
+     "switches": 46,
+     "flushed": 22826
+    },
+    "gen01": {
+     "excess": 10.53733705797605,
+     "penalty": 59.635842086449706,
+     "switches": 51,
+     "flushed": 22948
+    },
+    "gen02": {
+     "excess": 82.51073231890392,
+     "penalty": 106.64420163520951,
+     "switches": 73,
+     "flushed": 32348
+    },
+    "gen03": {
+     "excess": 29.337026961247187,
+     "penalty": 62.425122596650304,
+     "switches": 61,
+     "flushed": 23063
+    },
+    "gen04": {
+     "excess": 11.21948586817241,
+     "penalty": 45.860416212936556,
+     "switches": 69,
+     "flushed": 35622
+    },
+    "gen05": {
+     "excess": 49.055684389355186,
+     "penalty": 61.70407616919486,
+     "switches": 69,
+     "flushed": 35968
+    },
+    "gen06": {
+     "excess": 15.059937419237858,
+     "penalty": 53.52130281492387,
+     "switches": 64,
+     "flushed": 33659
+    },
+    "gen07": {
+     "excess": 17.718413757815906,
+     "penalty": 50.25422779976102,
+     "switches": 27,
+     "flushed": 10351
+    },
+    "gen08": {
+     "excess": 65.95263227679828,
+     "penalty": 93.8302978013864,
+     "switches": 41,
+     "flushed": 19627
+    },
+    "gen09": {
+     "excess": 32.71824373879665,
+     "penalty": 49.02767197253614,
+     "switches": 75,
+     "flushed": 35047
+    },
+    "gen10": {
+     "excess": 26.395635242174354,
+     "penalty": 75.53275293984822,
+     "switches": 43,
+     "flushed": 19602
+    },
+    "gen11": {
+     "excess": 3.600920072428257,
+     "penalty": 36.13818251494794,
+     "switches": 31,
+     "flushed": 14354
+    },
+    "gen12": {
+     "excess": 23.745018017576424,
+     "penalty": 38.087387997338844,
+     "switches": 83,
+     "flushed": 34822
+    },
+    "gen13": {
+     "excess": 56.435547531665925,
+     "penalty": 77.95498660120516,
+     "switches": 63,
+     "flushed": 25236
+    },
+    "gen14": {
+     "excess": 34.68800755252708,
+     "penalty": 53.27802661402366,
+     "switches": 28,
+     "flushed": 11537
+    },
+    "gen15": {
+     "excess": 56.471692810209206,
+     "penalty": 84.52873384988003,
+     "switches": 55,
+     "flushed": 19246
+    },
+    "gen16": {
+     "excess": 24.446033782378034,
+     "penalty": 35.09471429076953,
+     "switches": 56,
+     "flushed": 24626
+    },
+    "gen17": {
+     "excess": 23.592423294922718,
+     "penalty": 58.16107537833706,
+     "switches": 62,
+     "flushed": 26420
+    },
+    "gen18": {
+     "excess": 16.23603738983179,
+     "penalty": 74.41064880810818,
+     "switches": 73,
+     "flushed": 28098
+    },
+    "gen19": {
+     "excess": 20.30335596696161,
+     "penalty": 43.96450297392333,
+     "switches": 43,
+     "flushed": 25618
+    },
+    "gen20": {
+     "excess": 2.7673772089561925,
+     "penalty": 31.964382350882367,
+     "switches": 42,
+     "flushed": 18729
+    },
+    "gen21": {
+     "excess": 6.257636922101989,
+     "penalty": 15.868507954350841,
+     "switches": 28,
+     "flushed": 9460
+    },
+    "gen22": {
+     "excess": 4.748882367369324,
+     "penalty": 31.83190876839259,
+     "switches": 42,
+     "flushed": 24304
+    },
+    "gen23": {
+     "excess": 33.02217962775637,
+     "penalty": 48.11874243889641,
+     "switches": 51,
+     "flushed": 21465
+    },
+    "gen24": {
+     "excess": 25.00369740347962,
+     "penalty": 44.79488207910199,
+     "switches": 50,
+     "flushed": 28725
+    },
+    "gen25": {
+     "excess": 34.5208327731909,
+     "penalty": 78.83133853935371,
+     "switches": 47,
+     "flushed": 23264
+    },
+    "gen26": {
+     "excess": 19.64029182372057,
+     "penalty": 38.16094637023393,
+     "switches": 44,
+     "flushed": 25085
+    },
+    "gen27": {
+     "excess": 18.11688795762866,
+     "penalty": 34.05329267435097,
+     "switches": 70,
+     "flushed": 33069
+    },
+    "gen28": {
+     "excess": 14.434893594947242,
+     "penalty": 33.39253453336078,
+     "switches": 53,
+     "flushed": 27585
+    },
+    "gen29": {
+     "excess": 6.978311708772648,
+     "penalty": 22.89948142958103,
+     "switches": 46,
+     "flushed": 20927
+    }
+   }
+  },
+  "curves": [
+   {
+    "seed": 0,
+    "final": 59.92343872508007,
+    "rollouts": 200,
+    "converged": true
+   },
+   {
+    "seed": 1,
+    "final": 35.200990421075474,
+    "rollouts": 200,
+    "converged": true
+   },
+   {
+    "seed": 2,
+    "final": 30.161297468034608,
+    "rollouts": 190,
+    "converged": true
+   }
+  ]
+ },
+ "FQI RL-PCF (gamma 0.9, 3 seeds)": {
+  "testbed": [
+   18.880436771899607,
+   [
+    18.062498156478142,
+    20.195159559752177
+   ],
+   20.916666666666668,
+   12629.416666666666
+  ],
+  "gen": [
+   27.368069838220674,
+   [
+    26.226921747451065,
+    28.152934779033163
+   ],
+   28.188888888888886,
+   18604.944444444445
+  ],
+  "per_policy": {
+   "FQI RL-PCF seed0": {
+    "gaming-heavy": {
+     "excess": 25.06416696662411,
+     "penalty": 70.47230322737187,
+     "switches": 18,
+     "flushed": 14893
+    },
+    "video-heavy": {
+     "excess": 18.360917544413542,
+     "penalty": 50.849006316403454,
+     "switches": 15,
+     "flushed": 9483
+    },
+    "balanced": {
+     "excess": 19.190108853841934,
+     "penalty": 53.987121250044225,
+     "switches": 24,
+     "flushed": 13839
+    },
+    "voice-video": {
+     "excess": 18.165444874129125,
+     "penalty": 43.93065420636369,
+     "switches": 27,
+     "flushed": 17741
+    },
+    "gen00": {
+     "excess": 11.828575204686667,
+     "penalty": 36.04580167351337,
+     "switches": 8,
+     "flushed": 4200
+    },
+    "gen01": {
+     "excess": 24.167699828563343,
+     "penalty": 73.26620485703701,
+     "switches": 25,
+     "flushed": 22848
+    },
+    "gen02": {
+     "excess": 17.933312307287075,
+     "penalty": 42.066781623592654,
+     "switches": 43,
+     "flushed": 28619
+    },
+    "gen03": {
+     "excess": 38.43696521059558,
+     "penalty": 71.5250608459987,
+     "switches": 0,
+     "flushed": 0
+    },
+    "gen04": {
+     "excess": 22.315296888210604,
+     "penalty": 56.95622723297476,
+     "switches": 14,
+     "flushed": 9802
+    },
+    "gen05": {
+     "excess": 20.987543865972484,
+     "penalty": 33.635935645812154,
+     "switches": 9,
+     "flushed": 8422
+    },
+    "gen06": {
+     "excess": 32.32363330684638,
+     "penalty": 70.78499870253239,
+     "switches": 31,
+     "flushed": 25195
+    },
+    "gen07": {
+     "excess": 51.53422649329658,
+     "penalty": 84.0700405352417,
+     "switches": 33,
+     "flushed": 23012
+    },
+    "gen08": {
+     "excess": 26.288308345146916,
+     "penalty": 54.165973869735026,
+     "switches": 32,
+     "flushed": 19280
+    },
+    "gen09": {
+     "excess": 20.75230323298875,
+     "penalty": 37.06173146672824,
+     "switches": 14,
+     "flushed": 9390
+    },
+    "gen10": {
+     "excess": 33.154570999530094,
+     "penalty": 82.29168869720397,
+     "switches": 52,
+     "flushed": 45345
+    },
+    "gen11": {
+     "excess": 34.27111095057418,
+     "penalty": 66.80837339309386,
+     "switches": 40,
+     "flushed": 35983
+    },
+    "gen12": {
+     "excess": 11.805895567378737,
+     "penalty": 26.148265547141158,
+     "switches": 7,
+     "flushed": 2447
+    },
+    "gen13": {
+     "excess": 65.1137967745161,
+     "penalty": 86.63323584405538,
+     "switches": 59,
+     "flushed": 36132
+    },
+    "gen14": {
+     "excess": 9.509235429819038,
+     "penalty": 28.09925449131561,
+     "switches": 15,
+     "flushed": 9254
+    },
+    "gen15": {
+     "excess": 56.63643639191212,
+     "penalty": 84.69347743158296,
+     "switches": 16,
+     "flushed": 11977
+    },
+    "gen16": {
+     "excess": 8.468599591275055,
+     "penalty": 19.117280099666555,
+     "switches": 13,
+     "flushed": 7196
+    },
+    "gen17": {
+     "excess": 37.848285041729426,
+     "penalty": 72.41693712514376,
+     "switches": 35,
+     "flushed": 28404
+    },
+    "gen18": {
+     "excess": 21.001250706920185,
+     "penalty": 79.17586212519657,
+     "switches": 39,
+     "flushed": 30682
+    },
+    "gen19": {
+     "excess": 24.877262018052743,
+     "penalty": 48.53840902501445,
+     "switches": 48,
+     "flushed": 42026
+    },
+    "gen20": {
+     "excess": 21.77694915357163,
+     "penalty": 50.973954295497805,
+     "switches": 32,
+     "flushed": 23294
+    },
+    "gen21": {
+     "excess": 17.69373698245375,
+     "penalty": 27.304608014702602,
+     "switches": 58,
+     "flushed": 32272
+    },
+    "gen22": {
+     "excess": 44.636872785083305,
+     "penalty": 71.71989918610657,
+     "switches": 32,
+     "flushed": 27703
+    },
+    "gen23": {
+     "excess": 17.038694253079356,
+     "penalty": 32.13525706421939,
+     "switches": 39,
+     "flushed": 29411
+    },
+    "gen24": {
+     "excess": 30.74561644478387,
+     "penalty": 50.53680112040623,
+     "switches": 39,
+     "flushed": 41049
+    },
+    "gen25": {
+     "excess": 36.793659951742804,
+     "penalty": 81.10416571790559,
+     "switches": 30,
+     "flushed": 18267
+    },
+    "gen26": {
+     "excess": 26.835230817546247,
+     "penalty": 45.35588536405962,
+     "switches": 56,
+     "flushed": 43616
+    },
+    "gen27": {
+     "excess": 27.13954989852297,
+     "penalty": 43.075954615245294,
+     "switches": 40,
+     "flushed": 23045
+    },
+    "gen28": {
+     "excess": 30.104864866385512,
+     "penalty": 49.06250580479905,
+     "switches": 46,
+     "flushed": 25389
+    },
+    "gen29": {
+     "excess": 9.711106336861757,
+     "penalty": 25.632276057670136,
+     "switches": 6,
+     "flushed": 2693
+    }
+   },
+   "FQI RL-PCF seed1": {
+    "gaming-heavy": {
+     "excess": 18.18254427248699,
+     "penalty": 63.590680533234746,
+     "switches": 22,
+     "flushed": 11536
+    },
+    "video-heavy": {
+     "excess": 24.581641560762357,
+     "penalty": 57.06973033275228,
+     "switches": 26,
+     "flushed": 12991
+    },
+    "balanced": {
+     "excess": 15.386650384277317,
+     "penalty": 50.18366278047961,
+     "switches": 13,
+     "flushed": 4752
+    },
+    "voice-video": {
+     "excess": 15.383774180347357,
+     "penalty": 41.14898351258193,
+     "switches": 17,
+     "flushed": 12951
+    },
+    "gen00": {
+     "excess": 20.478495807092692,
+     "penalty": 44.69572227591939,
+     "switches": 25,
+     "flushed": 16011
+    },
+    "gen01": {
+     "excess": 22.127459426932525,
+     "penalty": 71.22596445540619,
+     "switches": 22,
+     "flushed": 7263
+    },
+    "gen02": {
+     "excess": 46.40546463499127,
+     "penalty": 70.53893395129684,
+     "switches": 25,
+     "flushed": 15353
+    },
+    "gen03": {
+     "excess": 39.76281283890801,
+     "penalty": 72.85090847431113,
+     "switches": 14,
+     "flushed": 9041
+    },
+    "gen04": {
+     "excess": 28.52170035603588,
+     "penalty": 63.16263070080004,
+     "switches": 22,
+     "flushed": 11848
+    },
+    "gen05": {
+     "excess": 20.057156306813962,
+     "penalty": 32.70554808665363,
+     "switches": 23,
+     "flushed": 15933
+    },
+    "gen06": {
+     "excess": 23.613063120191974,
+     "penalty": 62.07442851587798,
+     "switches": 16,
+     "flushed": 9841
+    },
+    "gen07": {
+     "excess": 54.7630556263049,
+     "penalty": 87.29886966825002,
+     "switches": 44,
+     "flushed": 27726
+    },
+    "gen08": {
+     "excess": 20.47319908778485,
+     "penalty": 48.35086461237295,
+     "switches": 10,
+     "flushed": 3287
+    },
+    "gen09": {
+     "excess": 16.647430248420605,
+     "penalty": 32.95685848216011,
+     "switches": 17,
+     "flushed": 8824
+    },
+    "gen10": {
+     "excess": 17.724769824101145,
+     "penalty": 66.86188752177502,
+     "switches": 20,
+     "flushed": 10464
+    },
+    "gen11": {
+     "excess": 19.425921377342444,
+     "penalty": 51.963183819862124,
+     "switches": 31,
+     "flushed": 17034
+    },
+    "gen12": {
+     "excess": 29.256510966045866,
+     "penalty": 43.59888094580829,
+     "switches": 20,
+     "flushed": 8267
+    },
+    "gen13": {
+     "excess": 47.56472717014084,
+     "penalty": 69.0841662396801,
+     "switches": 8,
+     "flushed": 5372
+    },
+    "gen14": {
+     "excess": 26.61175599992379,
+     "penalty": 45.201775061420356,
+     "switches": 39,
+     "flushed": 32582
+    },
+    "gen15": {
+     "excess": 55.185085526616504,
+     "penalty": 83.24212656628735,
+     "switches": 34,
+     "flushed": 24038
+    },
+    "gen16": {
+     "excess": 7.317924936712827,
+     "penalty": 17.966605445104328,
+     "switches": 3,
+     "flushed": 1637
+    },
+    "gen17": {
+     "excess": 42.69859797807797,
+     "penalty": 77.26725006149232,
+     "switches": 22,
+     "flushed": 12141
+    },
+    "gen18": {
+     "excess": 16.750138095234327,
+     "penalty": 74.92474951351072,
+     "switches": 27,
+     "flushed": 16487
+    },
+    "gen19": {
+     "excess": 26.23832556452172,
+     "penalty": 49.899472571483436,
+     "switches": 21,
+     "flushed": 12460
+    },
+    "gen20": {
+     "excess": 20.89800076168731,
+     "penalty": 50.09500590361348,
+     "switches": 17,
+     "flushed": 7031
+    },
+    "gen21": {
+     "excess": 7.321334073270173,
+     "penalty": 16.932205105519024,
+     "switches": 0,
+     "flushed": 0
+    },
+    "gen22": {
+     "excess": 50.59608837224662,
+     "penalty": 77.67911477326989,
+     "switches": 53,
+     "flushed": 36843
+    },
+    "gen23": {
+     "excess": 10.723865054679898,
+     "penalty": 25.820427865819934,
+     "switches": 18,
+     "flushed": 9520
+    },
+    "gen24": {
+     "excess": 29.397133852020612,
+     "penalty": 49.188318527642984,
+     "switches": 18,
+     "flushed": 10500
+    },
+    "gen25": {
+     "excess": 36.09580394378222,
+     "penalty": 80.40630970994503,
+     "switches": 28,
+     "flushed": 15674
+    },
+    "gen26": {
+     "excess": 28.352768530567086,
+     "penalty": 46.87342307708045,
+     "switches": 27,
+     "flushed": 14891
+    },
+    "gen27": {
+     "excess": 32.17020377715105,
+     "penalty": 48.10660849387337,
+     "switches": 43,
+     "flushed": 24216
+    },
+    "gen28": {
+     "excess": 33.08567899307317,
+     "penalty": 52.0433199314867,
+     "switches": 25,
+     "flushed": 13543
+    },
+    "gen29": {
+     "excess": 14.323571120322526,
+     "penalty": 30.24474084113091,
+     "switches": 21,
+     "flushed": 10145
+    }
+   },
+   "FQI RL-PCF seed2": {
+    "gaming-heavy": {
+     "excess": 20.35451319343955,
+     "penalty": 65.76264945418731,
+     "switches": 22,
+     "flushed": 16572
+    },
+    "video-heavy": {
+     "excess": 21.352356343148852,
+     "penalty": 53.84044511513876,
+     "switches": 30,
+     "flushed": 20641
+    },
+    "balanced": {
+     "excess": 17.08076732550371,
+     "penalty": 51.877779721706005,
+     "switches": 25,
+     "flushed": 10381
+    },
+    "voice-video": {
+     "excess": 13.46235576382046,
+     "penalty": 39.22756509605503,
+     "switches": 12,
+     "flushed": 5773
+    },
+    "gen00": {
+     "excess": 10.559064515111436,
+     "penalty": 34.77629098393813,
+     "switches": 15,
+     "flushed": 6919
+    },
+    "gen01": {
+     "excess": 21.74273486767065,
+     "penalty": 70.8412398961443,
+     "switches": 17,
+     "flushed": 5774
+    },
+    "gen02": {
+     "excess": 53.81483719692611,
+     "penalty": 77.9483065132317,
+     "switches": 22,
+     "flushed": 14375
+    },
+    "gen03": {
+     "excess": 38.195040875520164,
+     "penalty": 71.28313651092327,
+     "switches": 17,
+     "flushed": 3751
+    },
+    "gen04": {
+     "excess": 19.320438904931596,
+     "penalty": 53.96136924969575,
+     "switches": 22,
+     "flushed": 11902
+    },
+    "gen05": {
+     "excess": 19.346741155272344,
+     "penalty": 31.995132935112007,
+     "switches": 16,
+     "flushed": 17594
+    },
+    "gen06": {
+     "excess": 20.654210649488466,
+     "penalty": 59.115576045174485,
+     "switches": 13,
+     "flushed": 6740
+    },
+    "gen07": {
+     "excess": 23.15170716940022,
+     "penalty": 55.687521211345334,
+     "switches": 31,
+     "flushed": 19437
+    },
+    "gen08": {
+     "excess": 25.105658804508842,
+     "penalty": 52.983324329096945,
+     "switches": 16,
+     "flushed": 15941
+    },
+    "gen09": {
+     "excess": 43.474415541488426,
+     "penalty": 59.783843775227936,
+     "switches": 25,
+     "flushed": 16130
+    },
+    "gen10": {
+     "excess": 17.509318764433843,
+     "penalty": 66.64643646210772,
+     "switches": 19,
+     "flushed": 10602
+    },
+    "gen11": {
+     "excess": 22.40808120789483,
+     "penalty": 54.945343650414515,
+     "switches": 66,
+     "flushed": 55887
+    },
+    "gen12": {
+     "excess": 16.16405140132095,
+     "penalty": 30.506421381083374,
+     "switches": 28,
+     "flushed": 11409
+    },
+    "gen13": {
+     "excess": 70.26103932758711,
+     "penalty": 91.78047839712637,
+     "switches": 8,
+     "flushed": 3035
+    },
+    "gen14": {
+     "excess": 9.128620375676638,
+     "penalty": 27.718639437173206,
+     "switches": 21,
+     "flushed": 11225
+    },
+    "gen15": {
+     "excess": 54.10659025195763,
+     "penalty": 82.16363129162845,
+     "switches": 37,
+     "flushed": 28202
+    },
+    "gen16": {
+     "excess": 9.887303597577988,
+     "penalty": 20.53598410596949,
+     "switches": 46,
+     "flushed": 23856
+    },
+    "gen17": {
+     "excess": 38.47918490257278,
+     "penalty": 73.04783698598712,
+     "switches": 24,
+     "flushed": 9617
+    },
+    "gen18": {
+     "excess": 23.294423647587838,
+     "penalty": 81.46903506586425,
+     "switches": 56,
+     "flushed": 37070
+    },
+    "gen19": {
+     "excess": 20.40307606138305,
+     "penalty": 44.064223068344766,
+     "switches": 49,
+     "flushed": 31377
+    },
+    "gen20": {
+     "excess": 14.717729435565559,
+     "penalty": 43.914734577491735,
+     "switches": 30,
+     "flushed": 14860
+    },
+    "gen21": {
+     "excess": 33.02848198799307,
+     "penalty": 42.63935302024193,
+     "switches": 42,
+     "flushed": 17732
+    },
+    "gen22": {
+     "excess": 17.63863682271062,
+     "penalty": 44.72166322373389,
+     "switches": 66,
+     "flushed": 65206
+    },
+    "gen23": {
+     "excess": 9.88496607398799,
+     "penalty": 24.98152888512802,
+     "switches": 22,
+     "flushed": 10750
+    },
+    "gen24": {
+     "excess": 29.822758975253,
+     "penalty": 49.61394365087537,
+     "switches": 41,
+     "flushed": 33149
+    },
+    "gen25": {
+     "excess": 34.5364175602044,
+     "penalty": 78.8469233263672,
+     "switches": 37,
+     "flushed": 28568
+    },
+    "gen26": {
+     "excess": 23.838344761618586,
+     "penalty": 42.35899930813195,
+     "switches": 56,
+     "flushed": 43796
+    },
+    "gen27": {
+     "excess": 25.4320389047316,
+     "penalty": 41.36844362145392,
+     "switches": 32,
+     "flushed": 14960
+    },
+    "gen28": {
+     "excess": 29.24114286078944,
+     "penalty": 48.19878379920298,
+     "switches": 18,
+     "flushed": 8774
+    },
+    "gen29": {
+     "excess": 11.660595822366783,
+     "penalty": 27.581765543175162,
+     "switches": 41,
+     "flushed": 20882
+    }
+   }
+  },
+  "curves": [
+   {
+    "seed": 0,
+    "final": 25.269634891396578,
+    "rollouts": 190,
+    "converged": true
+   },
+   {
+    "seed": 1,
+    "final": 19.31587839057652,
+    "rollouts": 200,
+    "converged": true
+   },
+   {
+    "seed": 2,
+    "final": 20.195946778058655,
+    "rollouts": 190,
+    "converged": true
+   }
+  ]
+ },
+ "gamma 0 RL-UPF, no rule": {
+  "testbed": [
+   23.254221912157377,
+   [
+    23.254221912157377,
+    23.254221912157377
+   ],
+   63.5,
+   35796.75
+  ],
+  "gen": [
+   18.597134729384607,
+   [
+    18.597134729384607,
+    18.597134729384607
+   ],
+   60.46666666666667,
+   29889.9
+  ],
+  "per_policy": {
+   "gamma0 RL-UPF no rule": {
+    "gaming-heavy": {
+     "excess": 28.407022918905536,
+     "penalty": 73.81515917965329,
+     "switches": 65,
+     "flushed": 37976
+    },
+    "video-heavy": {
+     "excess": 23.178469969684848,
+     "penalty": 55.66655874167476,
+     "switches": 51,
+     "flushed": 26222
+    },
+    "balanced": {
+     "excess": 32.37378808418728,
+     "penalty": 67.17080048038959,
+     "switches": 74,
+     "flushed": 44258
+    },
+    "voice-video": {
+     "excess": 9.057606675851842,
+     "penalty": 34.82281600808642,
+     "switches": 64,
+     "flushed": 34731
+    },
+    "gen00": {
+     "excess": 5.847627258468774,
+     "penalty": 30.06485372729547,
+     "switches": 60,
+     "flushed": 31886
+    },
+    "gen01": {
+     "excess": 11.695233920757719,
+     "penalty": 60.793738949231376,
+     "switches": 79,
+     "flushed": 45329
+    },
+    "gen02": {
+     "excess": 26.253785467355133,
+     "penalty": 50.387254783660715,
+     "switches": 60,
+     "flushed": 25845
+    },
+    "gen03": {
+     "excess": 28.039179257841294,
+     "penalty": 61.1272748932444,
+     "switches": 79,
+     "flushed": 39300
+    },
+    "gen04": {
+     "excess": 10.941668604647687,
+     "penalty": 45.58259894941184,
+     "switches": 70,
+     "flushed": 40953
+    },
+    "gen05": {
+     "excess": 2.21151525125975,
+     "penalty": 14.859907031099418,
+     "switches": 13,
+     "flushed": 6776
+    },
+    "gen06": {
+     "excess": 8.920818911872397,
+     "penalty": 47.38218430755842,
+     "switches": 79,
+     "flushed": 41913
+    },
+    "gen07": {
+     "excess": 31.60151928832206,
+     "penalty": 64.13733333026718,
+     "switches": 90,
+     "flushed": 41504
+    },
+    "gen08": {
+     "excess": 28.965732974982824,
+     "penalty": 56.84339849957093,
+     "switches": 79,
+     "flushed": 43924
+    },
+    "gen09": {
+     "excess": 5.769534498870111,
+     "penalty": 22.078962732609607,
+     "switches": 35,
+     "flushed": 6757
+    },
+    "gen10": {
+     "excess": 22.756206131841882,
+     "penalty": 71.89332382951577,
+     "switches": 77,
+     "flushed": 42482
+    },
+    "gen11": {
+     "excess": 29.747696834683858,
+     "penalty": 62.284959277203534,
+     "switches": 59,
+     "flushed": 30734
+    },
+    "gen12": {
+     "excess": 19.568771160811973,
+     "penalty": 33.911141140574394,
+     "switches": 55,
+     "flushed": 24144
+    },
+    "gen13": {
+     "excess": 51.340084149337216,
+     "penalty": 72.85952321887648,
+     "switches": 97,
+     "flushed": 50201
+    },
+    "gen14": {
+     "excess": 35.83539923839569,
+     "penalty": 54.42541829989226,
+     "switches": 55,
+     "flushed": 29649
+    },
+    "gen15": {
+     "excess": 28.202582359740397,
+     "penalty": 56.25962339941122,
+     "switches": 66,
+     "flushed": 29235
+    },
+    "gen16": {
+     "excess": 11.362899106956688,
+     "penalty": 22.011579615348186,
+     "switches": 46,
+     "flushed": 21016
+    },
+    "gen17": {
+     "excess": 15.01243624116682,
+     "penalty": 49.58108832458116,
+     "switches": 88,
+     "flushed": 41493
+    },
+    "gen18": {
+     "excess": 12.396932293180067,
+     "penalty": 70.57154371145647,
+     "switches": 82,
+     "flushed": 34233
+    },
+    "gen19": {
+     "excess": 2.8204418004927847,
+     "penalty": 26.4815888074545,
+     "switches": 42,
+     "flushed": 21922
+    },
+    "gen20": {
+     "excess": 8.476980890803775,
+     "penalty": 37.67398603272996,
+     "switches": 77,
+     "flushed": 39473
+    },
+    "gen21": {
+     "excess": 44.57328459326709,
+     "penalty": 54.18415562551595,
+     "switches": 39,
+     "flushed": 14601
+    },
+    "gen22": {
+     "excess": -5.95234387688325,
+     "penalty": 21.130682524140013,
+     "switches": 20,
+     "flushed": 9982
+    },
+    "gen23": {
+     "excess": 10.05955242188503,
+     "penalty": 25.156115233025062,
+     "switches": 65,
+     "flushed": 33371
+    },
+    "gen24": {
+     "excess": 24.705034419863903,
+     "penalty": 44.49621909548626,
+     "switches": 15,
+     "flushed": 8060
+    },
+    "gen25": {
+     "excess": 27.72252116636968,
+     "penalty": 72.03302693253248,
+     "switches": 91,
+     "flushed": 40113
+    },
+    "gen26": {
+     "excess": 15.439118418517069,
+     "penalty": 33.95977296503044,
+     "switches": 33,
+     "flushed": 17215
+    },
+    "gen27": {
+     "excess": 9.83510916201045,
+     "penalty": 25.77151387873277,
+     "switches": 49,
+     "flushed": 24539
+    },
+    "gen28": {
+     "excess": 10.782629387464844,
+     "penalty": 29.740270325878384,
+     "switches": 49,
+     "flushed": 26875
+    },
+    "gen29": {
+     "excess": 22.982090547254526,
+     "penalty": 38.90326026806291,
+     "switches": 65,
+     "flushed": 33172
+    }
+   }
+  },
+  "curves": [
+   {
+    "seed": 0,
+    "final": 25.288085792741093,
+    "rollouts": null,
+    "converged": false
+   }
+  ]
+ },
+ "gamma 0 RL-UPF, two-in-a-row": {
+  "testbed": [
+   21.391259986439504,
+   [
+    21.391259986439504,
+    21.391259986439504
+   ],
+   16.25,
+   9189.0
+  ],
+  "gen": [
+   20.201407198748498,
+   [
+    20.201407198748498,
+    20.201407198748498
+   ],
+   12.466666666666667,
+   6157.4
+  ],
+  "per_policy": {
+   "gamma0 RL-UPF two-in-a-row": {
+    "gaming-heavy": {
+     "excess": 26.910634830548336,
+     "penalty": 72.31877109129609,
+     "switches": 15,
+     "flushed": 9227
+    },
+    "video-heavy": {
+     "excess": 21.896359461588645,
+     "penalty": 54.38444823357857,
+     "switches": 15,
+     "flushed": 7588
+    },
+    "balanced": {
+     "excess": 26.553680277066363,
+     "penalty": 61.35069267326866,
+     "switches": 16,
+     "flushed": 9399
+    },
+    "voice-video": {
+     "excess": 10.204365376554676,
+     "penalty": 35.96957470878926,
+     "switches": 19,
+     "flushed": 10542
+    },
+    "gen00": {
+     "excess": 5.576906604454061,
+     "penalty": 29.79413307328076,
+     "switches": 15,
+     "flushed": 8260
+    },
+    "gen01": {
+     "excess": 16.920117646273116,
+     "penalty": 66.01862267474677,
+     "switches": 17,
+     "flushed": 8812
+    },
+    "gen02": {
+     "excess": 35.337344837414186,
+     "penalty": 59.470814153719765,
+     "switches": 10,
+     "flushed": 4977
+    },
+    "gen03": {
+     "excess": 46.02804224087807,
+     "penalty": 79.11613787628117,
+     "switches": 18,
+     "flushed": 8308
+    },
+    "gen04": {
+     "excess": 8.459244478402193,
+     "penalty": 43.10017482316634,
+     "switches": 10,
+     "flushed": 5617
+    },
+    "gen05": {
+     "excess": 0.48727799229241014,
+     "penalty": 13.135669772132077,
+     "switches": 6,
+     "flushed": 3478
+    },
+    "gen06": {
+     "excess": 8.996324784853462,
+     "penalty": 47.45769018053947,
+     "switches": 9,
+     "flushed": 4481
+    },
+    "gen07": {
+     "excess": 16.73851912827952,
+     "penalty": 49.27433317022463,
+     "switches": 15,
+     "flushed": 7242
+    },
+    "gen08": {
+     "excess": 38.34823985110758,
+     "penalty": 66.22590537569569,
+     "switches": 14,
+     "flushed": 5914
+    },
+    "gen09": {
+     "excess": 6.218789713355491,
+     "penalty": 22.52821794709499,
+     "switches": 19,
+     "flushed": 6229
+    },
+    "gen10": {
+     "excess": 17.645455075483312,
+     "penalty": 66.78257277315718,
+     "switches": 15,
+     "flushed": 8416
+    },
+    "gen11": {
+     "excess": 31.797364667406427,
+     "penalty": 64.3346271099261,
+     "switches": 16,
+     "flushed": 8033
+    },
+    "gen12": {
+     "excess": 18.590814329498283,
+     "penalty": 32.9331843092607,
+     "switches": 9,
+     "flushed": 4414
+    },
+    "gen13": {
+     "excess": 50.98364342079747,
+     "penalty": 72.50308249033674,
+     "switches": 10,
+     "flushed": 4963
+    },
+    "gen14": {
+     "excess": 41.05899716257228,
+     "penalty": 59.64901622406886,
+     "switches": 20,
+     "flushed": 10947
+    },
+    "gen15": {
+     "excess": 21.88483122427236,
+     "penalty": 49.94187226394319,
+     "switches": 7,
+     "flushed": 3166
+    },
+    "gen16": {
+     "excess": 7.315992325244458,
+     "penalty": 17.96467283363596,
+     "switches": 5,
+     "flushed": 1879
+    },
+    "gen17": {
+     "excess": 17.210333040695843,
+     "penalty": 51.77898512411018,
+     "switches": 18,
+     "flushed": 7359
+    },
+    "gen18": {
+     "excess": 13.72292085548772,
+     "penalty": 71.8975322737641,
+     "switches": 13,
+     "flushed": 5761
+    },
+    "gen19": {
+     "excess": 5.341610782996542,
+     "penalty": 29.002757789958256,
+     "switches": 18,
+     "flushed": 10370
+    },
+    "gen20": {
+     "excess": 19.05981863614902,
+     "penalty": 48.256823778075194,
+     "switches": 10,
+     "flushed": 5430
+    },
+    "gen21": {
+     "excess": 51.08508460310375,
+     "penalty": 60.695955635352604,
+     "switches": 9,
+     "flushed": 4146
+    },
+    "gen22": {
+     "excess": -2.5473848388828775,
+     "penalty": 24.535641562140388,
+     "switches": 5,
+     "flushed": 2757
+    },
+    "gen23": {
+     "excess": 11.269542497129915,
+     "penalty": 26.36610530826995,
+     "switches": 19,
+     "flushed": 10476
+    },
+    "gen24": {
+     "excess": 26.169663342361083,
+     "penalty": 45.96084801798346,
+     "switches": 2,
+     "flushed": 1042
+    },
+    "gen25": {
+     "excess": 22.661277919875104,
+     "penalty": 66.97178368603791,
+     "switches": 10,
+     "flushed": 5118
+    },
+    "gen26": {
+     "excess": 16.69517057569783,
+     "penalty": 35.21582512221119,
+     "switches": 8,
+     "flushed": 3319
+    },
+    "gen27": {
+     "excess": 11.307944628119118,
+     "penalty": 27.24434934484143,
+     "switches": 20,
+     "flushed": 9029
+    },
+    "gen28": {
+     "excess": 16.10126446173113,
+     "penalty": 35.058905400144674,
+     "switches": 11,
+     "flushed": 5823
+    },
+    "gen29": {
+     "excess": 25.57706397540595,
+     "penalty": 41.49823369621433,
+     "switches": 16,
+     "flushed": 8956
+    }
+   }
+  },
+  "curves": [
+   {
+    "seed": 0,
+    "final": 25.288085792741093,
+    "rollouts": null,
+    "converged": false
+   }
+  ]
+ },
+ "gamma 0 RL-PCF, no rule": {
+  "testbed": [
+   17.064421516074916,
+   [
+    17.064421516074916,
+    17.064421516074916
+   ],
+   31.75,
+   21612.0
+  ],
+  "gen": [
+   25.600294077098297,
+   [
+    25.600294077098297,
+    25.600294077098297
+   ],
+   32.7,
+   24592.033333333333
+  ],
+  "per_policy": {
+   "gamma0 RL-PCF no rule": {
+    "gaming-heavy": {
+     "excess": 17.124047489700093,
+     "penalty": 62.53218375044784,
+     "switches": 38,
+     "flushed": 21930
+    },
+    "video-heavy": {
+     "excess": 18.72124482547375,
+     "penalty": 51.20933359746366,
+     "switches": 51,
+     "flushed": 41003
+    },
+    "balanced": {
+     "excess": 17.829000995467307,
+     "penalty": 52.6260133916696,
+     "switches": 22,
+     "flushed": 11050
+    },
+    "voice-video": {
+     "excess": 14.583392753658522,
+     "penalty": 40.3486020858931,
+     "switches": 16,
+     "flushed": 12465
+    },
+    "gen00": {
+     "excess": 15.038544005938935,
+     "penalty": 39.25577047476563,
+     "switches": 34,
+     "flushed": 24941
+    },
+    "gen01": {
+     "excess": 20.9653509093205,
+     "penalty": 70.06385593779416,
+     "switches": 13,
+     "flushed": 5755
+    },
+    "gen02": {
+     "excess": 48.14021856081918,
+     "penalty": 72.27368787712476,
+     "switches": 26,
+     "flushed": 14535
+    },
+    "gen03": {
+     "excess": 38.53379403846159,
+     "penalty": 71.6218896738647,
+     "switches": 13,
+     "flushed": 2808
+    },
+    "gen04": {
+     "excess": 24.120721016142262,
+     "penalty": 58.76165136090641,
+     "switches": 61,
+     "flushed": 45498
+    },
+    "gen05": {
+     "excess": 19.420191517772352,
+     "penalty": 32.06858329761202,
+     "switches": 36,
+     "flushed": 27592
+    },
+    "gen06": {
+     "excess": 23.310806197505777,
+     "penalty": 61.7721715931918,
+     "switches": 55,
+     "flushed": 53670
+    },
+    "gen07": {
+     "excess": 31.34005967492987,
+     "penalty": 63.87587371687497,
+     "switches": 39,
+     "flushed": 31991
+    },
+    "gen08": {
+     "excess": 20.41517334031216,
+     "penalty": 48.29283886490027,
+     "switches": 11,
+     "flushed": 5976
+    },
+    "gen09": {
+     "excess": 13.729705559631206,
+     "penalty": 30.039133793370702,
+     "switches": 1,
+     "flushed": 521
+    },
+    "gen10": {
+     "excess": 12.569750662731046,
+     "penalty": 61.70686836040492,
+     "switches": 20,
+     "flushed": 10426
+    },
+    "gen11": {
+     "excess": 13.352379931221378,
+     "penalty": 45.889642373741054,
+     "switches": 25,
+     "flushed": 23605
+    },
+    "gen12": {
+     "excess": 41.12616171296096,
+     "penalty": 55.46853169272338,
+     "switches": 54,
+     "flushed": 46102
+    },
+    "gen13": {
+     "excess": 67.2103424343812,
+     "penalty": 88.72978150392046,
+     "switches": 50,
+     "flushed": 33789
+    },
+    "gen14": {
+     "excess": 11.01299313795734,
+     "penalty": 29.603012199453907,
+     "switches": 16,
+     "flushed": 9689
+    },
+    "gen15": {
+     "excess": 47.00585180256054,
+     "penalty": 75.06289284223136,
+     "switches": 22,
+     "flushed": 17022
+    },
+    "gen16": {
+     "excess": 26.055038439322082,
+     "penalty": 36.70371894771358,
+     "switches": 54,
+     "flushed": 34129
+    },
+    "gen17": {
+     "excess": 35.83110247908764,
+     "penalty": 70.39975456250197,
+     "switches": 18,
+     "flushed": 8386
+    },
+    "gen18": {
+     "excess": 16.6743821916972,
+     "penalty": 74.84899360997359,
+     "switches": 55,
+     "flushed": 41497
+    },
+    "gen19": {
+     "excess": 17.17052835848658,
+     "penalty": 40.83167536544829,
+     "switches": 24,
+     "flushed": 23822
+    },
+    "gen20": {
+     "excess": 12.562227940112544,
+     "penalty": 41.75923308203872,
+     "switches": 17,
+     "flushed": 7418
+    },
+    "gen21": {
+     "excess": 31.440791975742048,
+     "penalty": 41.051663007990896,
+     "switches": 24,
+     "flushed": 9245
+    },
+    "gen22": {
+     "excess": 13.980241107216784,
+     "penalty": 41.06326750824006,
+     "switches": 38,
+     "flushed": 34013
+    },
+    "gen23": {
+     "excess": 15.12882460102282,
+     "penalty": 30.225387412162853,
+     "switches": 30,
+     "flushed": 21174
+    },
+    "gen24": {
+     "excess": 22.056937730643593,
+     "penalty": 41.84812240626596,
+     "switches": 38,
+     "flushed": 34012
+    },
+    "gen25": {
+     "excess": 34.96389625339008,
+     "penalty": 79.27440201955288,
+     "switches": 51,
+     "flushed": 40086
+    },
+    "gen26": {
+     "excess": 15.584421457355932,
+     "penalty": 34.1050760038693,
+     "switches": 26,
+     "flushed": 24357
+    },
+    "gen27": {
+     "excess": 37.50605188806385,
+     "penalty": 53.442456604786166,
+     "switches": 43,
+     "flushed": 28408
+    },
+    "gen28": {
+     "excess": 20.699782888158616,
+     "penalty": 39.65742382657216,
+     "switches": 41,
+     "flushed": 39843
+    },
+    "gen29": {
+     "excess": 21.06255050000283,
+     "penalty": 36.98372022081121,
+     "switches": 46,
+     "flushed": 37451
+    }
+   }
+  },
+  "curves": [
+   {
+    "seed": 0,
+    "final": 17.641214814683615,
+    "rollouts": 50,
+    "converged": true
+   }
+  ]
+ },
+ "gamma 0 RL-PCF, two-in-a-row": {
+  "testbed": [
+   16.97221447466962,
+   [
+    16.97221447466962,
+    16.97221447466962
+   ],
+   10.5,
+   8418.25
+  ],
+  "gen": [
+   25.46903405647172,
+   [
+    25.46903405647172,
+    25.46903405647172
+   ],
+   10.433333333333334,
+   8283.233333333334
+  ],
+  "per_policy": {
+   "gamma0 RL-PCF two-in-a-row": {
+    "gaming-heavy": {
+     "excess": 18.20225210892557,
+     "penalty": 63.610388369673316,
+     "switches": 11,
+     "flushed": 6585
+    },
+    "video-heavy": {
+     "excess": 20.13104342199335,
+     "penalty": 52.61913219398327,
+     "switches": 20,
+     "flushed": 20812
+    },
+    "balanced": {
+     "excess": 16.202951313756653,
+     "penalty": 50.99996370995894,
+     "switches": 7,
+     "flushed": 4103
+    },
+    "voice-video": {
+     "excess": 13.352611054002914,
+     "penalty": 39.11782038623748,
+     "switches": 4,
+     "flushed": 2173
+    },
+    "gen00": {
+     "excess": 13.127496131925678,
+     "penalty": 37.34472260075238,
+     "switches": 11,
+     "flushed": 8779
+    },
+    "gen01": {
+     "excess": 20.96478755241667,
+     "penalty": 70.06329258089032,
+     "switches": 1,
+     "flushed": 528
+    },
+    "gen02": {
+     "excess": 50.03339870574855,
+     "penalty": 74.16686802205413,
+     "switches": 5,
+     "flushed": 2826
+    },
+    "gen03": {
+     "excess": 37.98430702573305,
+     "penalty": 71.07240266113617,
+     "switches": 3,
+     "flushed": 1016
+    },
+    "gen04": {
+     "excess": 23.002377187369788,
+     "penalty": 57.64330753213394,
+     "switches": 19,
+     "flushed": 15209
+    },
+    "gen05": {
+     "excess": 19.83872969602968,
+     "penalty": 32.48712147586935,
+     "switches": 19,
+     "flushed": 15043
+    },
+    "gen06": {
+     "excess": 21.966624928974905,
+     "penalty": 60.42799032466092,
+     "switches": 17,
+     "flushed": 20082
+    },
+    "gen07": {
+     "excess": 27.010798703193146,
+     "penalty": 59.54661274513826,
+     "switches": 13,
+     "flushed": 12687
+    },
+    "gen08": {
+     "excess": 20.09983230215352,
+     "penalty": 47.97749782674163,
+     "switches": 7,
+     "flushed": 3223
+    },
+    "gen09": {
+     "excess": 13.383096458917667,
+     "penalty": 29.692524692657162,
+     "switches": 1,
+     "flushed": 515
+    },
+    "gen10": {
+     "excess": 12.530514076529697,
+     "penalty": 61.66763177420357,
+     "switches": 6,
+     "flushed": 3125
+    },
+    "gen11": {
+     "excess": 13.007118714994302,
+     "penalty": 45.54438115751398,
+     "switches": 10,
+     "flushed": 8784
+    },
+    "gen12": {
+     "excess": 42.060814231603466,
+     "penalty": 56.40318421136589,
+     "switches": 18,
+     "flushed": 13274
+    },
+    "gen13": {
+     "excess": 68.50556023505615,
+     "penalty": 90.02499930459541,
+     "switches": 18,
+     "flushed": 12632
+    },
+    "gen14": {
+     "excess": 10.514694269529253,
+     "penalty": 29.104713331025824,
+     "switches": 2,
+     "flushed": 1040
+    },
+    "gen15": {
+     "excess": 48.76790830108304,
+     "penalty": 76.82494934075388,
+     "switches": 7,
+     "flushed": 5785
+    },
+    "gen16": {
+     "excess": 30.941789700687313,
+     "penalty": 41.590470209078816,
+     "switches": 18,
+     "flushed": 12155
+    },
+    "gen17": {
+     "excess": 36.32333633178361,
+     "penalty": 70.89198841519796,
+     "switches": 1,
+     "flushed": 537
+    },
+    "gen18": {
+     "excess": 16.287173774507785,
+     "penalty": 74.46178519278419,
+     "switches": 11,
+     "flushed": 9842
+    },
+    "gen19": {
+     "excess": 16.022026396218788,
+     "penalty": 39.683173403180504,
+     "switches": 14,
+     "flushed": 14436
+    },
+    "gen20": {
+     "excess": 11.076312587785372,
+     "penalty": 40.27331772971154,
+     "switches": 4,
+     "flushed": 1607
+    },
+    "gen21": {
+     "excess": 29.645453101541577,
+     "penalty": 39.256324133790436,
+     "switches": 5,
+     "flushed": 2614
+    },
+    "gen22": {
+     "excess": 13.818379864384083,
+     "penalty": 40.901406265407346,
+     "switches": 13,
+     "flushed": 11275
+    },
+    "gen23": {
+     "excess": 16.315054527547105,
+     "penalty": 31.411617338687144,
+     "switches": 9,
+     "flushed": 6652
+    },
+    "gen24": {
+     "excess": 22.652450172987663,
+     "penalty": 42.443634848610024,
+     "switches": 11,
+     "flushed": 9297
+    },
+    "gen25": {
+     "excess": 32.562369907337896,
+     "penalty": 76.8728756735007,
+     "switches": 20,
+     "flushed": 14476
+    },
+    "gen26": {
+     "excess": 17.079093348431698,
+     "penalty": 35.59974789494507,
+     "switches": 9,
+     "flushed": 7922
+    },
+    "gen27": {
+     "excess": 37.4765185418984,
+     "penalty": 53.412923258620715,
+     "switches": 12,
+     "flushed": 7584
+    },
+    "gen28": {
+     "excess": 19.845990362802034,
+     "penalty": 38.803631301215574,
+     "switches": 10,
+     "flushed": 8691
+    },
+    "gen29": {
+     "excess": 21.2270145549796,
+     "penalty": 37.14818427578798,
+     "switches": 19,
+     "flushed": 16861
+    }
+   }
+  },
+  "curves": [
+   {
+    "seed": 0,
+    "final": 17.641214814683615,
+    "rollouts": 50,
+    "converged": true
+   }
+  ]
+ },
+ "dm7 RL-UPF, two-in-a-row (deployed)": {
+  "testbed": [
+   7.82601273189109,
+   [
+    7.82601273189109,
+    7.82601273189109
+   ],
+   17.0,
+   10733.5
+  ],
+  "gen": [
+   11.364542378715896,
+   [
+    11.364542378715896,
+    11.364542378715896
+   ],
+   14.733333333333333,
+   7241.533333333334
+  ],
+  "per_policy": {
+   "dm7 RL-UPF two-in-a-row (deployed)": {
+    "gaming-heavy": {
+     "excess": 6.2614836686397,
+     "penalty": 51.66961992938745,
+     "switches": 19,
+     "flushed": 11765
+    },
+    "video-heavy": {
+     "excess": 13.068569309721704,
+     "penalty": 45.55665808171161,
+     "switches": 16,
+     "flushed": 8988
+    },
+    "balanced": {
+     "excess": 9.335272680388991,
+     "penalty": 44.13228507659128,
+     "switches": 19,
+     "flushed": 13073
+    },
+    "voice-video": {
+     "excess": 2.6387252688139644,
+     "penalty": 28.40393460104854,
+     "switches": 14,
+     "flushed": 9108
+    },
+    "gen00": {
+     "excess": 4.278651617815433,
+     "penalty": 28.49587808664213,
+     "switches": 13,
+     "flushed": 7373
+    },
+    "gen01": {
+     "excess": 11.467081005604374,
+     "penalty": 60.56558603407803,
+     "switches": 14,
+     "flushed": 7646
+    },
+    "gen02": {
+     "excess": 10.499535545043866,
+     "penalty": 34.63300486134945,
+     "switches": 15,
+     "flushed": 4739
+    },
+    "gen03": {
+     "excess": 26.046220356739134,
+     "penalty": 59.13431599214224,
+     "switches": 13,
+     "flushed": 6830
+    },
+    "gen04": {
+     "excess": 7.181380930950263,
+     "penalty": 41.82231127571442,
+     "switches": 15,
+     "flushed": 7912
+    },
+    "gen05": {
+     "excess": 0.7160049223548008,
+     "penalty": 13.364396702194467,
+     "switches": 14,
+     "flushed": 7211
+    },
+    "gen06": {
+     "excess": 9.706875917691479,
+     "penalty": 48.16824131337749,
+     "switches": 15,
+     "flushed": 7554
+    },
+    "gen07": {
+     "excess": 13.651655977478507,
+     "penalty": 46.18747001942362,
+     "switches": 13,
+     "flushed": 5863
+    },
+    "gen08": {
+     "excess": 13.792314788716544,
+     "penalty": 41.669980313304656,
+     "switches": 16,
+     "flushed": 8711
+    },
+    "gen09": {
+     "excess": 5.394402848926678,
+     "penalty": 21.70383108266617,
+     "switches": 15,
+     "flushed": 4665
+    },
+    "gen10": {
+     "excess": 23.02873704655629,
+     "penalty": 72.16585474423019,
+     "switches": 17,
+     "flushed": 8013
+    },
+    "gen11": {
+     "excess": 14.304782347490185,
+     "penalty": 46.842044790009865,
+     "switches": 16,
+     "flushed": 8048
+    },
+    "gen12": {
+     "excess": 7.108926104954906,
+     "penalty": 21.451296084717328,
+     "switches": 14,
+     "flushed": 6870
+    },
+    "gen13": {
+     "excess": 44.12585069780638,
+     "penalty": 65.64528976734563,
+     "switches": 13,
+     "flushed": 7697
+    },
+    "gen14": {
+     "excess": 2.1809679046116868,
+     "penalty": 20.770986966108254,
+     "switches": 19,
+     "flushed": 10680
+    },
+    "gen15": {
+     "excess": 23.866838147061003,
+     "penalty": 51.92387918673183,
+     "switches": 17,
+     "flushed": 6847
+    },
+    "gen16": {
+     "excess": 4.751995058664469,
+     "penalty": 15.40067556705597,
+     "switches": 13,
+     "flushed": 6599
+    },
+    "gen17": {
+     "excess": 11.116808162269113,
+     "penalty": 45.68546024568345,
+     "switches": 16,
+     "flushed": 9137
+    },
+    "gen18": {
+     "excess": 17.12396273454957,
+     "penalty": 75.29857415282596,
+     "switches": 17,
+     "flushed": 7045
+    },
+    "gen19": {
+     "excess": 6.84394785745727,
+     "penalty": 30.505094864418986,
+     "switches": 18,
+     "flushed": 9328
+    },
+    "gen20": {
+     "excess": 6.118408655872675,
+     "penalty": 35.315413797798854,
+     "switches": 16,
+     "flushed": 8863
+    },
+    "gen21": {
+     "excess": 5.0385490288690296,
+     "penalty": 14.649420061117878,
+     "switches": 12,
+     "flushed": 3156
+    },
+    "gen22": {
+     "excess": 2.723050874100234,
+     "penalty": 29.806077275123503,
+     "switches": 14,
+     "flushed": 7395
+    },
+    "gen23": {
+     "excess": 2.930961613073302,
+     "penalty": 18.027524424213333,
+     "switches": 17,
+     "flushed": 8802
+    },
+    "gen24": {
+     "excess": 4.881725692054198,
+     "penalty": 24.672910367676568,
+     "switches": 13,
+     "flushed": 5616
+    },
+    "gen25": {
+     "excess": 29.179705952883335,
+     "penalty": 73.49021171904613,
+     "switches": 11,
+     "flushed": 5043
+    },
+    "gen26": {
+     "excess": 8.678025424289375,
+     "penalty": 27.19867997080274,
+     "switches": 9,
+     "flushed": 4512
+    },
+    "gen27": {
+     "excess": 18.50074462842763,
+     "penalty": 34.43714934514995,
+     "switches": 10,
+     "flushed": 5713
+    },
+    "gen28": {
+     "excess": 3.5225795918893317,
+     "penalty": 22.480220530302873,
+     "switches": 12,
+     "flushed": 6224
+    },
+    "gen29": {
+     "excess": 2.1755799272757783,
+     "penalty": 18.096749648084156,
+     "switches": 25,
+     "flushed": 13154
+    }
+   }
+  },
+  "curves": []
+ },
+ "dm7 RL-PCF, two-in-a-row": {
+  "testbed": [
+   16.65964259281568,
+   [
+    16.65964259281568,
+    16.65964259281568
+   ],
+   8.5,
+   4484.25
+  ],
+  "gen": [
+   23.0976907487993,
+   [
+    23.0976907487993,
+    23.0976907487993
+   ],
+   10.6,
+   7400.266666666666
+  ],
+  "per_policy": {
+   "dm7 RL-PCF two-in-a-row": {
+    "gaming-heavy": {
+     "excess": 15.870058751429232,
+     "penalty": 61.27819501217699,
+     "switches": 10,
+     "flushed": 6387
+    },
+    "video-heavy": {
+     "excess": 21.768550510892045,
+     "penalty": 54.256639282881956,
+     "switches": 6,
+     "flushed": 2674
+    },
+    "balanced": {
+     "excess": 15.41832419208741,
+     "penalty": 50.2153365882897,
+     "switches": 10,
+     "flushed": 4680
+    },
+    "voice-video": {
+     "excess": 13.581636916854027,
+     "penalty": 39.3468462490886,
+     "switches": 8,
+     "flushed": 4196
+    },
+    "gen00": {
+     "excess": 12.259303720026487,
+     "penalty": 36.4765301888532,
+     "switches": 8,
+     "flushed": 4232
+    },
+    "gen01": {
+     "excess": 24.50274871680948,
+     "penalty": 73.60125374528315,
+     "switches": 7,
+     "flushed": 1997
+    },
+    "gen02": {
+     "excess": 10.232849472336124,
+     "penalty": 34.366318788641706,
+     "switches": 5,
+     "flushed": 2952
+    },
+    "gen03": {
+     "excess": 36.95452925048178,
+     "penalty": 70.04262488588489,
+     "switches": 10,
+     "flushed": 4296
+    },
+    "gen04": {
+     "excess": 25.41032786448753,
+     "penalty": 60.051258209251685,
+     "switches": 19,
+     "flushed": 13201
+    },
+    "gen05": {
+     "excess": 23.175496464964446,
+     "penalty": 35.82388824480412,
+     "switches": 15,
+     "flushed": 11258
+    },
+    "gen06": {
+     "excess": 22.473060662077405,
+     "penalty": 60.93442605776342,
+     "switches": 13,
+     "flushed": 10552
+    },
+    "gen07": {
+     "excess": 23.132158944491987,
+     "penalty": 55.66797298643709,
+     "switches": 5,
+     "flushed": 1634
+    },
+    "gen08": {
+     "excess": 20.505974578996682,
+     "penalty": 48.38364010358479,
+     "switches": 5,
+     "flushed": 2464
+    },
+    "gen09": {
+     "excess": 27.709559766714218,
+     "penalty": 44.01898800045372,
+     "switches": 10,
+     "flushed": 5935
+    },
+    "gen10": {
+     "excess": 14.911046766451314,
+     "penalty": 64.0481644641252,
+     "switches": 10,
+     "flushed": 6279
+    },
+    "gen11": {
+     "excess": 22.867734935379097,
+     "penalty": 55.40499737789878,
+     "switches": 18,
+     "flushed": 19064
+    },
+    "gen12": {
+     "excess": 16.6276414467149,
+     "penalty": 30.97001142647732,
+     "switches": 6,
+     "flushed": 3025
+    },
+    "gen13": {
+     "excess": 58.640919717916795,
+     "penalty": 80.16035878745605,
+     "switches": 7,
+     "flushed": 7026
+    },
+    "gen14": {
+     "excess": 9.590897741708643,
+     "penalty": 28.18091680320521,
+     "switches": 8,
+     "flushed": 4470
+    },
+    "gen15": {
+     "excess": 57.78418588520231,
+     "penalty": 85.84122692487314,
+     "switches": 15,
+     "flushed": 12278
+    },
+    "gen16": {
+     "excess": 11.302271781587494,
+     "penalty": 21.950952289978993,
+     "switches": 9,
+     "flushed": 4197
+    },
+    "gen17": {
+     "excess": 38.94006676034237,
+     "penalty": 73.50871884375671,
+     "switches": 4,
+     "flushed": 1777
+    },
+    "gen18": {
+     "excess": 18.0405136226787,
+     "penalty": 76.2151250409551,
+     "switches": 12,
+     "flushed": 10881
+    },
+    "gen19": {
+     "excess": 21.559141776611575,
+     "penalty": 45.220288783573295,
+     "switches": 16,
+     "flushed": 14189
+    },
+    "gen20": {
+     "excess": 12.929300918960443,
+     "penalty": 42.12630606088661,
+     "switches": 7,
+     "flushed": 2967
+    },
+    "gen21": {
+     "excess": 7.3502292756316425,
+     "penalty": 16.961100307880493,
+     "switches": 4,
+     "flushed": 1584
+    },
+    "gen22": {
+     "excess": 14.629287291211366,
+     "penalty": 41.71231369223463,
+     "switches": 6,
+     "flushed": 3670
+    },
+    "gen23": {
+     "excess": 9.37082426571851,
+     "penalty": 24.467387076858543,
+     "switches": 8,
+     "flushed": 4694
+    },
+    "gen24": {
+     "excess": 26.429053232276722,
+     "penalty": 46.22023790789909,
+     "switches": 14,
+     "flushed": 11773
+    },
+    "gen25": {
+     "excess": 34.84508970710849,
+     "penalty": 79.15559547327129,
+     "switches": 24,
+     "flushed": 14054
+    },
+    "gen26": {
+     "excess": 19.851413676894072,
+     "penalty": 38.37206822340743,
+     "switches": 14,
+     "flushed": 10784
+    },
+    "gen27": {
+     "excess": 25.619080560610975,
+     "penalty": 41.5554852773333,
+     "switches": 6,
+     "flushed": 3965
+    },
+    "gen28": {
+     "excess": 33.10131553046133,
+     "penalty": 52.05895646887487,
+     "switches": 22,
+     "flushed": 20924
+    },
+    "gen29": {
+     "excess": 12.184698129126053,
+     "penalty": 28.10586784993443,
+     "switches": 11,
+     "flushed": 5886
+    }
+   }
+  },
+  "curves": []
+ },
+ "best single safe (fixed)": {
+  "testbed": [
+   14.752605403855483,
+   [
+    14.752605403855483,
+    14.752605403855483
+   ],
+   0.0,
+   0.0
+  ],
+  "gen": [
+   14.021515924794276,
+   [
+    14.021515924794276,
+    14.021515924794276
+   ],
+   0.0,
+   0.0
+  ],
+  "per_policy": {
+   "best single safe (fixed)": {
+    "gaming-heavy": {
+     "excess": 9.553998884908935,
+     "penalty": 54.962135145656696,
+     "switches": 0,
+     "flushed": 0
+    },
+    "video-heavy": {
+     "excess": 2.1955483033540255,
+     "penalty": 34.683637075343945,
+     "switches": 0,
+     "flushed": 0
+    },
+    "balanced": {
+     "excess": 37.23666494312282,
+     "penalty": 72.03367733932511,
+     "switches": 0,
+     "flushed": 0
+    },
+    "voice-video": {
+     "excess": 10.024209484036158,
+     "penalty": 35.78941881627073,
+     "switches": 0,
+     "flushed": 0
+    },
+    "gen00": {
+     "excess": 21.147014906414583,
+     "penalty": 45.364241375241285,
+     "switches": 0,
+     "flushed": 0
+    },
+    "gen01": {
+     "excess": 21.452606299226193,
+     "penalty": 70.55111132769984,
+     "switches": 0,
+     "flushed": 0
+    },
+    "gen02": {
+     "excess": -2.4370682010844296,
+     "penalty": 21.69640111522115,
+     "switches": 0,
+     "flushed": 0
+    },
+    "gen03": {
+     "excess": 33.38171285463411,
+     "penalty": 66.46980849003722,
+     "switches": 0,
+     "flushed": 0
+    },
+    "gen04": {
+     "excess": 12.323118923181218,
+     "penalty": 46.96404926794536,
+     "switches": 0,
+     "flushed": 0
+    },
+    "gen05": {
+     "excess": 0.054585372627691635,
+     "penalty": 12.70297715246736,
+     "switches": 0,
+     "flushed": 0
+    },
+    "gen06": {
+     "excess": 11.17564424677945,
+     "penalty": 49.637009642465465,
+     "switches": 0,
+     "flushed": 0
+    },
+    "gen07": {
+     "excess": 12.816441516642552,
+     "penalty": 45.352255558587665,
+     "switches": 0,
+     "flushed": 0
+    },
+    "gen08": {
+     "excess": 44.27400998005731,
+     "penalty": 72.15167550464543,
+     "switches": 0,
+     "flushed": 0
+    },
+    "gen09": {
+     "excess": 3.127007141095918,
+     "penalty": 19.436435374835412,
+     "switches": 0,
+     "flushed": 0
+    },
+    "gen10": {
+     "excess": 14.319906272433965,
+     "penalty": 63.45702397010784,
+     "switches": 0,
+     "flushed": 0
+    },
+    "gen11": {
+     "excess": 9.068719665445046,
+     "penalty": 41.60598210796472,
+     "switches": 0,
+     "flushed": 0
+    },
+    "gen12": {
+     "excess": 35.6549862384627,
+     "penalty": 49.99735621822512,
+     "switches": 0,
+     "flushed": 0
+    },
+    "gen13": {
+     "excess": 34.15189388392735,
+     "penalty": 55.67133295346661,
+     "switches": 0,
+     "flushed": 0
+    },
+    "gen14": {
+     "excess": 16.9780013036357,
+     "penalty": 35.56802036513227,
+     "switches": 0,
+     "flushed": 0
+    },
+    "gen15": {
+     "excess": 10.02777785005177,
+     "penalty": 38.0848188897226,
+     "switches": 0,
+     "flushed": 0
+    },
+    "gen16": {
+     "excess": 18.666914343448283,
+     "penalty": 29.31559485183978,
+     "switches": 0,
+     "flushed": 0
+    },
+    "gen17": {
+     "excess": 22.8993830294099,
+     "penalty": 57.468035112824246,
+     "switches": 0,
+     "flushed": 0
+    },
+    "gen18": {
+     "excess": 6.0601035352058235,
+     "penalty": 64.23471495348223,
+     "switches": 0,
+     "flushed": 0
+    },
+    "gen19": {
+     "excess": 0.7119242908604707,
+     "penalty": 24.373071297822186,
+     "switches": 0,
+     "flushed": 0
+    },
+    "gen20": {
+     "excess": 32.370825257626855,
+     "penalty": 61.567830399553024,
+     "switches": 0,
+     "flushed": 0
+    },
+    "gen21": {
+     "excess": 12.555529780799384,
+     "penalty": 22.166400813048238,
+     "switches": 0,
+     "flushed": 0
+    },
+    "gen22": {
+     "excess": -5.942550970537435,
+     "penalty": 21.14047543048583,
+     "switches": 0,
+     "flushed": 0
+    },
+    "gen23": {
+     "excess": 18.739451799846474,
+     "penalty": 33.83601461098651,
+     "switches": 0,
+     "flushed": 0
+    },
+    "gen24": {
+     "excess": 2.2399010113507645,
+     "penalty": 22.03108568697313,
+     "switches": 0,
+     "flushed": 0
+    },
+    "gen25": {
+     "excess": 7.391760654947723,
+     "penalty": 51.70226642111052,
+     "switches": 0,
+     "flushed": 0
+    },
+    "gen26": {
+     "excess": 0.14404309985439118,
+     "penalty": 18.664697646367756,
+     "switches": 0,
+     "flushed": 0
+    },
+    "gen27": {
+     "excess": 15.549688289281418,
+     "penalty": 31.48609300600373,
+     "switches": 0,
+     "flushed": 0
+    },
+    "gen28": {
+     "excess": 1.8364266759770231,
+     "penalty": 20.794067614390563,
+     "switches": 0,
+     "flushed": 0
+    },
+    "gen29": {
+     "excess": 9.905718692226124,
+     "penalty": 25.826888413034503,
+     "switches": 0,
+     "flushed": 0
+    }
+   }
+  },
+  "curves": []
+ },
+ "threshold rule": {
+  "testbed": [
+   12.74683019655781,
+   [
+    12.74683019655781,
+    12.74683019655781
+   ],
+   10.25,
+   5169.5
+  ],
+  "gen": [
+   12.068120667480711,
+   [
+    12.068120667480711,
+    12.068120667480711
+   ],
+   11.3,
+   4779.466666666666
+  ],
+  "per_policy": {
+   "threshold rule": {
+    "gaming-heavy": {
+     "excess": 11.63682213113523,
+     "penalty": 57.044958391882986,
+     "switches": 12,
+     "flushed": 6225
+    },
+    "video-heavy": {
+     "excess": 2.2234206255149047,
+     "penalty": 34.71150939750482,
+     "switches": 5,
+     "flushed": 2270
+    },
+    "balanced": {
+     "excess": 26.52090078641417,
+     "penalty": 61.317913182616465,
+     "switches": 15,
+     "flushed": 7476
+    },
+    "voice-video": {
+     "excess": 10.606177243166936,
+     "penalty": 36.37138657540151,
+     "switches": 9,
+     "flushed": 4707
+    },
+    "gen00": {
+     "excess": 21.15589577687143,
+     "penalty": 45.37312224569813,
+     "switches": 12,
+     "flushed": 5953
+    },
+    "gen01": {
+     "excess": 12.957977216178598,
+     "penalty": 62.05648224465225,
+     "switches": 16,
+     "flushed": 6701
+    },
+    "gen02": {
+     "excess": -2.3844910959747714,
+     "penalty": 21.74897822033081,
+     "switches": 5,
+     "flushed": 1376
+    },
+    "gen03": {
+     "excess": 18.65017560172317,
+     "penalty": 51.738271237126284,
+     "switches": 20,
+     "flushed": 8975
+    },
+    "gen04": {
+     "excess": 12.267686852373402,
+     "penalty": 46.90861719713756,
+     "switches": 13,
+     "flushed": 6284
+    },
+    "gen05": {
+     "excess": 0.941821277428629,
+     "penalty": 13.590213057268297,
+     "switches": 1,
+     "flushed": 572
+    },
+    "gen06": {
+     "excess": 13.610884872185629,
+     "penalty": 52.07225026787164,
+     "switches": 10,
+     "flushed": 4192
+    },
+    "gen07": {
+     "excess": 5.8821334453331735,
+     "penalty": 38.41794748727828,
+     "switches": 15,
+     "flushed": 6652
+    },
+    "gen08": {
+     "excess": 31.07288536097157,
+     "penalty": 58.95055088555967,
+     "switches": 13,
+     "flushed": 5760
+    },
+    "gen09": {
+     "excess": 3.119871579250895,
+     "penalty": 19.429299812990394,
+     "switches": 4,
+     "flushed": 121
+    },
+    "gen10": {
+     "excess": 14.376465242128006,
+     "penalty": 63.513582939801886,
+     "switches": 11,
+     "flushed": 4807
+    },
+    "gen11": {
+     "excess": 9.82827201586431,
+     "penalty": 42.36553445838399,
+     "switches": 8,
+     "flushed": 3824
+    },
+    "gen12": {
+     "excess": 37.08475268803208,
+     "penalty": 51.42712266779451,
+     "switches": 22,
+     "flushed": 9678
+    },
+    "gen13": {
+     "excess": 17.527554913471924,
+     "penalty": 39.04699398301118,
+     "switches": 20,
+     "flushed": 7518
+    },
+    "gen14": {
+     "excess": 17.819633635597402,
+     "penalty": 36.409652697093975,
+     "switches": 7,
+     "flushed": 3783
+    },
+    "gen15": {
+     "excess": 10.92120543852682,
+     "penalty": 38.978246478197654,
+     "switches": 1,
+     "flushed": 545
+    },
+    "gen16": {
+     "excess": 19.00890530231817,
+     "penalty": 29.657585810709673,
+     "switches": 16,
+     "flushed": 7020
+    },
+    "gen17": {
+     "excess": 6.218663201166189,
+     "penalty": 40.78731528458052,
+     "switches": 16,
+     "flushed": 6010
+    },
+    "gen18": {
+     "excess": 6.056474897521448,
+     "penalty": 64.23108631579785,
+     "switches": 18,
+     "flushed": 6058
+    },
+    "gen19": {
+     "excess": 1.2411226443517447,
+     "penalty": 24.90226965131346,
+     "switches": 5,
+     "flushed": 2698
+    },
+    "gen20": {
+     "excess": 32.238764939929226,
+     "penalty": 61.4357700818554,
+     "switches": 20,
+     "flushed": 8702
+    },
+    "gen21": {
+     "excess": 12.806446214653615,
+     "penalty": 22.417317246902467,
+     "switches": 20,
+     "flushed": 7022
+    },
+    "gen22": {
+     "excess": -0.4183213150117708,
+     "penalty": 26.664705086011494,
+     "switches": 5,
+     "flushed": 2594
+    },
+    "gen23": {
+     "excess": 20.992760043574936,
+     "penalty": 36.089322854714965,
+     "switches": 6,
+     "flushed": 3220
+    },
+    "gen24": {
+     "excess": 2.2379376744989363,
+     "penalty": 22.029122350121302,
+     "switches": 11,
+     "flushed": 4549
+    },
+    "gen25": {
+     "excess": 7.6055619739578315,
+     "penalty": 51.91606774012063,
+     "switches": 11,
+     "flushed": 5181
+    },
+    "gen26": {
+     "excess": 0.1331496729465984,
+     "penalty": 18.653804219459964,
+     "switches": 5,
+     "flushed": 1504
+    },
+    "gen27": {
+     "excess": 15.544333053435786,
+     "penalty": 31.480737770158097,
+     "switches": 11,
+     "flushed": 4409
+    },
+    "gen28": {
+     "excess": 1.8509287218432542,
+     "penalty": 20.808569660256794,
+     "switches": 9,
+     "flushed": 3687
+    },
+    "gen29": {
+     "excess": 11.694168179273033,
+     "penalty": 27.615337900081418,
+     "switches": 8,
+     "flushed": 3989
+    }
+   }
+  },
+  "curves": []
+ }
+}

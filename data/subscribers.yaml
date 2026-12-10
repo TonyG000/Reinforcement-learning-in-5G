@@ -1,0 +1,3664 @@
+subscriber_201:
+  _id: ''
+  imsi: '001010000000201'
+  subscribed_rau_tau_timer: 12
+  network_access_mode: 0
+  subscriber_status: 0
+  access_restriction_data: 32
+  slice:
+  - sst: 2
+    sd: '000002'
+    default_indicator: true
+    session:
+    - name: streaming
+      type: 1
+      pcc_rule:
+      - id: voip-media
+        precedence: 200
+        qos:
+          index: 1
+          gbr:
+            uplink:
+              value: 64
+              unit: 1
+            downlink:
+              value: 64
+              unit: 1
+          mbr:
+            uplink:
+              value: 128
+              unit: 1
+            downlink:
+              value: 128
+              unit: 1
+          arp:
+            priority_level: 2
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 16384-20000
+        - direction: 2
+          description: permit out 17 from assigned to any 16384-20000
+      - id: realtime-gaming
+        precedence: 250
+        qos:
+          index: 3
+          gbr:
+            uplink:
+              value: 5
+              unit: 2
+            downlink:
+              value: 10
+              unit: 2
+          mbr:
+            uplink:
+              value: 10
+              unit: 2
+            downlink:
+              value: 20
+              unit: 2
+          arp:
+            priority_level: 4
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 27000-27999
+        - direction: 2
+          description: permit out 17 from assigned to any 27000-27999
+      - id: ims-signalling
+        precedence: 100
+        qos:
+          index: 5
+          arp:
+            priority_level: 1
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 17 from assigned 1-65535 to any 5060-5061
+        - direction: 1
+          description: permit out 6 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 6 from assigned 1-65535 to any 5060-5061
+      - id: buffered-streaming
+        precedence: 400
+        qos:
+          index: 9
+          arp:
+            priority_level: 8
+            pre_emption_capability: 1
+            pre_emption_vulnerability: 2
+        flow:
+        - direction: 1
+          description: permit out 6 from any to assigned 28000-28999
+        - direction: 2
+          description: permit out 6 from assigned to any 28000-28999
+      ambr:
+        uplink:
+          value: 15
+          unit: 2
+        downlink:
+          value: 15
+          unit: 2
+      qos:
+        index: 7
+        arp:
+          priority_level: 8
+          pre_emption_capability: 1
+          pre_emption_vulnerability: 1
+  ambr:
+    uplink: &id001
+      value: 15
+      unit: 2
+    downlink: &id002
+      value: 15
+      unit: 2
+  security:
+    k: 465B5CE8B199B49FAA5F0A2EE238A6BC
+    amf: '8000'
+    op:
+    opc: E8ED289DEBA952E4283B54E88E6183CA
+  schema_version: 1
+  __v: 0
+subscriber_202:
+  _id: ''
+  imsi: '001010000000202'
+  subscribed_rau_tau_timer: 12
+  network_access_mode: 0
+  subscriber_status: 0
+  access_restriction_data: 32
+  slice:
+  - sst: 2
+    sd: '000002'
+    default_indicator: true
+    session:
+    - name: streaming
+      type: 1
+      pcc_rule:
+      - id: voip-media
+        precedence: 200
+        qos:
+          index: 1
+          gbr:
+            uplink:
+              value: 64
+              unit: 1
+            downlink:
+              value: 64
+              unit: 1
+          mbr:
+            uplink:
+              value: 128
+              unit: 1
+            downlink:
+              value: 128
+              unit: 1
+          arp:
+            priority_level: 2
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 16384-20000
+        - direction: 2
+          description: permit out 17 from assigned to any 16384-20000
+      - id: realtime-gaming
+        precedence: 250
+        qos:
+          index: 3
+          gbr:
+            uplink:
+              value: 5
+              unit: 2
+            downlink:
+              value: 10
+              unit: 2
+          mbr:
+            uplink:
+              value: 10
+              unit: 2
+            downlink:
+              value: 20
+              unit: 2
+          arp:
+            priority_level: 4
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 27000-27999
+        - direction: 2
+          description: permit out 17 from assigned to any 27000-27999
+      - id: ims-signalling
+        precedence: 100
+        qos:
+          index: 5
+          arp:
+            priority_level: 1
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 17 from assigned 1-65535 to any 5060-5061
+        - direction: 1
+          description: permit out 6 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 6 from assigned 1-65535 to any 5060-5061
+      - id: buffered-streaming
+        precedence: 400
+        qos:
+          index: 9
+          arp:
+            priority_level: 8
+            pre_emption_capability: 1
+            pre_emption_vulnerability: 2
+        flow:
+        - direction: 1
+          description: permit out 6 from any to assigned 28000-28999
+        - direction: 2
+          description: permit out 6 from assigned to any 28000-28999
+      ambr:
+        uplink:
+          value: 15
+          unit: 2
+        downlink:
+          value: 15
+          unit: 2
+      qos:
+        index: 7
+        arp:
+          priority_level: 8
+          pre_emption_capability: 1
+          pre_emption_vulnerability: 1
+  ambr:
+    uplink: *id001
+    downlink: *id002
+  security:
+    k: 465B5CE8B199B49FAA5F0A2EE238A6BC
+    amf: '8000'
+    op:
+    opc: E8ED289DEBA952E4283B54E88E6183CA
+  schema_version: 1
+  __v: 0
+subscriber_203:
+  _id: ''
+  imsi: '001010000000203'
+  subscribed_rau_tau_timer: 12
+  network_access_mode: 0
+  subscriber_status: 0
+  access_restriction_data: 32
+  slice:
+  - sst: 2
+    sd: '000002'
+    default_indicator: true
+    session:
+    - name: streaming
+      type: 1
+      pcc_rule:
+      - id: voip-media
+        precedence: 200
+        qos:
+          index: 1
+          gbr:
+            uplink:
+              value: 64
+              unit: 1
+            downlink:
+              value: 64
+              unit: 1
+          mbr:
+            uplink:
+              value: 128
+              unit: 1
+            downlink:
+              value: 128
+              unit: 1
+          arp:
+            priority_level: 2
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 16384-20000
+        - direction: 2
+          description: permit out 17 from assigned to any 16384-20000
+      - id: realtime-gaming
+        precedence: 250
+        qos:
+          index: 3
+          gbr:
+            uplink:
+              value: 5
+              unit: 2
+            downlink:
+              value: 10
+              unit: 2
+          mbr:
+            uplink:
+              value: 10
+              unit: 2
+            downlink:
+              value: 20
+              unit: 2
+          arp:
+            priority_level: 4
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 27000-27999
+        - direction: 2
+          description: permit out 17 from assigned to any 27000-27999
+      - id: ims-signalling
+        precedence: 100
+        qos:
+          index: 5
+          arp:
+            priority_level: 1
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 17 from assigned 1-65535 to any 5060-5061
+        - direction: 1
+          description: permit out 6 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 6 from assigned 1-65535 to any 5060-5061
+      - id: buffered-streaming
+        precedence: 400
+        qos:
+          index: 9
+          arp:
+            priority_level: 8
+            pre_emption_capability: 1
+            pre_emption_vulnerability: 2
+        flow:
+        - direction: 1
+          description: permit out 6 from any to assigned 28000-28999
+        - direction: 2
+          description: permit out 6 from assigned to any 28000-28999
+      ambr:
+        uplink:
+          value: 15
+          unit: 2
+        downlink:
+          value: 15
+          unit: 2
+      qos:
+        index: 7
+        arp:
+          priority_level: 8
+          pre_emption_capability: 1
+          pre_emption_vulnerability: 1
+  ambr:
+    uplink: *id001
+    downlink: *id002
+  security:
+    k: 465B5CE8B199B49FAA5F0A2EE238A6BC
+    amf: '8000'
+    op:
+    opc: E8ED289DEBA952E4283B54E88E6183CA
+  schema_version: 1
+  __v: 0
+subscriber_204:
+  _id: ''
+  imsi: '001010000000204'
+  subscribed_rau_tau_timer: 12
+  network_access_mode: 0
+  subscriber_status: 0
+  access_restriction_data: 32
+  slice:
+  - sst: 2
+    sd: '000002'
+    default_indicator: true
+    session:
+    - name: streaming
+      type: 1
+      pcc_rule:
+      - id: voip-media
+        precedence: 200
+        qos:
+          index: 1
+          gbr:
+            uplink:
+              value: 64
+              unit: 1
+            downlink:
+              value: 64
+              unit: 1
+          mbr:
+            uplink:
+              value: 128
+              unit: 1
+            downlink:
+              value: 128
+              unit: 1
+          arp:
+            priority_level: 2
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 16384-20000
+        - direction: 2
+          description: permit out 17 from assigned to any 16384-20000
+      - id: realtime-gaming
+        precedence: 250
+        qos:
+          index: 3
+          gbr:
+            uplink:
+              value: 5
+              unit: 2
+            downlink:
+              value: 10
+              unit: 2
+          mbr:
+            uplink:
+              value: 10
+              unit: 2
+            downlink:
+              value: 20
+              unit: 2
+          arp:
+            priority_level: 4
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 27000-27999
+        - direction: 2
+          description: permit out 17 from assigned to any 27000-27999
+      - id: ims-signalling
+        precedence: 100
+        qos:
+          index: 5
+          arp:
+            priority_level: 1
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 17 from assigned 1-65535 to any 5060-5061
+        - direction: 1
+          description: permit out 6 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 6 from assigned 1-65535 to any 5060-5061
+      - id: buffered-streaming
+        precedence: 400
+        qos:
+          index: 9
+          arp:
+            priority_level: 8
+            pre_emption_capability: 1
+            pre_emption_vulnerability: 2
+        flow:
+        - direction: 1
+          description: permit out 6 from any to assigned 28000-28999
+        - direction: 2
+          description: permit out 6 from assigned to any 28000-28999
+      ambr:
+        uplink:
+          value: 15
+          unit: 2
+        downlink:
+          value: 15
+          unit: 2
+      qos:
+        index: 7
+        arp:
+          priority_level: 8
+          pre_emption_capability: 1
+          pre_emption_vulnerability: 1
+  ambr:
+    uplink: *id001
+    downlink: *id002
+  security:
+    k: 465B5CE8B199B49FAA5F0A2EE238A6BC
+    amf: '8000'
+    op:
+    opc: E8ED289DEBA952E4283B54E88E6183CA
+  schema_version: 1
+  __v: 0
+subscriber_205:
+  _id: ''
+  imsi: '001010000000205'
+  subscribed_rau_tau_timer: 12
+  network_access_mode: 0
+  subscriber_status: 0
+  access_restriction_data: 32
+  slice:
+  - sst: 2
+    sd: '000002'
+    default_indicator: true
+    session:
+    - name: streaming
+      type: 1
+      pcc_rule:
+      - id: voip-media
+        precedence: 200
+        qos:
+          index: 1
+          gbr:
+            uplink:
+              value: 64
+              unit: 1
+            downlink:
+              value: 64
+              unit: 1
+          mbr:
+            uplink:
+              value: 128
+              unit: 1
+            downlink:
+              value: 128
+              unit: 1
+          arp:
+            priority_level: 2
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 16384-20000
+        - direction: 2
+          description: permit out 17 from assigned to any 16384-20000
+      - id: realtime-gaming
+        precedence: 250
+        qos:
+          index: 3
+          gbr:
+            uplink:
+              value: 5
+              unit: 2
+            downlink:
+              value: 10
+              unit: 2
+          mbr:
+            uplink:
+              value: 10
+              unit: 2
+            downlink:
+              value: 20
+              unit: 2
+          arp:
+            priority_level: 4
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 27000-27999
+        - direction: 2
+          description: permit out 17 from assigned to any 27000-27999
+      - id: ims-signalling
+        precedence: 100
+        qos:
+          index: 5
+          arp:
+            priority_level: 1
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 17 from assigned 1-65535 to any 5060-5061
+        - direction: 1
+          description: permit out 6 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 6 from assigned 1-65535 to any 5060-5061
+      - id: buffered-streaming
+        precedence: 400
+        qos:
+          index: 9
+          arp:
+            priority_level: 8
+            pre_emption_capability: 1
+            pre_emption_vulnerability: 2
+        flow:
+        - direction: 1
+          description: permit out 6 from any to assigned 28000-28999
+        - direction: 2
+          description: permit out 6 from assigned to any 28000-28999
+      ambr:
+        uplink:
+          value: 15
+          unit: 2
+        downlink:
+          value: 15
+          unit: 2
+      qos:
+        index: 7
+        arp:
+          priority_level: 8
+          pre_emption_capability: 1
+          pre_emption_vulnerability: 1
+  ambr:
+    uplink: *id001
+    downlink: *id002
+  security:
+    k: 465B5CE8B199B49FAA5F0A2EE238A6BC
+    amf: '8000'
+    op:
+    opc: E8ED289DEBA952E4283B54E88E6183CA
+  schema_version: 1
+  __v: 0
+subscriber_206:
+  _id: ''
+  imsi: '001010000000206'
+  subscribed_rau_tau_timer: 12
+  network_access_mode: 0
+  subscriber_status: 0
+  access_restriction_data: 32
+  slice:
+  - sst: 2
+    sd: '000002'
+    default_indicator: true
+    session:
+    - name: streaming
+      type: 1
+      pcc_rule:
+      - id: voip-media
+        precedence: 200
+        qos:
+          index: 1
+          gbr:
+            uplink:
+              value: 64
+              unit: 1
+            downlink:
+              value: 64
+              unit: 1
+          mbr:
+            uplink:
+              value: 128
+              unit: 1
+            downlink:
+              value: 128
+              unit: 1
+          arp:
+            priority_level: 2
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 16384-20000
+        - direction: 2
+          description: permit out 17 from assigned to any 16384-20000
+      - id: realtime-gaming
+        precedence: 250
+        qos:
+          index: 3
+          gbr:
+            uplink:
+              value: 5
+              unit: 2
+            downlink:
+              value: 10
+              unit: 2
+          mbr:
+            uplink:
+              value: 10
+              unit: 2
+            downlink:
+              value: 20
+              unit: 2
+          arp:
+            priority_level: 4
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 27000-27999
+        - direction: 2
+          description: permit out 17 from assigned to any 27000-27999
+      - id: ims-signalling
+        precedence: 100
+        qos:
+          index: 5
+          arp:
+            priority_level: 1
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 17 from assigned 1-65535 to any 5060-5061
+        - direction: 1
+          description: permit out 6 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 6 from assigned 1-65535 to any 5060-5061
+      - id: buffered-streaming
+        precedence: 400
+        qos:
+          index: 9
+          arp:
+            priority_level: 8
+            pre_emption_capability: 1
+            pre_emption_vulnerability: 2
+        flow:
+        - direction: 1
+          description: permit out 6 from any to assigned 28000-28999
+        - direction: 2
+          description: permit out 6 from assigned to any 28000-28999
+      ambr:
+        uplink:
+          value: 15
+          unit: 2
+        downlink:
+          value: 15
+          unit: 2
+      qos:
+        index: 7
+        arp:
+          priority_level: 8
+          pre_emption_capability: 1
+          pre_emption_vulnerability: 1
+  ambr:
+    uplink: *id001
+    downlink: *id002
+  security:
+    k: 465B5CE8B199B49FAA5F0A2EE238A6BC
+    amf: '8000'
+    op:
+    opc: E8ED289DEBA952E4283B54E88E6183CA
+  schema_version: 1
+  __v: 0
+subscriber_207:
+  _id: ''
+  imsi: '001010000000207'
+  subscribed_rau_tau_timer: 12
+  network_access_mode: 0
+  subscriber_status: 0
+  access_restriction_data: 32
+  slice:
+  - sst: 2
+    sd: '000002'
+    default_indicator: true
+    session:
+    - name: streaming
+      type: 1
+      pcc_rule:
+      - id: voip-media
+        precedence: 200
+        qos:
+          index: 1
+          gbr:
+            uplink:
+              value: 64
+              unit: 1
+            downlink:
+              value: 64
+              unit: 1
+          mbr:
+            uplink:
+              value: 128
+              unit: 1
+            downlink:
+              value: 128
+              unit: 1
+          arp:
+            priority_level: 2
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 16384-20000
+        - direction: 2
+          description: permit out 17 from assigned to any 16384-20000
+      - id: realtime-gaming
+        precedence: 250
+        qos:
+          index: 3
+          gbr:
+            uplink:
+              value: 5
+              unit: 2
+            downlink:
+              value: 10
+              unit: 2
+          mbr:
+            uplink:
+              value: 10
+              unit: 2
+            downlink:
+              value: 20
+              unit: 2
+          arp:
+            priority_level: 4
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 27000-27999
+        - direction: 2
+          description: permit out 17 from assigned to any 27000-27999
+      - id: ims-signalling
+        precedence: 100
+        qos:
+          index: 5
+          arp:
+            priority_level: 1
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 17 from assigned 1-65535 to any 5060-5061
+        - direction: 1
+          description: permit out 6 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 6 from assigned 1-65535 to any 5060-5061
+      - id: buffered-streaming
+        precedence: 400
+        qos:
+          index: 9
+          arp:
+            priority_level: 8
+            pre_emption_capability: 1
+            pre_emption_vulnerability: 2
+        flow:
+        - direction: 1
+          description: permit out 6 from any to assigned 28000-28999
+        - direction: 2
+          description: permit out 6 from assigned to any 28000-28999
+      ambr:
+        uplink:
+          value: 15
+          unit: 2
+        downlink:
+          value: 15
+          unit: 2
+      qos:
+        index: 7
+        arp:
+          priority_level: 8
+          pre_emption_capability: 1
+          pre_emption_vulnerability: 1
+  ambr:
+    uplink: *id001
+    downlink: *id002
+  security:
+    k: 465B5CE8B199B49FAA5F0A2EE238A6BC
+    amf: '8000'
+    op:
+    opc: E8ED289DEBA952E4283B54E88E6183CA
+  schema_version: 1
+  __v: 0
+subscriber_208:
+  _id: ''
+  imsi: '001010000000208'
+  subscribed_rau_tau_timer: 12
+  network_access_mode: 0
+  subscriber_status: 0
+  access_restriction_data: 32
+  slice:
+  - sst: 2
+    sd: '000002'
+    default_indicator: true
+    session:
+    - name: streaming
+      type: 1
+      pcc_rule:
+      - id: voip-media
+        precedence: 200
+        qos:
+          index: 1
+          gbr:
+            uplink:
+              value: 64
+              unit: 1
+            downlink:
+              value: 64
+              unit: 1
+          mbr:
+            uplink:
+              value: 128
+              unit: 1
+            downlink:
+              value: 128
+              unit: 1
+          arp:
+            priority_level: 2
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 16384-20000
+        - direction: 2
+          description: permit out 17 from assigned to any 16384-20000
+      - id: realtime-gaming
+        precedence: 250
+        qos:
+          index: 3
+          gbr:
+            uplink:
+              value: 5
+              unit: 2
+            downlink:
+              value: 10
+              unit: 2
+          mbr:
+            uplink:
+              value: 10
+              unit: 2
+            downlink:
+              value: 20
+              unit: 2
+          arp:
+            priority_level: 4
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 27000-27999
+        - direction: 2
+          description: permit out 17 from assigned to any 27000-27999
+      - id: ims-signalling
+        precedence: 100
+        qos:
+          index: 5
+          arp:
+            priority_level: 1
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 17 from assigned 1-65535 to any 5060-5061
+        - direction: 1
+          description: permit out 6 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 6 from assigned 1-65535 to any 5060-5061
+      - id: buffered-streaming
+        precedence: 400
+        qos:
+          index: 9
+          arp:
+            priority_level: 8
+            pre_emption_capability: 1
+            pre_emption_vulnerability: 2
+        flow:
+        - direction: 1
+          description: permit out 6 from any to assigned 28000-28999
+        - direction: 2
+          description: permit out 6 from assigned to any 28000-28999
+      ambr:
+        uplink:
+          value: 15
+          unit: 2
+        downlink:
+          value: 15
+          unit: 2
+      qos:
+        index: 7
+        arp:
+          priority_level: 8
+          pre_emption_capability: 1
+          pre_emption_vulnerability: 1
+  ambr:
+    uplink: *id001
+    downlink: *id002
+  security:
+    k: 465B5CE8B199B49FAA5F0A2EE238A6BC
+    amf: '8000'
+    op:
+    opc: E8ED289DEBA952E4283B54E88E6183CA
+  schema_version: 1
+  __v: 0
+subscriber_209:
+  _id: ''
+  imsi: '001010000000209'
+  subscribed_rau_tau_timer: 12
+  network_access_mode: 0
+  subscriber_status: 0
+  access_restriction_data: 32
+  slice:
+  - sst: 2
+    sd: '000002'
+    default_indicator: true
+    session:
+    - name: streaming
+      type: 1
+      pcc_rule:
+      - id: voip-media
+        precedence: 200
+        qos:
+          index: 1
+          gbr:
+            uplink:
+              value: 64
+              unit: 1
+            downlink:
+              value: 64
+              unit: 1
+          mbr:
+            uplink:
+              value: 128
+              unit: 1
+            downlink:
+              value: 128
+              unit: 1
+          arp:
+            priority_level: 2
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 16384-20000
+        - direction: 2
+          description: permit out 17 from assigned to any 16384-20000
+      - id: realtime-gaming
+        precedence: 250
+        qos:
+          index: 3
+          gbr:
+            uplink:
+              value: 5
+              unit: 2
+            downlink:
+              value: 10
+              unit: 2
+          mbr:
+            uplink:
+              value: 10
+              unit: 2
+            downlink:
+              value: 20
+              unit: 2
+          arp:
+            priority_level: 4
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 27000-27999
+        - direction: 2
+          description: permit out 17 from assigned to any 27000-27999
+      - id: ims-signalling
+        precedence: 100
+        qos:
+          index: 5
+          arp:
+            priority_level: 1
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 17 from assigned 1-65535 to any 5060-5061
+        - direction: 1
+          description: permit out 6 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 6 from assigned 1-65535 to any 5060-5061
+      - id: buffered-streaming
+        precedence: 400
+        qos:
+          index: 9
+          arp:
+            priority_level: 8
+            pre_emption_capability: 1
+            pre_emption_vulnerability: 2
+        flow:
+        - direction: 1
+          description: permit out 6 from any to assigned 28000-28999
+        - direction: 2
+          description: permit out 6 from assigned to any 28000-28999
+      ambr:
+        uplink:
+          value: 15
+          unit: 2
+        downlink:
+          value: 15
+          unit: 2
+      qos:
+        index: 7
+        arp:
+          priority_level: 8
+          pre_emption_capability: 1
+          pre_emption_vulnerability: 1
+  ambr:
+    uplink: *id001
+    downlink: *id002
+  security:
+    k: 465B5CE8B199B49FAA5F0A2EE238A6BC
+    amf: '8000'
+    op:
+    opc: E8ED289DEBA952E4283B54E88E6183CA
+  schema_version: 1
+  __v: 0
+subscriber_210:
+  _id: ''
+  imsi: '001010000000210'
+  subscribed_rau_tau_timer: 12
+  network_access_mode: 0
+  subscriber_status: 0
+  access_restriction_data: 32
+  slice:
+  - sst: 2
+    sd: '000002'
+    default_indicator: true
+    session:
+    - name: streaming
+      type: 1
+      pcc_rule:
+      - id: voip-media
+        precedence: 200
+        qos:
+          index: 1
+          gbr:
+            uplink:
+              value: 64
+              unit: 1
+            downlink:
+              value: 64
+              unit: 1
+          mbr:
+            uplink:
+              value: 128
+              unit: 1
+            downlink:
+              value: 128
+              unit: 1
+          arp:
+            priority_level: 2
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 16384-20000
+        - direction: 2
+          description: permit out 17 from assigned to any 16384-20000
+      - id: realtime-gaming
+        precedence: 250
+        qos:
+          index: 3
+          gbr:
+            uplink:
+              value: 5
+              unit: 2
+            downlink:
+              value: 10
+              unit: 2
+          mbr:
+            uplink:
+              value: 10
+              unit: 2
+            downlink:
+              value: 20
+              unit: 2
+          arp:
+            priority_level: 4
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 27000-27999
+        - direction: 2
+          description: permit out 17 from assigned to any 27000-27999
+      - id: ims-signalling
+        precedence: 100
+        qos:
+          index: 5
+          arp:
+            priority_level: 1
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 17 from assigned 1-65535 to any 5060-5061
+        - direction: 1
+          description: permit out 6 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 6 from assigned 1-65535 to any 5060-5061
+      - id: buffered-streaming
+        precedence: 400
+        qos:
+          index: 9
+          arp:
+            priority_level: 8
+            pre_emption_capability: 1
+            pre_emption_vulnerability: 2
+        flow:
+        - direction: 1
+          description: permit out 6 from any to assigned 28000-28999
+        - direction: 2
+          description: permit out 6 from assigned to any 28000-28999
+      ambr:
+        uplink:
+          value: 15
+          unit: 2
+        downlink:
+          value: 15
+          unit: 2
+      qos:
+        index: 7
+        arp:
+          priority_level: 8
+          pre_emption_capability: 1
+          pre_emption_vulnerability: 1
+  ambr:
+    uplink: *id001
+    downlink: *id002
+  security:
+    k: 465B5CE8B199B49FAA5F0A2EE238A6BC
+    amf: '8000'
+    op:
+    opc: E8ED289DEBA952E4283B54E88E6183CA
+  schema_version: 1
+  __v: 0
+subscriber_211:
+  _id: ''
+  imsi: '001010000000211'
+  subscribed_rau_tau_timer: 12
+  network_access_mode: 0
+  subscriber_status: 0
+  access_restriction_data: 32
+  slice:
+  - sst: 2
+    sd: '000002'
+    default_indicator: true
+    session:
+    - name: streaming
+      type: 1
+      pcc_rule:
+      - id: voip-media
+        precedence: 200
+        qos:
+          index: 1
+          gbr:
+            uplink:
+              value: 64
+              unit: 1
+            downlink:
+              value: 64
+              unit: 1
+          mbr:
+            uplink:
+              value: 128
+              unit: 1
+            downlink:
+              value: 128
+              unit: 1
+          arp:
+            priority_level: 2
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 16384-20000
+        - direction: 2
+          description: permit out 17 from assigned to any 16384-20000
+      - id: realtime-gaming
+        precedence: 250
+        qos:
+          index: 3
+          gbr:
+            uplink:
+              value: 5
+              unit: 2
+            downlink:
+              value: 10
+              unit: 2
+          mbr:
+            uplink:
+              value: 10
+              unit: 2
+            downlink:
+              value: 20
+              unit: 2
+          arp:
+            priority_level: 4
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 27000-27999
+        - direction: 2
+          description: permit out 17 from assigned to any 27000-27999
+      - id: ims-signalling
+        precedence: 100
+        qos:
+          index: 5
+          arp:
+            priority_level: 1
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 17 from assigned 1-65535 to any 5060-5061
+        - direction: 1
+          description: permit out 6 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 6 from assigned 1-65535 to any 5060-5061
+      - id: buffered-streaming
+        precedence: 400
+        qos:
+          index: 9
+          arp:
+            priority_level: 8
+            pre_emption_capability: 1
+            pre_emption_vulnerability: 2
+        flow:
+        - direction: 1
+          description: permit out 6 from any to assigned 28000-28999
+        - direction: 2
+          description: permit out 6 from assigned to any 28000-28999
+      ambr:
+        uplink:
+          value: 15
+          unit: 2
+        downlink:
+          value: 15
+          unit: 2
+      qos:
+        index: 7
+        arp:
+          priority_level: 8
+          pre_emption_capability: 1
+          pre_emption_vulnerability: 1
+  ambr:
+    uplink: *id001
+    downlink: *id002
+  security:
+    k: 465B5CE8B199B49FAA5F0A2EE238A6BC
+    amf: '8000'
+    op:
+    opc: E8ED289DEBA952E4283B54E88E6183CA
+  schema_version: 1
+  __v: 0
+subscriber_212:
+  _id: ''
+  imsi: '001010000000212'
+  subscribed_rau_tau_timer: 12
+  network_access_mode: 0
+  subscriber_status: 0
+  access_restriction_data: 32
+  slice:
+  - sst: 2
+    sd: '000002'
+    default_indicator: true
+    session:
+    - name: streaming
+      type: 1
+      pcc_rule:
+      - id: voip-media
+        precedence: 200
+        qos:
+          index: 1
+          gbr:
+            uplink:
+              value: 64
+              unit: 1
+            downlink:
+              value: 64
+              unit: 1
+          mbr:
+            uplink:
+              value: 128
+              unit: 1
+            downlink:
+              value: 128
+              unit: 1
+          arp:
+            priority_level: 2
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 16384-20000
+        - direction: 2
+          description: permit out 17 from assigned to any 16384-20000
+      - id: realtime-gaming
+        precedence: 250
+        qos:
+          index: 3
+          gbr:
+            uplink:
+              value: 5
+              unit: 2
+            downlink:
+              value: 10
+              unit: 2
+          mbr:
+            uplink:
+              value: 10
+              unit: 2
+            downlink:
+              value: 20
+              unit: 2
+          arp:
+            priority_level: 4
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 27000-27999
+        - direction: 2
+          description: permit out 17 from assigned to any 27000-27999
+      - id: ims-signalling
+        precedence: 100
+        qos:
+          index: 5
+          arp:
+            priority_level: 1
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 17 from assigned 1-65535 to any 5060-5061
+        - direction: 1
+          description: permit out 6 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 6 from assigned 1-65535 to any 5060-5061
+      - id: buffered-streaming
+        precedence: 400
+        qos:
+          index: 9
+          arp:
+            priority_level: 8
+            pre_emption_capability: 1
+            pre_emption_vulnerability: 2
+        flow:
+        - direction: 1
+          description: permit out 6 from any to assigned 28000-28999
+        - direction: 2
+          description: permit out 6 from assigned to any 28000-28999
+      ambr:
+        uplink:
+          value: 15
+          unit: 2
+        downlink:
+          value: 15
+          unit: 2
+      qos:
+        index: 7
+        arp:
+          priority_level: 8
+          pre_emption_capability: 1
+          pre_emption_vulnerability: 1
+  ambr:
+    uplink: *id001
+    downlink: *id002
+  security:
+    k: 465B5CE8B199B49FAA5F0A2EE238A6BC
+    amf: '8000'
+    op:
+    opc: E8ED289DEBA952E4283B54E88E6183CA
+  schema_version: 1
+  __v: 0
+subscriber_213:
+  _id: ''
+  imsi: '001010000000213'
+  subscribed_rau_tau_timer: 12
+  network_access_mode: 0
+  subscriber_status: 0
+  access_restriction_data: 32
+  slice:
+  - sst: 2
+    sd: '000002'
+    default_indicator: true
+    session:
+    - name: streaming
+      type: 1
+      pcc_rule:
+      - id: voip-media
+        precedence: 200
+        qos:
+          index: 1
+          gbr:
+            uplink:
+              value: 64
+              unit: 1
+            downlink:
+              value: 64
+              unit: 1
+          mbr:
+            uplink:
+              value: 128
+              unit: 1
+            downlink:
+              value: 128
+              unit: 1
+          arp:
+            priority_level: 2
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 16384-20000
+        - direction: 2
+          description: permit out 17 from assigned to any 16384-20000
+      - id: realtime-gaming
+        precedence: 250
+        qos:
+          index: 3
+          gbr:
+            uplink:
+              value: 5
+              unit: 2
+            downlink:
+              value: 10
+              unit: 2
+          mbr:
+            uplink:
+              value: 10
+              unit: 2
+            downlink:
+              value: 20
+              unit: 2
+          arp:
+            priority_level: 4
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 27000-27999
+        - direction: 2
+          description: permit out 17 from assigned to any 27000-27999
+      - id: ims-signalling
+        precedence: 100
+        qos:
+          index: 5
+          arp:
+            priority_level: 1
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 17 from assigned 1-65535 to any 5060-5061
+        - direction: 1
+          description: permit out 6 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 6 from assigned 1-65535 to any 5060-5061
+      - id: buffered-streaming
+        precedence: 400
+        qos:
+          index: 9
+          arp:
+            priority_level: 8
+            pre_emption_capability: 1
+            pre_emption_vulnerability: 2
+        flow:
+        - direction: 1
+          description: permit out 6 from any to assigned 28000-28999
+        - direction: 2
+          description: permit out 6 from assigned to any 28000-28999
+      ambr:
+        uplink:
+          value: 15
+          unit: 2
+        downlink:
+          value: 15
+          unit: 2
+      qos:
+        index: 7
+        arp:
+          priority_level: 8
+          pre_emption_capability: 1
+          pre_emption_vulnerability: 1
+  ambr:
+    uplink: *id001
+    downlink: *id002
+  security:
+    k: 465B5CE8B199B49FAA5F0A2EE238A6BC
+    amf: '8000'
+    op:
+    opc: E8ED289DEBA952E4283B54E88E6183CA
+  schema_version: 1
+  __v: 0
+subscriber_214:
+  _id: ''
+  imsi: '001010000000214'
+  subscribed_rau_tau_timer: 12
+  network_access_mode: 0
+  subscriber_status: 0
+  access_restriction_data: 32
+  slice:
+  - sst: 2
+    sd: '000002'
+    default_indicator: true
+    session:
+    - name: streaming
+      type: 1
+      pcc_rule:
+      - id: voip-media
+        precedence: 200
+        qos:
+          index: 1
+          gbr:
+            uplink:
+              value: 64
+              unit: 1
+            downlink:
+              value: 64
+              unit: 1
+          mbr:
+            uplink:
+              value: 128
+              unit: 1
+            downlink:
+              value: 128
+              unit: 1
+          arp:
+            priority_level: 2
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 16384-20000
+        - direction: 2
+          description: permit out 17 from assigned to any 16384-20000
+      - id: realtime-gaming
+        precedence: 250
+        qos:
+          index: 3
+          gbr:
+            uplink:
+              value: 5
+              unit: 2
+            downlink:
+              value: 10
+              unit: 2
+          mbr:
+            uplink:
+              value: 10
+              unit: 2
+            downlink:
+              value: 20
+              unit: 2
+          arp:
+            priority_level: 4
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 27000-27999
+        - direction: 2
+          description: permit out 17 from assigned to any 27000-27999
+      - id: ims-signalling
+        precedence: 100
+        qos:
+          index: 5
+          arp:
+            priority_level: 1
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 17 from assigned 1-65535 to any 5060-5061
+        - direction: 1
+          description: permit out 6 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 6 from assigned 1-65535 to any 5060-5061
+      - id: buffered-streaming
+        precedence: 400
+        qos:
+          index: 9
+          arp:
+            priority_level: 8
+            pre_emption_capability: 1
+            pre_emption_vulnerability: 2
+        flow:
+        - direction: 1
+          description: permit out 6 from any to assigned 28000-28999
+        - direction: 2
+          description: permit out 6 from assigned to any 28000-28999
+      ambr:
+        uplink:
+          value: 15
+          unit: 2
+        downlink:
+          value: 15
+          unit: 2
+      qos:
+        index: 7
+        arp:
+          priority_level: 8
+          pre_emption_capability: 1
+          pre_emption_vulnerability: 1
+  ambr:
+    uplink: *id001
+    downlink: *id002
+  security:
+    k: 465B5CE8B199B49FAA5F0A2EE238A6BC
+    amf: '8000'
+    op:
+    opc: E8ED289DEBA952E4283B54E88E6183CA
+  schema_version: 1
+  __v: 0
+subscriber_215:
+  _id: ''
+  imsi: '001010000000215'
+  subscribed_rau_tau_timer: 12
+  network_access_mode: 0
+  subscriber_status: 0
+  access_restriction_data: 32
+  slice:
+  - sst: 2
+    sd: '000002'
+    default_indicator: true
+    session:
+    - name: streaming
+      type: 1
+      pcc_rule:
+      - id: voip-media
+        precedence: 200
+        qos:
+          index: 1
+          gbr:
+            uplink:
+              value: 64
+              unit: 1
+            downlink:
+              value: 64
+              unit: 1
+          mbr:
+            uplink:
+              value: 128
+              unit: 1
+            downlink:
+              value: 128
+              unit: 1
+          arp:
+            priority_level: 2
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 16384-20000
+        - direction: 2
+          description: permit out 17 from assigned to any 16384-20000
+      - id: realtime-gaming
+        precedence: 250
+        qos:
+          index: 3
+          gbr:
+            uplink:
+              value: 5
+              unit: 2
+            downlink:
+              value: 10
+              unit: 2
+          mbr:
+            uplink:
+              value: 10
+              unit: 2
+            downlink:
+              value: 20
+              unit: 2
+          arp:
+            priority_level: 4
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 27000-27999
+        - direction: 2
+          description: permit out 17 from assigned to any 27000-27999
+      - id: ims-signalling
+        precedence: 100
+        qos:
+          index: 5
+          arp:
+            priority_level: 1
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 17 from assigned 1-65535 to any 5060-5061
+        - direction: 1
+          description: permit out 6 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 6 from assigned 1-65535 to any 5060-5061
+      - id: buffered-streaming
+        precedence: 400
+        qos:
+          index: 9
+          arp:
+            priority_level: 8
+            pre_emption_capability: 1
+            pre_emption_vulnerability: 2
+        flow:
+        - direction: 1
+          description: permit out 6 from any to assigned 28000-28999
+        - direction: 2
+          description: permit out 6 from assigned to any 28000-28999
+      ambr:
+        uplink:
+          value: 15
+          unit: 2
+        downlink:
+          value: 15
+          unit: 2
+      qos:
+        index: 7
+        arp:
+          priority_level: 8
+          pre_emption_capability: 1
+          pre_emption_vulnerability: 1
+  ambr:
+    uplink: *id001
+    downlink: *id002
+  security:
+    k: 465B5CE8B199B49FAA5F0A2EE238A6BC
+    amf: '8000'
+    op:
+    opc: E8ED289DEBA952E4283B54E88E6183CA
+  schema_version: 1
+  __v: 0
+subscriber_216:
+  _id: ''
+  imsi: '001010000000216'
+  subscribed_rau_tau_timer: 12
+  network_access_mode: 0
+  subscriber_status: 0
+  access_restriction_data: 32
+  slice:
+  - sst: 2
+    sd: '000002'
+    default_indicator: true
+    session:
+    - name: streaming
+      type: 1
+      pcc_rule:
+      - id: voip-media
+        precedence: 200
+        qos:
+          index: 1
+          gbr:
+            uplink:
+              value: 64
+              unit: 1
+            downlink:
+              value: 64
+              unit: 1
+          mbr:
+            uplink:
+              value: 128
+              unit: 1
+            downlink:
+              value: 128
+              unit: 1
+          arp:
+            priority_level: 2
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 16384-20000
+        - direction: 2
+          description: permit out 17 from assigned to any 16384-20000
+      - id: realtime-gaming
+        precedence: 250
+        qos:
+          index: 3
+          gbr:
+            uplink:
+              value: 5
+              unit: 2
+            downlink:
+              value: 10
+              unit: 2
+          mbr:
+            uplink:
+              value: 10
+              unit: 2
+            downlink:
+              value: 20
+              unit: 2
+          arp:
+            priority_level: 4
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 27000-27999
+        - direction: 2
+          description: permit out 17 from assigned to any 27000-27999
+      - id: ims-signalling
+        precedence: 100
+        qos:
+          index: 5
+          arp:
+            priority_level: 1
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 17 from assigned 1-65535 to any 5060-5061
+        - direction: 1
+          description: permit out 6 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 6 from assigned 1-65535 to any 5060-5061
+      - id: buffered-streaming
+        precedence: 400
+        qos:
+          index: 9
+          arp:
+            priority_level: 8
+            pre_emption_capability: 1
+            pre_emption_vulnerability: 2
+        flow:
+        - direction: 1
+          description: permit out 6 from any to assigned 28000-28999
+        - direction: 2
+          description: permit out 6 from assigned to any 28000-28999
+      ambr:
+        uplink:
+          value: 15
+          unit: 2
+        downlink:
+          value: 15
+          unit: 2
+      qos:
+        index: 7
+        arp:
+          priority_level: 8
+          pre_emption_capability: 1
+          pre_emption_vulnerability: 1
+  ambr:
+    uplink: *id001
+    downlink: *id002
+  security:
+    k: 465B5CE8B199B49FAA5F0A2EE238A6BC
+    amf: '8000'
+    op:
+    opc: E8ED289DEBA952E4283B54E88E6183CA
+  schema_version: 1
+  __v: 0
+subscriber_217:
+  _id: ''
+  imsi: '001010000000217'
+  subscribed_rau_tau_timer: 12
+  network_access_mode: 0
+  subscriber_status: 0
+  access_restriction_data: 32
+  slice:
+  - sst: 2
+    sd: '000002'
+    default_indicator: true
+    session:
+    - name: streaming
+      type: 1
+      pcc_rule:
+      - id: voip-media
+        precedence: 200
+        qos:
+          index: 1
+          gbr:
+            uplink:
+              value: 64
+              unit: 1
+            downlink:
+              value: 64
+              unit: 1
+          mbr:
+            uplink:
+              value: 128
+              unit: 1
+            downlink:
+              value: 128
+              unit: 1
+          arp:
+            priority_level: 2
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 16384-20000
+        - direction: 2
+          description: permit out 17 from assigned to any 16384-20000
+      - id: realtime-gaming
+        precedence: 250
+        qos:
+          index: 3
+          gbr:
+            uplink:
+              value: 5
+              unit: 2
+            downlink:
+              value: 10
+              unit: 2
+          mbr:
+            uplink:
+              value: 10
+              unit: 2
+            downlink:
+              value: 20
+              unit: 2
+          arp:
+            priority_level: 4
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 27000-27999
+        - direction: 2
+          description: permit out 17 from assigned to any 27000-27999
+      - id: ims-signalling
+        precedence: 100
+        qos:
+          index: 5
+          arp:
+            priority_level: 1
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 17 from assigned 1-65535 to any 5060-5061
+        - direction: 1
+          description: permit out 6 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 6 from assigned 1-65535 to any 5060-5061
+      - id: buffered-streaming
+        precedence: 400
+        qos:
+          index: 9
+          arp:
+            priority_level: 8
+            pre_emption_capability: 1
+            pre_emption_vulnerability: 2
+        flow:
+        - direction: 1
+          description: permit out 6 from any to assigned 28000-28999
+        - direction: 2
+          description: permit out 6 from assigned to any 28000-28999
+      ambr:
+        uplink:
+          value: 15
+          unit: 2
+        downlink:
+          value: 15
+          unit: 2
+      qos:
+        index: 7
+        arp:
+          priority_level: 8
+          pre_emption_capability: 1
+          pre_emption_vulnerability: 1
+  ambr:
+    uplink: *id001
+    downlink: *id002
+  security:
+    k: 465B5CE8B199B49FAA5F0A2EE238A6BC
+    amf: '8000'
+    op:
+    opc: E8ED289DEBA952E4283B54E88E6183CA
+  schema_version: 1
+  __v: 0
+subscriber_218:
+  _id: ''
+  imsi: '001010000000218'
+  subscribed_rau_tau_timer: 12
+  network_access_mode: 0
+  subscriber_status: 0
+  access_restriction_data: 32
+  slice:
+  - sst: 2
+    sd: '000002'
+    default_indicator: true
+    session:
+    - name: streaming
+      type: 1
+      pcc_rule:
+      - id: voip-media
+        precedence: 200
+        qos:
+          index: 1
+          gbr:
+            uplink:
+              value: 64
+              unit: 1
+            downlink:
+              value: 64
+              unit: 1
+          mbr:
+            uplink:
+              value: 128
+              unit: 1
+            downlink:
+              value: 128
+              unit: 1
+          arp:
+            priority_level: 2
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 16384-20000
+        - direction: 2
+          description: permit out 17 from assigned to any 16384-20000
+      - id: realtime-gaming
+        precedence: 250
+        qos:
+          index: 3
+          gbr:
+            uplink:
+              value: 5
+              unit: 2
+            downlink:
+              value: 10
+              unit: 2
+          mbr:
+            uplink:
+              value: 10
+              unit: 2
+            downlink:
+              value: 20
+              unit: 2
+          arp:
+            priority_level: 4
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 27000-27999
+        - direction: 2
+          description: permit out 17 from assigned to any 27000-27999
+      - id: ims-signalling
+        precedence: 100
+        qos:
+          index: 5
+          arp:
+            priority_level: 1
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 17 from assigned 1-65535 to any 5060-5061
+        - direction: 1
+          description: permit out 6 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 6 from assigned 1-65535 to any 5060-5061
+      - id: buffered-streaming
+        precedence: 400
+        qos:
+          index: 9
+          arp:
+            priority_level: 8
+            pre_emption_capability: 1
+            pre_emption_vulnerability: 2
+        flow:
+        - direction: 1
+          description: permit out 6 from any to assigned 28000-28999
+        - direction: 2
+          description: permit out 6 from assigned to any 28000-28999
+      ambr:
+        uplink:
+          value: 15
+          unit: 2
+        downlink:
+          value: 15
+          unit: 2
+      qos:
+        index: 7
+        arp:
+          priority_level: 8
+          pre_emption_capability: 1
+          pre_emption_vulnerability: 1
+  ambr:
+    uplink: *id001
+    downlink: *id002
+  security:
+    k: 465B5CE8B199B49FAA5F0A2EE238A6BC
+    amf: '8000'
+    op:
+    opc: E8ED289DEBA952E4283B54E88E6183CA
+  schema_version: 1
+  __v: 0
+subscriber_219:
+  _id: ''
+  imsi: '001010000000219'
+  subscribed_rau_tau_timer: 12
+  network_access_mode: 0
+  subscriber_status: 0
+  access_restriction_data: 32
+  slice:
+  - sst: 2
+    sd: '000002'
+    default_indicator: true
+    session:
+    - name: streaming
+      type: 1
+      pcc_rule:
+      - id: voip-media
+        precedence: 200
+        qos:
+          index: 1
+          gbr:
+            uplink:
+              value: 64
+              unit: 1
+            downlink:
+              value: 64
+              unit: 1
+          mbr:
+            uplink:
+              value: 128
+              unit: 1
+            downlink:
+              value: 128
+              unit: 1
+          arp:
+            priority_level: 2
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 16384-20000
+        - direction: 2
+          description: permit out 17 from assigned to any 16384-20000
+      - id: realtime-gaming
+        precedence: 250
+        qos:
+          index: 3
+          gbr:
+            uplink:
+              value: 5
+              unit: 2
+            downlink:
+              value: 10
+              unit: 2
+          mbr:
+            uplink:
+              value: 10
+              unit: 2
+            downlink:
+              value: 20
+              unit: 2
+          arp:
+            priority_level: 4
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 27000-27999
+        - direction: 2
+          description: permit out 17 from assigned to any 27000-27999
+      - id: ims-signalling
+        precedence: 100
+        qos:
+          index: 5
+          arp:
+            priority_level: 1
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 17 from assigned 1-65535 to any 5060-5061
+        - direction: 1
+          description: permit out 6 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 6 from assigned 1-65535 to any 5060-5061
+      - id: buffered-streaming
+        precedence: 400
+        qos:
+          index: 9
+          arp:
+            priority_level: 8
+            pre_emption_capability: 1
+            pre_emption_vulnerability: 2
+        flow:
+        - direction: 1
+          description: permit out 6 from any to assigned 28000-28999
+        - direction: 2
+          description: permit out 6 from assigned to any 28000-28999
+      ambr:
+        uplink:
+          value: 15
+          unit: 2
+        downlink:
+          value: 15
+          unit: 2
+      qos:
+        index: 7
+        arp:
+          priority_level: 8
+          pre_emption_capability: 1
+          pre_emption_vulnerability: 1
+  ambr:
+    uplink: *id001
+    downlink: *id002
+  security:
+    k: 465B5CE8B199B49FAA5F0A2EE238A6BC
+    amf: '8000'
+    op:
+    opc: E8ED289DEBA952E4283B54E88E6183CA
+  schema_version: 1
+  __v: 0
+subscriber_220:
+  _id: ''
+  imsi: '001010000000220'
+  subscribed_rau_tau_timer: 12
+  network_access_mode: 0
+  subscriber_status: 0
+  access_restriction_data: 32
+  slice:
+  - sst: 2
+    sd: '000002'
+    default_indicator: true
+    session:
+    - name: streaming
+      type: 1
+      pcc_rule:
+      - id: voip-media
+        precedence: 200
+        qos:
+          index: 1
+          gbr:
+            uplink:
+              value: 64
+              unit: 1
+            downlink:
+              value: 64
+              unit: 1
+          mbr:
+            uplink:
+              value: 128
+              unit: 1
+            downlink:
+              value: 128
+              unit: 1
+          arp:
+            priority_level: 2
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 16384-20000
+        - direction: 2
+          description: permit out 17 from assigned to any 16384-20000
+      - id: realtime-gaming
+        precedence: 250
+        qos:
+          index: 3
+          gbr:
+            uplink:
+              value: 5
+              unit: 2
+            downlink:
+              value: 10
+              unit: 2
+          mbr:
+            uplink:
+              value: 10
+              unit: 2
+            downlink:
+              value: 20
+              unit: 2
+          arp:
+            priority_level: 4
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 27000-27999
+        - direction: 2
+          description: permit out 17 from assigned to any 27000-27999
+      - id: ims-signalling
+        precedence: 100
+        qos:
+          index: 5
+          arp:
+            priority_level: 1
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 17 from assigned 1-65535 to any 5060-5061
+        - direction: 1
+          description: permit out 6 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 6 from assigned 1-65535 to any 5060-5061
+      - id: buffered-streaming
+        precedence: 400
+        qos:
+          index: 9
+          arp:
+            priority_level: 8
+            pre_emption_capability: 1
+            pre_emption_vulnerability: 2
+        flow:
+        - direction: 1
+          description: permit out 6 from any to assigned 28000-28999
+        - direction: 2
+          description: permit out 6 from assigned to any 28000-28999
+      ambr:
+        uplink:
+          value: 15
+          unit: 2
+        downlink:
+          value: 15
+          unit: 2
+      qos:
+        index: 7
+        arp:
+          priority_level: 8
+          pre_emption_capability: 1
+          pre_emption_vulnerability: 1
+  ambr:
+    uplink: *id001
+    downlink: *id002
+  security:
+    k: 465B5CE8B199B49FAA5F0A2EE238A6BC
+    amf: '8000'
+    op:
+    opc: E8ED289DEBA952E4283B54E88E6183CA
+  schema_version: 1
+  __v: 0
+subscriber_221:
+  _id: ''
+  imsi: '001010000000221'
+  subscribed_rau_tau_timer: 12
+  network_access_mode: 0
+  subscriber_status: 0
+  access_restriction_data: 32
+  slice:
+  - sst: 2
+    sd: '000002'
+    default_indicator: true
+    session:
+    - name: streaming
+      type: 1
+      pcc_rule:
+      - id: voip-media
+        precedence: 200
+        qos:
+          index: 1
+          gbr:
+            uplink:
+              value: 64
+              unit: 1
+            downlink:
+              value: 64
+              unit: 1
+          mbr:
+            uplink:
+              value: 128
+              unit: 1
+            downlink:
+              value: 128
+              unit: 1
+          arp:
+            priority_level: 2
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 16384-20000
+        - direction: 2
+          description: permit out 17 from assigned to any 16384-20000
+      - id: realtime-gaming
+        precedence: 250
+        qos:
+          index: 3
+          gbr:
+            uplink:
+              value: 5
+              unit: 2
+            downlink:
+              value: 10
+              unit: 2
+          mbr:
+            uplink:
+              value: 10
+              unit: 2
+            downlink:
+              value: 20
+              unit: 2
+          arp:
+            priority_level: 4
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 27000-27999
+        - direction: 2
+          description: permit out 17 from assigned to any 27000-27999
+      - id: ims-signalling
+        precedence: 100
+        qos:
+          index: 5
+          arp:
+            priority_level: 1
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 17 from assigned 1-65535 to any 5060-5061
+        - direction: 1
+          description: permit out 6 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 6 from assigned 1-65535 to any 5060-5061
+      - id: buffered-streaming
+        precedence: 400
+        qos:
+          index: 9
+          arp:
+            priority_level: 8
+            pre_emption_capability: 1
+            pre_emption_vulnerability: 2
+        flow:
+        - direction: 1
+          description: permit out 6 from any to assigned 28000-28999
+        - direction: 2
+          description: permit out 6 from assigned to any 28000-28999
+      ambr:
+        uplink:
+          value: 15
+          unit: 2
+        downlink:
+          value: 15
+          unit: 2
+      qos:
+        index: 7
+        arp:
+          priority_level: 8
+          pre_emption_capability: 1
+          pre_emption_vulnerability: 1
+  ambr:
+    uplink: *id001
+    downlink: *id002
+  security:
+    k: 465B5CE8B199B49FAA5F0A2EE238A6BC
+    amf: '8000'
+    op:
+    opc: E8ED289DEBA952E4283B54E88E6183CA
+  schema_version: 1
+  __v: 0
+subscriber_222:
+  _id: ''
+  imsi: '001010000000222'
+  subscribed_rau_tau_timer: 12
+  network_access_mode: 0
+  subscriber_status: 0
+  access_restriction_data: 32
+  slice:
+  - sst: 2
+    sd: '000002'
+    default_indicator: true
+    session:
+    - name: streaming
+      type: 1
+      pcc_rule:
+      - id: voip-media
+        precedence: 200
+        qos:
+          index: 1
+          gbr:
+            uplink:
+              value: 64
+              unit: 1
+            downlink:
+              value: 64
+              unit: 1
+          mbr:
+            uplink:
+              value: 128
+              unit: 1
+            downlink:
+              value: 128
+              unit: 1
+          arp:
+            priority_level: 2
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 16384-20000
+        - direction: 2
+          description: permit out 17 from assigned to any 16384-20000
+      - id: realtime-gaming
+        precedence: 250
+        qos:
+          index: 3
+          gbr:
+            uplink:
+              value: 5
+              unit: 2
+            downlink:
+              value: 10
+              unit: 2
+          mbr:
+            uplink:
+              value: 10
+              unit: 2
+            downlink:
+              value: 20
+              unit: 2
+          arp:
+            priority_level: 4
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 27000-27999
+        - direction: 2
+          description: permit out 17 from assigned to any 27000-27999
+      - id: ims-signalling
+        precedence: 100
+        qos:
+          index: 5
+          arp:
+            priority_level: 1
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 17 from assigned 1-65535 to any 5060-5061
+        - direction: 1
+          description: permit out 6 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 6 from assigned 1-65535 to any 5060-5061
+      - id: buffered-streaming
+        precedence: 400
+        qos:
+          index: 9
+          arp:
+            priority_level: 8
+            pre_emption_capability: 1
+            pre_emption_vulnerability: 2
+        flow:
+        - direction: 1
+          description: permit out 6 from any to assigned 28000-28999
+        - direction: 2
+          description: permit out 6 from assigned to any 28000-28999
+      ambr:
+        uplink:
+          value: 15
+          unit: 2
+        downlink:
+          value: 15
+          unit: 2
+      qos:
+        index: 7
+        arp:
+          priority_level: 8
+          pre_emption_capability: 1
+          pre_emption_vulnerability: 1
+  ambr:
+    uplink: *id001
+    downlink: *id002
+  security:
+    k: 465B5CE8B199B49FAA5F0A2EE238A6BC
+    amf: '8000'
+    op:
+    opc: E8ED289DEBA952E4283B54E88E6183CA
+  schema_version: 1
+  __v: 0
+subscriber_223:
+  _id: ''
+  imsi: '001010000000223'
+  subscribed_rau_tau_timer: 12
+  network_access_mode: 0
+  subscriber_status: 0
+  access_restriction_data: 32
+  slice:
+  - sst: 2
+    sd: '000002'
+    default_indicator: true
+    session:
+    - name: streaming
+      type: 1
+      pcc_rule:
+      - id: voip-media
+        precedence: 200
+        qos:
+          index: 1
+          gbr:
+            uplink:
+              value: 64
+              unit: 1
+            downlink:
+              value: 64
+              unit: 1
+          mbr:
+            uplink:
+              value: 128
+              unit: 1
+            downlink:
+              value: 128
+              unit: 1
+          arp:
+            priority_level: 2
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 16384-20000
+        - direction: 2
+          description: permit out 17 from assigned to any 16384-20000
+      - id: realtime-gaming
+        precedence: 250
+        qos:
+          index: 3
+          gbr:
+            uplink:
+              value: 5
+              unit: 2
+            downlink:
+              value: 10
+              unit: 2
+          mbr:
+            uplink:
+              value: 10
+              unit: 2
+            downlink:
+              value: 20
+              unit: 2
+          arp:
+            priority_level: 4
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 27000-27999
+        - direction: 2
+          description: permit out 17 from assigned to any 27000-27999
+      - id: ims-signalling
+        precedence: 100
+        qos:
+          index: 5
+          arp:
+            priority_level: 1
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 17 from assigned 1-65535 to any 5060-5061
+        - direction: 1
+          description: permit out 6 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 6 from assigned 1-65535 to any 5060-5061
+      - id: buffered-streaming
+        precedence: 400
+        qos:
+          index: 9
+          arp:
+            priority_level: 8
+            pre_emption_capability: 1
+            pre_emption_vulnerability: 2
+        flow:
+        - direction: 1
+          description: permit out 6 from any to assigned 28000-28999
+        - direction: 2
+          description: permit out 6 from assigned to any 28000-28999
+      ambr:
+        uplink:
+          value: 15
+          unit: 2
+        downlink:
+          value: 15
+          unit: 2
+      qos:
+        index: 7
+        arp:
+          priority_level: 8
+          pre_emption_capability: 1
+          pre_emption_vulnerability: 1
+  ambr:
+    uplink: *id001
+    downlink: *id002
+  security:
+    k: 465B5CE8B199B49FAA5F0A2EE238A6BC
+    amf: '8000'
+    op:
+    opc: E8ED289DEBA952E4283B54E88E6183CA
+  schema_version: 1
+  __v: 0
+subscriber_224:
+  _id: ''
+  imsi: '001010000000224'
+  subscribed_rau_tau_timer: 12
+  network_access_mode: 0
+  subscriber_status: 0
+  access_restriction_data: 32
+  slice:
+  - sst: 2
+    sd: '000002'
+    default_indicator: true
+    session:
+    - name: streaming
+      type: 1
+      pcc_rule:
+      - id: voip-media
+        precedence: 200
+        qos:
+          index: 1
+          gbr:
+            uplink:
+              value: 64
+              unit: 1
+            downlink:
+              value: 64
+              unit: 1
+          mbr:
+            uplink:
+              value: 128
+              unit: 1
+            downlink:
+              value: 128
+              unit: 1
+          arp:
+            priority_level: 2
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 16384-20000
+        - direction: 2
+          description: permit out 17 from assigned to any 16384-20000
+      - id: realtime-gaming
+        precedence: 250
+        qos:
+          index: 3
+          gbr:
+            uplink:
+              value: 5
+              unit: 2
+            downlink:
+              value: 10
+              unit: 2
+          mbr:
+            uplink:
+              value: 10
+              unit: 2
+            downlink:
+              value: 20
+              unit: 2
+          arp:
+            priority_level: 4
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 27000-27999
+        - direction: 2
+          description: permit out 17 from assigned to any 27000-27999
+      - id: ims-signalling
+        precedence: 100
+        qos:
+          index: 5
+          arp:
+            priority_level: 1
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 17 from assigned 1-65535 to any 5060-5061
+        - direction: 1
+          description: permit out 6 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 6 from assigned 1-65535 to any 5060-5061
+      - id: buffered-streaming
+        precedence: 400
+        qos:
+          index: 9
+          arp:
+            priority_level: 8
+            pre_emption_capability: 1
+            pre_emption_vulnerability: 2
+        flow:
+        - direction: 1
+          description: permit out 6 from any to assigned 28000-28999
+        - direction: 2
+          description: permit out 6 from assigned to any 28000-28999
+      ambr:
+        uplink:
+          value: 15
+          unit: 2
+        downlink:
+          value: 15
+          unit: 2
+      qos:
+        index: 7
+        arp:
+          priority_level: 8
+          pre_emption_capability: 1
+          pre_emption_vulnerability: 1
+  ambr:
+    uplink: *id001
+    downlink: *id002
+  security:
+    k: 465B5CE8B199B49FAA5F0A2EE238A6BC
+    amf: '8000'
+    op:
+    opc: E8ED289DEBA952E4283B54E88E6183CA
+  schema_version: 1
+  __v: 0
+subscriber_225:
+  _id: ''
+  imsi: '001010000000225'
+  subscribed_rau_tau_timer: 12
+  network_access_mode: 0
+  subscriber_status: 0
+  access_restriction_data: 32
+  slice:
+  - sst: 2
+    sd: '000002'
+    default_indicator: true
+    session:
+    - name: streaming
+      type: 1
+      pcc_rule:
+      - id: voip-media
+        precedence: 200
+        qos:
+          index: 1
+          gbr:
+            uplink:
+              value: 64
+              unit: 1
+            downlink:
+              value: 64
+              unit: 1
+          mbr:
+            uplink:
+              value: 128
+              unit: 1
+            downlink:
+              value: 128
+              unit: 1
+          arp:
+            priority_level: 2
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 16384-20000
+        - direction: 2
+          description: permit out 17 from assigned to any 16384-20000
+      - id: realtime-gaming
+        precedence: 250
+        qos:
+          index: 3
+          gbr:
+            uplink:
+              value: 5
+              unit: 2
+            downlink:
+              value: 10
+              unit: 2
+          mbr:
+            uplink:
+              value: 10
+              unit: 2
+            downlink:
+              value: 20
+              unit: 2
+          arp:
+            priority_level: 4
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 27000-27999
+        - direction: 2
+          description: permit out 17 from assigned to any 27000-27999
+      - id: ims-signalling
+        precedence: 100
+        qos:
+          index: 5
+          arp:
+            priority_level: 1
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 17 from assigned 1-65535 to any 5060-5061
+        - direction: 1
+          description: permit out 6 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 6 from assigned 1-65535 to any 5060-5061
+      - id: buffered-streaming
+        precedence: 400
+        qos:
+          index: 9
+          arp:
+            priority_level: 8
+            pre_emption_capability: 1
+            pre_emption_vulnerability: 2
+        flow:
+        - direction: 1
+          description: permit out 6 from any to assigned 28000-28999
+        - direction: 2
+          description: permit out 6 from assigned to any 28000-28999
+      ambr:
+        uplink:
+          value: 15
+          unit: 2
+        downlink:
+          value: 15
+          unit: 2
+      qos:
+        index: 7
+        arp:
+          priority_level: 8
+          pre_emption_capability: 1
+          pre_emption_vulnerability: 1
+  ambr:
+    uplink: *id001
+    downlink: *id002
+  security:
+    k: 465B5CE8B199B49FAA5F0A2EE238A6BC
+    amf: '8000'
+    op:
+    opc: E8ED289DEBA952E4283B54E88E6183CA
+  schema_version: 1
+  __v: 0
+subscriber_226:
+  _id: ''
+  imsi: '001010000000226'
+  subscribed_rau_tau_timer: 12
+  network_access_mode: 0
+  subscriber_status: 0
+  access_restriction_data: 32
+  slice:
+  - sst: 2
+    sd: '000002'
+    default_indicator: true
+    session:
+    - name: streaming
+      type: 1
+      pcc_rule:
+      - id: voip-media
+        precedence: 200
+        qos:
+          index: 1
+          gbr:
+            uplink:
+              value: 64
+              unit: 1
+            downlink:
+              value: 64
+              unit: 1
+          mbr:
+            uplink:
+              value: 128
+              unit: 1
+            downlink:
+              value: 128
+              unit: 1
+          arp:
+            priority_level: 2
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 16384-20000
+        - direction: 2
+          description: permit out 17 from assigned to any 16384-20000
+      - id: realtime-gaming
+        precedence: 250
+        qos:
+          index: 3
+          gbr:
+            uplink:
+              value: 5
+              unit: 2
+            downlink:
+              value: 10
+              unit: 2
+          mbr:
+            uplink:
+              value: 10
+              unit: 2
+            downlink:
+              value: 20
+              unit: 2
+          arp:
+            priority_level: 4
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 27000-27999
+        - direction: 2
+          description: permit out 17 from assigned to any 27000-27999
+      - id: ims-signalling
+        precedence: 100
+        qos:
+          index: 5
+          arp:
+            priority_level: 1
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 17 from assigned 1-65535 to any 5060-5061
+        - direction: 1
+          description: permit out 6 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 6 from assigned 1-65535 to any 5060-5061
+      - id: buffered-streaming
+        precedence: 400
+        qos:
+          index: 9
+          arp:
+            priority_level: 8
+            pre_emption_capability: 1
+            pre_emption_vulnerability: 2
+        flow:
+        - direction: 1
+          description: permit out 6 from any to assigned 28000-28999
+        - direction: 2
+          description: permit out 6 from assigned to any 28000-28999
+      ambr:
+        uplink:
+          value: 15
+          unit: 2
+        downlink:
+          value: 15
+          unit: 2
+      qos:
+        index: 7
+        arp:
+          priority_level: 8
+          pre_emption_capability: 1
+          pre_emption_vulnerability: 1
+  ambr:
+    uplink: *id001
+    downlink: *id002
+  security:
+    k: 465B5CE8B199B49FAA5F0A2EE238A6BC
+    amf: '8000'
+    op:
+    opc: E8ED289DEBA952E4283B54E88E6183CA
+  schema_version: 1
+  __v: 0
+subscriber_227:
+  _id: ''
+  imsi: '001010000000227'
+  subscribed_rau_tau_timer: 12
+  network_access_mode: 0
+  subscriber_status: 0
+  access_restriction_data: 32
+  slice:
+  - sst: 2
+    sd: '000002'
+    default_indicator: true
+    session:
+    - name: streaming
+      type: 1
+      pcc_rule:
+      - id: voip-media
+        precedence: 200
+        qos:
+          index: 1
+          gbr:
+            uplink:
+              value: 64
+              unit: 1
+            downlink:
+              value: 64
+              unit: 1
+          mbr:
+            uplink:
+              value: 128
+              unit: 1
+            downlink:
+              value: 128
+              unit: 1
+          arp:
+            priority_level: 2
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 16384-20000
+        - direction: 2
+          description: permit out 17 from assigned to any 16384-20000
+      - id: realtime-gaming
+        precedence: 250
+        qos:
+          index: 3
+          gbr:
+            uplink:
+              value: 5
+              unit: 2
+            downlink:
+              value: 10
+              unit: 2
+          mbr:
+            uplink:
+              value: 10
+              unit: 2
+            downlink:
+              value: 20
+              unit: 2
+          arp:
+            priority_level: 4
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 27000-27999
+        - direction: 2
+          description: permit out 17 from assigned to any 27000-27999
+      - id: ims-signalling
+        precedence: 100
+        qos:
+          index: 5
+          arp:
+            priority_level: 1
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 17 from assigned 1-65535 to any 5060-5061
+        - direction: 1
+          description: permit out 6 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 6 from assigned 1-65535 to any 5060-5061
+      - id: buffered-streaming
+        precedence: 400
+        qos:
+          index: 9
+          arp:
+            priority_level: 8
+            pre_emption_capability: 1
+            pre_emption_vulnerability: 2
+        flow:
+        - direction: 1
+          description: permit out 6 from any to assigned 28000-28999
+        - direction: 2
+          description: permit out 6 from assigned to any 28000-28999
+      ambr:
+        uplink:
+          value: 15
+          unit: 2
+        downlink:
+          value: 15
+          unit: 2
+      qos:
+        index: 7
+        arp:
+          priority_level: 8
+          pre_emption_capability: 1
+          pre_emption_vulnerability: 1
+  ambr:
+    uplink: *id001
+    downlink: *id002
+  security:
+    k: 465B5CE8B199B49FAA5F0A2EE238A6BC
+    amf: '8000'
+    op:
+    opc: E8ED289DEBA952E4283B54E88E6183CA
+  schema_version: 1
+  __v: 0
+subscriber_228:
+  _id: ''
+  imsi: '001010000000228'
+  subscribed_rau_tau_timer: 12
+  network_access_mode: 0
+  subscriber_status: 0
+  access_restriction_data: 32
+  slice:
+  - sst: 2
+    sd: '000002'
+    default_indicator: true
+    session:
+    - name: streaming
+      type: 1
+      pcc_rule:
+      - id: voip-media
+        precedence: 200
+        qos:
+          index: 1
+          gbr:
+            uplink:
+              value: 64
+              unit: 1
+            downlink:
+              value: 64
+              unit: 1
+          mbr:
+            uplink:
+              value: 128
+              unit: 1
+            downlink:
+              value: 128
+              unit: 1
+          arp:
+            priority_level: 2
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 16384-20000
+        - direction: 2
+          description: permit out 17 from assigned to any 16384-20000
+      - id: realtime-gaming
+        precedence: 250
+        qos:
+          index: 3
+          gbr:
+            uplink:
+              value: 5
+              unit: 2
+            downlink:
+              value: 10
+              unit: 2
+          mbr:
+            uplink:
+              value: 10
+              unit: 2
+            downlink:
+              value: 20
+              unit: 2
+          arp:
+            priority_level: 4
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 27000-27999
+        - direction: 2
+          description: permit out 17 from assigned to any 27000-27999
+      - id: ims-signalling
+        precedence: 100
+        qos:
+          index: 5
+          arp:
+            priority_level: 1
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 17 from assigned 1-65535 to any 5060-5061
+        - direction: 1
+          description: permit out 6 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 6 from assigned 1-65535 to any 5060-5061
+      - id: buffered-streaming
+        precedence: 400
+        qos:
+          index: 9
+          arp:
+            priority_level: 8
+            pre_emption_capability: 1
+            pre_emption_vulnerability: 2
+        flow:
+        - direction: 1
+          description: permit out 6 from any to assigned 28000-28999
+        - direction: 2
+          description: permit out 6 from assigned to any 28000-28999
+      ambr:
+        uplink:
+          value: 15
+          unit: 2
+        downlink:
+          value: 15
+          unit: 2
+      qos:
+        index: 7
+        arp:
+          priority_level: 8
+          pre_emption_capability: 1
+          pre_emption_vulnerability: 1
+  ambr:
+    uplink: *id001
+    downlink: *id002
+  security:
+    k: 465B5CE8B199B49FAA5F0A2EE238A6BC
+    amf: '8000'
+    op:
+    opc: E8ED289DEBA952E4283B54E88E6183CA
+  schema_version: 1
+  __v: 0
+subscriber_229:
+  _id: ''
+  imsi: '001010000000229'
+  subscribed_rau_tau_timer: 12
+  network_access_mode: 0
+  subscriber_status: 0
+  access_restriction_data: 32
+  slice:
+  - sst: 2
+    sd: '000002'
+    default_indicator: true
+    session:
+    - name: streaming
+      type: 1
+      pcc_rule:
+      - id: voip-media
+        precedence: 200
+        qos:
+          index: 1
+          gbr:
+            uplink:
+              value: 64
+              unit: 1
+            downlink:
+              value: 64
+              unit: 1
+          mbr:
+            uplink:
+              value: 128
+              unit: 1
+            downlink:
+              value: 128
+              unit: 1
+          arp:
+            priority_level: 2
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 16384-20000
+        - direction: 2
+          description: permit out 17 from assigned to any 16384-20000
+      - id: realtime-gaming
+        precedence: 250
+        qos:
+          index: 3
+          gbr:
+            uplink:
+              value: 5
+              unit: 2
+            downlink:
+              value: 10
+              unit: 2
+          mbr:
+            uplink:
+              value: 10
+              unit: 2
+            downlink:
+              value: 20
+              unit: 2
+          arp:
+            priority_level: 4
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 27000-27999
+        - direction: 2
+          description: permit out 17 from assigned to any 27000-27999
+      - id: ims-signalling
+        precedence: 100
+        qos:
+          index: 5
+          arp:
+            priority_level: 1
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 17 from assigned 1-65535 to any 5060-5061
+        - direction: 1
+          description: permit out 6 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 6 from assigned 1-65535 to any 5060-5061
+      - id: buffered-streaming
+        precedence: 400
+        qos:
+          index: 9
+          arp:
+            priority_level: 8
+            pre_emption_capability: 1
+            pre_emption_vulnerability: 2
+        flow:
+        - direction: 1
+          description: permit out 6 from any to assigned 28000-28999
+        - direction: 2
+          description: permit out 6 from assigned to any 28000-28999
+      ambr:
+        uplink:
+          value: 15
+          unit: 2
+        downlink:
+          value: 15
+          unit: 2
+      qos:
+        index: 7
+        arp:
+          priority_level: 8
+          pre_emption_capability: 1
+          pre_emption_vulnerability: 1
+  ambr:
+    uplink: *id001
+    downlink: *id002
+  security:
+    k: 465B5CE8B199B49FAA5F0A2EE238A6BC
+    amf: '8000'
+    op:
+    opc: E8ED289DEBA952E4283B54E88E6183CA
+  schema_version: 1
+  __v: 0
+subscriber_230:
+  _id: ''
+  imsi: '001010000000230'
+  subscribed_rau_tau_timer: 12
+  network_access_mode: 0
+  subscriber_status: 0
+  access_restriction_data: 32
+  slice:
+  - sst: 2
+    sd: '000002'
+    default_indicator: true
+    session:
+    - name: streaming
+      type: 1
+      pcc_rule:
+      - id: voip-media
+        precedence: 200
+        qos:
+          index: 1
+          gbr:
+            uplink:
+              value: 64
+              unit: 1
+            downlink:
+              value: 64
+              unit: 1
+          mbr:
+            uplink:
+              value: 128
+              unit: 1
+            downlink:
+              value: 128
+              unit: 1
+          arp:
+            priority_level: 2
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 16384-20000
+        - direction: 2
+          description: permit out 17 from assigned to any 16384-20000
+      - id: realtime-gaming
+        precedence: 250
+        qos:
+          index: 3
+          gbr:
+            uplink:
+              value: 5
+              unit: 2
+            downlink:
+              value: 10
+              unit: 2
+          mbr:
+            uplink:
+              value: 10
+              unit: 2
+            downlink:
+              value: 20
+              unit: 2
+          arp:
+            priority_level: 4
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any to assigned 27000-27999
+        - direction: 2
+          description: permit out 17 from assigned to any 27000-27999
+      - id: ims-signalling
+        precedence: 100
+        qos:
+          index: 5
+          arp:
+            priority_level: 1
+            pre_emption_capability: 2
+            pre_emption_vulnerability: 1
+        flow:
+        - direction: 1
+          description: permit out 17 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 17 from assigned 1-65535 to any 5060-5061
+        - direction: 1
+          description: permit out 6 from any 5060-5061 to assigned 1-65535
+        - direction: 2
+          description: permit out 6 from assigned 1-65535 to any 5060-5061
+      - id: buffered-streaming
+        precedence: 400
+        qos:
+          index: 9
+          arp:
+            priority_level: 8
+            pre_emption_capability: 1
+            pre_emption_vulnerability: 2
+        flow:
+        - direction: 1
+          description: permit out 6 from any to assigned 28000-28999
+        - direction: 2
+          description: permit out 6 from assigned to any 28000-28999
+      ambr:
+        uplink:
+          value: 15
+          unit: 2
+        downlink:
+          value: 15
+          unit: 2
+      qos:
+        index: 7
+        arp:
+          priority_level: 8
+          pre_emption_capability: 1
+          pre_emption_vulnerability: 1
+  ambr:
+    uplink: *id001
+    downlink: *id002
+  security:
+    k: 465B5CE8B199B49FAA5F0A2EE238A6BC
+    amf: '8000'
+    op:
+    opc: E8ED289DEBA952E4283B54E88E6183CA
+  schema_version: 1
+  __v: 0

@@ -1,0 +1,9 @@
+[
+ "G1 adaptation pays: best single safe gaming gap over the 6 hard cells = +2.40 pp (threshold 0.5) -> PASS",
+ "G2 learning has room: closed-form rule gap = -0.63 pp (threshold 0.3) -> FAIL; nearest-neighbour gap = +1.15 pp -> PASS; G2 overall FAIL",
+ "G3 UPF internals matter: PCF-reach strict gap in the 4 near-capacity cells = +6.72 pp (generous +6.72) -> UPF angle stands",
+ "Oracle gaming late-or-lost %, mean per regime: light 0.00, near capacity 1.13, overload 6.91",
+ "Best single safe setup: WFQ delay-budget, 4 queues per class (JSQB-flow), oldest head of line, drop late, no bucket; gaps light +0.00, near +0.71, overload +5.78, average +1.20 pp",
+ "Strict priority: 0 voice violations, 24 best-effort starvations of 120 runs; shared queue: 61 voice violations",
+ "Eq. 3 check: oracle outer rule agrees with the 0.95 boundary in 3 of 5 decisive cells (7 ties); oracle picks drop late in 12 of 12 cells"
+]

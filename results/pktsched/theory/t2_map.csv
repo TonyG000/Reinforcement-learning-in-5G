@@ -1,0 +1,341 @@
+scn,assumption,rule,class,bound_ms_worst_seed,bound_ms_median_seed,stable,feasible
+g0.50,trace,SP,voice,0.95,0.85,True,True
+g0.50,trace,SP,gaming,8.68,5.57,True,True
+g0.50,trace,WFQ_gbr,voice,38.30,34.54,True,True
+g0.50,trace,WFQ_gbr,gaming,10.50,7.11,True,True
+g0.50,bucket:one frame,SP,voice,1.06,1.06,True,True
+g0.50,bucket:one frame,SP,gaming,46.61,46.61,True,True
+g0.50,bucket:one frame,WFQ_gbr,voice,42.74,42.74,True,True
+g0.50,bucket:one frame,WFQ_gbr,gaming,52.30,52.30,True,False
+g0.50,bucket:4 frames,SP,voice,1.06,1.06,True,True
+g0.50,bucket:4 frames,SP,gaming,183.16,183.16,True,False
+g0.50,bucket:4 frames,WFQ_gbr,voice,42.74,42.74,True,True
+g0.50,bucket:4 frames,WFQ_gbr,gaming,203.50,203.50,True,False
+g0.50,bucket:0.1 s of GFBR,SP,voice,1.06,1.06,True,True
+g0.50,bucket:0.1 s of GFBR,SP,gaming,91.40,91.40,True,False
+g0.50,bucket:0.1 s of GFBR,WFQ_gbr,voice,42.74,42.74,True,True
+g0.50,bucket:0.1 s of GFBR,WFQ_gbr,gaming,101.90,101.90,True,False
+g0.50,bucket:zero-loss (v3),SP,voice,1.06,1.06,True,True
+g0.50,bucket:zero-loss (v3),SP,gaming,6095.15,6095.15,True,False
+g0.50,bucket:zero-loss (v3),WFQ_gbr,voice,42.74,42.74,True,True
+g0.50,bucket:zero-loss (v3),WFQ_gbr,gaming,6749.68,6749.68,True,False
+g0.60,trace,SP,voice,0.95,0.85,True,True
+g0.60,trace,SP,gaming,10.46,7.54,True,True
+g0.60,trace,WFQ_gbr,voice,38.30,34.54,True,True
+g0.60,trace,WFQ_gbr,gaming,12.47,9.30,True,True
+g0.60,bucket:one frame,SP,voice,1.06,1.06,True,True
+g0.60,bucket:one frame,SP,gaming,46.61,46.61,True,True
+g0.60,bucket:one frame,WFQ_gbr,voice,42.74,42.74,True,True
+g0.60,bucket:one frame,WFQ_gbr,gaming,52.30,52.30,True,False
+g0.60,bucket:4 frames,SP,voice,1.06,1.06,True,True
+g0.60,bucket:4 frames,SP,gaming,183.16,183.16,True,False
+g0.60,bucket:4 frames,WFQ_gbr,voice,42.74,42.74,True,True
+g0.60,bucket:4 frames,WFQ_gbr,gaming,203.50,203.50,True,False
+g0.60,bucket:0.1 s of GFBR,SP,voice,1.06,1.06,True,True
+g0.60,bucket:0.1 s of GFBR,SP,gaming,91.40,91.40,True,False
+g0.60,bucket:0.1 s of GFBR,WFQ_gbr,voice,42.74,42.74,True,True
+g0.60,bucket:0.1 s of GFBR,WFQ_gbr,gaming,101.90,101.90,True,False
+g0.60,bucket:zero-loss (v3),SP,voice,1.06,1.06,True,True
+g0.60,bucket:zero-loss (v3),SP,gaming,6095.15,6095.15,True,False
+g0.60,bucket:zero-loss (v3),WFQ_gbr,voice,42.74,42.74,True,True
+g0.60,bucket:zero-loss (v3),WFQ_gbr,gaming,6749.68,6749.68,True,False
+g0.70,trace,SP,voice,0.95,0.85,True,True
+g0.70,trace,SP,gaming,47.76,10.49,True,True
+g0.70,trace,WFQ_gbr,voice,38.30,34.54,True,True
+g0.70,trace,WFQ_gbr,gaming,53.89,12.56,True,False
+g0.70,bucket:one frame,SP,voice,1.06,1.06,True,True
+g0.70,bucket:one frame,SP,gaming,46.61,46.61,True,True
+g0.70,bucket:one frame,WFQ_gbr,voice,42.74,42.74,True,True
+g0.70,bucket:one frame,WFQ_gbr,gaming,52.30,52.30,True,False
+g0.70,bucket:4 frames,SP,voice,1.06,1.06,True,True
+g0.70,bucket:4 frames,SP,gaming,183.16,183.16,True,False
+g0.70,bucket:4 frames,WFQ_gbr,voice,42.74,42.74,True,True
+g0.70,bucket:4 frames,WFQ_gbr,gaming,203.50,203.50,True,False
+g0.70,bucket:0.1 s of GFBR,SP,voice,1.06,1.06,True,True
+g0.70,bucket:0.1 s of GFBR,SP,gaming,91.40,91.40,True,False
+g0.70,bucket:0.1 s of GFBR,WFQ_gbr,voice,42.74,42.74,True,True
+g0.70,bucket:0.1 s of GFBR,WFQ_gbr,gaming,101.90,101.90,True,False
+g0.70,bucket:zero-loss (v3),SP,voice,1.06,1.06,True,True
+g0.70,bucket:zero-loss (v3),SP,gaming,6095.15,6095.15,True,False
+g0.70,bucket:zero-loss (v3),WFQ_gbr,voice,42.74,42.74,True,True
+g0.70,bucket:zero-loss (v3),WFQ_gbr,gaming,6749.68,6749.68,True,False
+g0.75,trace,SP,voice,0.95,0.85,True,True
+g0.75,trace,SP,gaming,379.44,93.97,True,False
+g0.75,trace,WFQ_gbr,voice,38.30,34.54,True,True
+g0.75,trace,WFQ_gbr,gaming,421.11,104.92,True,False
+g0.75,bucket:one frame,SP,voice,1.06,1.06,True,True
+g0.75,bucket:one frame,SP,gaming,46.61,46.61,True,True
+g0.75,bucket:one frame,WFQ_gbr,voice,42.74,42.74,True,True
+g0.75,bucket:one frame,WFQ_gbr,gaming,52.30,52.30,True,False
+g0.75,bucket:4 frames,SP,voice,1.06,1.06,True,True
+g0.75,bucket:4 frames,SP,gaming,183.16,183.16,True,False
+g0.75,bucket:4 frames,WFQ_gbr,voice,42.74,42.74,True,True
+g0.75,bucket:4 frames,WFQ_gbr,gaming,203.50,203.50,True,False
+g0.75,bucket:0.1 s of GFBR,SP,voice,1.06,1.06,True,True
+g0.75,bucket:0.1 s of GFBR,SP,gaming,91.40,91.40,True,False
+g0.75,bucket:0.1 s of GFBR,WFQ_gbr,voice,42.74,42.74,True,True
+g0.75,bucket:0.1 s of GFBR,WFQ_gbr,gaming,101.90,101.90,True,False
+g0.75,bucket:zero-loss (v3),SP,voice,1.06,1.06,True,True
+g0.75,bucket:zero-loss (v3),SP,gaming,6095.15,6095.15,True,False
+g0.75,bucket:zero-loss (v3),WFQ_gbr,voice,42.74,42.74,True,True
+g0.75,bucket:zero-loss (v3),WFQ_gbr,gaming,6749.68,6749.68,True,False
+g0.80,trace,SP,voice,0.95,0.85,True,True
+g0.80,trace,SP,gaming,1427.74,237.83,True,False
+g0.80,trace,WFQ_gbr,voice,38.30,34.54,True,True
+g0.80,trace,WFQ_gbr,gaming,1581.86,264.29,True,False
+g0.80,bucket:one frame,SP,voice,1.06,1.06,True,True
+g0.80,bucket:one frame,SP,gaming,46.61,46.61,True,True
+g0.80,bucket:one frame,WFQ_gbr,voice,42.74,42.74,True,True
+g0.80,bucket:one frame,WFQ_gbr,gaming,52.30,52.30,True,False
+g0.80,bucket:4 frames,SP,voice,1.06,1.06,True,True
+g0.80,bucket:4 frames,SP,gaming,183.16,183.16,True,False
+g0.80,bucket:4 frames,WFQ_gbr,voice,42.74,42.74,True,True
+g0.80,bucket:4 frames,WFQ_gbr,gaming,203.50,203.50,True,False
+g0.80,bucket:0.1 s of GFBR,SP,voice,1.06,1.06,True,True
+g0.80,bucket:0.1 s of GFBR,SP,gaming,91.40,91.40,True,False
+g0.80,bucket:0.1 s of GFBR,WFQ_gbr,voice,42.74,42.74,True,True
+g0.80,bucket:0.1 s of GFBR,WFQ_gbr,gaming,101.90,101.90,True,False
+g0.80,bucket:zero-loss (v3),SP,voice,1.06,1.06,True,True
+g0.80,bucket:zero-loss (v3),SP,gaming,6095.15,6095.15,True,False
+g0.80,bucket:zero-loss (v3),WFQ_gbr,voice,42.74,42.74,True,True
+g0.80,bucket:zero-loss (v3),WFQ_gbr,gaming,6749.68,6749.68,True,False
+g0.85,trace,SP,voice,0.95,0.85,True,True
+g0.85,trace,SP,gaming,1331.71,706.54,True,False
+g0.85,trace,WFQ_gbr,voice,38.30,34.54,True,True
+g0.85,trace,WFQ_gbr,gaming,1475.53,783.24,True,False
+g0.85,bucket:one frame,SP,voice,1.06,1.06,True,True
+g0.85,bucket:one frame,SP,gaming,46.61,46.61,True,True
+g0.85,bucket:one frame,WFQ_gbr,voice,42.74,42.74,True,True
+g0.85,bucket:one frame,WFQ_gbr,gaming,52.30,52.30,True,False
+g0.85,bucket:4 frames,SP,voice,1.06,1.06,True,True
+g0.85,bucket:4 frames,SP,gaming,183.16,183.16,True,False
+g0.85,bucket:4 frames,WFQ_gbr,voice,42.74,42.74,True,True
+g0.85,bucket:4 frames,WFQ_gbr,gaming,203.50,203.50,True,False
+g0.85,bucket:0.1 s of GFBR,SP,voice,1.06,1.06,True,True
+g0.85,bucket:0.1 s of GFBR,SP,gaming,91.40,91.40,True,False
+g0.85,bucket:0.1 s of GFBR,WFQ_gbr,voice,42.74,42.74,True,True
+g0.85,bucket:0.1 s of GFBR,WFQ_gbr,gaming,101.90,101.90,True,False
+g0.85,bucket:zero-loss (v3),SP,voice,1.06,1.06,True,True
+g0.85,bucket:zero-loss (v3),SP,gaming,6095.15,6095.15,True,False
+g0.85,bucket:zero-loss (v3),WFQ_gbr,voice,42.74,42.74,True,True
+g0.85,bucket:zero-loss (v3),WFQ_gbr,gaming,6749.68,6749.68,True,False
+g0.88,trace,SP,voice,0.95,0.85,True,True
+g0.88,trace,SP,gaming,2003.50,1171.03,True,False
+g0.88,trace,WFQ_gbr,voice,38.30,34.54,True,True
+g0.88,trace,WFQ_gbr,gaming,2219.24,1297.59,True,False
+g0.88,bucket:one frame,SP,voice,1.06,1.06,True,True
+g0.88,bucket:one frame,SP,gaming,46.61,46.61,True,True
+g0.88,bucket:one frame,WFQ_gbr,voice,42.74,42.74,True,True
+g0.88,bucket:one frame,WFQ_gbr,gaming,52.30,52.30,True,False
+g0.88,bucket:4 frames,SP,voice,1.06,1.06,True,True
+g0.88,bucket:4 frames,SP,gaming,183.16,183.16,True,False
+g0.88,bucket:4 frames,WFQ_gbr,voice,42.74,42.74,True,True
+g0.88,bucket:4 frames,WFQ_gbr,gaming,203.50,203.50,True,False
+g0.88,bucket:0.1 s of GFBR,SP,voice,1.06,1.06,True,True
+g0.88,bucket:0.1 s of GFBR,SP,gaming,91.40,91.40,True,False
+g0.88,bucket:0.1 s of GFBR,WFQ_gbr,voice,42.74,42.74,True,True
+g0.88,bucket:0.1 s of GFBR,WFQ_gbr,gaming,101.90,101.90,True,False
+g0.88,bucket:zero-loss (v3),SP,voice,1.06,1.06,True,True
+g0.88,bucket:zero-loss (v3),SP,gaming,6095.15,6095.15,True,False
+g0.88,bucket:zero-loss (v3),WFQ_gbr,voice,42.74,42.74,True,True
+g0.88,bucket:zero-loss (v3),WFQ_gbr,gaming,6749.68,6749.68,True,False
+g0.90,trace,SP,voice,0.95,0.85,True,True
+g0.90,trace,SP,gaming,2490.16,1680.97,True,False
+g0.90,trace,WFQ_gbr,voice,38.30,34.54,True,True
+g0.90,trace,WFQ_gbr,gaming,2758.26,1862.24,True,False
+g0.90,bucket:one frame,SP,voice,1.06,1.06,True,True
+g0.90,bucket:one frame,SP,gaming,46.61,46.61,True,True
+g0.90,bucket:one frame,WFQ_gbr,voice,42.74,42.74,True,True
+g0.90,bucket:one frame,WFQ_gbr,gaming,52.30,52.30,True,False
+g0.90,bucket:4 frames,SP,voice,1.06,1.06,True,True
+g0.90,bucket:4 frames,SP,gaming,183.16,183.16,True,False
+g0.90,bucket:4 frames,WFQ_gbr,voice,42.74,42.74,True,True
+g0.90,bucket:4 frames,WFQ_gbr,gaming,203.50,203.50,True,False
+g0.90,bucket:0.1 s of GFBR,SP,voice,1.06,1.06,True,True
+g0.90,bucket:0.1 s of GFBR,SP,gaming,91.40,91.40,True,False
+g0.90,bucket:0.1 s of GFBR,WFQ_gbr,voice,42.74,42.74,True,True
+g0.90,bucket:0.1 s of GFBR,WFQ_gbr,gaming,101.90,101.90,True,False
+g0.90,bucket:zero-loss (v3),SP,voice,1.06,1.06,True,True
+g0.90,bucket:zero-loss (v3),SP,gaming,6095.15,6095.15,True,False
+g0.90,bucket:zero-loss (v3),WFQ_gbr,voice,42.74,42.74,True,True
+g0.90,bucket:zero-loss (v3),WFQ_gbr,gaming,6749.68,6749.68,True,False
+g0.95,trace,SP,voice,0.95,0.85,True,True
+g0.95,trace,SP,gaming,4250.19,3067.07,True,False
+g0.95,trace,WFQ_gbr,voice,38.30,34.54,True,True
+g0.95,trace,WFQ_gbr,gaming,4707.08,3396.98,True,False
+g0.95,bucket:one frame,SP,voice,1.06,1.06,True,True
+g0.95,bucket:one frame,SP,gaming,46.61,46.61,True,True
+g0.95,bucket:one frame,WFQ_gbr,voice,42.74,42.74,True,True
+g0.95,bucket:one frame,WFQ_gbr,gaming,52.30,52.30,True,False
+g0.95,bucket:4 frames,SP,voice,1.06,1.06,True,True
+g0.95,bucket:4 frames,SP,gaming,183.16,183.16,True,False
+g0.95,bucket:4 frames,WFQ_gbr,voice,42.74,42.74,True,True
+g0.95,bucket:4 frames,WFQ_gbr,gaming,203.50,203.50,True,False
+g0.95,bucket:0.1 s of GFBR,SP,voice,1.06,1.06,True,True
+g0.95,bucket:0.1 s of GFBR,SP,gaming,91.40,91.40,True,False
+g0.95,bucket:0.1 s of GFBR,WFQ_gbr,voice,42.74,42.74,True,True
+g0.95,bucket:0.1 s of GFBR,WFQ_gbr,gaming,101.90,101.90,True,False
+g0.95,bucket:zero-loss (v3),SP,voice,1.06,1.06,True,True
+g0.95,bucket:zero-loss (v3),SP,gaming,6095.15,6095.15,True,False
+g0.95,bucket:zero-loss (v3),WFQ_gbr,voice,42.74,42.74,True,True
+g0.95,bucket:zero-loss (v3),WFQ_gbr,gaming,6749.68,6749.68,True,False
+g1.00,trace,SP,voice,0.95,0.85,True,True
+g1.00,trace,SP,gaming,4975.68,3687.03,True,False
+g1.00,trace,WFQ_gbr,voice,38.30,34.54,True,True
+g1.00,trace,WFQ_gbr,gaming,5510.31,4083.48,True,False
+g1.00,bucket:one frame,SP,voice,1.06,1.06,True,True
+g1.00,bucket:one frame,SP,gaming,46.61,46.61,True,True
+g1.00,bucket:one frame,WFQ_gbr,voice,42.74,42.74,True,True
+g1.00,bucket:one frame,WFQ_gbr,gaming,52.30,52.30,True,False
+g1.00,bucket:4 frames,SP,voice,1.06,1.06,True,True
+g1.00,bucket:4 frames,SP,gaming,183.16,183.16,True,False
+g1.00,bucket:4 frames,WFQ_gbr,voice,42.74,42.74,True,True
+g1.00,bucket:4 frames,WFQ_gbr,gaming,203.50,203.50,True,False
+g1.00,bucket:0.1 s of GFBR,SP,voice,1.06,1.06,True,True
+g1.00,bucket:0.1 s of GFBR,SP,gaming,91.40,91.40,True,False
+g1.00,bucket:0.1 s of GFBR,WFQ_gbr,voice,42.74,42.74,True,True
+g1.00,bucket:0.1 s of GFBR,WFQ_gbr,gaming,101.90,101.90,True,False
+g1.00,bucket:zero-loss (v3),SP,voice,1.06,1.06,True,True
+g1.00,bucket:zero-loss (v3),SP,gaming,6095.15,6095.15,True,False
+g1.00,bucket:zero-loss (v3),WFQ_gbr,voice,42.74,42.74,True,True
+g1.00,bucket:zero-loss (v3),WFQ_gbr,gaming,6749.68,6749.68,True,False
+g1.10,trace,SP,voice,0.95,0.85,True,True
+g1.10,trace,SP,gaming,7964.67,6777.87,True,False
+g1.10,trace,WFQ_gbr,voice,38.30,34.54,True,True
+g1.10,trace,WFQ_gbr,gaming,8819.88,7505.88,True,False
+g1.10,bucket:one frame,SP,voice,1.06,1.06,True,True
+g1.10,bucket:one frame,SP,gaming,46.61,46.61,True,True
+g1.10,bucket:one frame,WFQ_gbr,voice,42.74,42.74,True,True
+g1.10,bucket:one frame,WFQ_gbr,gaming,52.30,52.30,True,False
+g1.10,bucket:4 frames,SP,voice,1.06,1.06,True,True
+g1.10,bucket:4 frames,SP,gaming,183.16,183.16,True,False
+g1.10,bucket:4 frames,WFQ_gbr,voice,42.74,42.74,True,True
+g1.10,bucket:4 frames,WFQ_gbr,gaming,203.50,203.50,True,False
+g1.10,bucket:0.1 s of GFBR,SP,voice,1.06,1.06,True,True
+g1.10,bucket:0.1 s of GFBR,SP,gaming,91.40,91.40,True,False
+g1.10,bucket:0.1 s of GFBR,WFQ_gbr,voice,42.74,42.74,True,True
+g1.10,bucket:0.1 s of GFBR,WFQ_gbr,gaming,101.90,101.90,True,False
+g1.10,bucket:zero-loss (v3),SP,voice,1.06,1.06,True,True
+g1.10,bucket:zero-loss (v3),SP,gaming,6095.15,6095.15,True,False
+g1.10,bucket:zero-loss (v3),WFQ_gbr,voice,42.74,42.74,True,True
+g1.10,bucket:zero-loss (v3),WFQ_gbr,gaming,6749.68,6749.68,True,False
+m2x,trace,SP,voice,0.95,0.85,True,True
+m2x,trace,SP,gaming,1450.39,916.75,True,False
+m2x,trace,WFQ_gbr,voice,38.30,34.54,True,True
+m2x,trace,WFQ_gbr,gaming,1606.94,1016.04,True,False
+m2x,bucket:one frame,SP,voice,1.06,1.06,True,True
+m2x,bucket:one frame,SP,gaming,46.61,46.61,True,True
+m2x,bucket:one frame,WFQ_gbr,voice,42.74,42.74,True,True
+m2x,bucket:one frame,WFQ_gbr,gaming,52.30,52.30,True,False
+m2x,bucket:4 frames,SP,voice,1.06,1.06,True,True
+m2x,bucket:4 frames,SP,gaming,183.16,183.16,True,False
+m2x,bucket:4 frames,WFQ_gbr,voice,42.74,42.74,True,True
+m2x,bucket:4 frames,WFQ_gbr,gaming,203.50,203.50,True,False
+m2x,bucket:0.1 s of GFBR,SP,voice,1.06,1.06,True,True
+m2x,bucket:0.1 s of GFBR,SP,gaming,91.40,91.40,True,False
+m2x,bucket:0.1 s of GFBR,WFQ_gbr,voice,42.74,42.74,True,True
+m2x,bucket:0.1 s of GFBR,WFQ_gbr,gaming,101.90,101.90,True,False
+m2x,bucket:zero-loss (v3),SP,voice,1.06,1.06,True,True
+m2x,bucket:zero-loss (v3),SP,gaming,6095.15,6095.15,True,False
+m2x,bucket:zero-loss (v3),WFQ_gbr,voice,42.74,42.74,True,True
+m2x,bucket:zero-loss (v3),WFQ_gbr,gaming,6749.68,6749.68,True,False
+m4x,trace,SP,voice,0.95,0.85,True,True
+m4x,trace,SP,gaming,7644.19,5887.61,True,False
+m4x,trace,WFQ_gbr,voice,38.30,34.54,True,True
+m4x,trace,WFQ_gbr,gaming,8465.02,6520.05,True,False
+m4x,bucket:one frame,SP,voice,1.06,1.06,True,True
+m4x,bucket:one frame,SP,gaming,46.61,46.61,True,True
+m4x,bucket:one frame,WFQ_gbr,voice,42.74,42.74,True,True
+m4x,bucket:one frame,WFQ_gbr,gaming,52.30,52.30,True,False
+m4x,bucket:4 frames,SP,voice,1.06,1.06,True,True
+m4x,bucket:4 frames,SP,gaming,183.16,183.16,True,False
+m4x,bucket:4 frames,WFQ_gbr,voice,42.74,42.74,True,True
+m4x,bucket:4 frames,WFQ_gbr,gaming,203.50,203.50,True,False
+m4x,bucket:0.1 s of GFBR,SP,voice,1.06,1.06,True,True
+m4x,bucket:0.1 s of GFBR,SP,gaming,91.40,91.40,True,False
+m4x,bucket:0.1 s of GFBR,WFQ_gbr,voice,42.74,42.74,True,True
+m4x,bucket:0.1 s of GFBR,WFQ_gbr,gaming,101.90,101.90,True,False
+m4x,bucket:zero-loss (v3),SP,voice,1.06,1.06,True,True
+m4x,bucket:zero-loss (v3),SP,gaming,6095.15,6095.15,True,False
+m4x,bucket:zero-loss (v3),WFQ_gbr,voice,42.74,42.74,True,True
+m4x,bucket:zero-loss (v3),WFQ_gbr,gaming,6749.68,6749.68,True,False
+mix-gaming-heavy-1.1,trace,SP,voice,0.95,0.85,True,True
+mix-gaming-heavy-1.1,trace,SP,gaming,379.44,93.97,True,False
+mix-gaming-heavy-1.1,trace,WFQ_gbr,voice,38.30,34.54,True,True
+mix-gaming-heavy-1.1,trace,WFQ_gbr,gaming,421.11,104.92,True,False
+mix-gaming-heavy-1.1,bucket:one frame,SP,voice,1.06,1.06,True,True
+mix-gaming-heavy-1.1,bucket:one frame,SP,gaming,46.61,46.61,True,True
+mix-gaming-heavy-1.1,bucket:one frame,WFQ_gbr,voice,42.74,42.74,True,True
+mix-gaming-heavy-1.1,bucket:one frame,WFQ_gbr,gaming,52.30,52.30,True,False
+mix-gaming-heavy-1.1,bucket:4 frames,SP,voice,1.06,1.06,True,True
+mix-gaming-heavy-1.1,bucket:4 frames,SP,gaming,183.16,183.16,True,False
+mix-gaming-heavy-1.1,bucket:4 frames,WFQ_gbr,voice,42.74,42.74,True,True
+mix-gaming-heavy-1.1,bucket:4 frames,WFQ_gbr,gaming,203.50,203.50,True,False
+mix-gaming-heavy-1.1,bucket:0.1 s of GFBR,SP,voice,1.06,1.06,True,True
+mix-gaming-heavy-1.1,bucket:0.1 s of GFBR,SP,gaming,91.40,91.40,True,False
+mix-gaming-heavy-1.1,bucket:0.1 s of GFBR,WFQ_gbr,voice,42.74,42.74,True,True
+mix-gaming-heavy-1.1,bucket:0.1 s of GFBR,WFQ_gbr,gaming,101.90,101.90,True,False
+mix-gaming-heavy-1.1,bucket:zero-loss (v3),SP,voice,1.06,1.06,True,True
+mix-gaming-heavy-1.1,bucket:zero-loss (v3),SP,gaming,6095.15,6095.15,True,False
+mix-gaming-heavy-1.1,bucket:zero-loss (v3),WFQ_gbr,voice,42.74,42.74,True,True
+mix-gaming-heavy-1.1,bucket:zero-loss (v3),WFQ_gbr,gaming,6749.68,6749.68,True,False
+mix-be-heavy-1.1,trace,SP,voice,0.95,0.85,True,True
+mix-be-heavy-1.1,trace,SP,gaming,8.47,3.72,True,True
+mix-be-heavy-1.1,trace,WFQ_gbr,voice,38.30,34.54,True,True
+mix-be-heavy-1.1,trace,WFQ_gbr,gaming,19.33,8.81,True,True
+mix-be-heavy-1.1,bucket:one frame,SP,voice,1.06,1.06,True,True
+mix-be-heavy-1.1,bucket:one frame,SP,gaming,23.85,23.85,True,True
+mix-be-heavy-1.1,bucket:one frame,WFQ_gbr,voice,42.74,42.74,True,True
+mix-be-heavy-1.1,bucket:one frame,WFQ_gbr,gaming,52.99,52.99,True,False
+mix-be-heavy-1.1,bucket:4 frames,SP,voice,1.06,1.06,True,True
+mix-be-heavy-1.1,bucket:4 frames,SP,gaming,92.13,92.13,True,False
+mix-be-heavy-1.1,bucket:4 frames,WFQ_gbr,voice,42.74,42.74,True,True
+mix-be-heavy-1.1,bucket:4 frames,WFQ_gbr,gaming,204.19,204.19,True,False
+mix-be-heavy-1.1,bucket:0.1 s of GFBR,SP,voice,1.06,1.06,True,True
+mix-be-heavy-1.1,bucket:0.1 s of GFBR,SP,gaming,46.25,46.25,True,True
+mix-be-heavy-1.1,bucket:0.1 s of GFBR,WFQ_gbr,voice,42.74,42.74,True,True
+mix-be-heavy-1.1,bucket:0.1 s of GFBR,WFQ_gbr,gaming,102.59,102.59,True,False
+mix-be-heavy-1.1,bucket:zero-loss (v3),SP,voice,1.06,1.06,True,True
+mix-be-heavy-1.1,bucket:zero-loss (v3),SP,gaming,3048.12,3048.12,True,False
+mix-be-heavy-1.1,bucket:zero-loss (v3),WFQ_gbr,voice,42.74,42.74,True,True
+mix-be-heavy-1.1,bucket:zero-loss (v3),WFQ_gbr,gaming,6750.37,6750.37,True,False
+mix-voice-heavy-1.1,trace,SP,voice,5.06,4.29,True,True
+mix-voice-heavy-1.1,trace,SP,gaming,395.96,27.96,True,False
+mix-voice-heavy-1.1,trace,WFQ_gbr,voice,13.92,12.41,True,True
+mix-voice-heavy-1.1,trace,WFQ_gbr,gaming,522.68,35.12,True,False
+mix-voice-heavy-1.1,bucket:one frame,SP,voice,11.17,11.17,True,True
+mix-voice-heavy-1.1,bucket:one frame,SP,gaming,60.76,60.76,True,False
+mix-voice-heavy-1.1,bucket:one frame,WFQ_gbr,voice,25.86,25.86,True,True
+mix-voice-heavy-1.1,bucket:one frame,WFQ_gbr,gaming,59.94,59.94,True,False
+mix-voice-heavy-1.1,bucket:4 frames,SP,voice,11.17,11.17,True,True
+mix-voice-heavy-1.1,bucket:4 frames,SP,gaming,174.37,174.37,True,False
+mix-voice-heavy-1.1,bucket:4 frames,WFQ_gbr,voice,25.86,25.86,True,True
+mix-voice-heavy-1.1,bucket:4 frames,WFQ_gbr,gaming,211.12,211.12,True,False
+mix-voice-heavy-1.1,bucket:0.1 s of GFBR,SP,voice,11.17,11.17,True,True
+mix-voice-heavy-1.1,bucket:0.1 s of GFBR,SP,gaming,98.03,98.03,True,False
+mix-voice-heavy-1.1,bucket:0.1 s of GFBR,WFQ_gbr,voice,25.86,25.86,True,True
+mix-voice-heavy-1.1,bucket:0.1 s of GFBR,WFQ_gbr,gaming,109.53,109.53,True,False
+mix-voice-heavy-1.1,bucket:zero-loss (v3),SP,voice,11.17,11.17,True,True
+mix-voice-heavy-1.1,bucket:zero-loss (v3),SP,gaming,5092.95,5092.95,True,False
+mix-voice-heavy-1.1,bucket:zero-loss (v3),WFQ_gbr,voice,25.86,25.86,True,True
+mix-voice-heavy-1.1,bucket:zero-loss (v3),WFQ_gbr,gaming,6756.71,6756.71,True,False
+mix-balanced-1.1,trace,SP,voice,1.21,1.03,True,True
+mix-balanced-1.1,trace,SP,gaming,9.82,5.54,True,True
+mix-balanced-1.1,trace,WFQ_gbr,voice,17.10,14.68,False,False
+mix-balanced-1.1,trace,WFQ_gbr,gaming,11.10,6.68,False,False
+mix-balanced-1.1,bucket:one frame,SP,voice,1.98,1.98,True,True
+mix-balanced-1.1,bucket:one frame,SP,gaming,50.18,50.18,True,False
+mix-balanced-1.1,bucket:one frame,WFQ_gbr,voice,27.15,27.15,False,False
+mix-balanced-1.1,bucket:one frame,WFQ_gbr,gaming,52.65,52.65,False,False
+mix-balanced-1.1,bucket:4 frames,SP,voice,1.98,1.98,True,True
+mix-balanced-1.1,bucket:4 frames,SP,gaming,194.31,194.31,True,False
+mix-balanced-1.1,bucket:4 frames,WFQ_gbr,voice,27.15,27.15,False,False
+mix-balanced-1.1,bucket:4 frames,WFQ_gbr,gaming,204.87,204.87,False,False
+mix-balanced-1.1,bucket:0.1 s of GFBR,SP,voice,1.98,1.98,True,True
+mix-balanced-1.1,bucket:0.1 s of GFBR,SP,gaming,97.46,97.46,True,False
+mix-balanced-1.1,bucket:0.1 s of GFBR,WFQ_gbr,voice,27.15,27.15,False,False
+mix-balanced-1.1,bucket:0.1 s of GFBR,WFQ_gbr,gaming,102.58,102.58,False,False
+mix-balanced-1.1,bucket:zero-loss (v3),SP,voice,1.98,1.98,True,True
+mix-balanced-1.1,bucket:zero-loss (v3),SP,gaming,6434.17,6434.17,True,False
+mix-balanced-1.1,bucket:zero-loss (v3),WFQ_gbr,voice,27.15,27.15,False,False
+mix-balanced-1.1,bucket:zero-loss (v3),WFQ_gbr,gaming,6795.57,6795.57,False,False

@@ -1,0 +1,4 @@
+ts_ms,mode,cong,conf,ladder,agent,applied,src,got_agent,lat_ms,total,fallbacks
+1781189879446,shadow,1,100,1.000,1.000,1.000,ladder,1,8,1,0
+1781189883457,shadow,1,100,1.000,1.000,1.000,ladder,1,2,2,0
+1781189884524,shadow,1,100,1.000,1.000,1.000,ladder,1,6,3,0

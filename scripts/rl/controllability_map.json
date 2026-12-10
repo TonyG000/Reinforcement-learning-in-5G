@@ -1,0 +1,148 @@
+{
+  "meta": {
+    "note": "flood-capable base MBR 40M, from sweep2.log",
+    "tc": "14mbit"
+  },
+  "points": [
+    {
+      "load_nongbr": 1,
+      "reduction": 0.06,
+      "nongbr_mbr_mbps": 2.4,
+      "gaming_thr": 10.989999999999998,
+      "gaming_loss": 8.5,
+      "nongbr_thr_total": 1.29,
+      "voice_thr": 0.109,
+      "reps": 2
+    },
+    {
+      "load_nongbr": 1,
+      "reduction": 0.12,
+      "nongbr_mbr_mbps": 4.8,
+      "gaming_thr": 10.125,
+      "gaming_loss": 15.5,
+      "nongbr_thr_total": 2.04,
+      "voice_thr": 0.09,
+      "reps": 2
+    },
+    {
+      "load_nongbr": 1,
+      "reduction": 0.25,
+      "nongbr_mbr_mbps": 10.0,
+      "gaming_thr": 6.805,
+      "gaming_loss": 43.0,
+      "nongbr_thr_total": 5.300000000000001,
+      "voice_thr": 0.064,
+      "reps": 2
+    },
+    {
+      "load_nongbr": 1,
+      "reduction": 0.5,
+      "nongbr_mbr_mbps": 20.0,
+      "gaming_thr": 5.2250000000000005,
+      "gaming_loss": 56.5,
+      "nongbr_thr_total": 6.83,
+      "voice_thr": 0.026000000000000002,
+      "reps": 2
+    },
+    {
+      "load_nongbr": 1,
+      "reduction": 1.0,
+      "nongbr_mbr_mbps": 40.0,
+      "gaming_thr": 8.530000000000001,
+      "gaming_loss": 28.5,
+      "nongbr_thr_total": 3.4699999999999998,
+      "voice_thr": 0.068,
+      "reps": 2
+    },
+    {
+      "load_nongbr": 3,
+      "reduction": 0.06,
+      "nongbr_mbr_mbps": 2.4,
+      "gaming_thr": 10.239999999999998,
+      "gaming_loss": 14.5,
+      "nongbr_thr_total": 3.01,
+      "voice_thr": 0.08449999999999999,
+      "reps": 2
+    },
+    {
+      "load_nongbr": 3,
+      "reduction": 0.12,
+      "nongbr_mbr_mbps": 4.8,
+      "gaming_thr": 9.455,
+      "gaming_loss": 21.5,
+      "nongbr_thr_total": 3.725,
+      "voice_thr": 0.0815,
+      "reps": 2
+    },
+    {
+      "load_nongbr": 3,
+      "reduction": 0.25,
+      "nongbr_mbr_mbps": 10.0,
+      "gaming_thr": 7.6049999999999995,
+      "gaming_loss": 36.5,
+      "nongbr_thr_total": 5.445,
+      "voice_thr": 0.08399999999999999,
+      "reps": 2
+    },
+    {
+      "load_nongbr": 3,
+      "reduction": 0.5,
+      "nongbr_mbr_mbps": 20.0,
+      "gaming_thr": 1.31,
+      "gaming_loss": 89.0,
+      "nongbr_thr_total": 12.105,
+      "voice_thr": 0.0165,
+      "reps": 2
+    },
+    {
+      "load_nongbr": 3,
+      "reduction": 1.0,
+      "nongbr_mbr_mbps": 40.0,
+      "gaming_thr": 0.53,
+      "gaming_loss": 95.5,
+      "nongbr_thr_total": 11.645,
+      "voice_thr": 0.013000000000000001,
+      "reps": 2
+    },
+    {
+      "load_nongbr": 5,
+      "reduction": 0.06,
+      "nongbr_mbr_mbps": 2.4,
+      "gaming_thr": 10.09,
+      "gaming_loss": 16.0,
+      "nongbr_thr_total": 4.64,
+      "voice_thr": 0.0935,
+      "reps": 2
+    },
+    {
+      "load_nongbr": 5,
+      "reduction": 0.12,
+      "nongbr_mbr_mbps": 4.8,
+      "gaming_thr": 9.54,
+      "gaming_loss": 20.5,
+      "nongbr_thr_total": 3.96,
+      "voice_thr": 0.1005,
+      "reps": 2
+    },
+    {
+      "load_nongbr": 5,
+      "reduction": 0.25,
+      "nongbr_mbr_mbps": 10.0,
+      "gaming_thr": 7.970000000000001,
+      "gaming_loss": 33.5,
+      "nongbr_thr_total": 5.205,
+      "voice_thr": 0.0765,
+      "reps": 2
+    },
+    {
+      "load_nongbr": 5,
+      "reduction": 0.5,
+      "nongbr_mbr_mbps": 20.0,
+      "gaming_thr": 6.995,
+      "gaming_loss": 41.5,
+      "nongbr_thr_total": 13.030000000000001,
+      "voice_thr": 0.062,
+      "reps": 2
+    }
+  ]
+}

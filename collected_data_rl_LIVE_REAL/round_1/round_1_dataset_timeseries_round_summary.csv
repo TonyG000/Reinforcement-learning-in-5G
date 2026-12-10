@@ -1,0 +1,4 @@
+scope,n_sec,sat_mean,sat_min,pct_sla_met,pct_seconds_violated,violation_severity_mean
+voice,80,-9801.0,-9801.0,0.0,100.0,9801.0
+gaming,80,-998001.0,-998001.0,0.0,100.0,998001.0
+overall,80,-442138.4999999999,-442138.49999999994,,100.0,442138.4999999999

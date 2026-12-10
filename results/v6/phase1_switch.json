@@ -1,0 +1,36 @@
+{
+ "pairs": [
+  [
+   "1pc|-|SP|FIFO|late|none",
+   "1pc|-|WFQ-gbr|FIFO|late|none"
+  ],
+  [
+   "1pc|-|SP|FIFO|late|none",
+   "1pc|-|SP|FIFO|late|flow"
+  ],
+  [
+   "1pc|-|WFQ-gbr|FIFO|late|none",
+   "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|late|none"
+  ],
+  [
+   "1pc|-|SP|FIFO|tail|none",
+   "1pc|-|SP|FIFO|late|none"
+  ],
+  [
+   "1pc|-|WFQ-gbr|FIFO|late|none",
+   "1pc|-|WFQ-gbr|FIFO|late|class"
+  ],
+  [
+   "1pf|OHOL|SP|FIFO|late|none",
+   "1pc|-|SP|FIFO|late|none"
+  ]
+ ],
+ "ep": [
+  8,
+  8,
+  0.88,
+  null,
+  0.0742
+ ],
+ "note": "near-capacity cell held constant; alternate every 45 s (2 switches per direction) in one 225-s run per pair; per-second metrics from the meter"
+}

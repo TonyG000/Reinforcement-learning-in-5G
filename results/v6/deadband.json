@@ -1,0 +1,26 @@
+{
+ "swap_vg": 1.28,
+ "agreement": "242/242",
+ "lo": 1.26,
+ "hi": 1.3,
+ "strict_priority_wins_everywhere": true,
+ "arm_below": "1pc|-|SP|FIFO|late|none",
+ "arm_above": "1pc|-|WFQ-gbr|FIFO|late|none",
+ "family_best_swap_vg": 1.28,
+ "family_best_agreement": "242/242",
+ "mean_sp_minus_wfq_by_bin": {
+  "0.2": 0.0,
+  "0.3": 0.04899235294117646,
+  "0.4": 1.0482305555555556,
+  "0.5": 2.24144,
+  "0.6": 3.8084108333333333,
+  "0.7": 5.009712307692308,
+  "0.8": 4.778963,
+  "0.9": 3.3781986666666666,
+  "1.0": 40.205960000000005,
+  "1.1": 93.19507272727273,
+  "1.2": 82.201164
+ },
+ "note": "training mixes (UNIFORM + curriculum, seeds 11-15), score6; the threshold maximises the sign agreement of (SP - WFQ-gbr) with (vg <= threshold); strict priority wins on every training mix, so arm 2 is strict priority with drop late",
+ "arm2": "1pc|-|SP|FIFO|late|none"
+}

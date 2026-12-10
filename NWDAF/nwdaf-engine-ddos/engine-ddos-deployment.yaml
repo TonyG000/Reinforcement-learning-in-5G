@@ -1,0 +1,51 @@
+
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: nwdaf-engine-ddos
+  namespace: open5gs
+  labels:
+    app: nwdaf-engine-ddos
+spec:
+  selector:
+    matchLabels:
+      app: nwdaf-engine-ddos
+  template:
+    metadata:
+      labels:
+        app: nwdaf-engine-ddos
+    spec:
+      initContainers:
+        - name: wait-for-mlflow
+          image: busybox:1.32.0
+          command:
+            - sh
+            - -c
+            - |
+              until nc -z mlflow-svc 5000; do
+                echo "waiting for mlflow tracking at mlflow-svc:5000";
+                sleep 5;
+              done;
+              until nc -z modelprov-svc 8000; do
+                echo "waiting for model provisioning API at modelprov-svc:8000";
+                sleep 5;
+              done;
+      containers:
+        - name: nwdaf-engine-ddos
+          image: fatemehshafieiardestani/nwdaf-engine-ddos:latest
+          imagePullPolicy: Always
+          ports:
+            - containerPort: 8080
+          env:
+            - name: ENGINE_DDOS_DETECTION
+              value: /abnormal_behaviour/ddos
+            - name: MONGODB_COLLECTION_NAME_AMF
+              value: amf
+            - name: MONGODB_COLLECTION_NAME_SMF
+              value: smf
+            - name: MONGODB_DATABASE_NAME
+              value: testing
+            - name: MONGODB_URI
+              value: mongodb://oai-nwdaf-database:27017
+            - name: SERVER_PORT
+              value: "8080"

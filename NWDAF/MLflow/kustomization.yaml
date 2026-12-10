@@ -1,0 +1,11 @@
+resources:
+  - mlflow-deployment.yaml
+  - mlflow-pvc.yaml
+  - mlflow-service.yaml
+  - mlflow-ingress.yaml
+  - postgresql-deployment.yaml
+  - postgresql-pvc.yaml
+  - postgresql-svc.yaml
+  - postgresql-configmap.yaml
+  - mlflow-model-logger-configmap.yaml
+  - mlflow-model-logger-job.yaml

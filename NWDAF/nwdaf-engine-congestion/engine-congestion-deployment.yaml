@@ -1,0 +1,52 @@
+
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: nwdaf-engine-congestion
+  namespace: open5gs
+  labels:
+    app: nwdaf-engine-congestion
+spec:
+  selector:
+    matchLabels:
+      app: nwdaf-engine-congestion
+  template:
+    metadata:
+      labels:
+        app: nwdaf-engine-congestion
+    spec:
+      initContainers:
+        - name: wait-for-mlflow
+          image: busybox:1.32.0
+          command:
+            - sh
+            - -c
+            - |
+              until nc -z mlflow-svc 5000; do
+                echo "waiting for mlflow tracking at mlflow-svc:5000";
+                sleep 5;
+              done;
+              # modelprov-svc:8000 check removed (2026-09-15): nothing has served that
+              # port since these manifests were created (90+ days); modelprov-svc selects
+              # the mlflow pod, which never listens on 8000, so this loop never exits.
+      containers:
+        - name: nwdaf-engine-congestion
+          image: fatemehshafieiardestani/nwdaf-engine-congestion:latest
+          imagePullPolicy: Always
+          ports:
+            - containerPort: 8080
+          env:
+            - name: ENGINE_CONGESTION_URI
+              value: /user_congestion
+            - name: MONGODB_COLLECTION_NAME_AMF
+              value: amf
+            - name: MONGODB_COLLECTION_NAME_SMF
+              value: smf
+            - name: MONGODB_COLLECTION_NAME_UPF
+              value: upf
+            - name: MONGODB_DATABASE_NAME
+              value: testing
+            - name: MONGODB_URI
+              value: mongodb://nwdaf-database:27017
+            - name: SERVER_PORT
+              value: "8080"

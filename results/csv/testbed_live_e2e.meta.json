@@ -1,0 +1,407 @@
+{
+ "config": {
+  "traffic_models": {
+   "balanced, smooth": {
+    "flows": [
+     5,
+     9
+    ],
+    "dirichlet_mix": [
+     1,
+     2,
+     2
+    ],
+    "dirichlet_concentration": 10.0,
+    "load_rho": [
+     1.1,
+     1.4
+    ],
+    "best_effort_shapes": [
+     "constant"
+    ],
+    "gaming_shapes": [
+     "constant"
+    ],
+    "heavy_hitter": null
+   },
+   "balanced, bursty": {
+    "flows": [
+     5,
+     9
+    ],
+    "dirichlet_mix": [
+     1,
+     2,
+     2
+    ],
+    "dirichlet_concentration": 10.0,
+    "load_rho": [
+     1.1,
+     1.4
+    ],
+    "best_effort_shapes": [
+     "onoff",
+     "pareto"
+    ],
+    "gaming_shapes": [
+     "onoff",
+     "trace"
+    ],
+    "heavy_hitter": null
+   },
+   "gaming-heavy, smooth": {
+    "flows": [
+     5,
+     9
+    ],
+    "dirichlet_mix": [
+     1,
+     6,
+     1
+    ],
+    "dirichlet_concentration": 10.0,
+    "load_rho": [
+     1.1,
+     1.4
+    ],
+    "best_effort_shapes": [
+     "constant"
+    ],
+    "gaming_shapes": [
+     "constant"
+    ],
+    "heavy_hitter": null
+   },
+   "gaming-heavy, bursty": {
+    "flows": [
+     5,
+     9
+    ],
+    "dirichlet_mix": [
+     1,
+     6,
+     1
+    ],
+    "dirichlet_concentration": 10.0,
+    "load_rho": [
+     1.1,
+     1.4
+    ],
+    "best_effort_shapes": [
+     "onoff",
+     "trace_netflix"
+    ],
+    "gaming_shapes": [
+     "trace",
+     "onoff"
+    ],
+    "heavy_hitter": null
+   },
+   "best-effort-heavy, streaming": {
+    "flows": [
+     5,
+     9
+    ],
+    "dirichlet_mix": [
+     1,
+     1,
+     6
+    ],
+    "dirichlet_concentration": 10.0,
+    "load_rho": [
+     1.1,
+     1.4
+    ],
+    "best_effort_shapes": [
+     "trace_netflix",
+     "trace_amazon"
+    ],
+    "gaming_shapes": [
+     "constant",
+     "trace"
+    ],
+    "heavy_hitter": null
+   },
+   "best-effort-heavy, downloads": {
+    "flows": [
+     5,
+     9
+    ],
+    "dirichlet_mix": [
+     1,
+     1,
+     6
+    ],
+    "dirichlet_concentration": 10.0,
+    "load_rho": [
+     1.1,
+     1.4
+    ],
+    "best_effort_shapes": [
+     "trace_download",
+     "constant"
+    ],
+    "gaming_shapes": [
+     "constant"
+    ],
+    "heavy_hitter": null
+   },
+   "voice-heavy": {
+    "flows": [
+     8,
+     14
+    ],
+    "dirichlet_mix": [
+     6,
+     1,
+     1
+    ],
+    "dirichlet_concentration": 10.0,
+    "load_rho": [
+     1.0,
+     1.3
+    ],
+    "best_effort_shapes": [
+     "onoff",
+     "constant"
+    ],
+    "gaming_shapes": [
+     "constant",
+     "onoff"
+    ],
+    "heavy_hitter": null
+   },
+   "gaming heavy hitter": {
+    "flows": [
+     6,
+     10
+    ],
+    "dirichlet_mix": [
+     1,
+     3,
+     2
+    ],
+    "dirichlet_concentration": 10.0,
+    "load_rho": [
+     1.0,
+     1.3
+    ],
+    "best_effort_shapes": [
+     "onoff",
+     "constant"
+    ],
+    "gaming_shapes": [
+     "constant",
+     "trace"
+    ],
+    "heavy_hitter": {
+     "gaming": [
+      2.0,
+      4.0
+     ]
+    }
+   },
+   "best-effort heavy hitter": {
+    "flows": [
+     6,
+     10
+    ],
+    "dirichlet_mix": [
+     1,
+     2,
+     3
+    ],
+    "dirichlet_concentration": 10.0,
+    "load_rho": [
+     1.1,
+     1.4
+    ],
+    "best_effort_shapes": [
+     "constant",
+     "trace_download"
+    ],
+    "gaming_shapes": [
+     "constant",
+     "onoff"
+    ],
+    "heavy_hitter": {
+     "nongbr": [
+      3.0,
+      6.0
+     ]
+    }
+   },
+   "light load, bursty": {
+    "flows": [
+     5,
+     9
+    ],
+    "dirichlet_mix": [
+     1,
+     2,
+     2
+    ],
+    "dirichlet_concentration": 10.0,
+    "load_rho": [
+     0.8,
+     1.05
+    ],
+    "best_effort_shapes": [
+     "onoff",
+     "pareto",
+     "trace_netflix"
+    ],
+    "gaming_shapes": [
+     "onoff",
+     "trace"
+    ],
+    "heavy_hitter": null
+   }
+  },
+  "flow_rates_mbps": {
+   "voice": 0.12,
+   "gaming": 12.0,
+   "best_effort": 20.0
+  },
+  "flows_per_device": 1,
+  "held_out_shapes": [
+   "pareto",
+   "trace_amazon"
+  ],
+  "regimes": {
+   "light": [
+    "light load, bursty"
+   ],
+   "near-capacity": [
+    "voice-heavy",
+    "gaming heavy hitter"
+   ],
+   "overload": [
+    "balanced, smooth",
+    "balanced, bursty",
+    "gaming-heavy, smooth",
+    "gaming-heavy, bursty",
+    "best-effort-heavy, streaming",
+    "best-effort-heavy, downloads",
+    "best-effort heavy hitter"
+   ]
+  },
+  "sla": {
+   "voice": {
+    "guaranteed_rate_mbps": 0.064,
+    "delay_budget_ms": 100.0,
+    "loss_tolerance": 0.02
+   },
+   "gaming": {
+    "guaranteed_rate_mbps": 10.0,
+    "delay_budget_ms": 50.0,
+    "loss_tolerance": 0.1
+   }
+  },
+  "sla_rate_slack": 0.01,
+  "sla_delay_statistic": "mean",
+  "mbr_mbps": {
+   "voice": 0.128,
+   "gaming": 20.0
+  },
+  "starvation_threshold": 0.1,
+  "oracle_epsilon": 0.02,
+  "improvement_rule": {
+   "min_relative": 0.05,
+   "ci": 0.95
+  },
+  "seeds": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ],
+  "run_seconds": 65,
+  "warmup_seconds": 5,
+  "step_ms": 10,
+  "decision_period_s": 5,
+  "bootstrap_resamples": 2000,
+  "link": "capacity = mean offered traffic of the scenario / rho (wire rate; payload 512 B in 576 B packets)",
+  "class_buffer_packets": {
+   "voice": 128,
+   "gaming": 128,
+   "be": 1500
+  },
+  "packet_bytes": 576.0,
+  "propagation_floor_ms": 1.5
+ },
+ "extra": {
+  "script": "pl_testbed_live.py e2e",
+  "units": [
+   "none|Q1|O-SP",
+   "two|Q1|O-SP",
+   "rfc-shared|Q1|O-SP",
+   "rfc-queue|Q1|O-SP",
+   "none|Q2|O-SP",
+   "two|Q2|O-SP",
+   "rfc-shared|Q2|O-SP",
+   "rfc-queue|Q2|O-SP",
+   "none|Q1|O-SPF",
+   "two|Q1|O-SPF",
+   "rfc-shared|Q1|O-SPF",
+   "rfc-queue|Q1|O-SPF",
+   "none|Q2|O-SPF",
+   "two|Q2|O-SPF",
+   "rfc-shared|Q2|O-SPF",
+   "rfc-queue|Q2|O-SPF",
+   "none|Q1|O-WRR",
+   "two|Q1|O-WRR",
+   "rfc-shared|Q1|O-WRR",
+   "rfc-queue|Q1|O-WRR",
+   "none|Q2|O-WRR",
+   "two|Q2|O-WRR",
+   "rfc-shared|Q2|O-WRR",
+   "rfc-queue|Q2|O-WRR",
+   "none|Q1|O-FIFO"
+  ],
+  "scenarios": [
+   [
+    "light load, bursty",
+    0
+   ],
+   [
+    "colour contention, moderate",
+    0
+   ],
+   [
+    "colour contention, tight",
+    0
+   ],
+   [
+    "colour contention, tight, gaming trace",
+    0
+   ]
+  ],
+  "reps": 3,
+  "run_s": 65,
+  "period": 5,
+  "probe_hz": 20
+ },
+ "config_hash": "465bf2a9fc57",
+ "code_version": {
+  "git_commit": "ad6fbb75cc2ccba0fa1117a6fa497c112ab90932",
+  "git_dirty": false,
+  "source_hash": "6f2a7b6f8bc4"
+ }
+}

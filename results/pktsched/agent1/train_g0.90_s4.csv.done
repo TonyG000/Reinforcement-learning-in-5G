@@ -1,0 +1,1 @@
+{"model": "g0.90", "seed": 4, "updates": 100, "timesteps": 6400, "final_cid": "4pc.JSQP-flow|OHOL|WFQ-gbr|FIFO|RED|class", "converged": false, "stable_updates": 5, "seconds": 1647.2503321170807}

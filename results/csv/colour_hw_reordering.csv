@@ -1,0 +1,157 @@
+campaign,scenario,unit,rep,reordered_ext3_max_pct,reordered_any_max_pct
+contention,"colour contention, tight",none|Q1|O-SP,0,0.0,0.0
+contention,"colour contention, tight",two|Q1|O-SP,0,0.0,0.0
+contention,"colour contention, tight",rfc-shared|Q1|O-SP,0,0.0,0.0
+contention,"colour contention, tight",rfc-queue|Q1|O-SP,0,43.53644515980685,43.53644515980685
+contention,"colour contention, tight",none|Q2|O-SP,0,0.0,0.0
+contention,"colour contention, tight",two|Q2|O-SP,0,0.0,0.0
+contention,"colour contention, tight",rfc-shared|Q2|O-SP,0,0.0,0.0
+contention,"colour contention, tight",rfc-queue|Q2|O-SP,0,43.37760560782144,43.37760560782144
+contention,"colour contention, tight",none|Q1|O-SPF,0,0.0,0.0
+contention,"colour contention, tight",two|Q1|O-SPF,0,0.0,0.0
+contention,"colour contention, tight",rfc-shared|Q1|O-SPF,0,0.0,0.007771819382917541
+contention,"colour contention, tight",rfc-queue|Q1|O-SPF,0,43.43238885049528,43.43238885049528
+contention,"colour contention, tight",none|Q2|O-SPF,0,0.0,0.0
+contention,"colour contention, tight",two|Q2|O-SPF,0,0.0,0.0
+contention,"colour contention, tight",rfc-shared|Q2|O-SPF,0,0.0,0.0
+contention,"colour contention, tight",rfc-queue|Q2|O-SPF,0,43.37760560782144,43.37760560782144
+contention,"colour contention, tight",none|Q1|O-SP,1,0.12448217456074119,0.12448217456074119
+contention,"colour contention, tight",two|Q1|O-SP,1,0.0,0.0
+contention,"colour contention, tight",rfc-shared|Q1|O-SP,1,0.0,0.0
+contention,"colour contention, tight",rfc-queue|Q1|O-SP,1,43.404314159292035,43.404314159292035
+contention,"colour contention, tight",none|Q2|O-SP,1,0.0,0.0
+contention,"colour contention, tight",two|Q2|O-SP,1,0.0,0.0
+contention,"colour contention, tight",rfc-shared|Q2|O-SP,1,0.0,0.0
+contention,"colour contention, tight",rfc-queue|Q2|O-SP,1,43.43238885049528,43.43238885049528
+contention,"colour contention, tight",none|Q1|O-SPF,1,0.0,0.0
+contention,"colour contention, tight",two|Q1|O-SPF,1,0.0,0.0
+contention,"colour contention, tight",rfc-shared|Q1|O-SPF,1,0.0,0.0
+contention,"colour contention, tight",rfc-queue|Q1|O-SPF,1,43.6174120672238,43.6174120672238
+contention,"colour contention, tight",none|Q2|O-SPF,1,0.0,0.0
+contention,"colour contention, tight",two|Q2|O-SPF,1,0.0,0.0
+contention,"colour contention, tight",rfc-shared|Q2|O-SPF,1,0.0,0.0
+contention,"colour contention, tight",rfc-queue|Q2|O-SPF,1,43.59351311618505,43.59351311618505
+contention,"colour contention, tight",none|Q1|O-SP,2,0.0,0.0
+contention,"colour contention, tight",two|Q1|O-SP,2,0.0,0.0
+contention,"colour contention, tight",rfc-shared|Q1|O-SP,2,0.0,0.0
+contention,"colour contention, tight",rfc-queue|Q1|O-SP,2,43.50846521899153,43.50846521899153
+contention,"colour contention, tight",none|Q2|O-SP,2,0.0,0.0
+contention,"colour contention, tight",two|Q2|O-SP,2,0.0,0.0
+contention,"colour contention, tight",rfc-shared|Q2|O-SP,2,0.0,0.0
+contention,"colour contention, tight",rfc-queue|Q2|O-SP,2,43.45904130404752,43.45904130404752
+contention,"colour contention, tight",none|Q1|O-SPF,2,0.0,0.0
+contention,"colour contention, tight",two|Q1|O-SPF,2,0.0,0.0
+contention,"colour contention, tight",rfc-shared|Q1|O-SPF,2,0.0,0.0
+contention,"colour contention, tight",rfc-queue|Q1|O-SPF,2,44.031927023945265,44.031927023945265
+contention,"colour contention, tight",none|Q2|O-SPF,2,0.0,0.0
+contention,"colour contention, tight",two|Q2|O-SPF,2,0.0,0.0
+contention,"colour contention, tight",rfc-shared|Q2|O-SPF,2,0.0,0.0
+contention,"colour contention, tight",rfc-queue|Q2|O-SPF,2,43.54682973929836,43.54682973929836
+contention,"colour contention, moderate",none|Q1|O-SP,0,0.0,0.0
+contention,"colour contention, moderate",two|Q1|O-SP,0,0.0,0.0
+contention,"colour contention, moderate",rfc-shared|Q1|O-SP,0,0.0,0.0
+contention,"colour contention, moderate",rfc-queue|Q1|O-SP,0,40.674488048569934,40.811763207427006
+contention,"colour contention, moderate",none|Q2|O-SP,0,0.0,0.0
+contention,"colour contention, moderate",two|Q2|O-SP,0,0.0,0.0
+contention,"colour contention, moderate",rfc-shared|Q2|O-SP,0,0.0,0.0
+contention,"colour contention, moderate",rfc-queue|Q2|O-SP,0,39.25559015001415,39.357486555335406
+contention,"colour contention, moderate",none|Q1|O-SP,1,0.0,0.0
+contention,"colour contention, moderate",two|Q1|O-SP,1,0.0,0.0
+contention,"colour contention, moderate",rfc-shared|Q1|O-SP,1,0.0,0.0
+contention,"colour contention, moderate",rfc-queue|Q1|O-SP,1,39.08576280781206,39.17492216246816
+contention,"colour contention, moderate",none|Q2|O-SP,1,0.0,0.0
+contention,"colour contention, moderate",two|Q2|O-SP,1,0.0,0.0
+contention,"colour contention, moderate",rfc-shared|Q2|O-SP,1,0.0,0.0
+contention,"colour contention, moderate",rfc-queue|Q2|O-SP,1,38.41298594698632,38.49506800073591
+contention,"colour contention, moderate",none|Q1|O-SP,2,0.0,0.0
+contention,"colour contention, moderate",two|Q1|O-SP,2,0.0,0.0
+contention,"colour contention, moderate",rfc-queue|Q1|O-SP,2,40.452030173084815,40.57232624294145
+contention,"colour contention, moderate",none|Q2|O-SP,2,0.0,0.0
+contention,"colour contention, moderate",two|Q2|O-SP,2,0.0,0.0
+contention,"colour contention, moderate",rfc-shared|Q2|O-SP,2,0.0,0.0
+contention,"colour contention, moderate",rfc-queue|Q2|O-SP,2,38.11774695726012,38.191338805547694
+contention,"colour contention, moderate",rfc-shared|Q1|O-SP,2,0.0,0.0
+colour2698,"balanced, smooth",T0,0,0.0,0.0
+colour2698,"balanced, smooth",T1,0,0.0,0.0
+colour2698,"balanced, smooth",T2,0,0.0,0.0
+colour2698,"balanced, smooth",T2-Q2,0,0.0,0.0
+colour2698,"balanced, smooth",T3,0,0.0,0.0
+colour2698,"balanced, smooth",T4,0,22.95158771473191,23.053964948811384
+colour2698,"balanced, smooth",T4-Q1,0,17.45648892050877,17.735862152735603
+colour2698,"balanced, smooth",T0,1,0.0,0.0
+colour2698,"balanced, smooth",T1,1,0.0,0.0
+colour2698,"balanced, smooth",T2,1,0.0,0.0
+colour2698,"balanced, smooth",T2-Q2,1,0.0,0.0
+colour2698,"balanced, smooth",T3,1,0.0,0.0
+colour2698,"balanced, smooth",T4,1,20.489684013257214,20.562563986881603
+colour2698,"balanced, smooth",T4-Q1,1,17.00329689397883,17.143848689918446
+colour2698,"balanced, smooth",T0,2,0.0,0.0
+colour2698,"balanced, smooth",T1,2,0.0,0.0
+colour2698,"balanced, smooth",T2,2,0.0,0.0
+colour2698,"balanced, smooth",T2-Q2,2,0.0,0.0
+colour2698,"balanced, smooth",T3,2,0.0,0.0
+colour2698,"balanced, smooth",T4,2,29.707265439275364,29.80964444984296
+colour2698,"balanced, smooth",T4-Q1,2,16.883567586326567,17.044941870553533
+colour2698,"light load, bursty",T0,0,0.0,0.0008388909861163542
+colour2698,"light load, bursty",T1,0,0.0,0.0
+colour2698,"light load, bursty",T2,0,0.0,0.0
+colour2698,"light load, bursty",T2-Q2,0,0.0,0.0
+colour2698,"light load, bursty",T3,0,0.0,0.0
+colour2698,"light load, bursty",T4,0,18.695532519952298,18.915695807724063
+colour2698,"light load, bursty",T4-Q1,0,19.327057881033447,19.642884653900076
+colour2698,"light load, bursty",T0,1,0.0,0.0
+colour2698,"light load, bursty",T1,1,0.0,0.0
+colour2698,"light load, bursty",T2,1,0.0,0.0
+colour2698,"light load, bursty",T2-Q2,1,0.0,0.0
+colour2698,"light load, bursty",T3,1,0.0,0.0
+colour2698,"light load, bursty",T4,1,36.74773097509891,37.080521293926
+colour2698,"light load, bursty",T4-Q1,1,37.029317933074076,37.38793284120811
+colour2698,"light load, bursty",T0,2,0.0,0.0
+colour2698,"light load, bursty",T1,2,0.0,0.0
+colour2698,"light load, bursty",T2,2,0.0,0.0
+colour2698,"light load, bursty",T2-Q2,2,0.0,0.0
+colour2698,"light load, bursty",T3,2,0.0,0.0
+colour2698,"light load, bursty",T4,2,35.29187651057851,35.52047243157005
+colour2698,"light load, bursty",T4-Q1,2,34.687984727359506,34.86457463309868
+colour2698,"best-effort-heavy, downloads",T0,0,0.00046008741660915573,0.004279855885579998
+colour2698,"best-effort-heavy, downloads",T1,0,0.0,0.000905559228101314
+colour2698,"best-effort-heavy, downloads",T2,0,0.0,0.005885735241518882
+colour2698,"best-effort-heavy, downloads",T2-Q2,0,0.00045274681492615696,0.004074702886247878
+colour2698,"best-effort-heavy, downloads",T3,0,0.00045274681492615696,0.005433035572800413
+colour2698,"best-effort-heavy, downloads",T4,0,50.00316922770448,50.004753863079685
+colour2698,"best-effort-heavy, downloads",T4-Q1,0,50.003169256401904,50.00860226737658
+colour2698,"best-effort-heavy, downloads",T0,1,0.0,0.006160209447121202
+colour2698,"best-effort-heavy, downloads",T1,1,0.0,0.0
+colour2698,"best-effort-heavy, downloads",T2,1,0.0,0.0036219909178577736
+colour2698,"best-effort-heavy, downloads",T2-Q2,1,0.00045275091455684744,0.005433010974682169
+colour2698,"best-effort-heavy, downloads",T3,1,0.0,0.004074758231011627
+colour2698,"best-effort-heavy, downloads",T4,1,50.00294286762076,50.005659360809155
+colour2698,"best-effort-heavy, downloads",T4-Q1,1,50.003169256401904,50.0047539061262
+colour2698,"best-effort-heavy, downloads",T0,2,0.0,0.0068081133259092486
+colour2698,"best-effort-heavy, downloads",T1,2,0.0,0.0
+colour2698,"best-effort-heavy, downloads",T2,2,0.0,0.004527447651386531
+colour2698,"best-effort-heavy, downloads",T2-Q2,2,0.00045274681492615696,0.0040747213343354126
+colour2698,"best-effort-heavy, downloads",T3,2,0.00045274681492615696,0.0040747213343354126
+colour2698,"best-effort-heavy, downloads",T4,2,50.00316922770448,50.004753820033955
+colour2698,"best-effort-heavy, downloads",T4-Q1,2,50.00294286762076,50.0047539061262
+colour2698,"balanced, bursty",T0,0,0.0,0.0
+colour2698,"balanced, bursty",T1,0,0.0,0.0
+colour2698,"balanced, bursty",T2,0,0.0,0.0
+colour2698,"balanced, bursty",T2-Q2,0,0.0,0.0
+colour2698,"balanced, bursty",T3,0,0.0,0.0
+colour2698,"balanced, bursty",T4,0,49.958279009126464,49.961755758365925
+colour2698,"balanced, bursty",T4-Q1,0,49.96262559538296,49.96306242884086
+colour2698,"balanced, bursty",T0,1,0.0,0.0
+colour2698,"balanced, bursty",T1,1,0.0,0.0
+colour2698,"balanced, bursty",T2,1,0.0,0.0
+colour2698,"balanced, bursty",T2-Q2,1,0.0,0.0
+colour2698,"balanced, bursty",T3,1,0.0,0.0
+colour2698,"balanced, bursty",T4,1,49.95740463854793,49.96262819398575
+colour2698,"balanced, bursty",T4-Q1,1,49.966534834195315,49.970880959624495
+colour2698,"balanced, bursty",T0,2,0.0,0.0
+colour2698,"balanced, bursty",T1,2,0.0,0.0
+colour2698,"balanced, bursty",T2,2,0.0,0.0
+colour2698,"balanced, bursty",T2-Q2,2,0.0,0.0
+colour2698,"balanced, bursty",T3,2,0.0,0.0
+colour2698,"balanced, bursty",T4,2,49.965662624418655,49.966531925066285
+colour2698,"balanced, bursty",T4-Q1,2,49.95915103686836,49.96871143249491

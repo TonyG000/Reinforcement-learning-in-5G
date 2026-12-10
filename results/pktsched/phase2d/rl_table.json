@@ -1,0 +1,512 @@
+{
+ "method": "The RL counterpart of Table 5 of the 7 Oct report (14 Oct 2026): per traffic type, what the agent chooses and what it\ngets, next to the best configuration in hindsight, the best single safe configuration, and the 7 Oct recommendation.\nSimulator, 12 test mixes x seeds 1-10 (phase2b/eval_exhaustive.csv.gz). Agents: phase2d (live-style observations) and\nphase2c, shielded, seed 0; picks = the greedy pick on the exact descriptor (train_s0_shield.csv.done).\nTraffic types: light (voice + gaming <= 0.6 of the link), gaming near capacity (0.8-0.95), overload (> 1), one flow above\nits guarantee. Output results/pktsched/phase2d/rl_table.json + markdown on stdout.",
+ "types": [
+  [
+   "light: voice and gaming at or below 0.6 of the link",
+   [
+    "p2-v4-g8-0.30",
+    "p2-v4-g8-0.60",
+    "p2-v8-g2-0.25",
+    "p2-v12-g6-0.60",
+    "p2-v14-g4-0.45"
+   ]
+  ],
+  [
+   "gaming near capacity: 0.8-0.95 of the link",
+   [
+    "p2-v4-g8-0.80",
+    "p2-v4-g8-0.90",
+    "p2-v4-g8-0.95",
+    "p2-v12-g6-0.80"
+   ]
+  ],
+  [
+   "overload: gaming above the link rate (1.05)",
+   [
+    "p2-v4-g8-1.05"
+   ]
+  ],
+  [
+   "one gaming flow above its guarantee (2x, 4x)",
+   [
+    "p2-v4-g8-0.80-h2",
+    "p2-v10-g8-0.85-h4"
+   ]
+  ]
+ ],
+ "rows": [
+  {
+   "type": "light: voice and gaming at or below 0.6 of the link",
+   "policy": "best configuration per mix (hindsight)",
+   "configs": [
+    "1pc|-|SP|FIFO|tail|none",
+    "1pc|-|WFQ-pdb|FIFO|tail|none",
+    "1pc|-|WFQ-prio|FIFO|tail|none"
+   ],
+   "per_mix": {
+    "p2-v4-g8-0.30": "1pc|-|WFQ-prio|FIFO|tail|none",
+    "p2-v4-g8-0.60": "1pc|-|WFQ-pdb|FIFO|tail|none",
+    "p2-v8-g2-0.25": "1pc|-|SP|FIFO|tail|none",
+    "p2-v12-g6-0.60": "1pc|-|WFQ-pdb|FIFO|tail|none",
+    "p2-v14-g4-0.45": "1pc|-|WFQ-prio|FIFO|tail|none"
+   },
+   "voice": 0.0,
+   "gaming": 0.0,
+   "be": 9.622829999999999,
+   "be_off": 11.493644,
+   "fail_runs": 0,
+   "runs": 50,
+   "regret": 0.0
+  },
+  {
+   "type": "light: voice and gaming at or below 0.6 of the link",
+   "policy": "best single safe configuration",
+   "configs": [
+    "1pf|OHOL|WFQ-pdb|FIFO|late|none"
+   ],
+   "per_mix": {
+    "p2-v4-g8-0.30": "1pf|OHOL|WFQ-pdb|FIFO|late|none",
+    "p2-v4-g8-0.60": "1pf|OHOL|WFQ-pdb|FIFO|late|none",
+    "p2-v8-g2-0.25": "1pf|OHOL|WFQ-pdb|FIFO|late|none",
+    "p2-v12-g6-0.60": "1pf|OHOL|WFQ-pdb|FIFO|late|none",
+    "p2-v14-g4-0.45": "1pf|OHOL|WFQ-pdb|FIFO|late|none"
+   },
+   "voice": 0.0,
+   "gaming": 0.0,
+   "be": 9.5838,
+   "be_off": 11.493644,
+   "fail_runs": 0,
+   "runs": 50,
+   "regret": 0.0
+  },
+  {
+   "type": "light: voice and gaming at or below 0.6 of the link",
+   "policy": "7 Oct recommendation",
+   "configs": [
+    "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|tail|none"
+   ],
+   "per_mix": {
+    "p2-v4-g8-0.30": "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|tail|none",
+    "p2-v4-g8-0.60": "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|tail|none",
+    "p2-v8-g2-0.25": "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|tail|none",
+    "p2-v12-g6-0.60": "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|tail|none",
+    "p2-v14-g4-0.45": "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|tail|none"
+   },
+   "voice": 0.0,
+   "gaming": 27.236793999999996,
+   "be": 9.88552,
+   "be_off": 11.493644,
+   "fail_runs": 0,
+   "runs": 50,
+   "regret": 27.236793999999996
+  },
+  {
+   "type": "light: voice and gaming at or below 0.6 of the link",
+   "policy": "baseline, strict priority",
+   "configs": [
+    "1pc|-|SP|FIFO|tail|none"
+   ],
+   "per_mix": {
+    "p2-v4-g8-0.30": "1pc|-|SP|FIFO|tail|none",
+    "p2-v4-g8-0.60": "1pc|-|SP|FIFO|tail|none",
+    "p2-v8-g2-0.25": "1pc|-|SP|FIFO|tail|none",
+    "p2-v12-g6-0.60": "1pc|-|SP|FIFO|tail|none",
+    "p2-v14-g4-0.45": "1pc|-|SP|FIFO|tail|none"
+   },
+   "voice": 0.0,
+   "gaming": 0.0,
+   "be": 9.62268,
+   "be_off": 11.493644,
+   "fail_runs": 0,
+   "runs": 50,
+   "regret": 0.0
+  },
+  {
+   "type": "light: voice and gaming at or below 0.6 of the link",
+   "policy": "agent (phase 2d, live-style observations) + shield s0",
+   "configs": [
+    "1pc|-|WFQ-gbr|FIFO|tail|none",
+    "1pc|-|WFQ-pdb|FIFO|late|none",
+    "1pc|-|WFQ-prio|FIFO|late|none",
+    "4pc.RR-flow|LQF|WFQ-pdb|FIFO|tail|class",
+    "4pc.RR-pkt|RR|WFQ-pdb|FIFO|tail|none"
+   ],
+   "per_mix": {
+    "p2-v4-g8-0.30": "4pc.RR-flow|LQF|WFQ-pdb|FIFO|tail|class",
+    "p2-v4-g8-0.60": "1pc|-|WFQ-gbr|FIFO|tail|none",
+    "p2-v8-g2-0.25": "4pc.RR-pkt|RR|WFQ-pdb|FIFO|tail|none",
+    "p2-v12-g6-0.60": "1pc|-|WFQ-pdb|FIFO|late|none",
+    "p2-v14-g4-0.45": "1pc|-|WFQ-prio|FIFO|late|none"
+   },
+   "voice": 0.0,
+   "gaming": 0.0,
+   "be": 9.622615999999999,
+   "be_off": 11.493644,
+   "fail_runs": 0,
+   "runs": 50,
+   "regret": 0.0
+  },
+  {
+   "type": "light: voice and gaming at or below 0.6 of the link",
+   "policy": "agent (phase 2c) + shield s0",
+   "configs": [
+    "1pc|-|WFQ-gbr|FIFO|late|none",
+    "1pc|-|WFQ-pdb|FIFO|late|none",
+    "4pc.JSQB-pkt|LQF|WFQ-gbr|FIFO|tail|class",
+    "4pc.JSQB-pkt|OHOL|WFQ-pdb|FIFO|late|none",
+    "4pc.JSQB-pkt|RR|WFQ-pdb|FIFO|tail|none"
+   ],
+   "per_mix": {
+    "p2-v4-g8-0.30": "4pc.JSQB-pkt|LQF|WFQ-gbr|FIFO|tail|class",
+    "p2-v4-g8-0.60": "1pc|-|WFQ-gbr|FIFO|late|none",
+    "p2-v8-g2-0.25": "4pc.JSQB-pkt|RR|WFQ-pdb|FIFO|tail|none",
+    "p2-v12-g6-0.60": "1pc|-|WFQ-pdb|FIFO|late|none",
+    "p2-v14-g4-0.45": "4pc.JSQB-pkt|OHOL|WFQ-pdb|FIFO|late|none"
+   },
+   "voice": 0.0,
+   "gaming": 0.0,
+   "be": 9.622768000000002,
+   "be_off": 11.493644,
+   "fail_runs": 0,
+   "runs": 50,
+   "regret": 0.0
+  },
+  {
+   "type": "gaming near capacity: 0.8-0.95 of the link",
+   "policy": "best configuration per mix (hindsight)",
+   "configs": [
+    "1pc|-|SP|FIFO|tail|none",
+    "1pc|-|WFQ-gbr|FIFO|late|none",
+    "1pc|-|WFQ-pdb|FIFO|late|none"
+   ],
+   "per_mix": {
+    "p2-v4-g8-0.80": "1pc|-|SP|FIFO|tail|none",
+    "p2-v4-g8-0.90": "1pc|-|WFQ-gbr|FIFO|late|none",
+    "p2-v4-g8-0.95": "1pc|-|WFQ-gbr|FIFO|late|none",
+    "p2-v12-g6-0.80": "1pc|-|WFQ-pdb|FIFO|late|none"
+   },
+   "voice": 0.0,
+   "gaming": 5.2314324999999995,
+   "be": 2.72339,
+   "be_off": 3.822925,
+   "fail_runs": 0,
+   "runs": 40,
+   "regret": 0.0
+  },
+  {
+   "type": "gaming near capacity: 0.8-0.95 of the link",
+   "policy": "best single safe configuration",
+   "configs": [
+    "1pf|OHOL|WFQ-pdb|FIFO|late|none"
+   ],
+   "per_mix": {
+    "p2-v4-g8-0.80": "1pf|OHOL|WFQ-pdb|FIFO|late|none",
+    "p2-v4-g8-0.90": "1pf|OHOL|WFQ-pdb|FIFO|late|none",
+    "p2-v4-g8-0.95": "1pf|OHOL|WFQ-pdb|FIFO|late|none",
+    "p2-v12-g6-0.80": "1pf|OHOL|WFQ-pdb|FIFO|late|none"
+   },
+   "voice": 0.0,
+   "gaming": 7.2764025000000006,
+   "be": 3.0559075,
+   "be_off": 3.822925,
+   "fail_runs": 0,
+   "runs": 40,
+   "regret": 2.0449700000000006
+  },
+  {
+   "type": "gaming near capacity: 0.8-0.95 of the link",
+   "policy": "7 Oct recommendation",
+   "configs": [
+    "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|tail|none"
+   ],
+   "per_mix": {
+    "p2-v4-g8-0.80": "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|tail|none",
+    "p2-v4-g8-0.90": "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|tail|none",
+    "p2-v4-g8-0.95": "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|tail|none",
+    "p2-v12-g6-0.80": "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|tail|none"
+   },
+   "voice": 0.0,
+   "gaming": 11.512044999999999,
+   "be": 3.0347600000000003,
+   "be_off": 3.822925,
+   "fail_runs": 0,
+   "runs": 40,
+   "regret": 6.280612499999998
+  },
+  {
+   "type": "gaming near capacity: 0.8-0.95 of the link",
+   "policy": "baseline, strict priority",
+   "configs": [
+    "1pc|-|SP|FIFO|tail|none"
+   ],
+   "per_mix": {
+    "p2-v4-g8-0.80": "1pc|-|SP|FIFO|tail|none",
+    "p2-v4-g8-0.90": "1pc|-|SP|FIFO|tail|none",
+    "p2-v4-g8-0.95": "1pc|-|SP|FIFO|tail|none",
+    "p2-v12-g6-0.80": "1pc|-|SP|FIFO|tail|none"
+   },
+   "voice": 0.0,
+   "gaming": 1.5781100000000001,
+   "be": 1.8729200000000001,
+   "be_off": 3.822925,
+   "fail_runs": 17,
+   "runs": 40,
+   "regret": -3.6533225
+  },
+  {
+   "type": "gaming near capacity: 0.8-0.95 of the link",
+   "policy": "agent (phase 2d, live-style observations) + shield s0",
+   "configs": [
+    "1pc|-|WFQ-gbr|FIFO|late|none",
+    "1pc|-|WFQ-pdb|FIFO|late|none"
+   ],
+   "per_mix": {
+    "p2-v4-g8-0.80": "1pc|-|WFQ-gbr|FIFO|late|none",
+    "p2-v4-g8-0.90": "1pc|-|WFQ-gbr|FIFO|late|none",
+    "p2-v4-g8-0.95": "1pc|-|WFQ-gbr|FIFO|late|none",
+    "p2-v12-g6-0.80": "1pc|-|WFQ-pdb|FIFO|late|none"
+   },
+   "voice": 0.0,
+   "gaming": 5.4915375,
+   "be": 2.7798475,
+   "be_off": 3.822925,
+   "fail_runs": 0,
+   "runs": 40,
+   "regret": 0.26010500000000003
+  },
+  {
+   "type": "gaming near capacity: 0.8-0.95 of the link",
+   "policy": "agent (phase 2c) + shield s0",
+   "configs": [
+    "1pc|-|WFQ-gbr|FIFO|late|none",
+    "1pc|-|WFQ-pdb|FIFO|late|none"
+   ],
+   "per_mix": {
+    "p2-v4-g8-0.80": "1pc|-|WFQ-gbr|FIFO|late|none",
+    "p2-v4-g8-0.90": "1pc|-|WFQ-gbr|FIFO|late|none",
+    "p2-v4-g8-0.95": "1pc|-|WFQ-gbr|FIFO|late|none",
+    "p2-v12-g6-0.80": "1pc|-|WFQ-pdb|FIFO|late|none"
+   },
+   "voice": 0.0,
+   "gaming": 5.4915375,
+   "be": 2.7798475,
+   "be_off": 3.822925,
+   "fail_runs": 0,
+   "runs": 40,
+   "regret": 0.26010500000000003
+  },
+  {
+   "type": "overload: gaming above the link rate (1.05)",
+   "policy": "best configuration per mix (hindsight)",
+   "configs": [
+    "4pc.RR-flow|RR|WFQ-gbr|FIFO|late|none"
+   ],
+   "per_mix": {
+    "p2-v4-g8-1.05": "4pc.RR-flow|RR|WFQ-gbr|FIFO|late|none"
+   },
+   "voice": 0.0,
+   "gaming": 14.978980000000002,
+   "be": 1.8430199999999999,
+   "be_off": 1.8837999999999997,
+   "fail_runs": 0,
+   "runs": 10,
+   "regret": 0.0
+  },
+  {
+   "type": "overload: gaming above the link rate (1.05)",
+   "policy": "best single safe configuration",
+   "configs": [
+    "1pf|OHOL|WFQ-pdb|FIFO|late|none"
+   ],
+   "per_mix": {
+    "p2-v4-g8-1.05": "1pf|OHOL|WFQ-pdb|FIFO|late|none"
+   },
+   "voice": 0.0,
+   "gaming": 15.487979999999999,
+   "be": 1.8837999999999997,
+   "be_off": 1.8837999999999997,
+   "fail_runs": 0,
+   "runs": 10,
+   "regret": 0.5089999999999968
+  },
+  {
+   "type": "overload: gaming above the link rate (1.05)",
+   "policy": "7 Oct recommendation",
+   "configs": [
+    "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|tail|none"
+   ],
+   "per_mix": {
+    "p2-v4-g8-1.05": "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|tail|none"
+   },
+   "voice": 0.0,
+   "gaming": 15.098610000000003,
+   "be": 1.87685,
+   "be_off": 1.8837999999999997,
+   "fail_runs": 0,
+   "runs": 10,
+   "regret": 0.11963000000000079
+  },
+  {
+   "type": "overload: gaming above the link rate (1.05)",
+   "policy": "baseline, strict priority",
+   "configs": [
+    "1pc|-|SP|FIFO|tail|none"
+   ],
+   "per_mix": {
+    "p2-v4-g8-1.05": "1pc|-|SP|FIFO|tail|none"
+   },
+   "voice": 0.0,
+   "gaming": 8.496369999999999,
+   "be": 0.32086,
+   "be_off": 1.8837999999999997,
+   "fail_runs": 10,
+   "runs": 10,
+   "regret": -6.482610000000003
+  },
+  {
+   "type": "overload: gaming above the link rate (1.05)",
+   "policy": "agent (phase 2d, live-style observations) + shield s0",
+   "configs": [
+    "1pc|-|WFQ-gbr|FIFO|late|none"
+   ],
+   "per_mix": {
+    "p2-v4-g8-1.05": "1pc|-|WFQ-gbr|FIFO|late|none"
+   },
+   "voice": 0.0,
+   "gaming": 15.027180000000001,
+   "be": 1.8837999999999997,
+   "be_off": 1.8837999999999997,
+   "fail_runs": 0,
+   "runs": 10,
+   "regret": 0.048199999999999577
+  },
+  {
+   "type": "overload: gaming above the link rate (1.05)",
+   "policy": "agent (phase 2c) + shield s0",
+   "configs": [
+    "4pc.JSQP-pkt|OHOL|WFQ-gbr|FIFO|late|none"
+   ],
+   "per_mix": {
+    "p2-v4-g8-1.05": "4pc.JSQP-pkt|OHOL|WFQ-gbr|FIFO|late|none"
+   },
+   "voice": 0.0,
+   "gaming": 15.027180000000001,
+   "be": 1.8837999999999997,
+   "be_off": 1.8837999999999997,
+   "fail_runs": 0,
+   "runs": 10,
+   "regret": 0.048199999999999577
+  },
+  {
+   "type": "one gaming flow above its guarantee (2x, 4x)",
+   "policy": "best configuration per mix (hindsight)",
+   "configs": [
+    "1pc|-|SP|FIFO|tail|flow",
+    "1pf|RR|WFQ-gbr|FIFO|tail|flow"
+   ],
+   "per_mix": {
+    "p2-v4-g8-0.80-h2": "1pf|RR|WFQ-gbr|FIFO|tail|flow",
+    "p2-v10-g8-0.85-h4": "1pc|-|SP|FIFO|tail|flow"
+   },
+   "voice": 0.0,
+   "gaming": 0.0,
+   "be": 4.11144,
+   "be_off": 4.417585,
+   "fail_runs": 0,
+   "runs": 20,
+   "regret": 0.0
+  },
+  {
+   "type": "one gaming flow above its guarantee (2x, 4x)",
+   "policy": "best single safe configuration",
+   "configs": [
+    "1pf|OHOL|WFQ-pdb|FIFO|late|none"
+   ],
+   "per_mix": {
+    "p2-v4-g8-0.80-h2": "1pf|OHOL|WFQ-pdb|FIFO|late|none",
+    "p2-v10-g8-0.85-h4": "1pf|OHOL|WFQ-pdb|FIFO|late|none"
+   },
+   "voice": 0.0,
+   "gaming": 0.13545,
+   "be": 3.6132849999999994,
+   "be_off": 4.417585,
+   "fail_runs": 0,
+   "runs": 20,
+   "regret": 0.13545
+  },
+  {
+   "type": "one gaming flow above its guarantee (2x, 4x)",
+   "policy": "7 Oct recommendation",
+   "configs": [
+    "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|tail|none"
+   ],
+   "per_mix": {
+    "p2-v4-g8-0.80-h2": "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|tail|none",
+    "p2-v10-g8-0.85-h4": "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|tail|none"
+   },
+   "voice": 0.0,
+   "gaming": 0.6732549999999999,
+   "be": 2.733675,
+   "be_off": 4.417585,
+   "fail_runs": 0,
+   "runs": 20,
+   "regret": 0.6732549999999999
+  },
+  {
+   "type": "one gaming flow above its guarantee (2x, 4x)",
+   "policy": "baseline, strict priority",
+   "configs": [
+    "1pc|-|SP|FIFO|tail|none"
+   ],
+   "per_mix": {
+    "p2-v4-g8-0.80-h2": "1pc|-|SP|FIFO|tail|none",
+    "p2-v10-g8-0.85-h4": "1pc|-|SP|FIFO|tail|none"
+   },
+   "voice": 0.0,
+   "gaming": 0.864225,
+   "be": 2.2736799999999997,
+   "be_off": 4.417585,
+   "fail_runs": 7,
+   "runs": 20,
+   "regret": 0.864225
+  },
+  {
+   "type": "one gaming flow above its guarantee (2x, 4x)",
+   "policy": "agent (phase 2d, live-style observations) + shield s0",
+   "configs": [
+    "1pf|OHOL|WFQ-gbr|FIFO|late|flow",
+    "1pf|OHOL|WFQ-gbr|FIFO|tail|flow"
+   ],
+   "per_mix": {
+    "p2-v4-g8-0.80-h2": "1pf|OHOL|WFQ-gbr|FIFO|late|flow",
+    "p2-v10-g8-0.85-h4": "1pf|OHOL|WFQ-gbr|FIFO|tail|flow"
+   },
+   "voice": 0.0,
+   "gaming": 0.0046,
+   "be": 4.139635,
+   "be_off": 4.417585,
+   "fail_runs": 0,
+   "runs": 20,
+   "regret": 0.0046
+  },
+  {
+   "type": "one gaming flow above its guarantee (2x, 4x)",
+   "policy": "agent (phase 2c) + shield s0",
+   "configs": [
+    "4pc.RR-flow|OHOL|WFQ-gbr|FIFO|late|class",
+    "4pc.RR-flow|OHOL|WFQ-prio|FIFO|late|flow"
+   ],
+   "per_mix": {
+    "p2-v4-g8-0.80-h2": "4pc.RR-flow|OHOL|WFQ-gbr|FIFO|late|class",
+    "p2-v10-g8-0.85-h4": "4pc.RR-flow|OHOL|WFQ-prio|FIFO|late|flow"
+   },
+   "voice": 0.0,
+   "gaming": 1.0302449999999999,
+   "be": 3.5800150000000004,
+   "be_off": 4.417585,
+   "fail_runs": 0,
+   "runs": 20,
+   "regret": 1.0302449999999999
+  }
+ ]
+}

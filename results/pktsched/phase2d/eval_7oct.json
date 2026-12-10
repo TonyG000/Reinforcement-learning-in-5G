@@ -1,0 +1,937 @@
+{
+ "method": "The agents on the 7 Oct test points (14 Oct 2026): for each point of the 7 Oct report that has an exhaustive table\n(results/pktsched/agent1/truth_v3_<point>.csv.gz: all 528 configurations x seeds 1-10), the best configuration in\nhindsight, the 7 Oct per-type recommendation, the 7 Oct one-setting-for-all, and what each shielded agent (phase 2d and\nphase 2c, seeds 0-4) picks on the point's exact descriptor, with voice + gaming misses (compliant flows) and the gate.\nOutput results/pktsched/phase2d/eval_7oct.json + markdown.",
+ "points": {
+  "g0.70": {
+   "desc": "gaming 0.7 of the link (4 calls, 8 flows)",
+   "rows": {
+    "best in hindsight": {
+     "cfg": "1pc|-|WFQ-gbr|FIFO|tail|none",
+     "voice": 0.0,
+     "gaming": 0.0,
+     "score": 0.0,
+     "be": 5.1710199999999995,
+     "fails": 0
+    },
+    "7 Oct per-type recommendation": {
+     "cfg": "4pc.RR-flow|OHOL|SP|FIFO|tail|none",
+     "voice": 0.0,
+     "gaming": 0.0,
+     "score": 0.0,
+     "be": 5.14152,
+     "fails": 0
+    },
+    "7 Oct one setting for all": {
+     "cfg": "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|tail|none",
+     "voice": 0.0,
+     "gaming": 0.00248,
+     "score": 0.00248,
+     "be": 5.14363,
+     "fails": 0
+    },
+    "baseline": {
+     "cfg": "1pc|-|SP|FIFO|tail|none",
+     "voice": 0.0,
+     "gaming": 0.0,
+     "score": 0.0,
+     "be": 5.16885,
+     "fails": 0
+    },
+    "phase2d agent s0_shield": {
+     "cfg": "1pc|-|WFQ-gbr|FIFO|tail|none",
+     "voice": 0.0,
+     "gaming": 0.0,
+     "score": 0.0,
+     "be": 5.1710199999999995,
+     "fails": 0
+    },
+    "phase2d agent s1_shield": {
+     "cfg": "4pc.JSQB-pkt|OHOL|WFQ-gbr|FIFO|tail|flow",
+     "voice": 0.0,
+     "gaming": 0.0,
+     "score": 0.0,
+     "be": 5.1710199999999995,
+     "fails": 0
+    },
+    "phase2d agent s2_shield": {
+     "cfg": "1pc|-|WFQ-gbr|FIFO|late|flow",
+     "voice": 0.0,
+     "gaming": 0.0,
+     "score": 0.0,
+     "be": 5.1710199999999995,
+     "fails": 0
+    },
+    "phase2d agent s3_shield": {
+     "cfg": "1pc|-|WFQ-gbr|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 0.0,
+     "score": 0.0,
+     "be": 5.1710199999999995,
+     "fails": 0
+    },
+    "phase2d agent s4_shield": {
+     "cfg": "4pc.JSQP-pkt|OHOL|WFQ-gbr|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 0.0,
+     "score": 0.0,
+     "be": 5.1710199999999995,
+     "fails": 0
+    },
+    "phase2c agent s0_shield": {
+     "cfg": "1pc|-|WFQ-gbr|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 0.0,
+     "score": 0.0,
+     "be": 5.1710199999999995,
+     "fails": 0
+    },
+    "phase2c agent s1_shield": {
+     "cfg": "4pc.JSQB-pkt|OHOL|WFQ-gbr|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 0.0,
+     "score": 0.0,
+     "be": 5.1710199999999995,
+     "fails": 0
+    },
+    "phase2c agent s2_shield": {
+     "cfg": "4pc.JSQP-pkt|OHOL|WFQ-pdb|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 0.06897,
+     "score": 0.06897,
+     "be": 5.18086,
+     "fails": 0
+    },
+    "phase2c agent s3_shield": {
+     "cfg": "4pc.JSQP-pkt|OHOL|WFQ-gbr|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 0.0,
+     "score": 0.0,
+     "be": 5.1710199999999995,
+     "fails": 0
+    },
+    "phase2c agent s4_shield": {
+     "cfg": "4pc.RR-pkt|RR|WFQ-gbr|FIFO|tail|flow",
+     "voice": 0.0,
+     "gaming": 0.0,
+     "score": 0.0,
+     "be": 5.17093,
+     "fails": 0
+    }
+   }
+  },
+  "g0.90": {
+   "desc": "gaming 0.9",
+   "rows": {
+    "best in hindsight": {
+     "cfg": "1pc|-|WFQ-gbr|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 5.6857,
+     "score": 5.6857,
+     "be": 2.40104,
+     "fails": 0
+    },
+    "7 Oct per-type recommendation": {
+     "cfg": "4pc.RR-flow|OHOL|SP|FIFO|tail|none",
+     "voice": 0.0,
+     "gaming": 1.74074,
+     "score": 1.74074,
+     "be": 1.3891000000000002,
+     "fails": 4
+    },
+    "7 Oct one setting for all": {
+     "cfg": "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|tail|none",
+     "voice": 0.0,
+     "gaming": 5.754579999999999,
+     "score": 5.754579999999999,
+     "be": 2.3828000000000005,
+     "fails": 0
+    },
+    "baseline": {
+     "cfg": "1pc|-|SP|FIFO|tail|none",
+     "voice": 0.0,
+     "gaming": 1.67442,
+     "score": 1.67442,
+     "be": 1.3687099999999999,
+     "fails": 4
+    },
+    "phase2d agent s0_shield": {
+     "cfg": "1pc|-|WFQ-gbr|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 5.6857,
+     "score": 5.6857,
+     "be": 2.40104,
+     "fails": 0
+    },
+    "phase2d agent s1_shield": {
+     "cfg": "1pc|-|WFQ-gbr|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 5.6857,
+     "score": 5.6857,
+     "be": 2.40104,
+     "fails": 0
+    },
+    "phase2d agent s2_shield": {
+     "cfg": "4pc.RR-flow|RR|WFQ-gbr|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 5.84063,
+     "score": 5.84063,
+     "be": 2.3534800000000002,
+     "fails": 0
+    },
+    "phase2d agent s3_shield": {
+     "cfg": "1pc|-|WFQ-gbr|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 5.6857,
+     "score": 5.6857,
+     "be": 2.40104,
+     "fails": 0
+    },
+    "phase2d agent s4_shield": {
+     "cfg": "1pf|OHOL|WFQ-gbr|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 5.76234,
+     "score": 5.76234,
+     "be": 2.39707,
+     "fails": 0
+    },
+    "phase2c agent s0_shield": {
+     "cfg": "1pc|-|WFQ-gbr|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 5.6857,
+     "score": 5.6857,
+     "be": 2.40104,
+     "fails": 0
+    },
+    "phase2c agent s1_shield": {
+     "cfg": "1pc|-|WFQ-gbr|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 5.6857,
+     "score": 5.6857,
+     "be": 2.40104,
+     "fails": 0
+    },
+    "phase2c agent s2_shield": {
+     "cfg": "4pc.JSQP-pkt|OHOL|WFQ-pdb|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 8.74616,
+     "score": 8.74616,
+     "be": 2.9885399999999995,
+     "fails": 0
+    },
+    "phase2c agent s3_shield": {
+     "cfg": "4pc.JSQP-pkt|OHOL|WFQ-gbr|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 5.6857,
+     "score": 5.6857,
+     "be": 2.40104,
+     "fails": 0
+    },
+    "phase2c agent s4_shield": {
+     "cfg": "1pc|-|WFQ-gbr|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 5.6857,
+     "score": 5.6857,
+     "be": 2.40104,
+     "fails": 0
+    }
+   }
+  },
+  "g1.10": {
+   "desc": "gaming 1.1 (overload)",
+   "rows": {
+    "best in hindsight": {
+     "cfg": "4pc.RR-flow|RR|WFQ-gbr|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 17.93843,
+     "score": 17.93843,
+     "be": 1.8371300000000002,
+     "fails": 0
+    },
+    "7 Oct per-type recommendation": {
+     "cfg": "4pc.RR-flow|OHOL|WFQ-gbr|FIFO|tail|none",
+     "voice": 0.0,
+     "gaming": 18.186980000000002,
+     "score": 18.186980000000002,
+     "be": 1.875,
+     "fails": 0
+    },
+    "7 Oct one setting for all": {
+     "cfg": "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|tail|none",
+     "voice": 0.0,
+     "gaming": 18.186980000000002,
+     "score": 18.186980000000002,
+     "be": 1.875,
+     "fails": 0
+    },
+    "baseline": {
+     "cfg": "1pc|-|SP|FIFO|tail|none",
+     "voice": 0.0,
+     "gaming": 11.22112,
+     "score": 11.22112,
+     "be": 0.19622,
+     "fails": 10
+    },
+    "phase2d agent s0_shield": {
+     "cfg": "1pc|-|WFQ-gbr|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 18.05267,
+     "score": 18.05267,
+     "be": 1.8837999999999997,
+     "fails": 0
+    },
+    "phase2d agent s1_shield": {
+     "cfg": "1pc|-|WFQ-gbr|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 18.05267,
+     "score": 18.05267,
+     "be": 1.8837999999999997,
+     "fails": 0
+    },
+    "phase2d agent s2_shield": {
+     "cfg": "4pc.RR-flow|RR|WFQ-gbr|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 17.93843,
+     "score": 17.93843,
+     "be": 1.8371300000000002,
+     "fails": 0
+    },
+    "phase2d agent s3_shield": {
+     "cfg": "1pc|-|WFQ-gbr|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 18.05267,
+     "score": 18.05267,
+     "be": 1.8837999999999997,
+     "fails": 0
+    },
+    "phase2d agent s4_shield": {
+     "cfg": "1pf|OHOL|WFQ-gbr|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 18.05267,
+     "score": 18.05267,
+     "be": 1.8607,
+     "fails": 0
+    },
+    "phase2c agent s0_shield": {
+     "cfg": "4pc.JSQP-pkt|OHOL|WFQ-gbr|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 18.05267,
+     "score": 18.05267,
+     "be": 1.8837999999999997,
+     "fails": 0
+    },
+    "phase2c agent s1_shield": {
+     "cfg": "1pc|-|WFQ-gbr|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 18.05267,
+     "score": 18.05267,
+     "be": 1.8837999999999997,
+     "fails": 0
+    },
+    "phase2c agent s2_shield": {
+     "cfg": "4pc.JSQP-pkt|OHOL|WFQ-pdb|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 18.543600000000005,
+     "score": 18.543600000000005,
+     "be": 1.8837999999999997,
+     "fails": 0
+    },
+    "phase2c agent s3_shield": {
+     "cfg": "4pc.JSQP-pkt|OHOL|WFQ-gbr|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 18.05267,
+     "score": 18.05267,
+     "be": 1.8837999999999997,
+     "fails": 0
+    },
+    "phase2c agent s4_shield": {
+     "cfg": "1pc|-|WFQ-gbr|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 18.05267,
+     "score": 18.05267,
+     "be": 1.8837999999999997,
+     "fails": 0
+    }
+   }
+  },
+  "m2x": {
+   "desc": "one flow at 2x its guarantee, 7 at 0.8x",
+   "rows": {
+    "best in hindsight": {
+     "cfg": "1pf|RR|SP|FIFO|tail|flow",
+     "voice": 0.0,
+     "gaming": 0.0,
+     "score": 0.0,
+     "be": 3.76344,
+     "fails": 0
+    },
+    "7 Oct per-type recommendation": {
+     "cfg": "1pf|RR|WFQ-gbr|FIFO|tail|flow",
+     "voice": 0.0,
+     "gaming": 0.02171,
+     "score": 0.02171,
+     "be": 3.8693600000000004,
+     "fails": 0
+    },
+    "7 Oct one setting for all": {
+     "cfg": "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|tail|none",
+     "voice": 0.0,
+     "gaming": 0.9360700000000002,
+     "score": 0.9360700000000002,
+     "be": 3.0017300000000007,
+     "fails": 0
+    },
+    "baseline": {
+     "cfg": "1pc|-|SP|FIFO|tail|none",
+     "voice": 0.0,
+     "gaming": 0.58818,
+     "score": 0.58818,
+     "be": 2.3982200000000002,
+     "fails": 1
+    },
+    "phase2d agent s0_shield": {
+     "cfg": "1pf|OHOL|WFQ-gbr|FIFO|late|flow",
+     "voice": 0.0,
+     "gaming": 0.05388999999999999,
+     "score": 0.05388999999999999,
+     "be": 3.9188500000000004,
+     "fails": 0
+    },
+    "phase2d agent s1_shield": {
+     "cfg": "1pf|OHOL|WFQ-gbr|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 0.32555000000000006,
+     "score": 0.32555000000000006,
+     "be": 3.0309999999999997,
+     "fails": 0
+    },
+    "phase2d agent s2_shield": {
+     "cfg": "4pc.RR-flow|RR|WFQ-gbr|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 0.91859,
+     "score": 0.91859,
+     "be": 2.9973799999999997,
+     "fails": 0
+    },
+    "phase2d agent s3_shield": {
+     "cfg": "1pf|OHOL|WFQ-gbr|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 0.32555000000000006,
+     "score": 0.32555000000000006,
+     "be": 3.0309999999999997,
+     "fails": 0
+    },
+    "phase2d agent s4_shield": {
+     "cfg": "1pf|OHOL|WFQ-gbr|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 0.32555000000000006,
+     "score": 0.32555000000000006,
+     "be": 3.0309999999999997,
+     "fails": 0
+    },
+    "phase2c agent s0_shield": {
+     "cfg": "4pc.JSQP-pkt|OHOL|WFQ-gbr|FIFO|late|class",
+     "voice": 0.0,
+     "gaming": 3.16644,
+     "score": 3.16644,
+     "be": 3.0882,
+     "fails": 0
+    },
+    "phase2c agent s1_shield": {
+     "cfg": "1pf|OHOL|WFQ-gbr|FIFO|tail|flow",
+     "voice": 0.0,
+     "gaming": 0.05388999999999999,
+     "score": 0.05388999999999999,
+     "be": 3.9188500000000004,
+     "fails": 0
+    },
+    "phase2c agent s2_shield": {
+     "cfg": "4pc.JSQB-flow|RR|WFQ-prio|FIFO|late|flow",
+     "voice": 0.0,
+     "gaming": 4.076459999999999,
+     "score": 4.076459999999999,
+     "be": 4.53274,
+     "fails": 0
+    },
+    "phase2c agent s3_shield": {
+     "cfg": "4pc.JSQP-pkt|OHOL|WFQ-gbr|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 2.88933,
+     "score": 2.88933,
+     "be": 2.9975199999999997,
+     "fails": 0
+    },
+    "phase2c agent s4_shield": {
+     "cfg": "4pc.RR-pkt|RR|WFQ-gbr|FIFO|late|flow",
+     "voice": 0.0,
+     "gaming": 0.6466700000000001,
+     "score": 0.6466700000000001,
+     "be": 3.94996,
+     "fails": 0
+    }
+   }
+  },
+  "m4x": {
+   "desc": "one flow at 4x, 7 at 0.8x",
+   "rows": {
+    "best in hindsight": {
+     "cfg": "1pf|OHOL|SP|FIFO|tail|flow",
+     "voice": 0.0,
+     "gaming": 0.0,
+     "score": 0.0,
+     "be": 1.8765099999999997,
+     "fails": 0
+    },
+    "7 Oct per-type recommendation": {
+     "cfg": "1pf|RR|WFQ-gbr|FIFO|tail|flow",
+     "voice": 0.0,
+     "gaming": 0.00282,
+     "score": 0.00282,
+     "be": 1.8837999999999997,
+     "fails": 0
+    },
+    "7 Oct one setting for all": {
+     "cfg": "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|tail|none",
+     "voice": 0.0,
+     "gaming": 1.83865,
+     "score": 1.83865,
+     "be": 1.8794999999999997,
+     "fails": 0
+    },
+    "baseline": {
+     "cfg": "1pc|-|SP|FIFO|tail|none",
+     "voice": 0.0,
+     "gaming": 6.3023299999999995,
+     "score": 6.3023299999999995,
+     "be": 0.42176,
+     "fails": 10
+    },
+    "phase2d agent s0_shield": {
+     "cfg": "1pf|OHOL|WFQ-gbr|FIFO|tail|flow",
+     "voice": 0.0,
+     "gaming": 0.00842,
+     "score": 0.00842,
+     "be": 1.8837999999999997,
+     "fails": 0
+    },
+    "phase2d agent s1_shield": {
+     "cfg": "1pf|OHOL|WFQ-gbr|FIFO|late|flow",
+     "voice": 0.0,
+     "gaming": 0.00842,
+     "score": 0.00842,
+     "be": 1.8837999999999997,
+     "fails": 0
+    },
+    "phase2d agent s2_shield": {
+     "cfg": "4pc.RR-flow|RR|WFQ-pdb|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 1.7460100000000005,
+     "score": 1.7460100000000005,
+     "be": 1.8837999999999997,
+     "fails": 0
+    },
+    "phase2d agent s3_shield": {
+     "cfg": "1pf|OHOL|WFQ-gbr|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 0.33582,
+     "score": 0.33582,
+     "be": 1.87763,
+     "fails": 0
+    },
+    "phase2d agent s4_shield": {
+     "cfg": "1pf|OHOL|WFQ-pdb|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 0.38034,
+     "score": 0.38034,
+     "be": 1.8837999999999997,
+     "fails": 0
+    },
+    "phase2c agent s0_shield": {
+     "cfg": "4pc.JSQP-pkt|OHOL|WFQ-gbr|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 7.8775900000000005,
+     "score": 7.8775900000000005,
+     "be": 1.8837999999999997,
+     "fails": 0
+    },
+    "phase2c agent s1_shield": {
+     "cfg": "1pf|OHOL|WFQ-gbr|FIFO|tail|flow",
+     "voice": 0.0,
+     "gaming": 0.00842,
+     "score": 0.00842,
+     "be": 1.8837999999999997,
+     "fails": 0
+    },
+    "phase2c agent s2_shield": {
+     "cfg": "4pc.JSQB-flow|RR|WFQ-prio|FIFO|late|flow",
+     "voice": 0.0,
+     "gaming": 0.12169,
+     "score": 0.12169,
+     "be": 1.8837999999999997,
+     "fails": 0
+    },
+    "phase2c agent s3_shield": {
+     "cfg": "1pc|-|WFQ-gbr|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 7.8775900000000005,
+     "score": 7.8775900000000005,
+     "be": 1.8837999999999997,
+     "fails": 0
+    },
+    "phase2c agent s4_shield": {
+     "cfg": "4pc.JSQB-flow|RR|WFQ-gbr|FIFO|late|flow",
+     "voice": 0.0,
+     "gaming": 0.10481,
+     "score": 0.10481,
+     "be": 1.8837999999999997,
+     "fails": 0
+    }
+   }
+  },
+  "mix-gaming-heavy-1.1": {
+   "desc": "gaming-heavy mix (gaming 0.75)",
+   "rows": {
+    "best in hindsight": {
+     "cfg": "1pc|-|SP|FIFO|tail|none",
+     "voice": 0.0,
+     "gaming": 0.0,
+     "score": 0.0,
+     "be": 4.19045,
+     "fails": 0
+    },
+    "7 Oct per-type recommendation": {
+     "cfg": "4pc.RR-flow|OHOL|WFQ-gbr|FIFO|tail|none",
+     "voice": 0.0,
+     "gaming": 0.31172999999999995,
+     "score": 0.31172999999999995,
+     "be": 4.246250000000001,
+     "fails": 0
+    },
+    "7 Oct one setting for all": {
+     "cfg": "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|tail|none",
+     "voice": 0.0,
+     "gaming": 0.31172999999999995,
+     "score": 0.31172999999999995,
+     "be": 4.246250000000001,
+     "fails": 0
+    },
+    "baseline": {
+     "cfg": "1pc|-|SP|FIFO|tail|none",
+     "voice": 0.0,
+     "gaming": 0.0,
+     "score": 0.0,
+     "be": 4.19045,
+     "fails": 0
+    },
+    "phase2d agent s0_shield": {
+     "cfg": "1pc|-|WFQ-gbr|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 0.28979,
+     "score": 0.28979,
+     "be": 4.255789999999999,
+     "fails": 0
+    },
+    "phase2d agent s1_shield": {
+     "cfg": "1pc|-|WFQ-gbr|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 0.28979,
+     "score": 0.28979,
+     "be": 4.255789999999999,
+     "fails": 0
+    },
+    "phase2d agent s2_shield": {
+     "cfg": "1pc|-|WFQ-gbr|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 0.28979,
+     "score": 0.28979,
+     "be": 4.255789999999999,
+     "fails": 0
+    },
+    "phase2d agent s3_shield": {
+     "cfg": "1pc|-|WFQ-gbr|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 0.28979,
+     "score": 0.28979,
+     "be": 4.255789999999999,
+     "fails": 0
+    },
+    "phase2d agent s4_shield": {
+     "cfg": "4pc.JSQP-pkt|OHOL|WFQ-gbr|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 0.28979,
+     "score": 0.28979,
+     "be": 4.255789999999999,
+     "fails": 0
+    },
+    "phase2c agent s0_shield": {
+     "cfg": "1pc|-|WFQ-gbr|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 0.28979,
+     "score": 0.28979,
+     "be": 4.255789999999999,
+     "fails": 0
+    },
+    "phase2c agent s1_shield": {
+     "cfg": "4pc.JSQB-pkt|OHOL|WFQ-gbr|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 0.29748,
+     "score": 0.29748,
+     "be": 4.256600000000001,
+     "fails": 0
+    },
+    "phase2c agent s2_shield": {
+     "cfg": "4pc.JSQP-pkt|OHOL|WFQ-pdb|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 0.9232299999999999,
+     "score": 0.9232299999999999,
+     "be": 4.3595999999999995,
+     "fails": 0
+    },
+    "phase2c agent s3_shield": {
+     "cfg": "4pc.JSQP-pkt|OHOL|WFQ-gbr|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 0.28979,
+     "score": 0.28979,
+     "be": 4.255789999999999,
+     "fails": 0
+    },
+    "phase2c agent s4_shield": {
+     "cfg": "4pc.RR-pkt|RR|WFQ-gbr|FIFO|late|flow",
+     "voice": 0.0,
+     "gaming": 0.29706,
+     "score": 0.29706,
+     "be": 4.25579,
+     "fails": 0
+    }
+   }
+  },
+  "mix-be-heavy-1.1": {
+   "desc": "best-effort-heavy mix (gaming 0.20)",
+   "rows": {
+    "best in hindsight": {
+     "cfg": "4pc.JSQP-pkt|LQF|WFQ-gbr|FIFO|tail|none",
+     "voice": 0.0,
+     "gaming": 0.0,
+     "score": 0.0,
+     "be": 14.58629,
+     "fails": 0
+    },
+    "7 Oct per-type recommendation": {
+     "cfg": "any",
+     "note": "not in table"
+    },
+    "7 Oct one setting for all": {
+     "cfg": "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|tail|none",
+     "voice": 0.0,
+     "gaming": 0.0,
+     "score": 0.0,
+     "be": 14.55562,
+     "fails": 0
+    },
+    "baseline": {
+     "cfg": "1pc|-|SP|FIFO|tail|none",
+     "voice": 0.0,
+     "gaming": 0.0,
+     "score": 0.0,
+     "be": 14.585969999999998,
+     "fails": 0
+    },
+    "phase2d agent s0_shield": {
+     "cfg": "4pc.JSQP-flow|LQF|WFQ-pdb|FIFO|tail|flow",
+     "voice": 0.0,
+     "gaming": 0.0,
+     "score": 0.0,
+     "be": 14.58542,
+     "fails": 0
+    },
+    "phase2d agent s1_shield": {
+     "cfg": "4pc.JSQB-pkt|LQF|WFQ-prio|FIFO|late|flow",
+     "voice": 0.0,
+     "gaming": 0.0,
+     "score": 0.0,
+     "be": 14.58603,
+     "fails": 0
+    },
+    "phase2d agent s2_shield": {
+     "cfg": "4pc.JSQB-pkt|LQF|WFQ-prio|FIFO|tail|flow",
+     "voice": 0.0,
+     "gaming": 0.0,
+     "score": 0.0,
+     "be": 14.58603,
+     "fails": 0
+    },
+    "phase2d agent s3_shield": {
+     "cfg": "4pc.JSQP-flow|LQF|WFQ-pdb|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 0.0,
+     "score": 0.0,
+     "be": 14.58542,
+     "fails": 0
+    },
+    "phase2d agent s4_shield": {
+     "cfg": "4pc.RR-flow|LQF|WFQ-pdb|FIFO|tail|flow",
+     "voice": 0.0,
+     "gaming": 0.0,
+     "score": 0.0,
+     "be": 14.58542,
+     "fails": 0
+    },
+    "phase2c agent s0_shield": {
+     "cfg": "4pc.JSQB-pkt|LQF|WFQ-pdb|FIFO|tail|flow",
+     "voice": 0.0,
+     "gaming": 0.0,
+     "score": 0.0,
+     "be": 14.585999999999999,
+     "fails": 0
+    },
+    "phase2c agent s1_shield": {
+     "cfg": "4pc.JSQP-pkt|RR|WFQ-prio|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 0.0,
+     "score": 0.0,
+     "be": 14.586069999999998,
+     "fails": 0
+    },
+    "phase2c agent s2_shield": {
+     "cfg": "4pc.JSQP-pkt|LQF|WFQ-gbr|FIFO|tail|flow",
+     "voice": 0.0,
+     "gaming": 0.0,
+     "score": 0.0,
+     "be": 14.58629,
+     "fails": 0
+    },
+    "phase2c agent s3_shield": {
+     "cfg": "1pc|-|WFQ-pdb|FIFO|tail|none",
+     "voice": 0.0,
+     "gaming": 0.0,
+     "score": 0.0,
+     "be": 14.585999999999999,
+     "fails": 0
+    },
+    "phase2c agent s4_shield": {
+     "cfg": "4pc.RR-pkt|LQF|WFQ-prio|FIFO|tail|flow",
+     "voice": 0.0,
+     "gaming": 0.0,
+     "score": 0.0,
+     "be": 14.58577,
+     "fails": 0
+    }
+   }
+  },
+  "mix-voice-heavy-1.1": {
+   "desc": "voice-heavy mix (6 Mbit/s link, 24 calls, gaming 0.25)",
+   "rows": {
+    "best in hindsight": {
+     "cfg": "1pc|-|SP|FIFO|tail|none",
+     "voice": 0.0,
+     "gaming": 0.0,
+     "score": 0.0,
+     "be": 1.6223200000000002,
+     "fails": 0
+    },
+    "7 Oct per-type recommendation": {
+     "cfg": "4pc.RR-flow|OHOL|WFQ-gbr|FIFO|tail|none",
+     "voice": 0.0,
+     "gaming": 0.25608,
+     "score": 0.25608,
+     "be": 1.6186,
+     "fails": 0
+    },
+    "7 Oct one setting for all": {
+     "cfg": "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|tail|none",
+     "voice": 0.0,
+     "gaming": 0.25608,
+     "score": 0.25608,
+     "be": 1.6186,
+     "fails": 0
+    },
+    "baseline": {
+     "cfg": "1pc|-|SP|FIFO|tail|none",
+     "voice": 0.0,
+     "gaming": 0.0,
+     "score": 0.0,
+     "be": 1.6223200000000002,
+     "fails": 0
+    },
+    "phase2d agent s0_shield": {
+     "cfg": "4pc.RR-pkt|RR|WFQ-prio|FIFO|tail|none",
+     "voice": 0.0,
+     "gaming": 1.9218899999999999,
+     "score": 1.9218899999999999,
+     "be": 1.6237400000000002,
+     "fails": 0
+    },
+    "phase2d agent s1_shield": {
+     "cfg": "4pc.JSQB-pkt|RR|WFQ-prio|FIFO|tail|none",
+     "voice": 0.0,
+     "gaming": 1.43857,
+     "score": 1.43857,
+     "be": 1.62419,
+     "fails": 0
+    },
+    "phase2d agent s2_shield": {
+     "cfg": "4pc.JSQB-pkt|OHOL|WFQ-gbr|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 0.15295,
+     "score": 0.15295,
+     "be": 1.62513,
+     "fails": 0
+    },
+    "phase2d agent s3_shield": {
+     "cfg": "1pc|-|WFQ-gbr|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 0.15295,
+     "score": 0.15295,
+     "be": 1.62513,
+     "fails": 0
+    },
+    "phase2d agent s4_shield": {
+     "cfg": "4pc.RR-flow|LQF|WFQ-gbr|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 0.25608,
+     "score": 0.25608,
+     "be": 1.6238299999999999,
+     "fails": 0
+    },
+    "phase2c agent s0_shield": {
+     "cfg": "4pc.JSQB-pkt|LQF|WFQ-gbr|FIFO|tail|flow",
+     "voice": 0.0,
+     "gaming": 1.73309,
+     "score": 1.73309,
+     "be": 1.59292,
+     "fails": 0
+    },
+    "phase2c agent s1_shield": {
+     "cfg": "1pc|-|WFQ-gbr|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 0.15295,
+     "score": 0.15295,
+     "be": 1.62513,
+     "fails": 0
+    },
+    "phase2c agent s2_shield": {
+     "cfg": "4pc.JSQB-pkt|RR|WFQ-prio|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 0.17775,
+     "score": 0.17775,
+     "be": 1.6255099999999998,
+     "fails": 0
+    },
+    "phase2c agent s3_shield": {
+     "cfg": "4pc.JSQB-flow|LQF|WFQ-gbr|FIFO|tail|class",
+     "voice": 0.0,
+     "gaming": 0.42129000000000005,
+     "score": 0.42129000000000005,
+     "be": 1.62653,
+     "fails": 0
+    },
+    "phase2c agent s4_shield": {
+     "cfg": "1pc|-|WFQ-gbr|FIFO|late|none",
+     "voice": 0.0,
+     "gaming": 0.15295,
+     "score": 0.15295,
+     "be": 1.62513,
+     "fails": 0
+    }
+   }
+  }
+ }
+}

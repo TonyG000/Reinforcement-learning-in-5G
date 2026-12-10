@@ -1,0 +1,67 @@
+filter protocol ip pref 1 u32 chain 0 
+filter protocol ip pref 1 u32 chain 0 fh 800: ht divisor 1 
+filter protocol ip pref 1 u32 chain 0 fh 800::800 order 2048 key ht 800 bkt 0 terminal flowid ??? not_in_hw 
+  match 0a2a0022/ffffffff at 60
+	action order 1: gact action continue
+	 random type none pass val 0
+	 index 2 ref 1 bind 1
+
+filter protocol ip pref 1 u32 chain 0 fh 800::801 order 2049 key ht 800 bkt 0 terminal flowid ??? not_in_hw 
+  match 0a2a0023/ffffffff at 60
+	action order 1: gact action continue
+	 random type none pass val 0
+	 index 3 ref 1 bind 1
+
+filter protocol ip pref 1 u32 chain 0 fh 800::802 order 2050 key ht 800 bkt 0 terminal flowid ??? not_in_hw 
+  match 0a2a0024/ffffffff at 60
+	action order 1: gact action continue
+	 random type none pass val 0
+	 index 4 ref 1 bind 1
+
+filter protocol ip pref 1 u32 chain 0 fh 800::803 order 2051 key ht 800 bkt 0 terminal flowid ??? not_in_hw 
+  match 0a2a0026/ffffffff at 60
+	action order 1: gact action continue
+	 random type none pass val 0
+	 index 5 ref 1 bind 1
+
+filter protocol ip pref 1 u32 chain 0 fh 800::804 order 2052 key ht 800 bkt 0 terminal flowid ??? not_in_hw 
+  match 0a2a0028/ffffffff at 60
+	action order 1: gact action continue
+	 random type none pass val 0
+	 index 6 ref 1 bind 1
+
+filter protocol ip pref 2 u32 chain 0 
+filter protocol ip pref 2 u32 chain 0 fh 801: ht divisor 1 
+filter protocol ip pref 2 u32 chain 0 fh 801::800 order 2048 key ht 801 bkt 0 flowid 1:1 not_in_hw 
+  match 0a2a0028/ffffffff at 60
+	action order 1:  police 0x2 rate 6890Kbit burst 43065b mtu 2Kb action continue/pipe overhead 0b 
+	ref 1 bind 1 
+
+filter protocol ip pref 3 u32 chain 0 
+filter protocol ip pref 3 u32 chain 0 fh 802: ht divisor 1 
+filter protocol ip pref 3 u32 chain 0 fh 802::800 order 2048 key ht 802 bkt 0 flowid 1:1 not_in_hw 
+  match 0a2a0028/ffffffff at 60
+	action order 1:  police 0x3 rate 6890Kbit burst 43065b mtu 2Kb action drop/pipe overhead 0b 
+	ref 1 bind 1 
+
+	action order 2: skbedit  mark 2 pipe
+	 index 2 ref 1 bind 1
+
+filter protocol ip pref 1 u32 chain 0 
+filter protocol ip pref 1 u32 chain 0 fh 801: ht divisor 1 
+filter protocol ip pref 1 u32 chain 0 fh 801::800 order 2048 key ht 801 bkt 0 flowid 2:1 not_in_hw 
+  match 0a2a0022/ffffffff at 60
+filter protocol ip pref 1 u32 chain 0 fh 801::801 order 2049 key ht 801 bkt 0 flowid 2:2 not_in_hw 
+  match 0a2a0023/ffffffff at 60
+filter protocol ip pref 1 u32 chain 0 fh 801::802 order 2050 key ht 801 bkt 0 flowid 2:2 not_in_hw 
+  match 0a2a0024/ffffffff at 60
+filter protocol ip pref 1 u32 chain 0 fh 801::803 order 2051 key ht 801 bkt 0 flowid 2:2 not_in_hw 
+  match 0a2a0026/ffffffff at 60
+filter protocol ip pref 50 u32 chain 0 
+filter protocol ip pref 50 u32 chain 0 fh 800: ht divisor 1 
+filter protocol ip pref 50 u32 chain 0 fh 800::800 order 2048 key ht 800 bkt 0 flowid 2:4 not_in_hw 
+  mark 0x0002 0xffffffff (success 50954)
+filter protocol all pref 99 u32 chain 0 
+filter protocol all pref 99 u32 chain 0 fh 802: ht divisor 1 
+filter protocol all pref 99 u32 chain 0 fh 802::800 order 2048 key ht 802 bkt 0 flowid 2:3 not_in_hw 
+  match 00000000/00000000 at 0

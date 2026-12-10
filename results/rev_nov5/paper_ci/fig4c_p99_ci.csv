@@ -1,0 +1,71 @@
+distribution,method,class,p99_ms,ci_lo,ci_hi,n_packets,max_ms
+balanced,RL-PCF,ptt,1.59,1.57,1.60,11999,3.7
+gaming-heavy,RL-PCF,ptt,1.61,1.58,1.65,11999,4.5
+video-heavy,RL-PCF,ptt,1.63,1.60,1.68,11999,4.8
+voice-video,RL-PCF,ptt,1.52,1.51,1.53,23998,5.9
+median over distributions,RL-PCF,ptt,1.60,1.58,1.62,,
+balanced,RL-UPF,ptt,1.59,1.57,1.61,11999,4.6
+gaming-heavy,RL-UPF,ptt,1.54,1.52,1.57,11999,4.1
+video-heavy,RL-UPF,ptt,1.56,1.54,1.57,11999,6.0
+voice-video,RL-UPF,ptt,1.59,1.57,1.59,23998,5.3
+median over distributions,RL-UPF,ptt,1.57,1.56,1.58,,
+balanced,RL-PCF,voice,1.57,1.55,1.58,47990,5.6
+gaming-heavy,RL-PCF,voice,1.59,1.56,1.64,47994,8.0
+video-heavy,RL-PCF,voice,1.62,1.59,1.67,47963,6.0
+voice-video,RL-PCF,voice,1.57,1.56,1.58,71991,6.5
+median over distributions,RL-PCF,voice,1.58,1.57,1.60,,
+balanced,RL-UPF,voice,1.58,1.56,1.59,47992,6.4
+gaming-heavy,RL-UPF,voice,1.53,1.51,1.55,47996,5.7
+video-heavy,RL-UPF,voice,1.54,1.53,1.55,47971,5.3
+voice-video,RL-UPF,voice,1.64,1.63,1.66,71990,5.3
+median over distributions,RL-UPF,voice,1.56,1.55,1.57,,
+balanced,RL-PCF,gaming,5.69,5.09,5.90,201435,10.9
+gaming-heavy,RL-PCF,gaming,111.21,105.35,113.53,264074,126.2
+video-heavy,RL-PCF,gaming,4.89,3.73,5.54,123409,8.5
+voice-video,RL-PCF,gaming,4.54,4.31,4.63,87172,8.2
+median over distributions,RL-PCF,gaming,5.29,4.90,5.62,,
+balanced,RL-UPF,gaming,5.70,5.14,5.89,201434,11.5
+gaming-heavy,RL-UPF,gaming,6.99,6.59,7.12,278454,11.7
+video-heavy,RL-UPF,gaming,2.94,2.72,3.04,126224,5.9
+voice-video,RL-UPF,gaming,4.59,4.36,4.69,87172,8.0
+median over distributions,RL-UPF,gaming,5.14,4.84,5.24,,
+balanced,RL-PCF,cvideo,23.25,19.04,25.23,132618,45.0
+gaming-heavy,RL-PCF,cvideo,529.05,163.35,553.24,104913,660.3
+video-heavy,RL-PCF,cvideo,409.16,99.59,443.03,173970,486.3
+voice-video,RL-PCF,cvideo,12.96,12.20,13.48,184037,24.1
+median over distributions,RL-PCF,cvideo,216.20,57.98,226.65,,
+balanced,RL-UPF,cvideo,22.49,18.68,25.06,132558,30.3
+gaming-heavy,RL-UPF,cvideo,29.44,28.76,29.63,104939,31.6
+video-heavy,RL-UPF,cvideo,21.08,20.36,21.60,181975,30.1
+voice-video,RL-UPF,cvideo,13.00,12.25,13.50,184000,23.9
+median over distributions,RL-UPF,cvideo,21.78,19.82,23.14,,
+balanced,RL-PCF,bvideo,2385.82,1278.52,2501.03,101257,2758.9
+gaming-heavy,RL-PCF,bvideo,4147.58,3123.53,4500.22,57584,4670.3
+video-heavy,RL-PCF,bvideo,1721.13,1529.92,1763.23,130921,1954.5
+voice-video,RL-PCF,bvideo,156.87,117.47,176.28,132478,263.5
+median over distributions,RL-PCF,bvideo,2053.47,1484.50,2111.32,,
+balanced,RL-UPF,bvideo,59.58,58.88,59.91,95469,61.1
+gaming-heavy,RL-UPF,bvideo,60.03,59.63,60.16,53877,61.0
+video-heavy,RL-UPF,bvideo,59.75,59.43,59.94,137442,61.5
+voice-video,RL-UPF,bvideo,55.99,52.59,57.25,130198,61.0
+median over distributions,RL-UPF,bvideo,59.67,59.25,59.85,,
+balanced,RL-PCF,tcp,4882.03,4371.47,4978.54,15380,4999.2
+gaming-heavy,RL-PCF,tcp,3493.28,1285.00,4016.94,9498,4284.0
+video-heavy,RL-PCF,tcp,4560.24,672.92,4961.18,14835,4999.0
+voice-video,RL-PCF,tcp,4781.86,4174.76,4892.23,26360,4997.2
+median over distributions,RL-PCF,tcp,4671.05,3517.92,4874.99,,
+balanced,RL-UPF,tcp,60.09,59.88,60.26,20897,61.1
+gaming-heavy,RL-UPF,tcp,59.27,58.32,59.71,7343,61.0
+video-heavy,RL-UPF,tcp,60.19,60.13,60.25,9170,62.7
+voice-video,RL-UPF,tcp,59.96,59.71,60.22,28359,62.3
+median over distributions,RL-UPF,tcp,60.02,59.86,60.16,,
+balanced,RL-PCF,igame,3586.68,3586.68,3594.89,659,3600.3
+gaming-heavy,RL-PCF,igame,3100.70,1300.44,3257.77,16421,3497.3
+video-heavy,RL-PCF,igame,2.57,2.49,2.59,10209,5.7
+voice-video,RL-PCF,igame,4759.94,2785.68,4893.08,9165,4995.5
+median over distributions,RL-PCF,igame,3343.69,1537.00,3424.05,,
+balanced,RL-UPF,igame,20.68,20.60,20.72,4799,21.0
+gaming-heavy,RL-UPF,igame,20.46,20.41,20.52,8045,21.0
+video-heavy,RL-UPF,igame,20.67,20.12,20.71,783,21.1
+voice-video,RL-UPF,igame,20.74,20.69,20.80,11106,22.9
+median over distributions,RL-UPF,igame,20.67,20.54,20.70,,

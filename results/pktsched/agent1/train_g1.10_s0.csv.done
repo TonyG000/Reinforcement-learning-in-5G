@@ -1,0 +1,1 @@
+{"model": "g1.10", "seed": 0, "updates": 100, "timesteps": 6400, "final_cid": "4pc.RR-flow|OHOL|WFQ-gbr|FIFO|tail|class", "converged": false, "stable_updates": 2, "seconds": 1642.247633934021}

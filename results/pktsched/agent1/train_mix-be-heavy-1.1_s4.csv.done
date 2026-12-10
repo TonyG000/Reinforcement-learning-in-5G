@@ -1,0 +1,1 @@
+{"model": "mix-be-heavy-1.1", "seed": 4, "updates": 100, "timesteps": 6400, "final_cid": "1pc|-|WFQ-prio|FIFO|tail|none", "converged": false, "stable_updates": 5, "seconds": 858.8446662425995}

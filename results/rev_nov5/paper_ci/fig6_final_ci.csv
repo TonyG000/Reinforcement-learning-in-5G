@@ -1,0 +1,13 @@
+algorithm,agent,final_checkpoint_steps,mean_over_seeds,ci_lo_pooled_windows,ci_hi_pooled_windows,seed_min,seed_max
+DQN,RL-UPF,"294912, 294912, 294912",73.83,69.12,78.74,53.48,88.53
+DQN,RL-PCF,"294912, 294912, 294912",55.22,50.74,59.54,51.21,62.72
+DQN,% gap RL-UPF vs RL-PCF (last checkpoint),,33.7,20.5,48.6,,
+DQN,RL-UPF (best-so-far curve end = selected checkpoint),"208896, 196608, 172032",43.94,40.41,47.32,40.79,46.30
+DQN,RL-PCF (best-so-far curve end = selected checkpoint),"172032, 172032, 147456",50.01,45.81,53.95,49.67,50.40
+DQN,% gap RL-UPF vs RL-PCF (best-so-far),,-12.1,-21.6,-1.4,,
+PPO,RL-UPF,"311296, 311296, 311296",42.66,39.23,45.94,38.48,45.28
+PPO,RL-PCF,"311296, 311296, 311296",50.54,46.36,54.43,50.18,51.22
+PPO,% gap RL-UPF vs RL-PCF (last checkpoint),,-15.6,-24.5,-5.4,,
+PPO,RL-UPF (best-so-far curve end = selected checkpoint),"311296, 294912, 81920",40.36,36.96,43.54,38.48,42.73
+PPO,RL-PCF (best-so-far curve end = selected checkpoint),"294912, 65536, 49152",50.16,46.11,54.06,50.04,50.22
+PPO,% gap RL-UPF vs RL-PCF (best-so-far),,-19.5,-28.5,-10.2,,

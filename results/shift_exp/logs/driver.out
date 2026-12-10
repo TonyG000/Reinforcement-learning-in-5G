@@ -1,0 +1,93 @@
+27 Nov 18:19 driver start
+28 Nov 09:04 sweep stopped with 13200 rows
+# Step 2: best fixed configuration per condition (mean penalty per window, windows 3-60, mean over seeds)
+
+| condition | seeds | B* | penalty | runner-up | penalty |
+|---|---|---|---|---|---|
+| balanced 0.8 | 5 | `4pc.JSQB-flow|RR|WFQ-pdb|FIFO|late|none` | 9.50 | `4pc.JSQP-flow|RR|WFQ-pdb|FIFO|late|none` | 9.50 |
+| balanced 1.2 | 5 | `1pf|OHOL|SP|FIFO|late|none` | 61.77 | `4pc.JSQB-pkt|RR|SP|FIFO|late|none` | 61.83 |
+| gaming-heavy 1.2 | 5 | `4pc.RR-pkt|RR|SP|FIFO|late|none` | 84.51 | `1pf|OHOL|SP|FIFO|late|none` | 84.51 |
+| video-heavy 1.2 | 5 | `4pc.JSQB-pkt|RR|WFQ-pdb|FIFO|late|none` | 63.48 | `4pc.JSQP-pkt|RR|WFQ-pdb|FIFO|late|none` | 63.49 |
+| voice-video 0.8 | 5 | `1pc|-|WFQ-pdb|FIFO|late|none` | 0.04 | `1pf|OHOL|WFQ-pdb|FIFO|late|none` | 0.04 |
+
+## per scenario
+
+| scenario | B*(pre) | pen@pre | pen@post | B*(post) | pen@post | pen@pre | same queues/inner/drop? |
+|---|---|---|---|---|---|---|---|
+| S1 | `4pc.JSQB-flow|RR|WFQ-pdb|FIFO|late|none` | 9.50 | 89.71 | `1pf|OHOL|SP|FIFO|late|none` | 61.77 | 12.27 | no |
+| S2 | `4pc.RR-pkt|RR|SP|FIFO|late|none` | 84.51 | 72.03 | `4pc.JSQB-pkt|RR|WFQ-pdb|FIFO|late|none` | 63.48 | 99.94 | no |
+| S3 | `1pc|-|WFQ-pdb|FIFO|late|none` | 0.04 | 97.22 | `4pc.RR-pkt|RR|SP|FIFO|late|none` | 84.51 | 5.87 | no |
+| S4 | `4pc.JSQB-pkt|RR|WFQ-pdb|FIFO|late|none` | 63.48 | 0.04 | `1pc|-|WFQ-pdb|FIFO|late|none` | 0.04 | 63.50 | no |
+28 Nov 09:04 distinct non-default bases: 4
+4pc.JSQB-flow|RR|SP|FIFO|late|none
+4pc.RR-pkt|RR|SP|FIFO|late|none
+1pc|-|SP|FIFO|late|none
+4pc.JSQB-pkt|RR|SP|FIFO|late|none
+launched RL-PCF base 4pc.JSQB-flow|RR|SP|FIFO|late|none seed 0 pid 2209015 Sat Nov 28 09:04:11 AM EET 2026
+launched RL-PCF base 4pc.JSQB-flow|RR|SP|FIFO|late|none seed 1 pid 2209031 Sat Nov 28 09:04:11 AM EET 2026
+launched RL-PCF base 4pc.JSQB-flow|RR|SP|FIFO|late|none seed 2 pid 2209047 Sat Nov 28 09:04:11 AM EET 2026
+launched RL-PCF base 4pc.RR-pkt|RR|SP|FIFO|late|none seed 0 pid 2209063 Sat Nov 28 09:04:11 AM EET 2026
+launched RL-PCF base 4pc.RR-pkt|RR|SP|FIFO|late|none seed 1 pid 2209079 Sat Nov 28 09:04:11 AM EET 2026
+launched RL-PCF base 4pc.RR-pkt|RR|SP|FIFO|late|none seed 2 pid 2209095 Sat Nov 28 09:04:11 AM EET 2026
+launched RL-PCF base 1pc|-|SP|FIFO|late|none seed 0 pid 2209111 Sat Nov 28 09:04:11 AM EET 2026
+launched RL-PCF base 1pc|-|SP|FIFO|late|none seed 1 pid 2209127 Sat Nov 28 09:04:11 AM EET 2026
+launched RL-PCF base 1pc|-|SP|FIFO|late|none seed 2 pid 2209143 Sat Nov 28 09:04:11 AM EET 2026
+launched RL-PCF base 4pc.JSQB-pkt|RR|SP|FIFO|late|none seed 0 pid 2209159 Sat Nov 28 09:04:11 AM EET 2026
+launched RL-PCF base 4pc.JSQB-pkt|RR|SP|FIFO|late|none seed 1 pid 2209175 Sat Nov 28 09:04:11 AM EET 2026
+launched RL-PCF base 4pc.JSQB-pkt|RR|SP|FIFO|late|none seed 2 pid 2209191 Sat Nov 28 09:04:11 AM EET 2026
+28 Nov 09:04 running test-only arms
+28 Nov 09:59 test-only arms done
+29 Nov 13:01 driver-b start (resume after reboot)
+launched RL-PCF base 1pc|-|SP|FIFO|late|none seed 0 pid 740230 Sun Nov 29 01:01:38 PM EET 2026
+launched RL-PCF base 1pc|-|SP|FIFO|late|none seed 1 pid 740246 Sun Nov 29 01:01:38 PM EET 2026
+launched RL-PCF base 1pc|-|SP|FIFO|late|none seed 2 pid 740262 Sun Nov 29 01:01:38 PM EET 2026
+launched RL-PCF base 4pc.JSQB-flow|RR|SP|FIFO|late|none seed 0 pid 740278 Sun Nov 29 01:01:38 PM EET 2026
+launched RL-PCF base 4pc.JSQB-flow|RR|SP|FIFO|late|none seed 1 pid 740294 Sun Nov 29 01:01:38 PM EET 2026
+launched RL-PCF base 4pc.JSQB-flow|RR|SP|FIFO|late|none seed 2 pid 740310 Sun Nov 29 01:01:38 PM EET 2026
+launched RL-PCF base 4pc.JSQB-pkt|RR|SP|FIFO|late|none seed 0 pid 740326 Sun Nov 29 01:01:38 PM EET 2026
+launched RL-PCF base 4pc.JSQB-pkt|RR|SP|FIFO|late|none seed 1 pid 740343 Sun Nov 29 01:01:38 PM EET 2026
+launched RL-PCF base 4pc.JSQB-pkt|RR|SP|FIFO|late|none seed 2 pid 740361 Sun Nov 29 01:01:38 PM EET 2026
+launched RL-PCF base 4pc.RR-pkt|RR|SP|FIFO|late|none seed 0 pid 740377 Sun Nov 29 01:01:38 PM EET 2026
+launched RL-PCF base 4pc.RR-pkt|RR|SP|FIFO|late|none seed 1 pid 740394 Sun Nov 29 01:01:38 PM EET 2026
+launched RL-PCF base 4pc.RR-pkt|RR|SP|FIFO|late|none seed 2 pid 740410 Sun Nov 29 01:01:38 PM EET 2026
+29 Nov 13:01 resumed 4 bases x 3 seeds
+29 Nov 13:01 re-running pcf_default arm
+29 Nov 13:31 pcf_default arm done
+30 Nov 19:58 driver-b start (resume after reboot)
+launched RL-PCF base 1pc|-|SP|FIFO|late|none seed 0 pid 114820 Mon Nov 30 07:58:06 PM EET 2026
+launched RL-PCF base 1pc|-|SP|FIFO|late|none seed 1 pid 114836 Mon Nov 30 07:58:06 PM EET 2026
+launched RL-PCF base 1pc|-|SP|FIFO|late|none seed 2 pid 114852 Mon Nov 30 07:58:06 PM EET 2026
+launched RL-PCF base 4pc.JSQB-flow|RR|SP|FIFO|late|none seed 0 pid 114868 Mon Nov 30 07:58:06 PM EET 2026
+launched RL-PCF base 4pc.JSQB-flow|RR|SP|FIFO|late|none seed 1 pid 114884 Mon Nov 30 07:58:06 PM EET 2026
+launched RL-PCF base 4pc.JSQB-flow|RR|SP|FIFO|late|none seed 2 pid 114900 Mon Nov 30 07:58:06 PM EET 2026
+launched RL-PCF base 4pc.JSQB-pkt|RR|SP|FIFO|late|none seed 0 pid 114916 Mon Nov 30 07:58:06 PM EET 2026
+launched RL-PCF base 4pc.JSQB-pkt|RR|SP|FIFO|late|none seed 1 pid 114932 Mon Nov 30 07:58:06 PM EET 2026
+launched RL-PCF base 4pc.JSQB-pkt|RR|SP|FIFO|late|none seed 2 pid 114948 Mon Nov 30 07:58:06 PM EET 2026
+launched RL-PCF base 4pc.RR-pkt|RR|SP|FIFO|late|none seed 0 pid 114964 Mon Nov 30 07:58:06 PM EET 2026
+launched RL-PCF base 4pc.RR-pkt|RR|SP|FIFO|late|none seed 1 pid 114980 Mon Nov 30 07:58:06 PM EET 2026
+launched RL-PCF base 4pc.RR-pkt|RR|SP|FIFO|late|none seed 2 pid 114996 Mon Nov 30 07:58:06 PM EET 2026
+30 Nov 19:58 resumed 4 bases x 3 seeds
+30 Nov 19:58 re-running pcf_default arm
+30 Nov 19:58 pcf_default arm done
+30 Nov 20:01 driver-c start (resume after reboot, trainers launched 30 s apart)
+launched RL-PCF base 1pc|-|SP|FIFO|late|none seed 0 pid 5626 Mon Nov 30 08:01:27 PM EET 2026
+launched RL-PCF base 1pc|-|SP|FIFO|late|none seed 1 pid 5958 Mon Nov 30 08:01:57 PM EET 2026
+launched RL-PCF base 1pc|-|SP|FIFO|late|none seed 2 pid 6275 Mon Nov 30 08:02:27 PM EET 2026
+launched RL-PCF base 4pc.JSQB-flow|RR|SP|FIFO|late|none seed 0 pid 6581 Mon Nov 30 08:02:57 PM EET 2026
+launched RL-PCF base 4pc.JSQB-flow|RR|SP|FIFO|late|none seed 1 pid 6883 Mon Nov 30 08:03:27 PM EET 2026
+launched RL-PCF base 4pc.JSQB-flow|RR|SP|FIFO|late|none seed 2 pid 7166 Mon Nov 30 08:03:57 PM EET 2026
+launched RL-PCF base 4pc.JSQB-pkt|RR|SP|FIFO|late|none seed 0 pid 7428 Mon Nov 30 08:04:27 PM EET 2026
+launched RL-PCF base 4pc.JSQB-pkt|RR|SP|FIFO|late|none seed 1 pid 7705 Mon Nov 30 08:04:57 PM EET 2026
+launched RL-PCF base 4pc.JSQB-pkt|RR|SP|FIFO|late|none seed 2 pid 8047 Mon Nov 30 08:05:27 PM EET 2026
+launched RL-PCF base 4pc.RR-pkt|RR|SP|FIFO|late|none seed 0 pid 8714 Mon Nov 30 08:05:57 PM EET 2026
+launched RL-PCF base 4pc.RR-pkt|RR|SP|FIFO|late|none seed 1 pid 8988 Mon Nov 30 08:06:28 PM EET 2026
+launched RL-PCF base 4pc.RR-pkt|RR|SP|FIFO|late|none seed 2 pid 9260 Mon Nov 30 08:06:58 PM EET 2026
+30 Nov 20:07 resumed 4 bases x 3 seeds
+30 Nov 20:07 re-running pcf_default arm
+30 Nov 20:07 pcf_default arm done
+01 Dec 11:28 training finished
+01 Dec 11:28 scoring new checkpoints on the ramps
+01 Dec 12:59 running RL-PCF (B*-base) arm
+01 Dec 13:08 pcf_base arm done
+01 Dec 13:08 analysis
+01 Dec 13:08 driver-b done: results/shift_exp/analysis/

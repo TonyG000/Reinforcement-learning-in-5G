@@ -1,0 +1,373 @@
+{
+ "thresholds": {
+  "SP_BE_starved": 18.542705066666667,
+  "SP_gaming_loss": 19.542705066666667,
+  "WFQ_gaming_loss": 17.649405232621785,
+  "lam_v_measured": 0.4572949333333334,
+  "task_nominal": {
+   "SP_BE_starved": 18.6,
+   "SP_gaming_loss": 19.6,
+   "WFQ_gaming_loss": 17.7
+  }
+ },
+ "knees": {
+  "SP": {
+   "fit_K": 18.52799999999749,
+   "drop_gt_1pct_at": 17.49019193513867,
+   "miss_gt_1pct_at": 17.544830172674523,
+   "predicted": 19.542705066666667,
+   "be_below_1_at": 19.149207928027206,
+   "be_below_1_predicted": 18.542705066666667
+  },
+  "WFQ": {
+   "fit_K": 17.08499999999829,
+   "drop_gt_1pct_at": NaN,
+   "miss_gt_1pct_at": NaN,
+   "predicted": 17.649405232621785
+  }
+ },
+ "point_failures": [
+  {
+   "rule": "SP",
+   "target": 17.7,
+   "lam_g": 17.6135228,
+   "quantity": "s_g",
+   "measured": 17.38164872,
+   "predicted": 17.6135228,
+   "err": -0.2318740799999972
+  },
+  {
+   "rule": "SP",
+   "target": 18.0,
+   "lam_g": 17.95271701333333,
+   "quantity": "s_g",
+   "measured": 17.611977466666666,
+   "predicted": 17.95271701333333,
+   "err": -0.34073954666666495
+  },
+  {
+   "rule": "SP",
+   "target": 18.5,
+   "lam_g": 18.534077520000004,
+   "quantity": "s_g",
+   "measured": 17.935719253333332,
+   "predicted": 18.534077520000004,
+   "err": -0.598358266666672
+  },
+  {
+   "rule": "SP",
+   "target": 18.5,
+   "lam_g": 18.534077520000004,
+   "quantity": "s_b",
+   "measured": 1.40015568,
+   "predicted": 1.0086275466666668,
+   "err": 0.39152813333333314
+  },
+  {
+   "rule": "SP",
+   "target": 18.6,
+   "lam_g": 18.557682933333332,
+   "quantity": "s_g",
+   "measured": 18.03566605333333,
+   "predicted": 18.557682933333332,
+   "err": -0.5220168800000025
+  },
+  {
+   "rule": "SP",
+   "target": 18.6,
+   "lam_g": 18.557682933333332,
+   "quantity": "s_b",
+   "measured": 1.3325928,
+   "predicted": 0.9850221333333333,
+   "err": 0.3475706666666667
+  },
+  {
+   "rule": "SP",
+   "target": 19.0,
+   "lam_g": 19.117274053333336,
+   "quantity": "s_g",
+   "measured": 18.24909808,
+   "predicted": 19.1154832,
+   "err": -0.8663851200000003
+  },
+  {
+   "rule": "SP",
+   "target": 19.0,
+   "lam_g": 19.117274053333336,
+   "quantity": "s_b",
+   "measured": 1.0178044800000001,
+   "predicted": 0.4272218666666664,
+   "err": 0.5905826133333337
+  },
+  {
+   "rule": "SP",
+   "target": 19.5,
+   "lam_g": 19.425924746666663,
+   "quantity": "s_g",
+   "measured": 18.331072080000002,
+   "predicted": 19.342414533333333,
+   "err": -1.0113424533333308
+  },
+  {
+   "rule": "SP",
+   "target": 19.5,
+   "lam_g": 19.425924746666663,
+   "quantity": "s_b",
+   "measured": 0.84571872,
+   "predicted": 0.20029053333333274,
+   "err": 0.6454281866666673
+  },
+  {
+   "rule": "SP",
+   "target": 19.6,
+   "lam_g": 19.519470719999997,
+   "quantity": "s_g",
+   "measured": 18.444928080000004,
+   "predicted": 19.39456,
+   "err": -0.9496319199999945
+  },
+  {
+   "rule": "SP",
+   "target": 19.6,
+   "lam_g": 19.519470719999997,
+   "quantity": "s_b",
+   "measured": 0.79752288,
+   "predicted": 0.1481450666666671,
+   "err": 0.649377813333333
+  },
+  {
+   "rule": "SP",
+   "target": 20.0,
+   "lam_g": 19.9042604,
+   "quantity": "s_g",
+   "measured": 18.65847730666667,
+   "predicted": 19.542705066666663,
+   "err": -0.8842277599999946
+  },
+  {
+   "rule": "SP",
+   "target": 20.0,
+   "lam_g": 19.9042604,
+   "quantity": "s_b",
+   "measured": 0.7163587199999999,
+   "predicted": 0.0,
+   "err": 0.7163587199999999
+  },
+  {
+   "rule": "SP",
+   "target": 20.5,
+   "lam_g": 20.379638719999996,
+   "quantity": "s_g",
+   "measured": 18.88495826666667,
+   "predicted": 19.542705066666663,
+   "err": -0.6577467999999946
+  },
+  {
+   "rule": "SP",
+   "target": 20.5,
+   "lam_g": 20.379638719999996,
+   "quantity": "s_b",
+   "measured": 0.5606831999999999,
+   "predicted": 0.0,
+   "err": 0.5606831999999999
+  },
+  {
+   "rule": "SP",
+   "target": 21.0,
+   "lam_g": 20.948127386666666,
+   "quantity": "s_g",
+   "measured": 18.99064328,
+   "predicted": 19.542705066666663,
+   "err": -0.5520617866666626
+  },
+  {
+   "rule": "SP",
+   "target": 21.0,
+   "lam_g": 20.948127386666666,
+   "quantity": "s_b",
+   "measured": 0.47611872,
+   "predicted": 0.0,
+   "err": 0.47611872
+  },
+  {
+   "rule": "WFQ",
+   "target": 16.0,
+   "lam_g": 16.006399973333338,
+   "quantity": "s_g",
+   "measured": 15.792590426666667,
+   "predicted": 16.006399973333338,
+   "err": -0.2138095466666705
+  },
+  {
+   "rule": "WFQ",
+   "target": 16.5,
+   "lam_g": 16.493618480000002,
+   "quantity": "s_g",
+   "measured": 16.18369,
+   "predicted": 16.493618480000002,
+   "err": -0.3099284800000035
+  },
+  {
+   "rule": "WFQ",
+   "target": 17.0,
+   "lam_g": 17.06080085333333,
+   "quantity": "s_g",
+   "measured": 16.535293146666667,
+   "predicted": 17.06080085333333,
+   "err": -0.5255077066666622
+  },
+  {
+   "rule": "WFQ",
+   "target": 17.0,
+   "lam_g": 17.06080085333333,
+   "quantity": "s_b",
+   "measured": 2.8439980799999995,
+   "predicted": 2.4819042133333338,
+   "err": 0.36209386666666576
+  },
+  {
+   "rule": "WFQ",
+   "target": 17.5,
+   "lam_g": 17.478706346666666,
+   "quantity": "s_g",
+   "measured": 16.67681232,
+   "predicted": 17.476668603262176,
+   "err": -0.7998562832621765
+  },
+  {
+   "rule": "WFQ",
+   "target": 17.5,
+   "lam_g": 17.478706346666666,
+   "quantity": "s_b",
+   "measured": 2.6847744,
+   "predicted": 2.066036463404488,
+   "err": 0.6187379365955117
+  },
+  {
+   "rule": "WFQ",
+   "target": 17.7,
+   "lam_g": 17.6135228,
+   "quantity": "s_g",
+   "measured": 16.713107573333332,
+   "predicted": 17.575178909644226,
+   "err": -0.862071336310894
+  },
+  {
+   "rule": "WFQ",
+   "target": 17.7,
+   "lam_g": 17.6135228,
+   "quantity": "s_b",
+   "measured": 2.6176180799999997,
+   "predicted": 1.9675261570224412,
+   "err": 0.6500919229775586
+  },
+  {
+   "rule": "WFQ",
+   "target": 18.0,
+   "lam_g": 17.95271701333333,
+   "quantity": "s_g",
+   "measured": 16.814997520000002,
+   "predicted": 17.64940523262178,
+   "err": -0.834407712621779
+  },
+  {
+   "rule": "WFQ",
+   "target": 18.0,
+   "lam_g": 17.95271701333333,
+   "quantity": "s_b",
+   "measured": 2.49875472,
+   "predicted": 1.893299834044882,
+   "err": 0.6054548859551181
+  },
+  {
+   "rule": "WFQ",
+   "target": 18.5,
+   "lam_g": 18.534077520000004,
+   "quantity": "s_g",
+   "measured": 16.96941050666667,
+   "predicted": 17.64940523262178,
+   "err": -0.6799947259551118
+  },
+  {
+   "rule": "WFQ",
+   "target": 18.5,
+   "lam_g": 18.534077520000004,
+   "quantity": "s_b",
+   "measured": 2.36573568,
+   "predicted": 1.893299834044882,
+   "err": 0.4724358459551179
+  },
+  {
+   "rule": "WFQ",
+   "target": 18.6,
+   "lam_g": 18.557682933333332,
+   "quantity": "s_g",
+   "measured": 17.071035306666666,
+   "predicted": 17.64940523262178,
+   "err": -0.5783699259551156
+  },
+  {
+   "rule": "WFQ",
+   "target": 18.6,
+   "lam_g": 18.557682933333332,
+   "quantity": "s_b",
+   "measured": 2.29680528,
+   "predicted": 1.893299834044882,
+   "err": 0.40350544595511817
+  },
+  {
+   "rule": "WFQ",
+   "target": 19.0,
+   "lam_g": 19.117274053333336,
+   "quantity": "s_g",
+   "measured": 17.106555039999996,
+   "predicted": 17.64940523262178,
+   "err": -0.5428501926217848
+  },
+  {
+   "rule": "WFQ",
+   "target": 19.0,
+   "lam_g": 19.117274053333336,
+   "quantity": "s_b",
+   "measured": 2.1591662400000002,
+   "predicted": 1.893299834044882,
+   "err": 0.26586640595511835
+  },
+  {
+   "rule": "WFQ",
+   "target": 19.5,
+   "lam_g": 19.425924746666663,
+   "quantity": "s_g",
+   "measured": 17.120358773333333,
+   "predicted": 17.64940523262178,
+   "err": -0.5290464592884483
+  },
+  {
+   "rule": "WFQ",
+   "target": 19.6,
+   "lam_g": 19.519470719999997,
+   "quantity": "s_g",
+   "measured": 17.193807626666665,
+   "predicted": 17.64940523262178,
+   "err": -0.45559760595511634
+  },
+  {
+   "rule": "WFQ",
+   "target": 20.0,
+   "lam_g": 19.9042604,
+   "quantity": "s_g",
+   "measured": 17.358177466666667,
+   "predicted": 17.64940523262178,
+   "err": -0.2912277659551137
+  }
+ ],
+ "A1_max_excess": -0.07594306666666384,
+ "A1_max_deficit": -0.4117222933333302,
+ "verdicts": {
+  "WFQ knee": false,
+  "SP gaming knee": false,
+  "SP best effort 1 Mbit/s crossing": false,
+  "A1 (never above C - lam_v)": true,
+  "points within 0.2 Mbit/s": false
+ }
+}

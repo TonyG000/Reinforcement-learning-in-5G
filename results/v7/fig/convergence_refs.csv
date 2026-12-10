@@ -1,0 +1,4 @@
+arm,excess_penalty
+threshold heuristic,12.9943
+strict priority (vendor default),14.9983
+best single safe (fixed),13.8507

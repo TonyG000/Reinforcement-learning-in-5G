@@ -1,0 +1,9 @@
+# RL stack for the PCF agent. Install into a DEDICATED venv (see README.md) —
+# do not rely on another project's environment.
+numpy>=1.24
+pandas>=2.0
+gymnasium>=0.29
+stable-baselines3>=2.3
+torch>=2.0
+tqdm>=4.65
+rich>=13.0

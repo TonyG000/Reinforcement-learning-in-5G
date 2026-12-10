@@ -1,0 +1,499 @@
+<title>Scheduling Stage Explained</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --paper:#f6f7f5; --panel:#ffffff; --ink:#1a1e22; --ink2:#4a5058; --muted:#79808a; --rule:#dde1e0;
+  --accent:#1c6a86; --accent-soft:#e2eff3; --why:#9a5b12; --why-soft:#fbf1e3; --found:#2d6b3f; --found-soft:#e6f2e8;
+  --warn:#a33a2c; --warn-soft:#fbe9e6; --code:#eef0ee;
+  --serif:"Source Serif 4", Georgia, "Times New Roman", serif;
+  --sans:"Archivo", "Helvetica Neue", Arial, sans-serif;
+  --mono:"JetBrains Mono", ui-monospace, Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --paper:#15181b; --panel:#1d2125; --ink:#e8eaec; --ink2:#b7bdc4; --muted:#8a929b; --rule:#30363c;
+    --accent:#6cb8d3; --accent-soft:#1b3440; --why:#e0a45a; --why-soft:#33271a; --found:#7cc38e; --found-soft:#1c3024;
+    --warn:#ec8a7c; --warn-soft:#3a211d; --code:#252a2f;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --paper:#15181b; --panel:#1d2125; --ink:#e8eaec; --ink2:#b7bdc4; --muted:#8a929b; --rule:#30363c;
+  --accent:#6cb8d3; --accent-soft:#1b3440; --why:#e0a45a; --why-soft:#33271a; --found:#7cc38e; --found-soft:#1c3024;
+  --warn:#ec8a7c; --warn-soft:#3a211d; --code:#252a2f;
+}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:var(--serif);font-size:17px;line-height:1.62;margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding-inline:20px;padding-block:28px 80px;display:grid;grid-template-columns:230px minmax(0,1fr);gap:48px}
+@media (max-width:900px){.wrap{grid-template-columns:minmax(0,1fr);gap:0}.toc{display:none}}
+.toc{position:sticky;top:calc(env(safe-area-inset-top,0px) + 20px);align-self:start;max-height:calc(100vh - 40px);overflow:auto;font-family:var(--sans);font-size:13.5px;line-height:1.45}
+.toc b{display:block;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.toc a{display:block;color:var(--ink2);text-decoration:none;padding:4px 0 4px 10px;border-left:2px solid var(--rule)}
+.toc a:hover,.toc a:focus-visible{color:var(--accent);border-left-color:var(--accent);outline:none}
+main{min-width:0}
+header.top{border-bottom:1px solid var(--rule);padding-bottom:22px;margin-bottom:10px}
+.eyebrow{font-family:var(--sans);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-weight:600}
+h1{font-family:var(--sans);font-weight:700;font-size:clamp(30px,4.2vw,44px);line-height:1.1;margin:.3em 0 .35em;text-wrap:balance;letter-spacing:-.01em}
+.lede{font-size:19px;color:var(--ink2);max-width:62ch;margin:0}
+h2{font-family:var(--sans);font-weight:700;font-size:27px;line-height:1.2;margin:2.2em 0 .5em;text-wrap:balance;scroll-margin-top:20px}
+h2 .n{color:var(--accent);margin-right:.35em}
+h3{font-family:var(--sans);font-weight:600;font-size:19.5px;margin:1.7em 0 .35em;scroll-margin-top:20px;text-wrap:balance}
+p,li{max-width:68ch}
+p{margin:.65em 0}
+ul,ol{padding-left:1.25em}
+li{margin:.3em 0}
+a{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+a.t{color:inherit;text-decoration:underline dotted var(--accent);text-underline-offset:3px;text-decoration-thickness:1.5px}
+code{font-family:var(--mono);font-size:.84em;background:var(--code);padding:.1em .35em;border-radius:4px}
+strong{font-weight:600}
+.box{border-left:4px solid var(--accent);background:var(--accent-soft);padding:12px 18px;margin:1.2em 0;border-radius:0 6px 6px 0;max-width:72ch}
+.box.why{border-color:var(--why);background:var(--why-soft)}
+.box.found{border-color:var(--found);background:var(--found-soft)}
+.box.warn{border-color:var(--warn);background:var(--warn-soft)}
+.box .lbl{display:block;font-family:var(--sans);font-size:11.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;margin-bottom:2px}
+.box.why .lbl{color:var(--why)} .box.found .lbl{color:var(--found)} .box.warn .lbl{color:var(--warn)} .box .lbl{color:var(--accent)}
+.box p{margin:.35em 0}
+.tw{overflow-x:auto;margin:1.1em 0;max-width:100%}
+table{border-collapse:collapse;font-family:var(--sans);font-size:14.5px;line-height:1.4;min-width:560px;width:100%}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;color:var(--ink2);font-size:12.5px;letter-spacing:.04em;text-transform:uppercase;border-bottom:2px solid var(--ink2)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.hl td{background:var(--found-soft)}
+figure{margin:1.4em 0;background:#fff;border:1px solid var(--rule);border-radius:8px;padding:10px}
+figure img{display:block;width:100%;height:auto}
+figcaption{font-family:var(--sans);font-size:13.5px;color:#4a5058;padding:8px 4px 2px;line-height:1.45}
+dl.gl{margin:0}
+.glgroup{margin:1.6em 0 .4em;font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--rule);padding-bottom:4px;max-width:72ch}
+dl.gl dt{font-family:var(--sans);font-weight:600;font-size:16px;margin-top:1em;scroll-margin-top:20px}
+dl.gl dt small{font-weight:400;color:var(--muted);font-size:13px;margin-left:.4em}
+dl.gl dd{margin:.15em 0 0 0;max-width:68ch}
+.diagram{overflow-x:auto;margin:1.2em 0;background:var(--panel);border:1px solid var(--rule);border-radius:8px;padding:14px}
+.diagram svg{display:block;min-width:640px;width:100%;height:auto}
+.diagram text{font-family:var(--sans);fill:var(--ink)}
+.diagram .sub{fill:var(--muted);font-size:11px}
+.diagram .stage{fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.5}
+.diagram .q{fill:var(--panel);stroke:var(--ink2);stroke-width:1.2}
+.diagram .ln{stroke:var(--ink2);stroke-width:1.4;fill:none}
+.diagram .hot{fill:var(--why-soft);stroke:var(--why);stroke-width:1.5}
+.steps{counter-reset:s;list-style:none;padding:0}
+.steps>li{counter-increment:s;position:relative;padding-left:2.4em;margin:.9em 0}
+.steps>li::before{content:counter(s);position:absolute;left:0;top:.05em;width:1.7em;height:1.7em;border-radius:50%;background:var(--accent);color:var(--paper);font-family:var(--sans);font-weight:700;font-size:.85em;display:grid;place-items:center}
+.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:1.2em 0;max-width:72ch}
+.kv div{background:var(--panel);border:1px solid var(--rule);border-radius:8px;padding:12px 14px}
+.kv b{display:block;font-family:var(--sans);font-size:24px;font-variant-numeric:tabular-nums;color:var(--accent)}
+.kv span{font-family:var(--sans);font-size:13px;color:var(--ink2);line-height:1.35;display:block}
+hr{border:0;border-top:1px solid var(--rule);margin:2.5em 0}
+.files{font-family:var(--mono);font-size:13px;line-height:1.7}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style>
+
+<div class="wrap">
+<nav class="toc" aria-label="Contents">
+  <b>Contents</b>
+  <a href="#short">The short version</a>
+  <a href="#project">1 · What the project is</a>
+  <a href="#pipeline">2 · The three-stage pipeline</a>
+  <a href="#before">3 · Where we were before</a>
+  <a href="#question">4 · This round's question</a>
+  <a href="#method">5 · How we answered it</a>
+  <a href="#fixes">6 · Mistakes caught and fixed</a>
+  <a href="#grid">7 · Findings: the simulator</a>
+  <a href="#hardware">8 · Findings: the real testbed</a>
+  <a href="#rl">9 · Findings: reinforcement learning</a>
+  <a href="#limits">10 · What we don't know yet</a>
+  <a href="#next">11 · Next steps</a>
+  <a href="#glossary">12 · Glossary</a>
+  <a href="#files">13 · Where everything is</a>
+</nav>
+
+<main>
+<header class="top">
+  <div class="eyebrow">5G RL-as-PCF project · scheduling stage · 23 September 2026</div>
+  <h1>The scheduling stage, explained from the ground up</h1>
+  <p class="lede">What we built this round, why each step was taken, what we found, what went wrong on the way, and what to do next. Every technical term is defined in the <a href="#glossary">glossary</a>; dotted-underlined words link to it.</p>
+</header>
+
+<h2 id="short">The short version</h2>
+<p>Our 5G network has to keep two kinds of users happy at the same time: <strong>voice and cloud-gaming users</strong>, who have strict guarantees (a minimum speed, a maximum delay, a maximum loss), and <strong>ordinary internet users</strong> ("best-effort"), who have no guarantee but should still get service. When the link is overloaded, something has to decide whose packets go first. That "something" has three parts: a <a class="t" href="#g-tb">token bucket</a> that limits what enters, <a class="t" href="#g-queue">queues</a> where packets wait, and a <a class="t" href="#g-sched">scheduler</a> that picks which queue sends next.</p>
+<p>The professor asked us to study the scheduler, especially a two-level design: one rule <em>across</em> the three user groups and another rule <em>within</em> each group. We tested every combination of three classic rules (<a class="t" href="#g-fifo">FIFO</a>, <a class="t" href="#g-pq">strict priority</a>, <a class="t" href="#g-rr">round robin</a>) on ten different kinds of traffic, first in a simulator and then on the real testbed, and we also trained a reinforcement-learning agent to choose the scheduler automatically.</p>
+<div class="box found"><span class="lbl">What we found</span>
+<p><strong>1.</strong> One fixed design works for almost every kind of traffic: <em>limit best-effort with the "yellow tier" token bucket → one FIFO queue per group → strict priority across groups (voice first, then gaming, then best-effort)</em>. It meets the guarantees as well as the best possible choice in 118 of 120 traffic samples.</p>
+<p><strong>2.</strong> Across groups, strict priority is best; within a group, a plain shared FIFO is at least as good as round robin; strict priority <em>within</em> a group is always a mistake.</p>
+<p><strong>3.</strong> The catch: strict priority can <em>starve</em> best-effort users (give them nothing for whole seconds). If we forbid that, no single fixed design works any more, and this is exactly where the reinforcement-learning agent helps: it is the only controller that meets the guarantees well without ever starving best-effort, in simulation and on the real hardware.</p>
+<p><strong>4.</strong> The simulator predicts the real testbed well (gaming speed within 0.31 Mbps on average, and the same ranking of designs in every case we tested).</p>
+</div>
+
+<h2 id="project"><span class="n">1</span>What the project is</h2>
+<p>We run a small but real <a class="t" href="#g-5gc">5G core network</a> (Open5GS software) on a lab PC, with emulated phones and an emulated base station (UERANSIM). A second PC plays "the internet": it sends traffic down to the phones. On the downlink path, every packet for a phone passes through the <a class="t" href="#g-upf">UPF</a>, the 5G component that forwards user data, and leaves the UPF on its <a class="t" href="#g-n3">N3 interface</a> towards the base station. We put a deliberate bottleneck there (a speed limit on N3) so that congestion happens and the network has to make choices.</p>
+<p>The phones belong to three <a class="t" href="#g-class">traffic classes</a>:</p>
+<ul>
+  <li><strong>Voice</strong>: tiny (about 0.1 Mbps) but needs very low delay and almost no loss.</li>
+  <li><strong>Gaming</strong> (cloud gaming, like Stadia or GeForce NOW): about 12 Mbps, guaranteed at least 10 Mbps (<a class="t" href="#g-gbr">GBR</a>), delay under 50 ms, loss under 10 %.</li>
+  <li><strong>Best-effort</strong>: everything else (video streaming, downloads), about 20 Mbps each, no guarantee.</li>
+</ul>
+<p>The overall project idea is <strong>"RL as the PCF"</strong>: the <a class="t" href="#g-pcf">PCF</a> is the 5G component that decides policies (for example, how fast a user may send). We want a <a class="t" href="#g-rl">reinforcement-learning</a> agent to make those decisions, so that guaranteed users meet their <a class="t" href="#g-sla">SLA</a> while best-effort users are not needlessly throttled.</p>
+<div class="box why"><span class="lbl">Why a simulator as well as the testbed</span>
+<p>An RL agent needs hundreds of thousands of trials to learn; one trial on the testbed takes about a minute. So we train and explore in a fast <a class="t" href="#g-fluid">simulator</a> of the same network, and use the real testbed to check that the simulator tells the truth. Every result in this document says which of the two it comes from.</p>
+</div>
+
+<h2 id="pipeline"><span class="n">2</span>The three-stage pipeline</h2>
+<p>After the last meeting, the professor framed what happens to a packet as three stages, each with its own design choices:</p>
+<div class="diagram" role="img" aria-label="Diagram: traffic enters token buckets, waits in nine queues grouped by class, and an outer and inner scheduler pick which packet goes to the link.">
+<svg viewBox="0 0 900 330" xmlns="http://www.w3.org/2000/svg">
+  <text x="10" y="24" font-size="13" font-weight="600">Downlink packets for each phone</text>
+  <text x="200" y="24" font-size="13" font-weight="600">Stage 1: token bucket</text>
+  <text x="385" y="24" font-size="13" font-weight="600">Stage 2: queues (FIFO each)</text>
+  <text x="640" y="24" font-size="13" font-weight="600">Stage 3: scheduler</text>
+  <text x="10" y="40" class="sub">voice · gaming · best-effort</text>
+  <text x="200" y="40" class="sub">limits how much best-effort enters</text>
+  <text x="385" y="40" class="sub">one queue per phone, grouped by class</text>
+  <text x="640" y="40" class="sub">inner rule per group, outer rule across</text>
+  <g>
+    <rect x="10" y="70" width="140" height="44" rx="6" class="q"/><text x="22" y="97" font-size="13">voice phones</text>
+    <rect x="10" y="150" width="140" height="44" rx="6" class="q"/><text x="22" y="177" font-size="13">gaming phones</text>
+    <rect x="10" y="230" width="140" height="44" rx="6" class="q"/><text x="22" y="257" font-size="13">best-effort phones</text>
+  </g>
+  <rect x="200" y="226" width="140" height="52" rx="6" class="hot"/><text x="212" y="248" font-size="13">token bucket</text><text x="212" y="266" class="sub">+ yellow tier</text>
+  <path d="M150 92 H385" class="ln"/><path d="M150 172 H385" class="ln"/><path d="M150 252 H200 M340 252 H385" class="ln"/>
+  <g font-size="11">
+    <rect x="385" y="60" width="70" height="20" rx="3" class="q"/><rect x="385" y="84" width="70" height="20" rx="3" class="q"/><rect x="385" y="108" width="70" height="20" rx="3" class="q"/>
+    <rect x="385" y="140" width="70" height="20" rx="3" class="q"/><rect x="385" y="164" width="70" height="20" rx="3" class="q"/><rect x="385" y="188" width="70" height="20" rx="3" class="q"/>
+    <rect x="385" y="220" width="70" height="20" rx="3" class="q"/><rect x="385" y="244" width="70" height="20" rx="3" class="q"/><rect x="385" y="268" width="70" height="20" rx="3" class="q"/>
+    <text x="465" y="98" class="sub">3 voice queues</text><text x="465" y="178" class="sub">3 gaming queues</text><text x="465" y="258" class="sub">3 best-effort queues</text>
+  </g>
+  <rect x="560" y="60" width="60" height="68" rx="6" class="stage"/><text x="570" y="99" font-size="12">inner</text>
+  <rect x="560" y="140" width="60" height="68" rx="6" class="stage"/><text x="570" y="179" font-size="12">inner</text>
+  <rect x="560" y="220" width="60" height="68" rx="6" class="stage"/><text x="570" y="259" font-size="12">inner</text>
+  <path d="M455 94 H560 M455 174 H560 M455 254 H560" class="ln"/>
+  <rect x="680" y="120" width="80" height="110" rx="6" class="stage"/><text x="696" y="170" font-size="13">outer</text><text x="690" y="188" class="sub">rule</text>
+  <path d="M620 94 H650 V150 H680 M620 174 H680 M620 254 H650 V200 H680" class="ln"/>
+  <path d="M760 175 H830" class="ln"/><rect x="830" y="150" width="60" height="50" rx="6" class="q"/><text x="842" y="180" font-size="13">link</text>
+  <text x="560" y="315" class="sub">Each "inner" and the "outer" box is one of: FIFO · strict priority (PQ) · weighted round robin (WRR)</text>
+</svg>
+</div>
+<ol class="steps">
+  <li><strong>Token bucket (admission).</strong> Decides how much of each best-effort user's traffic is let in at all. We studied this stage in the previous round (section 3).</li>
+  <li><strong>Queues.</strong> Where admitted packets wait their turn. Each queue here is a plain <a class="t" href="#g-fifo">FIFO</a> with a fixed size (the testbed's: 128 packets for voice and gaming, 1500 for best-effort). The professor mentioned that a queue could also reorder packets or drop them early (<a class="t" href="#g-aqm">AQM</a>); we agreed to leave that for a later round.</li>
+  <li><strong>Scheduler.</strong> Each time the link can send a packet, the scheduler picks which queue it comes from. This round is about this stage.</li>
+</ol>
+<div class="box"><span class="lbl">The distinction that caused confusion</span>
+<p>"The queue" and "the scheduler" are different things. A queue is a single line of packets; inside one line there is nothing to choose between, so priority or round robin cannot apply there. PQ and round robin are <em>scheduling</em> rules: they choose <em>between</em> lines. In the two-level design they are used twice: the <strong>inner</strong> rule chooses between the queues of one group (for example, between three gaming phones), and the <strong>outer</strong> rule chooses between the groups (voice vs gaming vs best-effort).</p>
+</div>
+
+<h2 id="before"><span class="n">3</span>Where we were before this round</h2>
+<ul>
+  <li><strong>rr3.</strong> The testbed's scheduler until now was "rr3": three queues (voice, gaming, best-effort) with <a class="t" href="#g-rr">round robin</a> across them and round robin across phones inside each. In the new vocabulary, rr3 is outer = round robin, inner = round robin, no admission. It is our "today" baseline.</li>
+  <li><strong>The admission study (token bucket).</strong> We tested 163 token-bucket settings on hundreds of traffic mixes. The winner was the <a class="t" href="#g-yellow">yellow tier</a>: best-effort traffic up to a modest rate goes in normally ("green"); anything above goes into an extra, lowest-priority queue ("yellow") that is sent only when nobody else is waiting. This protects voice and gaming while still using spare capacity for best-effort. We built it on the real testbed with standard Linux tools and it worked.</li>
+  <li><strong>A modified UPF.</strong> We also rebuilt the UPF software itself with a runtime admission-control feature (it reads a settings file while running). It is deployed on the testbed.</li>
+</ul>
+
+<h2 id="question"><span class="n">4</span>This round's question</h2>
+<p>The professor's meeting notes, turned into questions:</p>
+<ol>
+  <li>Which scheduler should we use: FIFO, strict priority, weighted fair queueing, round robin? And in the two-level (9-queue) design, which rule across groups and which within?</li>
+  <li>Traffic should be described as a <a class="t" href="#g-dist">distribution</a>, not as fixed numbers: "for this kind of traffic, this pipeline works best". We need a conclusion per kind of traffic.</li>
+  <li>Should the RL agent choose among these options, or should the choice be hard-coded? The reward should reward meeting SLAs but also not throttle best-effort for no reason.</li>
+</ol>
+<p>Before starting, we agreed the scope together: test every outer × inner combination with its settings; keep the token bucket at two settings (off, and the yellow tier found last round); keep queues as plain FIFOs; ten traffic kinds with 12 random samples each; check the best designs on the real testbed; and do a full RL study at the end.</p>
+
+<h2 id="method"><span class="n">5</span>How we answered it, step by step</h2>
+
+<h3>5.1 Build every scheduler in the simulator</h3>
+<p><strong>What:</strong> we wrote the two-level scheduler into the simulator. Each level can be:</p>
+<ul>
+  <li><strong>FIFO</strong>: no separation; whoever sends more gets more.</li>
+  <li><strong>PQ (strict priority)</strong>: a fixed order; a lower group is served only when every higher group has nothing waiting. Two orders tested (voice > gaming > best-effort, and gaming > voice > best-effort), each with and without a <a class="t" href="#g-floor">10 % floor</a> reserved for best-effort.</li>
+  <li><strong>WRR (weighted round robin)</strong>: take turns, with weights; four weight settings tested (1:1:1, 1:2:1, 1:4:1, 2:4:1 for voice:gaming:best-effort).</li>
+</ul>
+<p>That gives <strong>27 schedulers</strong>, times 2 token-bucket settings = <strong>54 complete pipelines</strong>.</p>
+<p><strong>Why:</strong> we cannot test on hardware everything we want to compare, and we need to compare all options on the same traffic to be fair.</p>
+<p><strong>Check:</strong> 11 automatic tests, written from hand calculations (for example: strict priority must give the lower class exactly nothing when the higher class alone fills the link; the rr3 design must give exactly the same numbers as the older, already-validated simulator code).</p>
+
+<h3>5.2 Describe traffic as distributions</h3>
+<p><strong>What:</strong> a <em>traffic model</em> is a recipe that draws random traffic situations. Each draw picks: how many phones (5–14), how they split between voice, gaming and best-effort (drawn from a <a class="t" href="#g-dirichlet">Dirichlet</a> distribution, so the ratio itself is random around a typical value), how overloaded the link is (<a class="t" href="#g-rho">ρ</a>), and what the traffic looks like over time (steady, on/off bursts, heavy-tailed bursts, or <a class="t" href="#g-trace">real recorded traces</a>: Netflix, Amazon Prime, downloads from a real 5G network, and real cloud-gaming sessions recorded every 10 ms).</p>
+<p>We defined ten models: balanced smooth, balanced bursty, gaming-heavy smooth, gaming-heavy bursty, best-effort-heavy streaming, best-effort-heavy downloads, voice-heavy, light load, and two with a <a class="t" href="#g-heavy">heavy hitter</a> (one phone sending 2–6 times more than the others). Each model gets 12 random draws, so <strong>120 traffic situations</strong>.</p>
+<p><strong>Why:</strong> the professor asked for conclusions "for this distribution, this pipeline", and a conclusion drawn from one fixed number (say, exactly 2 gaming phones) might not hold for 3. Sampling 12 situations per model shows whether a conclusion is robust.</p>
+
+<h3>5.3 Run everything against everything (the grid)</h3>
+<p><strong>What:</strong> every pipeline on every traffic situation, twice with different random seeds, 65 simulated seconds each: <strong>12,960 simulation runs</strong>. For each situation we find the <a class="t" href="#g-oracle">oracle</a>: the pipeline that did best in that particular situation. Then we ask how close each <em>fixed</em> pipeline comes to the oracle across all situations. The gap is called <a class="t" href="#g-regret">regret</a>.</p>
+<p><strong>How "best" is judged</strong> (fixed before running, so we could not tune it to the results):</p>
+<ol>
+  <li>First, the SLA: the <a class="t" href="#g-worstue">worst-UE SLA score</a>, from 0 (the SLA badly missed) to 1 (fully met). Any pipeline within 0.02 of the best score counts as meeting it as well as possible (<a class="t" href="#g-eps">ε</a>).</li>
+  <li>Among those, the one that delivers the most best-effort traffic wins.</li>
+  <li>We also record <a class="t" href="#g-starve">starvation</a>: the worst single second for best-effort users.</li>
+</ol>
+<div class="box why"><span class="lbl">Why this order</span>
+<p>The guarantees for voice and gaming are contractual; best-effort is the thing we should not waste. Putting the SLA first and best-effort second matches the project goal "meet SLAs without always throttling best-effort".</p>
+</div>
+
+<h3>5.4 Rebuild the winners on the real testbed</h3>
+<p><strong>What:</strong> Linux has a traffic-control tool, <a class="t" href="#g-tc">tc</a>, with building blocks that match our rules: <code>prio</code> (strict priority), <code>drr</code> (<a class="t" href="#g-drr">deficit round robin</a>), <code>htb</code> (rate limits with priorities, used for the priority-with-floor design) and <code>pfifo</code> (a FIFO queue). We wrote code that builds any of our 54 pipelines as a tc tree on the UPF's N3 interface, including the yellow tier.</p>
+<p>Then we picked four traffic situations from the grid and replayed them on the testbed: the same number of phones, the same load, and the same traffic shapes (a small program on the second PC sends each phone its own recorded trace or on/off pattern). Each of four pipelines ran 3 times for 40 seconds. Next to each measurement we put the simulator's prediction for <em>exactly the same input</em>.</p>
+<p><strong>Why:</strong> a conclusion from a simulator only counts if the simulator agrees with reality. Hardware also finds things a model cannot know about (section 6 lists several).</p>
+
+<h3>5.5 Train and test a reinforcement-learning agent</h3>
+<p><strong>What:</strong> an <a class="t" href="#g-rl">RL</a> <a class="t" href="#g-agent">agent</a> that, every 5 seconds, looks at what the network is doing and picks one of the 54 pipelines. Details in section 9.</p>
+<p><strong>Why:</strong> to answer "RL or hard-code?" with evidence instead of opinion, and because you asked for thorough RL testing after the other tasks. We tested it the same way we would test any claim: several independent training runs, fresh traffic it never trained on, two whole traffic models it never saw, simpler rules to beat, and a final run on the real testbed.</p>
+
+<h2 id="fixes"><span class="n">6</span>Mistakes caught and fixed along the way</h2>
+<p>Several first results were wrong for reasons that had nothing to do with scheduling. Each was found by checking whether a number made physical sense, fixed at the root, and the affected runs repeated. They are listed because each one would have changed the conclusion.</p>
+
+<h3>In the simulator's scoring</h3>
+<ul>
+  <li><strong>The class-average score hid starved phones.</strong> The first score looked at each class as a whole (average speed per gaming phone). If an inner rule gave one gaming phone everything and another nothing, the average looked fine. That made the inner rule invisible by construction. <em>Fix:</em> score the <strong>worst</strong> phone instead (<a class="t" href="#g-worstue">worst-UE score</a>). A test now proves the new score catches this case.</li>
+  <li><strong>Phones could send beyond their contract.</strong> In reality each guaranteed phone is capped by the UPF at its <a class="t" href="#g-mbr">MBR</a> (20 Mbps for gaming). The simulator had no cap, so a greedy phone's excess simply went through. <em>Fix:</em> added that cap, and only count loss on traffic within the cap as an SLA violation.</li>
+  <li><strong>"FIFO across everything" was modelled wrongly.</strong> A single FIFO on hardware is one shared line with one shared buffer. The simulator kept separate buffers per class, so it predicted 20 ms delay where hardware measured about 100 ms. <em>Fix:</em> one pooled buffer; the prediction became 107 ms vs 102 ms measured.</li>
+</ul>
+
+<h3>On the testbed</h3>
+<ul>
+  <li><strong>Voice was losing 9 % on an idle network.</strong> The voice MBR (128 kbps) counts packet headers, and our 120 kbps voice stream plus headers exceeded it, so the UPF itself dropped voice packets. Runs now use 100 kbps voice (0 % loss). Earlier results were only scored on gaming, so they stand.</li>
+  <li><strong>A rate-limit tree could not share capacity.</strong> In <code>htb</code>, classes that do not hang under a common parent cannot borrow unused capacity, so gaming was pinned at a tiny guaranteed rate and got nothing. <em>Fix:</em> added the parent class; the result then matched the simulator (best-effort 16.65 vs 16.59 Mbps).</li>
+  <li><strong>All gaming phones replayed the same recording, in sync.</strong> Their bursts stacked up (five phones bursting together) and overloaded the link. The simulator gives each phone its own session. <em>Fix:</em> each phone replays a different window of the recordings.</li>
+  <li><strong>The simulator and testbed were fed different inputs.</strong> The testbed replayed busy gameplay windows (average 12 Mbps) while the simulator drew random windows including menus and loading screens (average 9.8 Mbps), and the on/off patterns had different timing. <em>Fix:</em> the simulator now replays exactly what the testbed sent. Agreement went from roughly 2 Mbps off to 0.31 Mbps.</li>
+  <li><strong>The measurement script silently aborted</strong> whenever a class had no iperf flow (a shell safety setting), and a <strong>rate of zero</strong> is invalid for tc's policer in cells where gaming alone fills the link. Both fixed.</li>
+  <li><strong>A false alarm about the UPF's socket.</strong> A counter called <code>SndbufErrors</code> suggested the UPF was dropping packets before the scheduler. We found it counts exactly the scheduler's own drops (Linux reports a queue drop back to the sender that way), so it was not a separate problem. We had already enlarged the UPF's send buffer; that change is harmless and stays.</li>
+</ul>
+
+<h2 id="grid"><span class="n">7</span>Findings: the simulator</h2>
+
+<div class="kv">
+  <div><b>118 / 120</b><span>traffic draws where the single fixed winner matches the best possible SLA</span></div>
+  <div><b>4.3 pts</b><span>best-effort it gives up versus the best choice per draw</span></div>
+  <div><b>12,960</b><span>simulation runs: 120 draws × 54 pipelines × 2 seeds</span></div>
+  <div><b>71 %</b><span>best any fixed pipeline reaches if best-effort may never starve</span></div>
+</div>
+
+<h3>7.1 Which pipeline for which traffic</h3>
+<figure><img src="img/fig23.png" alt="Heat map of 10 traffic models by 14 pipeline families; strict priority across groups with FIFO within is at or near 100 percent in every row.">
+<figcaption>Figure 1 (simulator). Rows: the ten traffic models. Columns: pipeline families, left half without the token bucket, right half with the yellow tier. Each cell: the share of that model's 12 draws where the family matches the best possible SLA (big number, darker = more), and the best-effort delivered (small number). The "PQ / FIFO" columns are green in every row.</figcaption></figure>
+<div class="tw"><table>
+<thead><tr><th>Traffic model</th><th>Best fixed pipeline</th><th class="num">Draws at best SLA</th><th class="num">Best-effort delivered</th><th class="num">rr3 today, SLA score</th></tr></thead>
+<tbody>
+<tr><td>balanced, smooth</td><td>yellow + round robin / FIFO</td><td class="num">100 %</td><td class="num">35 %</td><td class="num">0.41</td></tr>
+<tr><td>balanced, bursty</td><td>yellow + priority / FIFO</td><td class="num">100 %</td><td class="num">54 %</td><td class="num">0.67</td></tr>
+<tr><td>gaming-heavy, smooth</td><td>yellow + round robin / FIFO</td><td class="num">100 %</td><td class="num">9 %</td><td class="num">0.00</td></tr>
+<tr><td>gaming-heavy, bursty</td><td>priority / FIFO</td><td class="num">83 %</td><td class="num">25 %</td><td class="num">0.25</td></tr>
+<tr><td>best-effort-heavy, streaming</td><td>yellow + one FIFO</td><td class="num">100 %</td><td class="num">74 %</td><td class="num">1.00</td></tr>
+<tr><td>best-effort-heavy, downloads</td><td>yellow + one FIFO</td><td class="num">100 %</td><td class="num">74 %</td><td class="num">1.00</td></tr>
+<tr><td>voice-heavy</td><td>yellow + priority / FIFO</td><td class="num">100 %</td><td class="num">49 %</td><td class="num">0.85</td></tr>
+<tr><td>gaming heavy hitter</td><td>priority / FIFO</td><td class="num">100 %</td><td class="num">77 %</td><td class="num">0.64</td></tr>
+<tr><td>best-effort heavy hitter</td><td>yellow + one FIFO</td><td class="num">100 %</td><td class="num">68 %</td><td class="num">1.00</td></tr>
+<tr><td>light load, bursty</td><td>yellow + one FIFO</td><td class="num">100 %</td><td class="num">86 %</td><td class="num">0.92</td></tr>
+</tbody></table></div>
+<p><strong>How to read it.</strong> "Priority / FIFO" means outer = strict priority (voice > gaming > best-effort), inner = FIFO. Three patterns:</p>
+<ul>
+  <li>When gaming or voice is under pressure (balanced bursty, gaming-heavy, voice-heavy, heavy hitter), <strong>strict priority across groups</strong> is needed: it is the only rule that fully protects the guaranteed classes from best-effort bursts.</li>
+  <li>When best-effort dominates or the load is light, the guaranteed classes are never at risk, so <strong>one shared FIFO</strong> (with the yellow tier) is best: one big buffer absorbs bursts and best-effort gets the most.</li>
+  <li>When traffic is smooth, round robin ties with priority and keeps slightly more best-effort.</li>
+</ul>
+<p>Gaming-heavy bursty traffic is the one case nothing fully fixes (83 %): the gaming phones alone send more than the link can carry, so no scheduler can meet everyone's guarantee.</p>
+<p>Today's rr3 scores badly wherever gaming is under pressure (0.00–0.67), because round robin gives best-effort a full equal turn even when gaming needs it.</p>
+
+<h3>7.2 One pipeline for (almost) everything</h3>
+<figure><img src="img/fig24.png" alt="Bar charts per traffic model comparing the per-draw oracle, the global fixed pipeline, the per-model best and rr3.">
+<figcaption>Figure 2 (simulator). Left: SLA score; right: best-effort delivered. The global fixed pipeline (green) is nearly as high as the per-draw oracle (black) on the SLA everywhere; rr3 (grey) is far below wherever gaming is pressured.</figcaption></figure>
+<p>If we had to pick <strong>one</strong> pipeline and never change it: yellow tier + priority across groups + FIFO within groups. It matches the best SLA in 98 % of draws and gives up 4.3 percentage points of best-effort on average. Picking the best pipeline per traffic model would recover most of those 4.3 points (mainly by switching to one FIFO when best-effort dominates), but it does not improve the SLA.</p>
+
+<h3>7.3 What each choice costs</h3>
+<figure><img src="img/fig25.png" alt="Bar charts of average SLA regret by outer policy, inner policy and admission.">
+<figcaption>Figure 3 (simulator). Average SLA regret (how far below the best, 0 = none) for each choice, averaged over all the other choices. Smaller is better.</figcaption></figure>
+<ul>
+  <li><strong>Across groups:</strong> priority 0.06, round robin 0.12, FIFO 0.33. Priority is best because it is the only rule that lets gaming take the whole link during its bursts.</li>
+  <li><strong>Within a group:</strong> FIFO 0.10, round robin 0.10, priority 0.15. A shared FIFO is as good as round robin, and in 9 % of draws it is strictly better: one shared buffer can absorb one phone's burst, while round robin splits the buffer into small per-phone pieces that overflow. Priority within a group is always worse because it favours one phone of the same class over another for no reason.</li>
+  <li><strong>Admission:</strong> without the token bucket 0.19, with the yellow tier 0.04. The first stage matters as much as the scheduler.</li>
+</ul>
+<div class="box"><span class="lbl">About round robin within a group</span>
+<p>Round robin within a group is meant to protect phones from a greedy neighbour. We tested that directly with the heavy-hitter models. Once each phone is capped at its contract (MBR), as the real UPF does, a greedy phone can only take so much, and FIFO and round robin come out nearly the same. Round robin's protection would matter more for phones without a cap.</p>
+</div>
+
+<h3>7.4 The catch: starvation</h3>
+<figure><img src="img/fig26.png" alt="Bars per traffic model: share of draws at best SLA for the best pipeline overall versus the best pipeline that never starves best-effort.">
+<figcaption>Figure 4 (simulator). Green: the best fixed pipeline when starvation is allowed. Orange: the best fixed pipeline that keeps at least 5 % of best-effort flowing in every second. Where the orange bar is lower, protecting guaranteed users and never starving best-effort pull against each other.</figcaption></figure>
+<p>Strict priority has a known weakness: a lower class can get <strong>nothing</strong> while higher classes are busy. In our runs the winning pipeline's worst second delivered 0 % of best-effort. If we add the rule "best-effort must get at least 5 % in every second", the best single fixed pipeline only reaches the best SLA in 71 % of draws, and the best safe choice now depends on the traffic (priority with a floor, one FIFO, or weighted round robin). Nothing can do both for gaming-heavy bursty traffic.</p>
+<div class="box found"><span class="lbl">Why this matters</span>
+<p>This is the point where "hard-code it" stops working and a controller that adapts to the traffic has something to gain. It set up the RL question in section 9.</p>
+</div>
+
+<h2 id="hardware"><span class="n">8</span>Findings: the real testbed</h2>
+<figure><img src="img/fig27.png" alt="Three columns of bar charts per cell: gaming throughput, gaming loss and best-effort share, measured bars with model diamonds.">
+<figcaption>Figure 5 (testbed). Four traffic situations (rows), four pipelines each. Bars: measured on the real UPF (average of 3 runs). Diamonds: the simulator's prediction for the same input. Columns: gaming speed per phone, gaming loss, best-effort share delivered.</figcaption></figure>
+<ul>
+  <li><strong>Every design can be built with standard Linux tools</strong> on the real UPF, including the yellow tier as a fourth, lowest class.</li>
+  <li><strong>The simulator agrees with the hardware:</strong> gaming speed within 0.31 Mbps on average over 16 cases, best-effort mostly within 5–10 points, and the pipelines rank in the same order in every situation. The main gap: under very bursty gaming, the simulator underestimates gaming loss by 1.2–1.5 times. That is a known limit of a simulator that works in 10 ms steps rather than packet by packet.</li>
+  <li><strong>The ranking holds on hardware:</strong> for example, in the balanced bursty situation gaming gets 10.3 Mbps under priority, 8.6 under a single FIFO, and 7.2 under today's rr3 (with 42 % loss).</li>
+</ul>
+<div class="box warn"><span class="lbl">An unexplained effect</span>
+<p>When strict priority keeps a large best-effort queue permanently full, the testbed sometimes adds 25–35 ms of delay to <em>every</em> class, even voice, which should wait for nobody. It is intermittent (three identical runs gave 37.5, 30.5 and 7.0 ms). It is not the UPF's socket, its input queue, or its CPU. It disappears when the yellow tier keeps the best-effort queue short, which the winning design already does. The practical rule: pair strict priority with a limited best-effort queue. The cause is still open (section 10).</p>
+</div>
+
+<h2 id="rl"><span class="n">9</span>Findings: reinforcement learning</h2>
+<h3>9.1 What we built</h3>
+<ul>
+  <li><strong>The decision.</strong> Every 5 seconds, pick one of the 54 pipelines. The simulator switches to it on the fly, keeping whatever is already queued.</li>
+  <li><strong>What the agent sees</strong> (the <a class="t" href="#g-obs">observation</a>, 23 numbers): the share of phones in each class and how many there are, how loaded the link was in the last 5 s, gaming loss and delay, how bursty gaming and best-effort were, how much best-effort got through (overall and in its worst second), the worst phone's SLA score, how full each queue is, and which pipeline is currently active. All of these can be measured on a real network.</li>
+  <li><strong>What it is rewarded for</strong> (the <a class="t" href="#g-reward">reward</a>): worst-phone SLA score + 0.25 × best-effort share − a penalty if best-effort drops below 5 % in any second. The 0.25 says the SLA matters four times more than best-effort, and the penalty makes starvation costly.</li>
+  <li><strong>How it learns:</strong> <a class="t" href="#g-ppo">PPO</a>, a standard RL algorithm, for 300,000 decisions (about 30 minutes each), on traffic drawn from 8 of the 10 traffic models. Voice-heavy and gaming heavy hitter were <a class="t" href="#g-heldout">held out</a> to test whether it generalises.</li>
+  <li><strong>Ten agents:</strong> 5 independent <a class="t" href="#g-seed">training seeds</a> of the main design (to check the result isn't luck), 3 trained without the starvation penalty, and 2 trained with a small random extra loss that imitates the testbed's radio (to test robustness).</li>
+</ul>
+<h3>9.2 What we compared it with</h3>
+<ul>
+  <li><strong>Global winner:</strong> the one fixed pipeline from section 7 (yellow + priority/FIFO).</li>
+  <li><strong>Safe fixed:</strong> the best fixed pipeline that never starves best-effort.</li>
+  <li><strong>rr3:</strong> today's design.</li>
+  <li><strong>Lookup table:</strong> the best pipeline for each traffic model, taken from the grid. This baseline is deliberately generous: it is <em>told</em> which traffic model it is facing, which a real network never knows.</li>
+  <li><strong>Best fixed per episode:</strong> all 54 pipelines tried on the same traffic, best one kept. This is an upper reference ("oracle"), not something that could run live.</li>
+</ul>
+<h3>9.3 Results</h3>
+<figure><img src="img/fig28.png" alt="Bar charts of mean reward for fixed rules, lookups, the per-episode best fixed pipeline and three agent variants, on training and held-out traffic models.">
+<figcaption>Figure 6 (simulator). Average reward per 5-second decision, higher is better. Left: fresh traffic from the 8 training models. Right: the 2 models never seen in training. Agent bars are the average over training seeds; whiskers show the best and worst seed.</figcaption></figure>
+<div class="tw"><table>
+<thead><tr><th>Controller</th><th class="num">Reward, trained models</th><th class="num">Reward, unseen models</th><th class="num">Runs that starved best-effort</th></tr></thead>
+<tbody>
+<tr><td>Best fixed per episode (oracle reference)</td><td class="num">1.008</td><td class="num">1.110</td><td class="num">3–4 %</td></tr>
+<tr class="hl"><td><strong>Agent</strong> (5 seeds: average [worst, best])</td><td class="num">0.982 [0.973, 0.995]</td><td class="num">1.089 [1.048, 1.104]</td><td class="num">0–1 %</td></tr>
+<tr><td>Lookup table, starvation-safe (told the traffic model)</td><td class="num">0.919</td><td class="num">1.104</td><td class="num">0 %</td></tr>
+<tr><td>Global winner (yellow + priority / FIFO)</td><td class="num">0.855</td><td class="num">1.056</td><td class="num">12–29 %</td></tr>
+<tr><td>rr3 today</td><td class="num">0.790</td><td class="num">0.948</td><td class="num">0 %</td></tr>
+</tbody></table></div>
+<ul>
+  <li><strong>When starvation counts,</strong> the agent beats every rule that could actually run, including the lookup table that is told the traffic model (0.982 vs 0.919). On the two traffic models it never saw, it ties that lookup (1.089 vs 1.104, within the spread between seeds) without being told anything about the traffic.</li>
+  <li><strong>When only the SLA counts</strong> (agents trained without the penalty): the agent reaches 1.059 against the global winner's 1.066. It learns to do what the fixed rule already does, and gains nothing.</li>
+  <li><strong>The trade-off:</strong> the agent's worst-phone SLA score (0.83) is lower than the starving winner's (0.94). It gives up some SLA margin to never starve best-effort, which is exactly what its reward asks for.</li>
+  <li>The agents trained with the extra random loss behaved like the main ones (0.975 / 1.100).</li>
+</ul>
+<h3>9.4 On the real testbed (closed loop)</h3>
+<p>Finally, the trained agent ran live on the testbed: every 5 seconds it read the UPF's counters, built the same 23 numbers, chose a pipeline, and the tc tree was rebuilt when the choice changed.</p>
+<div class="tw"><table>
+<thead><tr><th>Situation</th><th>Agent</th><th>Lookup table (told the model)</th><th>Global winner</th></tr></thead>
+<tbody>
+<tr><td>light load, bursty</td><td><strong>reward 1.17–1.19</strong>; SLA met; best-effort 69–75 %, never below 25 % in any second</td><td>0.18–0.20; SLA met, but a second with 0 % best-effort</td><td>0.17–0.19; same starvation</td></tr>
+<tr><td>balanced, bursty</td><td><strong>0.086</strong>; best-effort 35 %, worst second 18 %</td><td>0.074; best-effort 30 %, worst second 18 %</td><td>−0.99 / −0.66; best-effort 5 %, starved</td></tr>
+</tbody></table></div>
+<p>The agent was the only controller that never starved best-effort on the real hardware. In the balanced situation nobody meets the gaming SLA, because the gaming phones alone send more than the link carries; there the agent simply keeps the most best-effort flowing.</p>
+<div class="box found"><span class="lbl">The answer to "RL or hard-code?"</span>
+<p><strong>If the only goal is the SLA: hard-code</strong> the pipeline (yellow + priority across groups + FIFO within). A learned agent adds nothing.</p>
+<p><strong>If best-effort must never be starved: use the learned chooser.</strong> No fixed pipeline or lookup table does both well; the agent does, in simulation and on the testbed, and it works on traffic it never trained on.</p>
+</div>
+
+<h2 id="limits"><span class="n">10</span>What we don't know yet (limits, stated honestly)</h2>
+<ul>
+  <li><strong>The sporadic 25–35 ms delay</strong> under strict priority with a full best-effort queue (section 8) is unexplained.</li>
+  <li><strong>Switching has a cost the simulator ignores.</strong> The agent switched pipelines 5–6 times per testbed run, and every switch rebuilds the tc tree, which throws away queued packets.</li>
+  <li><strong>The simulator is a "fluid" model</strong> in 10 ms steps. It cannot tell weighted round robin from weighted fair queueing (they differ only packet by packet), and it underestimates loss under very sharp bursts by 1.2–1.5 times.</li>
+  <li><strong>Hardware tests are small:</strong> at most 9 phones per situation (the emulator gives us 24–30 working phones, split across classes and port ranges), 4 situations, 3 runs each.</li>
+  <li><strong>One simulator "safe" pipeline was not safe on hardware:</strong> the single FIFO had a second with 0 % best-effort on the testbed, which the simulator had not predicted.</li>
+  <li><strong>Out of scope this round:</strong> what happens inside a queue (AQM, reordering), queue sizes as a choice, and more than three classes.</li>
+</ul>
+
+<h2 id="next"><span class="n">11</span>Next steps</h2>
+<p>In the order I would do them, with the reason for each.</p>
+<ol class="steps">
+  <li><strong>Present the conclusion table and the RL verdict to the professor.</strong> They answer the three questions from the meeting (section 4). Materials: slides 26–29 of the deck, this document, <code>report/scheduler_conclusions.md</code>.</li>
+  <li><strong>Make switching cheap and count its cost.</strong> Change tc settings in place (<code>tc class change</code>) instead of rebuilding the tree, add the switching cost to the simulator, and retrain the agent with a minimum time between switches. Why: it is the biggest gap between how the agent is trained and how it runs.</li>
+  <li><strong>Find the cause of the sporadic delay.</strong> Measure where the extra time is spent (UPF, base-station emulator, phone emulator) with per-second counters, and test strict priority built with <code>htb</code> instead of <code>prio</code>. Why: it is the one hardware result we cannot explain.</li>
+  <li><strong>Treat starvation as a hard rule, not a penalty</strong> (<a class="t" href="#g-saferl">safe RL</a>, which the professor mentioned). Why: a penalty only discourages starvation; a constraint guarantees it, which is a stronger claim.</li>
+  <li><strong>Scale the hardware tests:</strong> more phones per situation and more situations, including the heavy-hitter cases, so each hardware conclusion rests on more than four situations.</li>
+  <li><strong>Inside-the-queue policies:</strong> add AQM (for example CoDel) to best-effort queues and let queue sizes be a choice. Why: the professor listed the queue itself as a design stage; this round kept it fixed.</li>
+  <li><strong>The "gym" framing and hardware limits:</strong> package the simulator, the traffic models and the 54-pipeline menu as a tool others can use, and add real device limits (for example, P4/Tofino switches allow at most 8 queues per port) to restrict the menu. Why: that is the professor's framing of the paper.</li>
+  <li><strong>A second use case:</strong> data-center traffic traces (for example, Google's), as the professor suggested, to show the method is not specific to 5G. More cloud-gaming recordings are also available (the UNSW dataset, 531 sessions); downloading them was started but not finished.</li>
+</ol>
+
+<h2 id="glossary"><span class="n">12</span>Glossary</h2>
+
+<div class="glgroup">The 5G network</div>
+<dl class="gl">
+<dt id="g-5gc">5G core network <small>(5GC)</small></dt><dd>The software "brain" of a mobile network, behind the radio base stations. We use Open5GS, an open-source implementation, running on Kubernetes on the lab PC.</dd>
+<dt id="g-ue">UE <small>(User Equipment)</small></dt><dd>A phone or device. Ours are emulated by UERANSIM; up to 30 run on the testbed.</dd>
+<dt id="g-gnb">gNB</dt><dd>The 5G base station (the radio tower). Also emulated by UERANSIM.</dd>
+<dt id="g-upf">UPF <small>(User Plane Function)</small></dt><dd>The 5G component that forwards users' actual data packets between the internet and the base station. Every downlink packet passes through it, so it is where we queue and schedule.</dd>
+<dt id="g-pcf">PCF <small>(Policy Control Function)</small></dt><dd>The 5G component that decides per-user policies, such as speed limits. The project's big idea is an RL agent acting as the PCF.</dd>
+<dt id="g-n3">N3 interface</dt><dd>The connection from the UPF to the base station. We put the deliberate bottleneck (a speed limit) and all the scheduling here. Packets on N3 are wrapped in GTP-U headers, which is why a 512-byte payload becomes 590 bytes on the wire.</dd>
+<dt id="g-class">Traffic class</dt><dd>A group of users with the same kind of service: voice, gaming or best-effort. In 5G terms each is a separate QoS flow with its own identifier (QFI).</dd>
+<dt id="g-gbr">GBR <small>(Guaranteed Bit Rate)</small></dt><dd>A minimum speed the network promises a flow. Voice (64 kbps) and gaming (10 Mbps) have one; best-effort does not.</dd>
+<dt id="g-mbr">MBR <small>(Maximum Bit Rate)</small></dt><dd>A speed cap per flow, enforced by the UPF. Gaming 20 Mbps, voice 128 kbps. Traffic above the MBR is not owed to the user.</dd>
+<dt id="g-be">Best-effort</dt><dd>Traffic without any guarantee (streaming, downloads). It gets whatever is left. The goal is to not starve it needlessly.</dd>
+<dt id="g-sla">SLA <small>(Service Level Agreement)</small></dt><dd>The promise to a guaranteed user, in three numbers: at least the GBR speed, delay below a budget (gaming 50 ms, voice 100 ms; called the PDB, packet delay budget), and loss below a tolerance (gaming 10 %, voice 2 %).</dd>
+<dt id="g-rho">ρ <small>(rho, load)</small></dt><dd>Average traffic offered divided by link capacity. ρ = 1.3 means 30 % more traffic arrives than the link can carry, so something must wait or be dropped.</dd>
+<dt id="g-residual">Residual capacity</dt><dd>The link capacity left over after the guaranteed classes' average demand. The token bucket's rate is set as a fraction of it (for example 0.5 × residual).</dd>
+</dl>
+
+<div class="glgroup">The three stages</div>
+<dl class="gl">
+<dt id="g-tb">Token bucket</dt><dd>A rate limiter. Imagine a bucket that fills with tokens at a fixed rate and holds at most a set number (its depth). Each byte sent spends a token; if there are no tokens, the byte is either dropped (<em>policing</em>) or held back until tokens arrive (<em>shaping</em>). The depth decides how large a burst can pass at once.</dd>
+<dt id="g-yellow">Yellow tier <small>(three-colour token bucket)</small></dt><dd>Our winning admission design from last round. Best-effort traffic within the bucket is "green" and joins its normal queue. Traffic above the bucket is "yellow" and goes to an extra queue that is served only when every other queue is empty. So spare capacity is still used, but yellow traffic can never delay anyone else.</dd>
+<dt id="g-queue">Queue</dt><dd>A waiting line of packets in front of the link. It has a maximum size (buffer); when full, new packets are dropped (tail drop). A long queue means long delay.</dd>
+<dt id="g-fifo">FIFO <small>(First In, First Out)</small></dt><dd>The simplest queue and the simplest scheduler: packets leave in the order they arrived, with no distinction between users. As a scheduler across users, whoever sends more gets more.</dd>
+<dt id="g-aqm">AQM <small>(Active Queue Management)</small></dt><dd>A queue that drops or marks packets <em>early</em>, before it is full, to keep delay low (for example CoDel). Not used this round.</dd>
+<dt id="g-sched">Scheduler</dt><dd>The rule that decides, each time the link can send, which queue's packet goes next.</dd>
+<dt id="g-pq">PQ <small>(Priority Queueing, strict priority)</small></dt><dd>Always serve the highest-priority non-empty queue first. Perfect protection for the top class, but lower classes can get nothing (starvation).</dd>
+<dt id="g-rr">RR / WRR <small>(Round Robin / Weighted Round Robin)</small></dt><dd>Take turns between queues. With weights, a queue with weight 2 gets twice as many turns as one with weight 1. An empty queue's turn goes to the others, so no capacity is wasted.</dd>
+<dt id="g-drr">DRR <small>(Deficit Round Robin)</small></dt><dd>The practical way to do weighted round robin with packets of different sizes: each queue gets a byte allowance ("quantum") per round and may send while its next packet fits; leftover allowance carries over. It is fair in bytes, not packets. Linux provides it as the <code>drr</code> building block; rr3 is built from it. (An earlier message wrote "DDR" by mistake; there is only DRR.)</dd>
+<dt id="g-wfq">WFQ <small>(Weighted Fair Queueing)</small></dt><dd>A more precise way to share by weight, computing when each packet "should" finish. In the long run it gives the same shares as DRR; it differs only in packet-level timing.</dd>
+<dt id="g-floor">Floor</dt><dd>A small guaranteed share (we used 10 % of the link) reserved for best-effort under strict priority, so it cannot starve completely.</dd>
+<dt id="g-starve">Starvation</dt><dd>A class getting (almost) nothing for a period because higher classes use everything. We measure it as the worst single second of best-effort: the delivered share in that second.</dd>
+<dt id="g-hier">Two-level (hierarchical) scheduler</dt><dd>The outer rule chooses between groups, and the inner rule chooses between the queues within the chosen group. "Priority / FIFO" means outer = priority, inner = FIFO.</dd>
+</dl>
+
+<div class="glgroup">Tools on the testbed</div>
+<dl class="gl">
+<dt id="g-tc">tc <small>(Linux traffic control)</small></dt><dd>The standard Linux tool for building queues and schedulers on a network interface out of building blocks called qdiscs: <code>prio</code> (strict priority), <code>drr</code> (deficit round robin), <code>htb</code> (rate limits with priorities and borrowing), <code>pfifo</code> (a FIFO with a size limit), plus filters that classify packets and <code>police</code> actions for token buckets.</dd>
+<dt id="g-iperf">iperf3 and the traffic generator</dt><dd>iperf3 sends steady test traffic and reports speed and loss. For bursty or recorded traffic we use our own small Python sender on the second PC and receiver on each phone.</dd>
+<dt id="g-trace">Traces</dt><dd>Recordings of real traffic, replayed as a rate over time: Netflix, Amazon and download sessions from a public 5G dataset (UCC, per second), and cloud-gaming sessions (PSNow, Stadia, every 10 ms).</dd>
+<dt id="g-rtt">RTT <small>(round-trip time)</small></dt><dd>Time for a probe packet to go to a server and back. We send 50 probes a second per class to measure delay.</dd>
+</dl>
+
+<div class="glgroup">The experiment</div>
+<dl class="gl">
+<dt id="g-fluid">Fluid simulator</dt><dd>Our simulator treats traffic as a continuous flow and advances in 10 ms steps, instead of tracking every packet. It is fast enough for thousands of runs but misses effects smaller than 10 ms.</dd>
+<dt id="g-dist">Distribution / traffic model</dt><dd>A recipe that draws random traffic situations (number of phones, class ratio, load, traffic shape) instead of one fixed example. A "draw" is one situation drawn from it.</dd>
+<dt id="g-dirichlet">Dirichlet distribution</dt><dd>A way to draw random proportions that add up to 1, such as "20 % voice, 50 % gaming, 30 % best-effort", centred on a typical mix but varying from draw to draw.</dd>
+<dt id="g-heavy">Heavy hitter</dt><dd>One phone that sends 2–6 times more than the others in its class. Used to test whether round robin within a group protects the others.</dd>
+<dt id="g-seed">Seed</dt><dd>The starting value of a random-number generator. Repeating with different seeds shows whether a result depends on luck.</dd>
+<dt id="g-oracle">Oracle</dt><dd>The best choice for one particular situation, found by trying all options on it. Unrealistic as a controller (you cannot try everything live), but the right yardstick.</dd>
+<dt id="g-regret">Regret</dt><dd>How far a choice falls short of the oracle. Zero regret means as good as the best possible choice.</dd>
+<dt id="g-eps">ε <small>(epsilon = 0.02)</small></dt><dd>The tolerance for "as good as the best": SLA scores within 0.02 of the best count as equal, so tiny numerical differences don't decide the winner.</dd>
+<dt id="g-worstue">Worst-UE SLA score</dt><dd>For each guaranteed phone and each second, a score from 0 to 1 for how well its speed, delay and loss meet the SLA (1 = fully met). We take the worst phone, then average over seconds. Scoring the worst phone, rather than the class average, means one starved phone cannot hide behind happy neighbours.</dd>
+<dt id="g-grid">Grid</dt><dd>Running every pipeline on every traffic situation (here 54 × 120 × 2 seeds).</dd>
+<dt id="g-heldout">Held out</dt><dd>Data kept away from training and used only for testing, to check that what was learned carries over to new situations.</dd>
+<dt id="g-closed">Closed loop</dt><dd>The controller acts on the live system and sees the effect of its own actions, as opposed to being evaluated on recorded data.</dd>
+<dt id="g-s2r">Sim-to-real</dt><dd>Whether something learned or concluded in the simulator still holds on the real system.</dd>
+</dl>
+
+<div class="glgroup">Reinforcement learning</div>
+<dl class="gl">
+<dt id="g-rl">RL <small>(reinforcement learning)</small></dt><dd>A way of learning decisions by trial and error: an agent tries actions, receives rewards, and gradually learns which actions lead to high reward in which situations.</dd>
+<dt id="g-agent">Agent</dt><dd>The learner and decision-maker. Here, a small neural network that maps what it observes to a pipeline choice.</dd>
+<dt id="g-obs">Observation</dt><dd>What the agent sees before deciding: here 23 measurable numbers about the traffic and the network state.</dd>
+<dt id="g-action">Action</dt><dd>What the agent decides: here, which of the 54 pipelines to use for the next 5 seconds.</dd>
+<dt id="g-reward">Reward</dt><dd>The number the agent tries to maximise. Here: SLA score + 0.25 × best-effort share − a starvation penalty, per 5-second decision.</dd>
+<dt id="g-episode">Episode</dt><dd>One training run from start to end: one traffic situation, 12 decisions of 5 seconds each (1 minute).</dd>
+<dt id="g-ppo">PPO <small>(Proximal Policy Optimization)</small></dt><dd>A widely used RL training algorithm. It improves the agent in small, stable steps.</dd>
+<dt id="g-lookup">Lookup table</dt><dd>A non-learned controller: a fixed table "if traffic model X, use pipeline Y". Ours is given the traffic model, which is an unfair advantage it would not have in reality.</dd>
+<dt id="g-saferl">Safe RL</dt><dd>RL where some rules must never be broken (a constraint), rather than just being discouraged by a penalty.</dd>
+</dl>
+
+<h2 id="files"><span class="n">13</span>Where everything is</h2>
+<p>All paths are inside <code>/home/g6/Aly/open5gs-k8s-pcf/</code>.</p>
+<div class="tw"><table>
+<thead><tr><th>What</th><th>Where</th></tr></thead>
+<tbody>
+<tr><td>Short technical write-up of this round</td><td class="files">report/scheduler_conclusions.md</td></tr>
+<tr><td>Slides (26–29 are this round)</td><td class="files">report/rr3_focus_meeting.pptx</td></tr>
+<tr><td>Figures</td><td class="files">figures/rr3/fig23 … fig28_sched_*.png</td></tr>
+<tr><td>Scheduler catalogue (simulator)</td><td class="files">scripts/rl/scheduler.py</td></tr>
+<tr><td>Traffic models</td><td class="files">scripts/rl/traffic_model.py</td></tr>
+<tr><td>The grid and its analysis</td><td class="files">scripts/rl/scheduler_grid.py → sla_compare_rr3/scheduler_grid/</td></tr>
+<tr><td>Building the trees on the testbed</td><td class="files">scripts/rl/testbed_eval.py (set_tc queue="hier")</td></tr>
+<tr><td>Hardware runs</td><td class="files">scripts/rl/test_scheduler_hw.py → sla_compare_rr3/scheduler_hw/</td></tr>
+<tr><td>RL environment, training, evaluation</td><td class="files">scripts/rl/scheduler_env.py, train_scheduler_agent.py, eval_scheduler_agent.py → sla_compare_rr3/scheduler_agent/</td></tr>
+<tr><td>Trained agents</td><td class="files">scripts/rl/sched_agents/*.zip</td></tr>
+<tr><td>Closed loop on the testbed</td><td class="files">scripts/rl/testbed_sched_controller.py → sla_compare_rr3/scheduler_closed_loop/</td></tr>
+<tr><td>Automatic tests</td><td class="files">scripts/rl/test_scheduler.py (11), test_admission.py (17)</td></tr>
+</tbody></table></div>
+</main>
+</div>

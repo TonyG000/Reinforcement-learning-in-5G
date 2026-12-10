@@ -1,0 +1,11 @@
+{
+ "n_runs": 160,
+ "violations_valid": [],
+ "violations_outside_validity": [],
+ "voice_violations": [],
+ "tightness_range_valid": [
+  0.022727190307348107,
+  0.9939956382454119
+ ],
+ "verdict_pass": true
+}

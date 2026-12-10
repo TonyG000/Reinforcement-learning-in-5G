@@ -1,0 +1,35 @@
+{
+ "F": [
+  "1pc|-|SP|FIFO|late|class",
+  "4pc.JSQB-flow|OHOL|WFQ-pdb|FIFO|late|none",
+  "4pc.RR-flow|RR|SP|FIFO|late|none",
+  "1pc|-|SP|FIFO|tail|none",
+  "1pc|-|WFQ-prio|FIFO|late|none",
+  "1pf|RR|WFQ-pdb|FIFO|tail|none",
+  "1pc|-|WFQ-gbr|FIFO|late|none",
+  "1pf|RR|WFQ-prio|FIFO|tail|none",
+  "1pf|RR|WFQ-gbr|FIFO|tail|none",
+  "1pc|-|WFQ-pdb|FIFO|late|flow",
+  "1pc|-|WFQ-pdb|FIFO|late|class",
+  "1pc|-|WFQ-gbr|FIFO|late|flow"
+ ],
+ "rstar": "R2 (strict priority + class policer)",
+ "rstar_picks": [
+  "1pc|-|SP|FIFO|late|class"
+ ],
+ "oracle_set_share": {
+  "1pc|-|SP|FIFO|late|class": 0.04132231404958678,
+  "4pc.JSQB-flow|OHOL|WFQ-pdb|FIFO|late|none": 0.7479338842975206,
+  "4pc.RR-flow|RR|SP|FIFO|late|none": 0.6900826446280992,
+  "1pc|-|SP|FIFO|tail|none": 0.6446280991735537,
+  "1pc|-|WFQ-prio|FIFO|late|none": 0.5991735537190083,
+  "1pf|RR|WFQ-pdb|FIFO|tail|none": 0.5371900826446281,
+  "1pc|-|WFQ-gbr|FIFO|late|none": 0.5165289256198347,
+  "1pf|RR|WFQ-prio|FIFO|tail|none": 0.45454545454545453,
+  "1pf|RR|WFQ-gbr|FIFO|tail|none": 0.3760330578512397,
+  "1pc|-|WFQ-pdb|FIFO|late|flow": 0.1487603305785124,
+  "1pc|-|WFQ-pdb|FIFO|late|class": 0.13636363636363635,
+  "1pc|-|WFQ-gbr|FIFO|late|flow": 0.09917355371900827
+ },
+ "n_training_mixes": 242
+}

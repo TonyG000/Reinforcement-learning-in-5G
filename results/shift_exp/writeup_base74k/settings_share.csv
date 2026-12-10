@@ -1,0 +1,237 @@
+scenario,arm,phase,cid,share_of_windows,arm_name
+S1,oracle,post,1pf|OHOL|SP|FIFO|late|none,1.0,Oracle B*(post)
+S1,oracle,pre,4pc.JSQB-flow|RR|WFQ-pdb|FIFO|late|none,1.0,Oracle B*(post)
+S1,pcf_base,post,4pc.JSQB-flow|RR|SP|FIFO|late|none,0.9177777777777778,"RL-PCF (B*-base, retrained)"
+S1,pcf_base,post,4pc.JSQB-flow|RR|WFQ-pdb|FIFO|late|none,0.07555555555555556,"RL-PCF (B*-base, retrained)"
+S1,pcf_base,post,4pc.JSQB-flow|RR|WFQ-prio|FIFO|late|none,0.006666666666666667,"RL-PCF (B*-base, retrained)"
+S1,pcf_base,pre,4pc.JSQB-flow|RR|SP|FIFO|late|none,0.8755555555555555,"RL-PCF (B*-base, retrained)"
+S1,pcf_base,pre,4pc.JSQB-flow|RR|WFQ-gbr|FIFO|late|none,0.03777777777777778,"RL-PCF (B*-base, retrained)"
+S1,pcf_base,pre,4pc.JSQB-flow|RR|WFQ-prio|FIFO|late|none,0.028888888888888888,"RL-PCF (B*-base, retrained)"
+S1,pcf_base,pre,4pc.JSQB-flow|RR|WFQ-pdb|FIFO|late|flow,0.02666666666666667,"RL-PCF (B*-base, retrained)"
+S1,pcf_base,pre,4pc.JSQB-flow|RR|WFQ-pdb|FIFO|late|none,0.016666666666666666,"RL-PCF (B*-base, retrained)"
+S1,pcf_base,pre,4pc.JSQB-flow|RR|WFQ-prio|FIFO|late|flow,0.014444444444444444,"RL-PCF (B*-base, retrained)"
+S1,pcf_default,post,1pc|-|SP|FIFO|tail|none,1.0,RL-PCF (default base)
+S1,pcf_default,pre,1pc|-|SP|FIFO|tail|none,0.7577777777777778,RL-PCF (default base)
+S1,pcf_default,pre,1pc|-|SP|FIFO|tail|flow,0.2111111111111111,RL-PCF (default base)
+S1,pcf_default,pre,1pc|-|WFQ-gbr|FIFO|tail|none,0.014444444444444444,RL-PCF (default base)
+S1,pcf_default,pre,1pc|-|WFQ-pdb|FIFO|tail|none,0.0077777777777777776,RL-PCF (default base)
+S1,pcf_default,pre,1pc|-|WFQ-prio|FIFO|tail|flow,0.005555555555555556,RL-PCF (default base)
+S1,pcf_default,pre,1pc|-|WFQ-pdb|FIFO|tail|flow,0.0033333333333333335,RL-PCF (default base)
+S1,static,post,4pc.JSQB-flow|RR|WFQ-pdb|FIFO|late|none,1.0,Static B*(pre)
+S1,static,pre,4pc.JSQB-flow|RR|WFQ-pdb|FIFO|late|none,1.0,Static B*(pre)
+S1,upf,post,4pc.JSQP-flow|LQF|SP|FIFO|late|none,0.6622222222222223,RL-UPF
+S1,upf,post,4pc.RR-pkt|RR|SP|FIFO|late|none,0.2111111111111111,RL-UPF
+S1,upf,post,4pc.RR-pkt|LQF|SP|FIFO|tail|none,0.04888888888888889,RL-UPF
+S1,upf,post,4pc.RR-flow|OHOL|WFQ-pdb|FIFO|late|none,0.022222222222222223,RL-UPF
+S1,upf,post,4pc.JSQB-flow|RR|WFQ-pdb|FIFO|late|none,0.017777777777777778,RL-UPF
+S1,upf,post,1pf|OHOL|SP|FIFO|late|none,0.012222222222222223,RL-UPF
+S1,upf,post,4pc.JSQP-flow|RR|WFQ-gbr|FIFO|late|flow,0.012222222222222223,RL-UPF
+S1,upf,post,4pc.JSQB-flow|RR|WFQ-prio|FIFO|late|none,0.006666666666666667,RL-UPF
+S1,upf,post,4pc.JSQP-flow|OHOL|WFQ-gbr|FIFO|late|none,0.0044444444444444444,RL-UPF
+S1,upf,post,1pf|RR|WFQ-prio|FIFO|tail|none,0.0011111111111111111,RL-UPF
+S1,upf,post,4pc.RR-pkt|RR|SP|FIFO|tail|none,0.0011111111111111111,RL-UPF
+S1,upf,pre,4pc.JSQP-flow|LQF|SP|FIFO|late|none,0.6066666666666667,RL-UPF
+S1,upf,pre,4pc.RR-pkt|RR|SP|FIFO|late|none,0.23,RL-UPF
+S1,upf,pre,4pc.RR-pkt|LQF|SP|FIFO|tail|none,0.03777777777777778,RL-UPF
+S1,upf,pre,4pc.RR-flow|LQF|WFQ-pdb|FIFO|tail|flow,0.016666666666666666,RL-UPF
+S1,upf,pre,4pc.RR-flow|OHOL|WFQ-gbr|FIFO|late|none,0.016666666666666666,RL-UPF
+S1,upf,pre,4pc.JSQP-pkt|LQF|WFQ-pdb|FIFO|tail|none,0.014444444444444444,RL-UPF
+S1,upf,pre,1pf|RR|WFQ-prio|FIFO|tail|none,0.012222222222222223,RL-UPF
+S1,upf,pre,4pc.JSQP-pkt|RR|SP|FIFO|late|flow,0.011111111111111112,RL-UPF
+S1,upf,pre,4pc.JSQP-flow|OHOL|WFQ-gbr|FIFO|late|none,0.0077777777777777776,RL-UPF
+S1,upf,pre,4pc.RR-flow|OHOL|WFQ-pdb|FIFO|late|none,0.0077777777777777776,RL-UPF
+S1,upf,pre,4pc.RR-pkt|RR|SP|FIFO|tail|none,0.0077777777777777776,RL-UPF
+S1,upf,pre,1pf|OHOL|SP|FIFO|late|none,0.005555555555555556,RL-UPF
+S1,upf,pre,4pc.JSQB-flow|RR|WFQ-prio|FIFO|late|none,0.005555555555555556,RL-UPF
+S1,upf,pre,4pc.JSQB-flow|LQF|SP|FIFO|late|flow,0.0033333333333333335,RL-UPF
+S1,upf,pre,1pf|OHOL|WFQ-pdb|FIFO|tail|class,0.0022222222222222222,RL-UPF
+S1,upf,pre,4pc.JSQB-flow|RR|WFQ-pdb|FIFO|tail|none,0.0022222222222222222,RL-UPF
+S1,upf,pre,4pc.JSQP-flow|RR|WFQ-gbr|FIFO|late|flow,0.0022222222222222222,RL-UPF
+S1,upf,pre,4pc.RR-pkt|OHOL|WFQ-gbr|FIFO|late|class,0.0022222222222222222,RL-UPF
+S1,upf,pre,1pf|LQF|SP|FIFO|late|flow,0.0011111111111111111,RL-UPF
+S1,upf,pre,4pc.JSQB-flow|RR|WFQ-pdb|FIFO|tail|flow,0.0011111111111111111,RL-UPF
+S1,upf,pre,4pc.JSQB-pkt|OHOL|SP|FIFO|late|flow,0.0011111111111111111,RL-UPF
+S1,upf,pre,4pc.JSQB-pkt|OHOL|WFQ-pdb|FIFO|late|flow,0.0011111111111111111,RL-UPF
+S1,upf,pre,4pc.JSQP-flow|LQF|SP|FIFO|tail|flow,0.0011111111111111111,RL-UPF
+S1,upf,pre,4pc.JSQP-pkt|RR|WFQ-gbr|FIFO|late|class,0.0011111111111111111,RL-UPF
+S1,upf,pre,4pc.RR-pkt|RR|WFQ-pdb|FIFO|late|class,0.0011111111111111111,RL-UPF
+S2,oracle,post,4pc.JSQB-pkt|RR|WFQ-pdb|FIFO|late|none,1.0,Oracle B*(post)
+S2,oracle,pre,4pc.RR-pkt|RR|SP|FIFO|late|none,1.0,Oracle B*(post)
+S2,pcf_base,post,4pc.RR-pkt|RR|WFQ-pdb|FIFO|late|none,0.5311111111111111,"RL-PCF (B*-base, retrained)"
+S2,pcf_base,post,4pc.RR-pkt|RR|SP|FIFO|late|none,0.3111111111111111,"RL-PCF (B*-base, retrained)"
+S2,pcf_base,post,4pc.RR-pkt|RR|WFQ-prio|FIFO|late|none,0.14222222222222222,"RL-PCF (B*-base, retrained)"
+S2,pcf_base,post,4pc.RR-pkt|RR|WFQ-pdb|FIFO|late|flow,0.015555555555555555,"RL-PCF (B*-base, retrained)"
+S2,pcf_base,pre,4pc.RR-pkt|RR|SP|FIFO|late|none,0.6688888888888889,"RL-PCF (B*-base, retrained)"
+S2,pcf_base,pre,4pc.RR-pkt|RR|WFQ-pdb|FIFO|late|flow,0.10888888888888888,"RL-PCF (B*-base, retrained)"
+S2,pcf_base,pre,4pc.RR-pkt|RR|WFQ-prio|FIFO|late|none,0.09888888888888889,"RL-PCF (B*-base, retrained)"
+S2,pcf_base,pre,4pc.RR-pkt|RR|WFQ-pdb|FIFO|late|none,0.06888888888888889,"RL-PCF (B*-base, retrained)"
+S2,pcf_base,pre,4pc.RR-pkt|RR|SP|FIFO|late|flow,0.04888888888888889,"RL-PCF (B*-base, retrained)"
+S2,pcf_base,pre,4pc.RR-pkt|RR|WFQ-gbr|FIFO|late|flow,0.005555555555555556,"RL-PCF (B*-base, retrained)"
+S2,pcf_default,post,1pc|-|SP|FIFO|tail|none,0.9277777777777778,RL-PCF (default base)
+S2,pcf_default,post,1pc|-|WFQ-pdb|FIFO|tail|none,0.07111111111111111,RL-PCF (default base)
+S2,pcf_default,post,1pc|-|WFQ-pdb|FIFO|tail|flow,0.0011111111111111111,RL-PCF (default base)
+S2,pcf_default,pre,1pc|-|SP|FIFO|tail|none,0.9355555555555556,RL-PCF (default base)
+S2,pcf_default,pre,1pc|-|WFQ-pdb|FIFO|tail|flow,0.024444444444444446,RL-PCF (default base)
+S2,pcf_default,pre,1pc|-|SP|FIFO|tail|flow,0.012222222222222223,RL-PCF (default base)
+S2,pcf_default,pre,1pc|-|WFQ-prio|FIFO|tail|flow,0.012222222222222223,RL-PCF (default base)
+S2,pcf_default,pre,1pc|-|WFQ-prio|FIFO|tail|none,0.008888888888888889,RL-PCF (default base)
+S2,pcf_default,pre,1pc|-|WFQ-pdb|FIFO|tail|none,0.006666666666666667,RL-PCF (default base)
+S2,static,post,4pc.RR-pkt|RR|SP|FIFO|late|none,1.0,Static B*(pre)
+S2,static,pre,4pc.RR-pkt|RR|SP|FIFO|late|none,1.0,Static B*(pre)
+S2,upf,post,4pc.JSQP-flow|LQF|SP|FIFO|late|none,0.6611111111111111,RL-UPF
+S2,upf,post,4pc.RR-pkt|RR|SP|FIFO|late|none,0.2688888888888889,RL-UPF
+S2,upf,post,4pc.RR-pkt|LQF|SP|FIFO|tail|none,0.04111111111111111,RL-UPF
+S2,upf,post,4pc.JSQP-flow|RR|WFQ-gbr|FIFO|late|flow,0.0077777777777777776,RL-UPF
+S2,upf,post,4pc.JSQP-flow|OHOL|WFQ-gbr|FIFO|late|none,0.005555555555555556,RL-UPF
+S2,upf,post,4pc.JSQB-flow|RR|WFQ-pdb|FIFO|late|none,0.0044444444444444444,RL-UPF
+S2,upf,post,1pf|OHOL|SP|FIFO|late|none,0.0033333333333333335,RL-UPF
+S2,upf,post,4pc.RR-pkt|RR|SP|FIFO|tail|none,0.0033333333333333335,RL-UPF
+S2,upf,post,1pf|RR|WFQ-prio|FIFO|tail|none,0.0022222222222222222,RL-UPF
+S2,upf,post,4pc.JSQB-pkt|OHOL|WFQ-prio|FIFO|tail|flow,0.0022222222222222222,RL-UPF
+S2,upf,pre,4pc.JSQP-flow|LQF|SP|FIFO|late|none,0.6366666666666667,RL-UPF
+S2,upf,pre,4pc.RR-pkt|RR|SP|FIFO|late|none,0.17777777777777778,RL-UPF
+S2,upf,pre,4pc.RR-pkt|LQF|SP|FIFO|tail|none,0.08888888888888889,RL-UPF
+S2,upf,pre,4pc.RR-flow|OHOL|WFQ-pdb|FIFO|late|none,0.025555555555555557,RL-UPF
+S2,upf,pre,4pc.JSQP-flow|RR|WFQ-gbr|FIFO|late|flow,0.011111111111111112,RL-UPF
+S2,upf,pre,4pc.JSQB-flow|RR|WFQ-pdb|FIFO|late|none,0.008888888888888889,RL-UPF
+S2,upf,pre,4pc.JSQB-pkt|OHOL|SP|FIFO|late|flow,0.0077777777777777776,RL-UPF
+S2,upf,pre,1pf|OHOL|SP|FIFO|late|none,0.006666666666666667,RL-UPF
+S2,upf,pre,4pc.JSQB-flow|LQF|SP|FIFO|late|flow,0.006666666666666667,RL-UPF
+S2,upf,pre,4pc.RR-pkt|RR|WFQ-pdb|FIFO|late|class,0.0044444444444444444,RL-UPF
+S2,upf,pre,1pf|RR|WFQ-prio|FIFO|tail|none,0.0033333333333333335,RL-UPF
+S2,upf,pre,4pc.JSQP-flow|OHOL|WFQ-gbr|FIFO|late|none,0.0033333333333333335,RL-UPF
+S2,upf,pre,4pc.JSQP-flow|LQF|WFQ-pdb|FIFO|tail|flow,0.0022222222222222222,RL-UPF
+S2,upf,pre,4pc.JSQP-pkt|LQF|WFQ-pdb|FIFO|tail|none,0.0022222222222222222,RL-UPF
+S2,upf,pre,4pc.RR-pkt|LQF|WFQ-gbr|FIFO|late|none,0.0022222222222222222,RL-UPF
+S2,upf,pre,4pc.RR-pkt|RR|SP|FIFO|tail|none,0.0022222222222222222,RL-UPF
+S2,upf,pre,1pc|-|WFQ-pdb|FIFO|late|class,0.0011111111111111111,RL-UPF
+S2,upf,pre,1pf|RR|WFQ-gbr|FIFO|tail|none,0.0011111111111111111,RL-UPF
+S2,upf,pre,4pc.JSQB-flow|RR|WFQ-pdb|FIFO|tail|none,0.0011111111111111111,RL-UPF
+S2,upf,pre,4pc.JSQB-pkt|OHOL|WFQ-pdb|FIFO|late|flow,0.0011111111111111111,RL-UPF
+S2,upf,pre,4pc.JSQP-pkt|RR|SP|FIFO|late|flow,0.0011111111111111111,RL-UPF
+S2,upf,pre,4pc.RR-flow|LQF|WFQ-pdb|FIFO|tail|flow,0.0011111111111111111,RL-UPF
+S2,upf,pre,4pc.RR-flow|OHOL|WFQ-gbr|FIFO|late|none,0.0011111111111111111,RL-UPF
+S2,upf,pre,4pc.RR-flow|OHOL|WFQ-pdb|FIFO|tail|flow,0.0011111111111111111,RL-UPF
+S2,upf,pre,4pc.RR-pkt|RR|WFQ-prio|FIFO|late|flow,0.0011111111111111111,RL-UPF
+S3,oracle,post,4pc.RR-pkt|RR|SP|FIFO|late|none,1.0,Oracle B*(post)
+S3,oracle,pre,1pc|-|WFQ-pdb|FIFO|late|none,1.0,Oracle B*(post)
+S3,pcf_base,post,1pc|-|SP|FIFO|late|none,0.7333333333333333,"RL-PCF (B*-base, retrained)"
+S3,pcf_base,post,1pc|-|WFQ-pdb|FIFO|late|none,0.08333333333333333,"RL-PCF (B*-base, retrained)"
+S3,pcf_base,post,1pc|-|WFQ-gbr|FIFO|late|none,0.06222222222222222,"RL-PCF (B*-base, retrained)"
+S3,pcf_base,post,1pc|-|WFQ-prio|FIFO|late|none,0.058888888888888886,"RL-PCF (B*-base, retrained)"
+S3,pcf_base,post,1pc|-|WFQ-prio|FIFO|late|flow,0.044444444444444446,"RL-PCF (B*-base, retrained)"
+S3,pcf_base,post,1pc|-|SP|FIFO|late|flow,0.012222222222222223,"RL-PCF (B*-base, retrained)"
+S3,pcf_base,post,1pc|-|WFQ-pdb|FIFO|late|flow,0.005555555555555556,"RL-PCF (B*-base, retrained)"
+S3,pcf_base,pre,1pc|-|SP|FIFO|late|none,0.7711111111111111,"RL-PCF (B*-base, retrained)"
+S3,pcf_base,pre,1pc|-|WFQ-gbr|FIFO|late|none,0.12222222222222222,"RL-PCF (B*-base, retrained)"
+S3,pcf_base,pre,1pc|-|WFQ-prio|FIFO|late|flow,0.06222222222222222,"RL-PCF (B*-base, retrained)"
+S3,pcf_base,pre,1pc|-|WFQ-pdb|FIFO|late|none,0.03666666666666667,"RL-PCF (B*-base, retrained)"
+S3,pcf_base,pre,1pc|-|WFQ-prio|FIFO|late|none,0.0077777777777777776,"RL-PCF (B*-base, retrained)"
+S3,pcf_default,post,1pc|-|SP|FIFO|tail|none,0.9333333333333333,RL-PCF (default base)
+S3,pcf_default,post,1pc|-|WFQ-pdb|FIFO|tail|flow,0.03,RL-PCF (default base)
+S3,pcf_default,post,1pc|-|SP|FIFO|tail|flow,0.02666666666666667,RL-PCF (default base)
+S3,pcf_default,post,1pc|-|WFQ-prio|FIFO|tail|none,0.005555555555555556,RL-PCF (default base)
+S3,pcf_default,post,1pc|-|WFQ-pdb|FIFO|tail|none,0.0044444444444444444,RL-PCF (default base)
+S3,pcf_default,pre,1pc|-|SP|FIFO|tail|flow,0.3622222222222222,RL-PCF (default base)
+S3,pcf_default,pre,1pc|-|SP|FIFO|tail|none,0.35555555555555557,RL-PCF (default base)
+S3,pcf_default,pre,1pc|-|WFQ-pdb|FIFO|tail|none,0.18222222222222223,RL-PCF (default base)
+S3,pcf_default,pre,1pc|-|WFQ-pdb|FIFO|tail|flow,0.07111111111111111,RL-PCF (default base)
+S3,pcf_default,pre,1pc|-|WFQ-gbr|FIFO|tail|none,0.02666666666666667,RL-PCF (default base)
+S3,pcf_default,pre,1pc|-|WFQ-prio|FIFO|tail|none,0.0022222222222222222,RL-PCF (default base)
+S3,static,post,1pc|-|WFQ-pdb|FIFO|late|none,1.0,Static B*(pre)
+S3,static,pre,1pc|-|WFQ-pdb|FIFO|late|none,1.0,Static B*(pre)
+S3,upf,post,4pc.JSQP-flow|LQF|SP|FIFO|late|none,0.64,RL-UPF
+S3,upf,post,4pc.RR-pkt|RR|SP|FIFO|late|none,0.20444444444444446,RL-UPF
+S3,upf,post,4pc.RR-pkt|LQF|SP|FIFO|tail|none,0.07777777777777778,RL-UPF
+S3,upf,post,4pc.RR-flow|OHOL|WFQ-pdb|FIFO|late|none,0.025555555555555557,RL-UPF
+S3,upf,post,4pc.JSQP-flow|OHOL|WFQ-gbr|FIFO|late|none,0.0077777777777777776,RL-UPF
+S3,upf,post,4pc.JSQB-flow|RR|WFQ-pdb|FIFO|late|none,0.006666666666666667,RL-UPF
+S3,upf,post,1pf|OHOL|SP|FIFO|late|none,0.005555555555555556,RL-UPF
+S3,upf,post,4pc.JSQB-pkt|OHOL|SP|FIFO|late|flow,0.005555555555555556,RL-UPF
+S3,upf,post,4pc.JSQP-flow|RR|WFQ-gbr|FIFO|late|flow,0.0033333333333333335,RL-UPF
+S3,upf,post,4pc.JSQP-pkt|LQF|WFQ-pdb|FIFO|tail|none,0.0033333333333333335,RL-UPF
+S3,upf,post,4pc.JSQP-pkt|RR|SP|FIFO|late|flow,0.0033333333333333335,RL-UPF
+S3,upf,post,1pc|-|WFQ-pdb|FIFO|late|class,0.0022222222222222222,RL-UPF
+S3,upf,post,4pc.JSQB-flow|RR|WFQ-pdb|FIFO|tail|none,0.0022222222222222222,RL-UPF
+S3,upf,post,4pc.JSQP-pkt|RR|WFQ-gbr|FIFO|late|class,0.0022222222222222222,RL-UPF
+S3,upf,post,4pc.RR-flow|LQF|WFQ-pdb|FIFO|tail|flow,0.0022222222222222222,RL-UPF
+S3,upf,post,4pc.RR-pkt|LQF|WFQ-gbr|FIFO|late|none,0.0022222222222222222,RL-UPF
+S3,upf,post,1pf|LQF|SP|FIFO|late|class,0.0011111111111111111,RL-UPF
+S3,upf,post,1pf|RR|WFQ-prio|FIFO|tail|none,0.0011111111111111111,RL-UPF
+S3,upf,post,4pc.JSQB-flow|LQF|SP|FIFO|late|flow,0.0011111111111111111,RL-UPF
+S3,upf,post,4pc.JSQB-flow|RR|WFQ-prio|FIFO|late|none,0.0011111111111111111,RL-UPF
+S3,upf,post,4pc.JSQP-flow|LQF|WFQ-pdb|FIFO|tail|flow,0.0011111111111111111,RL-UPF
+S3,upf,pre,4pc.JSQP-flow|LQF|SP|FIFO|late|none,0.6055555555555555,RL-UPF
+S3,upf,pre,4pc.RR-pkt|LQF|SP|FIFO|tail|none,0.19777777777777777,RL-UPF
+S3,upf,pre,4pc.RR-pkt|RR|SP|FIFO|late|none,0.0811111111111111,RL-UPF
+S3,upf,pre,1pf|OHOL|SP|FIFO|late|none,0.02666666666666667,RL-UPF
+S3,upf,pre,1pf|LQF|SP|FIFO|late|class,0.024444444444444446,RL-UPF
+S3,upf,pre,4pc.RR-pkt|RR|WFQ-gbr|FIFO|tail|flow,0.023333333333333334,RL-UPF
+S3,upf,pre,4pc.RR-pkt|RR|SP|FIFO|tail|none,0.011111111111111112,RL-UPF
+S3,upf,pre,4pc.RR-flow|LQF|WFQ-pdb|FIFO|tail|flow,0.008888888888888889,RL-UPF
+S3,upf,pre,4pc.JSQP-flow|RR|WFQ-gbr|FIFO|late|flow,0.006666666666666667,RL-UPF
+S3,upf,pre,4pc.JSQB-flow|LQF|SP|FIFO|late|flow,0.005555555555555556,RL-UPF
+S3,upf,pre,4pc.JSQB-flow|OHOL|WFQ-prio|FIFO|tail|flow,0.0022222222222222222,RL-UPF
+S3,upf,pre,4pc.JSQB-pkt|OHOL|WFQ-pdb|FIFO|late|flow,0.0022222222222222222,RL-UPF
+S3,upf,pre,4pc.JSQP-pkt|LQF|WFQ-pdb|FIFO|tail|none,0.0022222222222222222,RL-UPF
+S3,upf,pre,4pc.JSQB-flow|RR|WFQ-gbr|FIFO|late|class,0.0011111111111111111,RL-UPF
+S3,upf,pre,4pc.JSQP-pkt|RR|WFQ-gbr|FIFO|late|class,0.0011111111111111111,RL-UPF
+S4,oracle,post,1pc|-|WFQ-pdb|FIFO|late|none,1.0,Oracle B*(post)
+S4,oracle,pre,4pc.JSQB-pkt|RR|WFQ-pdb|FIFO|late|none,1.0,Oracle B*(post)
+S4,pcf_base,post,4pc.JSQB-pkt|RR|SP|FIFO|late|none,0.6777777777777778,"RL-PCF (B*-base, retrained)"
+S4,pcf_base,post,4pc.JSQB-pkt|RR|WFQ-prio|FIFO|late|flow,0.2311111111111111,"RL-PCF (B*-base, retrained)"
+S4,pcf_base,post,4pc.JSQB-pkt|RR|WFQ-prio|FIFO|late|none,0.07333333333333333,"RL-PCF (B*-base, retrained)"
+S4,pcf_base,post,4pc.JSQB-pkt|RR|WFQ-gbr|FIFO|late|none,0.008888888888888889,"RL-PCF (B*-base, retrained)"
+S4,pcf_base,post,4pc.JSQB-pkt|RR|SP|FIFO|late|flow,0.006666666666666667,"RL-PCF (B*-base, retrained)"
+S4,pcf_base,post,4pc.JSQB-pkt|RR|WFQ-gbr|FIFO|late|flow,0.0011111111111111111,"RL-PCF (B*-base, retrained)"
+S4,pcf_base,post,4pc.JSQB-pkt|RR|WFQ-pdb|FIFO|late|flow,0.0011111111111111111,"RL-PCF (B*-base, retrained)"
+S4,pcf_base,pre,4pc.JSQB-pkt|RR|SP|FIFO|late|none,0.5744444444444444,"RL-PCF (B*-base, retrained)"
+S4,pcf_base,pre,4pc.JSQB-pkt|RR|WFQ-pdb|FIFO|late|none,0.25222222222222224,"RL-PCF (B*-base, retrained)"
+S4,pcf_base,pre,4pc.JSQB-pkt|RR|WFQ-prio|FIFO|late|none,0.1688888888888889,"RL-PCF (B*-base, retrained)"
+S4,pcf_base,pre,4pc.JSQB-pkt|RR|WFQ-pdb|FIFO|late|flow,0.0033333333333333335,"RL-PCF (B*-base, retrained)"
+S4,pcf_base,pre,4pc.JSQB-pkt|RR|WFQ-prio|FIFO|late|flow,0.0011111111111111111,"RL-PCF (B*-base, retrained)"
+S4,pcf_default,post,1pc|-|SP|FIFO|tail|flow,0.37,RL-PCF (default base)
+S4,pcf_default,post,1pc|-|SP|FIFO|tail|none,0.3522222222222222,RL-PCF (default base)
+S4,pcf_default,post,1pc|-|WFQ-pdb|FIFO|tail|none,0.16444444444444445,RL-PCF (default base)
+S4,pcf_default,post,1pc|-|WFQ-pdb|FIFO|tail|flow,0.07,RL-PCF (default base)
+S4,pcf_default,post,1pc|-|WFQ-gbr|FIFO|tail|none,0.03777777777777778,RL-PCF (default base)
+S4,pcf_default,post,1pc|-|WFQ-prio|FIFO|tail|none,0.005555555555555556,RL-PCF (default base)
+S4,pcf_default,pre,1pc|-|SP|FIFO|tail|none,0.8977777777777778,RL-PCF (default base)
+S4,pcf_default,pre,1pc|-|WFQ-pdb|FIFO|tail|none,0.09666666666666666,RL-PCF (default base)
+S4,pcf_default,pre,1pc|-|WFQ-prio|FIFO|tail|flow,0.005555555555555556,RL-PCF (default base)
+S4,static,post,4pc.JSQB-pkt|RR|WFQ-pdb|FIFO|late|none,1.0,Static B*(pre)
+S4,static,pre,4pc.JSQB-pkt|RR|WFQ-pdb|FIFO|late|none,1.0,Static B*(pre)
+S4,upf,post,4pc.JSQP-flow|LQF|SP|FIFO|late|none,0.6544444444444445,RL-UPF
+S4,upf,post,4pc.RR-pkt|LQF|SP|FIFO|tail|none,0.20222222222222222,RL-UPF
+S4,upf,post,4pc.RR-pkt|RR|SP|FIFO|late|none,0.06333333333333334,RL-UPF
+S4,upf,post,4pc.RR-pkt|RR|SP|FIFO|tail|none,0.014444444444444444,RL-UPF
+S4,upf,post,1pf|OHOL|SP|FIFO|late|none,0.013333333333333334,RL-UPF
+S4,upf,post,4pc.RR-pkt|RR|WFQ-gbr|FIFO|tail|flow,0.01,RL-UPF
+S4,upf,post,1pf|LQF|SP|FIFO|late|class,0.006666666666666667,RL-UPF
+S4,upf,post,1pf|RR|WFQ-prio|FIFO|tail|none,0.005555555555555556,RL-UPF
+S4,upf,post,4pc.JSQB-flow|RR|WFQ-prio|FIFO|late|none,0.005555555555555556,RL-UPF
+S4,upf,post,4pc.JSQP-flow|OHOL|WFQ-gbr|FIFO|late|none,0.005555555555555556,RL-UPF
+S4,upf,post,4pc.JSQP-pkt|RR|SP|FIFO|late|flow,0.005555555555555556,RL-UPF
+S4,upf,post,4pc.JSQB-flow|OHOL|WFQ-prio|FIFO|tail|flow,0.0022222222222222222,RL-UPF
+S4,upf,post,4pc.JSQB-flow|RR|WFQ-pdb|FIFO|tail|none,0.0022222222222222222,RL-UPF
+S4,upf,post,4pc.JSQP-flow|RR|WFQ-gbr|FIFO|late|flow,0.0022222222222222222,RL-UPF
+S4,upf,post,4pc.RR-flow|LQF|WFQ-pdb|FIFO|tail|flow,0.0022222222222222222,RL-UPF
+S4,upf,post,4pc.JSQB-flow|LQF|SP|FIFO|late|flow,0.0011111111111111111,RL-UPF
+S4,upf,post,4pc.JSQB-pkt|OHOL|SP|FIFO|late|flow,0.0011111111111111111,RL-UPF
+S4,upf,post,4pc.JSQP-flow|RR|WFQ-prio|FIFO|late|flow,0.0011111111111111111,RL-UPF
+S4,upf,post,4pc.JSQP-pkt|LQF|WFQ-pdb|FIFO|tail|none,0.0011111111111111111,RL-UPF
+S4,upf,pre,4pc.JSQP-flow|LQF|SP|FIFO|late|none,0.6366666666666667,RL-UPF
+S4,upf,pre,4pc.RR-pkt|RR|SP|FIFO|late|none,0.27555555555555555,RL-UPF
+S4,upf,pre,4pc.RR-pkt|LQF|SP|FIFO|tail|none,0.03888888888888889,RL-UPF
+S4,upf,pre,4pc.JSQP-flow|RR|WFQ-gbr|FIFO|late|flow,0.012222222222222223,RL-UPF
+S4,upf,pre,1pf|LQF|SP|FIFO|late|class,0.01,RL-UPF
+S4,upf,pre,4pc.RR-flow|LQF|WFQ-pdb|FIFO|tail|flow,0.01,RL-UPF
+S4,upf,pre,1pf|OHOL|SP|FIFO|late|none,0.0033333333333333335,RL-UPF
+S4,upf,pre,4pc.JSQB-flow|OHOL|SP|FIFO|late|none,0.0033333333333333335,RL-UPF
+S4,upf,pre,4pc.JSQB-flow|RR|WFQ-pdb|FIFO|late|none,0.0022222222222222222,RL-UPF
+S4,upf,pre,4pc.RR-flow|LQF|WFQ-gbr|FIFO|tail|flow,0.0022222222222222222,RL-UPF
+S4,upf,pre,1pc|-|WFQ-gbr|FIFO|late|none,0.0011111111111111111,RL-UPF
+S4,upf,pre,4pc.JSQB-pkt|OHOL|WFQ-gbr|FIFO|tail|class,0.0011111111111111111,RL-UPF
+S4,upf,pre,4pc.JSQP-pkt|RR|SP|FIFO|late|flow,0.0011111111111111111,RL-UPF
+S4,upf,pre,4pc.JSQP-pkt|RR|WFQ-pdb|FIFO|tail|flow,0.0011111111111111111,RL-UPF
+S4,upf,pre,4pc.RR-pkt|RR|SP|FIFO|tail|none,0.0011111111111111111,RL-UPF

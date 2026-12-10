@@ -1,0 +1,4 @@
+resources:
+- upf-deployment.yaml
+- upf-configmap.yaml
+- upf-service.yaml

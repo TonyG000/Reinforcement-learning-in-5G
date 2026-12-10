@@ -1,0 +1,229 @@
+% NOMS 2027 paper skeleton (overnight 18 Oct 2026). IEEEtran conference style; assumed 8-page limit (TODO: check the NOMS CFP).
+% Every number in this file must come from a results file under results/grid_sweep/ or results/pktsched/; otherwise \TODO{}.
+\documentclass[conference]{IEEEtran}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{cite}
+\usepackage{url}
+\newcommand{\TODO}[1]{\textcolor{red}{[TODO: #1]}}
+\newcommand{\pp}{\,pp}
+
+\begin{document}
+\title{Choosing the User-Plane Queueing Configuration Online:\\an SLA-Masked Agent for the 5G N3 Link}
+\author{\IEEEauthorblockN{Ali Elaswad\IEEEauthorrefmark{1}, Tony Gerges\IEEEauthorrefmark{1}, Noura Limam\IEEEauthorrefmark{2}}
+\IEEEauthorblockA{\IEEEauthorrefmark{1}The American University in Cairo \quad \IEEEauthorrefmark{2}University of Waterloo}
+\IEEEauthorblockA{\TODO{emails, author order to confirm}}}
+\maketitle
+
+\begin{abstract}
+When the link between a 5G user-plane function (UPF) and the radio access network fills up, the UPF's queueing configuration decides which traffic class loses. We study a UPF whose scheduling pipeline exposes five stages (queue layout, inner rule, outer rule and weights, drop rule, token bucket) with 528 distinct configurations, and an agent in the control plane that picks the configuration every 10\,s from the UPF's own counters. The agent is trained as a contextual bandit under a service-level agreement (SLA) built from 3GPP QoS classes: voice must stay within a 20\,ms core budget with at most 1\,\% late-or-lost packets, gaming late-or-lost packets are minimised, and best effort keeps a 5\,\% floor of the link. Configurations that violate the voice bound, computed in closed form from the traffic envelope, are masked out at training and at run time. On a 12-point grid of traffic intensity and class split we compare the agent with the best single safe configuration, a closed-form rule, a nearest-neighbour lookup, and the configurations the standard PCF interface (5QI, GFBR, MFBR, ARP) can reach. On the grid no single safe configuration is within 2.4 percentage points (pp) of gaming late-or-lost of the per-cell oracle in the near-capacity and overload cells; the configurations the PCF interface can reach are 6.7\pp\ behind near capacity and 49.6\pp\ in overload; a tuned two-threshold rule and the PCF-reachable set with a drop-late default reach the oracle; the run-1 agent is 0.66\pp\ behind on average over five training seeds. Online, warm-started PPO is 19 to 68\,\% worse than a frozen selector under assumed reality gaps, and the corrected delay-bound mask forbids nothing on this grid. A run on a real Open5GS UPF is reported as \TODO{testbed section pending re-measurement}.
+\end{abstract}
+
+\begin{IEEEkeywords}
+5G user plane, UPF, packet scheduling, QoS, SLA, contextual bandit, safe reinforcement learning, network calculus
+\end{IEEEkeywords}
+
+\section{Introduction}
+\textbf{Problem.} The N3 link carries every QoS flow of a cell site to the UPF. When its offered load approaches the link rate, the UPF's queueing configuration, not the flows' QoS parameters alone, decides which class misses its delay budget. Operators configure this once; the traffic mix changes by the minute.
+
+\textbf{Gap.} Scheduler selection by learning has been studied in the radio access network \cite{comsa2018,comsa2020,gu2021} and as a bandit over a handful of schedulers \cite{song2022}; shields and constrained reinforcement learning are established tools for networks \cite{alshiekh2018,aumayr2021,noms2023}. What is missing is a measurement of (a) how much a per-mix choice over the whole UPF queueing configuration is worth under an SLA grounded in 3GPP classes, (b) how much of that is reachable through the standard policy interface, and (c) whether an analytic delay bound is a usable mask for training.
+
+\textbf{Selling point.} No fixed configuration is right for every traffic mix: on the grid the best single safe configuration is 2.40\pp\ of gaming late-or-lost (2.10 score points) behind the per-cell oracle in the hard cells. A controller that reads the UPF's counters and switches between strict priority and guaranteed-rate WFQ at about 0.9 of the link, with drop late, closes that gap; what the PCF interface cannot set is the drop rule. Whether learning is needed on top of that rule, and whether it can be done online, is what the rest of the paper measures; the testbed number is \TODO{to be re-measured under this SLA}.
+
+\textbf{Contributions.}
+\begin{enumerate}
+\item[C1] A regime map over traffic intensity and class split showing where a single configuration stops being enough (Section~\ref{sec:why}, Table~\ref{tab:gap}, Fig.~\ref{fig:regime}).
+\item[C2] An offline selector and an online learning layer (reinforcement learning with a contextual-bandit formulation, SLA mask on the logits, safe fallback) over 528 UPF configurations, compared with the best fixed configuration, a tuned two-threshold rule, a nearest-neighbour lookup and bandit baselines, offline and online under assumed reality gaps (Sections~\ref{sec:agent}, \ref{sec:eval}).
+\item[C3] A measured comparison with what the PCF interface can reach (the ``PCF-reach'' action sets) under two vendor defaults for the drop rule, on the same grid and on a finer load sweep.
+\end{enumerate}
+\textbf{Results preview.} On the grid the best single safe configuration is 2.40\pp\ of gaming late-or-lost behind the per-cell oracle in the six hard cells (near capacity and overload) and 5.78\pp\ behind in overload; the configurations the PCF interface can reach are 6.72\pp\ behind near capacity and 49.6\pp\ in overload, because a PCF cannot set the drop rule or an aggregate class policer. A contextual-bandit agent over the 528 configurations is $0.66 \pm 0.84$\pp\ behind the oracle in the hard cells (three of five seeds reach it), against 2.40 for the best single safe configuration and 19.1 for the same learner restricted to the PCF-reach set.
+
+\section{Background and SLA}\label{sec:bg}
+\subsection{QoS flows and 5QI}
+Each PDU session carries QoS flows identified by a 5QI; the 5QI maps to a resource type, a priority level, a packet delay budget (PDB) and a packet error rate \cite{ts23501}. Guaranteed-bit-rate flows carry a GFBR and an MFBR; ARP governs admission and pre-emption. The PDB is end-to-end; the standard notes a static core-network part of 20\,ms for 5QI~1 and 3 between the UPF and the 5G access node, and states that the PDB is soft: 98\,\% of packets within the PDB for GBR flows that do not exceed their GFBR \cite{ts23501}.
+
+\subsection{The UPF scheduling pipeline and its 528 configurations}
+The UPF under study (Open5GS with an eBPF scheduler on N3, \TODO{cite the implementation report or thesis}) exposes five stages: queue layout per class (one queue per class, one per flow, or four per class with a dispatch rule at packet or flow granularity), an inner rule among a class's queues (round robin, largest queue first, oldest head of line), an outer rule across classes (strict priority or weighted fair queueing with guaranteed-rate, priority-level or delay-budget weights), a drop rule (drop when full, drop late), and a token bucket (none, per flow, per class). Combinations that are indistinguishable collapse, leaving 528 configurations. \TODO{table of the five stages, wording from the 14 Oct report Table 1}.
+
+\subsection{The SLA}
+Table~\ref{tab:sla} is the single source of truth for the score used throughout. Late-or-lost means dropped, undelivered, or delivered after the budget. The 20\,ms budget is the 3GPP static core-network PDB for 5QI~1 and 3 \cite{ts23501}; the 1\,\% voice target is our choice, stricter than the standard's 98\,\% end-to-end rule (a 1\,\% core share plus a 1\,\% radio share gives 2\,\% by a union bound). The best-effort floor follows the precedent of minimum-rate commitments in commercial offers \cite{vodafone}; the GSMA slice template lists the corresponding QoS attributes \cite{gsma116}. A commercial Ethernet SLA with a 5\,ms real-time and 13\,ms interactive objective within a region \cite{att2025} is used only as a sanity check that 20\,ms is realistic.
+\begin{table}[t]
+\caption{The SLA. $C$ = 20\,Mbit/s link, $L$ = 1514\,B.}\label{tab:sla}
+\centering\small
+\begin{tabular}{llllp{2.6cm}}
+\toprule
+Class & 5QI & Budget (N3+UPF) & Target & Role \\
+\midrule
+Voice & 1 & 20\,ms of 100\,ms PDB & $\le 1\,\%$ late-or-lost & hard: masked and flagged \\
+Gaming & 3 & 20\,ms of 50\,ms PDB & minimise late-or-lost & objective; masked only when some configuration meets the bound \\
+Best effort & 9 & not scored & $\ge 5\,\%$ of $C$ while backlogged & penalty $\lambda$; never masked \\
+\bottomrule
+\end{tabular}
+\end{table}
+The score of one run (configuration, mix, seed), in percentage points, is
+\begin{equation}
+s = -\,g - \lambda\,\max\!\Big(0,\,1-\frac{B}{0.05\,C}\Big) - 100\,[v > 1],
+\label{eq:score}
+\end{equation}
+with $g$ the gaming late-or-lost percentage, $v$ the voice one, $B$ the best-effort rate delivered while backlogged, and $\lambda = 20$ by default (sweep in Section~\ref{sec:eval}).
+
+\subsection{What a PCF can and cannot set}
+Through PCC rules the PCF reaches the 5QI (class and budget), GFBR (which our UPF maps to the guaranteed-rate WFQ weights; a GFBR of zero for best effort reproduces strict priority), MFBR (the per-flow token bucket) and ARP. Queue layout, inner rule, drop rule and weight formula are scheduler internals outside PCC rules \cite{ts23501}. We define two restricted action sets: \emph{PCF-reach strict} (strict priority or guaranteed-rate WFQ, with or without a per-flow bucket, everything else at the vendor default of one queue per class and drop when full; 4 configurations) and \emph{PCF-reach generous} (any of the four outer rules, with or without a per-flow bucket; 8 configurations).
+
+\section{Why No Fixed Configuration Works}\label{sec:why}
+\subsection{Who loses under overload}
+With offered rates $\lambda_v, \lambda_g, \lambda_b$ on a link of rate $C$,
+\begin{align}
+\text{conservation:}\quad & \lambda_v + \lambda_g + \lambda_b > C \Rightarrow \text{some class loses} \label{eq:1}\\
+\text{best-effort floor:}\quad & \lambda_v + \lambda_g \le 0.95\,C \text{ leaves } 0.05\,C \text{ for best effort} \label{eq:2}\\
+\text{gaming feasibility:}\quad & \lambda_g \le 0.95\,C - \lambda_v. \label{eq:3}
+\end{align}
+Above the boundary of \eqref{eq:3}, strict priority starves best effort and only a weighted rule can keep the floor; below it, strict priority gives gaming the smallest delay. Section~\ref{sec:eval} checks this prediction cell by cell (Table~\ref{tab:eq3}).
+
+\subsection{Delay bounds at 20 ms}
+For a class with arrival envelope $A(t)-A(s) \le b_x(R) + R\,(t-s)$ (burst $b_x$ measured against rate $R$) the latency-rate bounds are
+\begin{align}
+D_v(\mathrm{SP}) &\le (b_v + L)/C, \label{eq:4}\\
+D_g(\mathrm{SP}) &\le \big(b_v + b_g(C-\lambda_v) + L\big)/(C-\lambda_v), \label{eq:5}\\
+D_x(\mathrm{WFQ}) &\le b_x(R_x)/R_x + L/R_x + 2L/C,\ \ \lambda_x \le R_x = w_x C, \label{eq:6}
+\end{align}
+following \cite{parekh1993}. \TODO{Eqs. 7 and 8: backlog bound and the bucket's effect on the compliant flows, from the 14 Oct report section 5}. With $L = 1514$\,B in both terms of \eqref{eq:6} (the run-1 form) the guaranteed-rate weights, which give voice a share of 3 to 5\,\% of the link, put the voice bound at 20.0 to 33.0\,ms and the mask forbade guaranteed-rate WFQ in 11 of 12 cells; with the class's own largest packet in the $L/R_x$ term (voice packets are 286\,B on the wire) the bound is 11.5 to 17.6\,ms and the corrected voice check forbids nothing on the grid (results/bounds/voice\_bound.md). The gaming bound still admits only strict priority in the cells where it is feasible at all. The corrected bounds were checked against the simulator's per-packet delays for the eight one-queue-per-class configurations on the 12 cells (three seeds): valid in 96 of 96 voice and 36 of 36 gaming cases where the bound is finite, with a median ratio of observed 99th percentile to bound of 0.47 for voice and 0.22 for gaming (results/bounds/validation.md).
+
+\subsection{Drop-late dominance and per-flow isolation}
+Under the 20\,ms budget the oracle uses drop late in 12 of 12 grid cells (results/grid\_sweep/eq3\_check.md). The best configuration that drops only when the queue is full is 0.25\pp\ behind the oracle near capacity and 10.7\pp\ behind in overload: a queue sized for 50\,ms holds packets that are already late for a 20\,ms budget, and dropping them on arrival at the budget frees the link for packets that can still make it. The 7 October one-setting-for-all (guaranteed-rate WFQ, four queues per class, drop when full) is 27.4\pp\ behind the oracle on this grid for the same reason. Per-flow isolation with a token bucket at the GFBR has a price at light load on this traffic: the closed-form rule, which always carries a per-flow bucket, loses 0.31 to 0.43\pp\ of gaming in the six light cells where every other policy is at 0.00\,\%, because video flows at exactly their guaranteed rate are bursty and the bucket polices their bursts. The heavy-flow case is a side test outside the grid: the near-capacity cell $\rho=1.0$, 5/75/20 with one gaming flow at $2\times$ and $4\times$ its guarantee, scored on the compliant flows (results/grid\_sweep/side\_test.md). The oracle is strict priority with a queue per flow, drop late and a bucket per flow (0.42 and 0.39\,\% compliant late-or-lost); the grid's best single safe configuration loses 8.4 and 10.9\pp\ there, a bucket per class 11.3 and 14.7\pp, and the PCF-reach set 5.7 and 4.1\pp. Per-flow queues without any bucket are within 0.37 and 0.11\pp\ of the oracle: the isolation comes from the queue per flow as much as from the bucket.
+
+\subsection{The regime map}
+Fig.~\ref{fig:regime} shows, for each of the 12 grid cells, the oracle configuration and the gap of the fixed policies to it. A finer map at split 5/85/10 with the voice+gaming load stepped from 0.70 to 1.00 (results/master/knee.md) places the knee between 0.88 and 0.92 of the link: the oracle is strict priority with drop late up to 0.88 and guaranteed-rate WFQ with drop late from 0.92; the best single safe configuration falls 0.2 to 3.0 points behind from 0.76 on; the PCF-reachable set with a drop-when-full default falls 2.8 to 66.5 points behind from 0.82 on, and with a drop-late default stays within 0.06 points.
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{../results/grid_sweep/regime_map.png}
+\caption{Regime map (core20 profile, $\lambda=20$): the oracle's configuration per cell and the gaming late-or-lost gap (pp) of the best single safe configuration, PCF-reach strict, the closed-form rule and the nearest-neighbour lookup. \TODO{confirm figure after the final sweep}.}\label{fig:regime}
+\end{figure}
+
+\section{Offline Selector and Online Learning Layer}\label{sec:agent}
+The method is reinforcement learning with a contextual-bandit formulation, in two layers.
+
+\textbf{Offline selector.} With the full score table of the training mixes the offline problem is full-information: a supervised selector maps the 8-number state to a configuration. We fit a nearest-neighbour lookup, an MLP score regressor (argmax inside the SLA-feasible set), an MLP classifier and a gradient-boosted classifier on 48 training mixes with measured-style noisy states, and keep the best as the frozen policy and as the warm start (Section~\ref{sec:eval}, \TODO{Table offline}).
+
+\textbf{Online layer.} Deployed, the controller sees one score per 10-s decision, about 360 decisions an hour, from a UPF whose scores differ from the simulator's, and may only try configurations the SLA allows. The online learner is PPO with a contextual-bandit formulation: one decision is one step, no state carries over ($\gamma = 0$), one environment, updates every 30 decisions, warm-started by behaviour cloning to the simulator-oracle picks of the training mixes. Its policy network outputs logits over the 528 configurations.
+
+\textbf{SLA mask on the logits.} Before sampling, configurations whose voice bound (Eq.~\eqref{eq:4} or \eqref{eq:6} with the corrected packet-size term) exceeds 20\,ms get a large negative logit; the gaming bound is applied only when at least one configuration meets it; best effort is never masked. The mask is computed from the observation, never from the true mix. This is the pre-emptive shield of \cite{alshiekh2018} in the invalid-action-masking form of \cite{huang2022}.
+
+\textbf{Safe fallback.} If any of the last three decisions produced a voice violation or best-effort starvation, the best single safe configuration is installed for six decisions, then learning resumes (baseline bootstrapping in the spirit of \cite{laroche2019}).
+
+\textbf{State, actions, score.} Eight numbers from the UPF's counters since the last session change (offered rates of the three classes as fractions of the link, counts of calls, gaming flows and best-effort flows, the largest gaming flow's rate, a heavy-flow flag); 528 configurations (or the 8 PCF-reach ones); the SLA score \eqref{eq:score} of the installed configuration on the observed traffic.
+
+\textbf{Control loop.} A decision every 10\,s, installed immediately in the online experiments; on the testbed the earlier two-in-a-row rule applies \TODO{cite the controller}.
+
+\section{Evaluation}\label{sec:eval}
+\subsection{Set-up and grid}
+Simulator of the UPF pipeline validated against the testbed \TODO{cite the 14 Oct fidelity numbers or the thesis}. Grid: total intensity $\rho \in \{0.6, 0.8, 1.0, 1.2\}$ times byte split voice/gaming/best effort $\in \{5/55/40, 5/75/20, 5/85/10\}$; counts derived from the loads (calls $= \mathrm{round}(\lambda_v/128\,\mathrm{kbit/s})$, gaming flows $= \mathrm{round}(\lambda_g/2.2\,\mathrm{Mbit/s})$ at 2.2\,Mbit/s each, best effort the remainder); 10 traffic seeds per cell; regimes by voice+gaming load: light $<0.65$ (6 cells), near capacity 0.65 to 0.95 (4), overload $>0.95$ (2). Achieved loads (Table~\ref{tab:grid}) deviate from the targets where the rounding to whole calls and flows bites; the total intensity is exact.
+\begin{table}[t]
+\caption{Grid cells: derived counts and achieved voice+gaming load (fraction of the link). Source: overnight/t2\_grid.md.}\label{tab:grid}
+\centering\small
+\begin{tabular}{llrrrrl}
+\toprule
+$\rho$ & split & calls & flows & target & achieved & regime \\
+\midrule
+0.6 & 5/55/40 & 5 & 3 & 0.360 & 0.359 & light \\
+0.6 & 5/75/20 & 5 & 4 & 0.480 & 0.469 & light \\
+0.6 & 5/85/10 & 5 & 5 & 0.540 & 0.579 & light \\
+0.8 & 5/55/40 & 6 & 4 & 0.480 & 0.474 & light \\
+0.8 & 5/75/20 & 6 & 5 & 0.640 & 0.584 & light \\
+0.8 & 5/85/10 & 6 & 6 & 0.720 & 0.694 & near capacity \\
+1.0 & 5/55/40 & 8 & 5 & 0.600 & 0.596 & light \\
+1.0 & 5/75/20 & 8 & 7 & 0.800 & 0.816 & near capacity \\
+1.0 & 5/85/10 & 8 & 8 & 0.900 & 0.926 & near capacity \\
+1.2 & 5/55/40 & 9 & 6 & 0.720 & 0.711 & near capacity \\
+1.2 & 5/75/20 & 9 & 8 & 0.960 & 0.931 & overload$^*$ \\
+1.2 & 5/85/10 & 9 & 9 & 1.080 & 1.041 & overload \\
+\bottomrule
+\end{tabular}
+
+\smallskip
+$^*$Labelled by the target load; the achieved load is just under the 0.95 boundary.
+\end{table}
+\subsection{Baselines}
+Oracle (best configuration per cell in hindsight), best single safe configuration (best mean score over the grid with no voice violation in any run), PCF-reach strict and generous (best of the set per cell), nearest-neighbour lookup over the training mixes, closed-form rule (strict priority if $\lambda_v+\lambda_g \le 0.95C$ else guaranteed-rate WFQ; drop late; one queue per class; per-flow bucket), strict priority, and a shared queue (no scheduler).
+\subsection{Results}
+\begin{table*}[t]
+\caption{Gap to the oracle per regime: gaming late-or-lost (pp above the oracle) / score gap / voice violations / best-effort starvations. Source: results/grid\_sweep/gap\_table.md.}\label{tab:gap}
+\centering\small\setlength{\tabcolsep}{5pt}
+\begin{tabular}{lrrrr}
+\toprule
+policy & light (6) & near cap. (4) & overload (2) & hard (6) \\
+\midrule
+best single safe & 0.00 / 0.00 & 0.71 / 0.71 & 5.78 / 4.89 & 2.40 / 2.10 \\
+PCF-reach strict (best of 4) & 0.00 / 0.00 & 6.72 / 8.86 & 49.6 / 52.1 & 21.0 / 23.3 \\
+PCF-reach generous (best of 8) & 0.00 / 0.00 & 6.72 / 8.86 & 49.6 / 52.1 & 21.0 / 23.3 \\
+nearest-neighbour lookup ($K=3$) & 0.00 / 0.00 & 0.00 / 0.00 & 3.45 / 2.55 & 1.15 / 0.85 \\
+closed-form rule$^\dagger$ & 0.37 / 0.38 & $-0.38$ / 1.38 & $-1.14$ / 0.66 & $-0.63$ / 1.14 \\
+strict priority (vendor default) & 0.00 / 0.34 & 7.69 / 10.0 & 43.8 / 55.9 & 19.7 / 25.3 \\
+shared queue (no scheduler)$^\ddagger$ & 12.4 / 29.4 & 61.6 / 139 & 93.0 / 192 & 72.1 / 157 \\
+\bottomrule
+\end{tabular}
+
+\smallskip
+Values: gaming late-or-lost pp above the oracle / SLA score gap (pp). No policy except the shared queue has a voice violation. $^\dagger$The rule starves best effort in 20 of its 60 hard-cell runs (the oracle in 10, all in the cell at 1.04); its negative gaming gap is bought with the floor. $^\ddagger$61 voice violations of 120 runs. Oracle gaming late-or-lost: 0.00 / 1.13 / 6.91\,\% (light / near capacity / overload).
+\end{table*}
+\begin{table}[t]
+\caption{Eq.~\eqref{eq:3} check: predicted versus oracle outer rule in the five decisive cells (in the other seven the best strict-priority and the best WFQ configuration are within 0.05\pp). Source: results/grid\_sweep/eq3\_check.md.}\label{tab:eq3}
+\centering\small
+\begin{tabular}{lrllr}
+\toprule
+cell ($\rho$, split) & $\lambda_v+\lambda_g$ & predicted & oracle & agree \\
+\midrule
+1.0, 5/75/20 & 0.816 & SP & SP & yes \\
+1.0, 5/85/10 & 0.926 & SP & WFQ-gbr & no \\
+1.2, 5/55/40 & 0.711 & SP & SP & yes \\
+1.2, 5/75/20 & 0.931 & SP & WFQ-gbr & no \\
+1.2, 5/85/10 & 1.041 & WFQ & WFQ-gbr & yes \\
+\bottomrule
+\end{tabular}
+
+\smallskip
+In the two misses guaranteed-rate WFQ beats the best strict-priority configuration by 0.37\pp; on this traffic the boundary sits nearer 0.92 than 0.95 of the link.
+\end{table}
+\textbf{Agent versus baselines.} Greedy picks on measured-style states, 10 seeds per cell, mean $\pm$ std over 5 training seeds (results/grid\_sweep/agent\_comparison.md). The unmasked UPF agent is $0.66 \pm 0.84$\pp\ of gaming late-or-lost behind the oracle over the hard cells ($0.04$ near capacity, $1.88$ in overload; SLA score gap $0.54 \pm 0.70$); three of the five seeds reach the oracle exactly, two lose 1.3 and 2.0\pp\ in overload. It beats the best single safe configuration (2.40) and the nearest-neighbour lookup (1.15) on both metrics, and the closed-form rule on the SLA score (0.54 against 1.14) but not on gaming alone ($-0.63$), since the rule starves best effort in 20 of its 60 hard-cell runs. The PCF-reach agent is $19.1$\pp\ behind over the hard cells ($7.2$ near capacity, $43.0$ in overload): the learner cannot buy back what the action set lacks. No agent's deployed pick violates the voice SLA.
+\textbf{Mask ablation and steps to plateau.} The masked agent is $1.22 \pm 0.01$\pp\ behind the oracle over the hard cells (score gap 0.92), 0.6\pp\ worse than the unmasked one and far more stable across seeds, because the 20\,ms voice bound \eqref{eq:6} forbids guaranteed-rate WFQ in 11 of 12 cells and so the oracle's near-capacity configuration. With the projection implementation the mask does not cut violating picks: the masked agent's raw picks violate a bound in 739k of 1.54M training steps (unmasked: 33k), since a projected pick still earns the projected configuration's reward; executed picks never violate it. Plateau (50-update moving average within 0.1\pp\ of its final value): unmasked $2230 \pm 533$ updates, masked $647 \pm 1079$, PCF-reach $2985 \pm 11$ (its reward keeps fluctuating with the drawn mix). The mask would change 10\,\% of the unmasked agent's deployed picks and 52\,\% of the masked agent's own raw picks. A logit mask over a flat action space is the fair test of this claim and is left as \TODO{MaskablePPO run}.
+\textbf{Steps to settle after a traffic jump.} Emulating the controller (a decision every 10\,s from the measured-style estimate, install after the same proposal twice), starting from the oracle configuration of one cell and jumping to each other cell (132 pairs, 10 seeds): $2.0$ to $2.1$ decisions for every agent, at most 4, none unsettled after 12. The 10-s estimate already yields the final pick.
+\textbf{Lambda sweep.} With $\lambda=0$ the oracle is strict priority in every cell and best effort is unprotected; with $\lambda=5$ it adds a per-flow bucket in overload; with $\lambda=20$ and 100 it is guaranteed-rate WFQ above 0.92 of the link. The best-single-safe gap in the overload cells is $+0.01$, $-1.36$, $+5.78$ and $+2.34$\pp\ at $\lambda = 0, 5, 20, 100$; the PCF-reach gap near capacity is 7.4, 7.3, 6.7 and 13.7\pp\ (results/grid\_sweep/lambda\_sweep.md).
+\textbf{Tuned rules and PCF-reach variants.} Tuning the rule family on the 48 training mixes (results/rules/rules.md) gives R1 with $\theta = 0.91$: strict priority, drop late and no bucket below 0.91 of the link, guaranteed-rate WFQ above. On the grid it has an SLA score gap of 0.00 in the hard cells and 0.00 overall, that is, it is the oracle; the same rule is 4.00 points off the oracle on the training mixes, which says more about the regularity of the grid than about the rule. A rule with the aggregate class policer (R2, R3) is 2.7 to 5.2 points behind. PCF-reach with a drop-when-full vendor default stays 23.3 points behind in the hard cells (13.5 near capacity, 72.3 in overload); with a drop-late vendor default the same 8 PCF-reachable configurations reach the oracle (0.00). On this grid, therefore, the one scheduler internal that matters is the drop rule; the four-queue layouts and the class bucket in the run-1 oracle picks are worth 0.00 to 0.01 point.
+\textbf{Offline selectors.} On 48 training mixes with measured-style noisy states, evaluated on 100 noisy states per grid cell (results/offline/selectors.md), the gradient-boosted classifier on the best configuration reaches a hard-cell score gap of $0.00 \pm 0.00$ (five seeds), the nearest-neighbour lookup $0.58 \pm 0.00$, the MLP score regressor $0.97 \pm 0.03$, the MLP classifier $1.38 \pm 0.36$. Learning curve of the boosted classifier over 12, 24 and 48 mixes: 0.53, 0.93, 0.00 (seed spread 1.06, 1.22, 0.00). D2: the selector adds 0.58 over the lookup (criterion 0.2). D1: the tuned rule (0.00) is within 0.3 of the best selector (0.00): the rule suffices offline on this grid.
+\textbf{Online learning under an assumed reality gap.} Table~\ref{tab:online} gives cumulative regret over 360 decisions (one hour) on $S_\mathrm{true}$, mean $\pm$ std over 20 schedules and 3 learner seeds (results/online/online\_summary.md). The frozen offline selector (M1) has the lowest regret at every gap level; warm-started PPO over the 528 configurations (M3) is 68\,\% worse at G1(1.8) and 19\,\% worse at G2(1.0), because it samples from a policy with 0.5 nats of entropy and the overload cell punishes every non-oracle pick (3.0 points per decision at G0 although its greedy pick is the oracle); cold-started PPO (M2) does not reach the $\epsilon$ band within 360 or 1080 decisions; LinUCB (M6) with 528 arms is worse than M3; the same warm-started learner restricted to the 8 PCF-reachable configurations (M5) has 5 to 20 times less regret than M3 at G0 and G1 because that set contains the oracle on this grid. The mask changes nothing (M3 never proposes a masked configuration; violations 8.12 against 8.14 per 100 decisions, all best-effort starvation in the overload cell where the oracle itself starves best effort); the safe fallback (M4) cuts starvation from 8.2 to 2.6 per 100 decisions at a cost of 74 regret points; a switch penalty of one point changes nothing; a one-decision observation lag costs 5\,\%. In short: with one score per 10\,s and an hour of decisions, online learning does not beat a frozen policy in this simulation; what helps is a small action set.
+\begin{table*}[t]
+\caption{Online learning, $H = 360$ decisions: cumulative regret on $S_\mathrm{true}$ (mean $\pm$ std over 20 schedules $\times$ 3 seeds). Gap levels are assumptions (G1: drop-late configurations lose $d$ points in the hard cells; G2: Gaussian bias of $\sigma$ per configuration and regime). Source: results/online/online\_summary.md.}\label{tab:online}
+\centering\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrrr}
+\toprule
+method & G0 & G1(0.5) & G1(1.8) & G2(0.5) & G2(1.0) \\
+\midrule
+M1 frozen selector & 0.6 & 38.5 & 229.7 & 408 $\pm$ 134 & 863 $\pm$ 264 \\
+M2 PPO cold & 3438 $\pm$ 275 & 3432 $\pm$ 273 & 3512 $\pm$ 271 & 3874 $\pm$ 274 & 4356 $\pm$ 278 \\
+M3 PPO warm, 528 & 158 $\pm$ 32 & 196 $\pm$ 33 & 387 $\pm$ 33 & 570 $\pm$ 133 & 1027 $\pm$ 255 \\
+M4 = M3 + fallback & 233 $\pm$ 34 & 271 $\pm$ 34 & 461 $\pm$ 35 & 648 $\pm$ 132 & 1111 $\pm$ 246 \\
+M5 PCF-reach warm, 8 & 7.5 $\pm$ 6.2 & 45 $\pm$ 6 & 236 $\pm$ 6 & 414 $\pm$ 139 & 867 $\pm$ 270 \\
+M6 LinUCB & 365 $\pm$ 70 & 397 $\pm$ 72 & 582 $\pm$ 81 & 801 $\pm$ 116 & 1267 $\pm$ 183 \\
+M7 $\epsilon$-greedy 0.05 & 254 $\pm$ 104 & 287 $\pm$ 104 & 454 $\pm$ 105 & 641 $\pm$ 178 & 1057 $\pm$ 272 \\
+\bottomrule
+\end{tabular}
+\end{table*} The gap levels are assumptions: G1 applies the 0.5 to 1.8 point drop-late discrepancy measured on the testbed under the legacy budget \TODO{cite gap\_investigation}; G2 is a Gaussian bias per configuration and regime. Per-decision outcomes are seed-level outcomes of 5-minute runs, not 10-s windows.
+\textbf{Pre-registered evaluation on a broad test set (run 4).} A frozen protocol (FROZEN/prereg.md, tag frozen-v4) tests the policies on T-A, 150 mixes drawn with intensity 0.4 to 1.4, voice share 3 to 8\,\%, gaming share 40 to 90\,\%, per-flow rates 1.8 to 2.6\,Mbit/s against a 2.2\,Mbit/s guarantee, a heavy flow in 29\,\% of mixes, and 2 to 12 gaming flows; the deployable oracle is the best configuration on five seeds A scored on five other seeds B (successive halving, oracle approximate); policies are scored on seeds B with 100 noisy states per mix (results/v4/eval/ta\_table.md). On the 81 hard-regime mixes the best single safe configuration is 4.45 points behind the oracle, the best rule family member on training data (strict priority with a class policer) 9.65, the PCF-reachable set with a drop-late default 3.37 (with drop-when-full 25.4); only two oracle structures exceed a 10\,\% share, so by the pre-registered H4 the set counts as EASY and the full-distribution claim W1 cannot be made although the best learned policy, a direct-method policy trained on heuristic logs (route 4, $\epsilon=0.05$, 10\,000 decisions), is 1.45 points behind the oracle, 1.92 [1.43, 2.43] ahead of the best non-learned baseline. Training on the curriculum (50 mixes chosen where the rule is weak, Genet-style) rather than the uniform pool alone improves every learner on the hard regime: PPO 7.00 to 1.59, boosted regressor 4.10 to 2.21, random forest 11.9 to 3.8, boosted classifier 13.0 to 6.2 (H-G holds). On slice W (mixes where the rule's gap on seeds A is at least 1 point, 93\,\% of T-A because the frozen rule is weak), the learned policy is 0.91 [0.63, 1.23] ahead (W1-W holds, as a slice result). On T-W (100 mixes chosen by a surrogate of the rule's weakness plus 30 at random) the set is HARD by all four criteria (H1 3.24, H2 15.0, H3 2.37, four structures above 10\,\%); the same log-trained policy is 0.59 [0.27, 0.99] behind the oracle against 2.37 for the PCF-reachable set and 3.24 for the best single safe configuration. Distilling that policy into a decision tree of depth 3, 4 or 5 (CART on 20\,000 labelled states) leaves it 5.2, 13.2 and 10.3 points behind the oracle on T-A, so the deployable-tree claim W2 fails. Online (route 1, 40 schedules $\times$ 3 seeds, assumed gaps), a Thompson-sampling hybrid over a 12-configuration family is level with the frozen selector up to a 3-point drop-late gap and 15 to 29\,\% better under a 1 to 2-point Gaussian bias (confidence intervals exclude 0 but stay below the 30\,\% bar); the pre-registered comparison against the frozen rule passes everywhere only because that rule is 5 to 14 points per decision behind the oracle on these schedules (results/v4/online/breakeven.md). With a switching cost (route 3a), PPO collapses to a fixed configuration and beats the switching rules only when traffic changes every other decision (results/v4/route3a/map.md). The oracle validation on the grid flags a selection bias of up to 0.78 points in the overload cell (results/v4/validation.md). On T-B (60 heterogeneous mixes: lognormal per-flow rates, scaled frame bursts, on/off voice, three voice packet sizes) the best single safe configuration is 5.14 points behind the oracle in the hard regime and the PCF-reachable set 5.74; by H4 (one structure above 10\,\%) the set is EASY under the frozen definition. The log-trained policy's data-efficiency curve (results/v4/route4/curves.md): with no exploration in the logs it stays 6.8 to 9.5 points behind the oracle on T-A hard, with 5\,\% random picks it reaches 1.45 at 10\,000 decisions and does not improve at 100\,000, with 20\,\% it reaches 1.6.
+\textbf{Testbed.} \TODO{the 14 Oct live hours are to be re-measured under the SLA of Table~\ref{tab:sla} before any number is cited}.
+\subsection{Threats to validity}
+The online results rest on an assumed reality gap (G1 from one testbed measurement under a different budget; G2 synthetic); per-decision outcomes are seed-level outcomes of 5-minute simulations rather than 10-s windows; switching cost is not measured (a 1-point penalty per switch is a sensitivity variant); the grid of 12 cells at 5\,\% voice with flows at exactly their guarantee is more regular than the training distribution (the tuned rule that is exact on the grid is 4 points off the oracle on the training mixes). Two checks outside the grid: with the per-flow gaming rate scaled by 0.8 and 1.2 the oracle still drops late in every cell and switches from strict priority to guaranteed-rate WFQ at about 0.9 of the link, and the tuned rule stays at 0.00 in 22 of 24 cells (its two misses, 6.3 and 0.1 points, are where flows run 20\,\% above their guarantee and the oracle keeps a per-flow bucket); at $C = 10$ and 40\,Mbit/s with calls and flows scaled, the same structure holds in the hard cells and the rule is at 0.00 in 10 of 12 (results/master/b4\_robust.md, b5\_link.md; outside the main claim).
+Simulator fidelity (the real link adds about 0.65\,ms per packet that the simulator omits; \TODO{cite}); 35-s runs per cell; counts rounded to whole calls and flows; the training distribution covers the grid's ranges but no grid point; bounds are class-level and loose for guaranteed-rate weights; the mask is a projection, not a logit mask; run-to-run noise of 1 to 2\pp\ per period on the testbed.
+
+\section{Related Work}
+Reinforcement-learning scheduling in the 5G RAN \cite{comsa2018,comsa2020,gu2021}; choosing among schedulers with bandit feedback \cite{song2022}; safe and constrained reinforcement learning in networks \cite{alshiekh2018,aumayr2021,noms2023}; delay bounds from network calculus \cite{parekh1993,adamuz2022}; user-plane latency and guaranteed rates \cite{alberro2025}; the PCF as a learning agent in 3GPP study work \cite{tr23700}. Learned schedulers in the RAN choose among or tune MAC scheduling rules per transmission time interval from channel and queue state; the action is a rule or a weight, the objective a QoS mix, and the reward comes from the scheduler's own counters. Choosing among a small set of schedulers with bandit feedback has been formalised as meta-scheduling \cite{song2022}. Shielding \cite{alshiekh2018} replaces unsafe actions by safe ones with a formal monitor; constrained reinforcement learning has been applied to slice scaling \cite{noms2023} and to antenna tilt \cite{aumayr2021}. Network calculus gives the delay bounds we use as the monitor \cite{parekh1993}, and stochastic extensions have been used for RAN slice planning \cite{adamuz2022}. Work on the user plane has targeted latency and guaranteed rates in the UPF data path \cite{alberro2025}, and 3GPP study work considers the PCF itself as a learning agent \cite{tr23700}.
+
+Offline configuration selection from features is algorithm selection \cite{kerschke2019}; contextual bandits with a simulator-to-reality gap have been studied for antenna tilt \cite{vannella2020,vannella2022}; baseline bootstrapping \cite{laroche2019} and online slicing with a safe fallback \cite{onslicing2021} motivate the fallback; exploration cost grows with the number of arms \cite{auer2002,lattimore2020}, which is why the action set (528 against 8) is an experimental variable; LinUCB \cite{li2010} is the linear-bandit reference. This paper does not claim a new learner or a new shield. What it measures, on the same grid and under one SLA, is (a) the size of the per-mix gain over the whole UPF queueing configuration space, (b) the part of that gain the standard PCF interface cannot reach, and (c) what an analytic delay-bound mask costs and saves when the budget is the 3GPP core-network share of the PDB.
+
+\section{Conclusion and Future Work}
+On a 12-cell grid under a 3GPP-grounded 20\,ms SLA, no single UPF configuration is within 2.4\pp\ of the per-cell oracle in the hard cells. A two-threshold rule (strict priority below 0.91 of the link, guaranteed-rate WFQ above, drop late) and the 8 PCF-reachable configurations with a drop-late vendor default both reach the oracle on this grid; with a drop-when-full default the PCF-reachable set is 23 points behind. The one scheduler internal that matters here is the drop rule. Offline, a boosted-tree selector matches the rule; online, with one score per 10\,s and an hour of decisions, reinforcement learning with a contextual-bandit formulation does not beat the frozen selector in simulation, and a small action set helps more than any learner. The corrected 20\,ms voice bound forbids nothing on this grid, so the mask is a null result; it must be tested where the bound binds. Whether these conclusions survive the training distribution's variety (voice share, flows off their guarantee) is the next experiment. Future work: a PCF/UPF hierarchy (the PCF chooses the class parameters, the UPF agent the internals), delay-critical GBR classes, and the split of the delay budget between the core and the radio side.
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+\end{document}

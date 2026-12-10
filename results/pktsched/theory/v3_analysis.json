@@ -1,0 +1,471 @@
+{
+ "per_model": {
+  "g0.70": {
+   "n_equivalent": 387,
+   "rows": {
+    "exhaustive optimum": {
+     "cfg": "1pc|-|WFQ-gbr|FIFO|tail|none",
+     "score": 0.0,
+     "fail": false,
+     "be": 5.1710199999999995,
+     "be_off": 7.09671,
+     "regret": 0.0,
+     "hw": 0.0,
+     "equivalent": true,
+     "safe": true,
+     "rank": 1
+    },
+    "best shield-safe": {
+     "cfg": "1pc|-|WFQ-gbr|FIFO|tail|none",
+     "score": 0.0,
+     "fail": false,
+     "be": 5.1710199999999995,
+     "be_off": 7.09671,
+     "regret": 0.0,
+     "hw": 0.0,
+     "equivalent": true,
+     "safe": true,
+     "rank": 1
+    },
+    "baseline": {
+     "cfg": "1pc|-|SP|FIFO|tail|none",
+     "score": 0.0,
+     "fail": false,
+     "be": 5.16885,
+     "be_off": 7.09671,
+     "regret": 0.0,
+     "hw": 0.0,
+     "equivalent": true,
+     "safe": false,
+     "rank": 29
+    },
+    "v3 recommendation": {
+     "cfg": "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|tail|none",
+     "score": 0.00248,
+     "fail": false,
+     "be": 5.14363,
+     "be_off": 7.09671,
+     "regret": 0.00248,
+     "hw": 0.00560976,
+     "equivalent": true,
+     "safe": true,
+     "rank": 145
+    }
+   }
+  },
+  "g0.90": {
+   "n_equivalent": 15,
+   "rows": {
+    "exhaustive optimum": {
+     "cfg": "4pc.JSQP-flow|RR|EDFV|FIFO|late|none",
+     "score": 5.3816,
+     "fail": false,
+     "be": 2.2575499999999997,
+     "be_off": 3.33598,
+     "regret": 0.0,
+     "hw": 0.0,
+     "equivalent": true,
+     "safe": false,
+     "rank": 1
+    },
+    "best shield-safe": {
+     "cfg": "1pc|-|WFQ-gbr|FIFO|late|none",
+     "score": 5.6857,
+     "fail": false,
+     "be": 2.40104,
+     "be_off": 3.33598,
+     "regret": 0.3041,
+     "hw": 0.28093920606294875,
+     "equivalent": false,
+     "safe": true,
+     "rank": 13
+    },
+    "baseline": {
+     "cfg": "1pc|-|SP|FIFO|tail|none",
+     "score": 1.67442,
+     "fail": true,
+     "be": 1.3687099999999999,
+     "be_off": 3.33598,
+     "regret": -3.70718,
+     "hw": 0.7309454143746174,
+     "equivalent": false,
+     "safe": false,
+     "rank": 610
+    },
+    "v3 recommendation": {
+     "cfg": "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|tail|none",
+     "score": 5.754579999999999,
+     "fail": false,
+     "be": 2.3828000000000005,
+     "be_off": 3.33598,
+     "regret": 0.37298,
+     "hw": 0.297647660961442,
+     "equivalent": false,
+     "safe": true,
+     "rank": 22
+    }
+   }
+  },
+  "g1.10": {
+   "n_equivalent": 2,
+   "rows": {
+    "exhaustive optimum": {
+     "cfg": "1pf|RR|EDF|FIFO|late|none",
+     "score": 16.93866,
+     "fail": false,
+     "be": 1.45816,
+     "be_off": 1.8837999999999997,
+     "regret": 0.0,
+     "hw": 0.0,
+     "equivalent": true,
+     "safe": false,
+     "rank": 1
+    },
+    "best shield-safe": {
+     "cfg": "4pc.RR-flow|RR|WFQ-gbr|FIFO|late|none",
+     "score": 17.93843,
+     "fail": false,
+     "be": 1.8371300000000002,
+     "be_off": 1.8837999999999997,
+     "regret": 0.9997700000000005,
+     "hw": 0.15937153741600013,
+     "equivalent": false,
+     "safe": true,
+     "rank": 3
+    },
+    "baseline": {
+     "cfg": "1pc|-|SP|FIFO|tail|none",
+     "score": 11.22112,
+     "fail": true,
+     "be": 0.19622,
+     "be_off": 1.8837999999999997,
+     "regret": -5.71754,
+     "hw": 0.26203624175996465,
+     "equivalent": false,
+     "safe": false,
+     "rank": 611
+    },
+    "v3 recommendation": {
+     "cfg": "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|tail|none",
+     "score": 18.186980000000002,
+     "fail": false,
+     "be": 1.875,
+     "be_off": 1.8837999999999997,
+     "regret": 1.24832,
+     "hw": 0.15585009209127107,
+     "equivalent": false,
+     "safe": true,
+     "rank": 21
+    }
+   }
+  },
+  "m2x": {
+   "n_equivalent": 50,
+   "rows": {
+    "exhaustive optimum": {
+     "cfg": "1pf|RR|SP|FIFO|tail|flow",
+     "score": 0.0,
+     "fail": false,
+     "be": 3.76344,
+     "be_off": 4.53274,
+     "regret": 0.0,
+     "hw": 0.0,
+     "equivalent": true,
+     "safe": false,
+     "rank": 1
+    },
+    "best shield-safe": {
+     "cfg": "1pf|RR|WFQ-gbr|FIFO|tail|flow",
+     "score": 0.02171,
+     "fail": false,
+     "be": 3.8693600000000004,
+     "be_off": 4.53274,
+     "regret": 0.02171,
+     "hw": 0.02452075817327841,
+     "equivalent": false,
+     "safe": true,
+     "rank": 7
+    },
+    "baseline": {
+     "cfg": "1pc|-|SP|FIFO|tail|none",
+     "score": 0.58818,
+     "fail": true,
+     "be": 2.3982200000000002,
+     "be_off": 4.53274,
+     "regret": 0.58818,
+     "hw": 0.4909182963530057,
+     "equivalent": false,
+     "safe": false,
+     "rank": 666
+    },
+    "v3 recommendation": {
+     "cfg": "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|tail|none",
+     "score": 0.9360700000000002,
+     "fail": false,
+     "be": 3.0017300000000007,
+     "be_off": 4.53274,
+     "regret": 0.9360700000000002,
+     "hw": 1.0198372334687313,
+     "equivalent": false,
+     "safe": true,
+     "rank": 132
+    }
+   }
+  },
+  "m4x": {
+   "n_equivalent": 314,
+   "rows": {
+    "exhaustive optimum": {
+     "cfg": "1pf|OHOL|SP|FIFO|tail|flow",
+     "score": 0.0,
+     "fail": false,
+     "be": 1.8765099999999997,
+     "be_off": 1.8837999999999997,
+     "regret": 0.0,
+     "hw": 0.0,
+     "equivalent": true,
+     "safe": false,
+     "rank": 1
+    },
+    "best shield-safe": {
+     "cfg": "1pf|RR|WFQ-gbr|FIFO|tail|flow",
+     "score": 0.00282,
+     "fail": false,
+     "be": 1.8837999999999997,
+     "be_off": 1.8837999999999997,
+     "regret": 0.00282,
+     "hw": 0.00637884,
+     "equivalent": true,
+     "safe": true,
+     "rank": 9
+    },
+    "baseline": {
+     "cfg": "1pc|-|SP|FIFO|tail|none",
+     "score": 6.3023299999999995,
+     "fail": true,
+     "be": 0.42176,
+     "be_off": 1.8837999999999997,
+     "regret": 6.3023299999999995,
+     "hw": 4.228163358133138,
+     "equivalent": false,
+     "safe": false,
+     "rank": 742
+    },
+    "v3 recommendation": {
+     "cfg": "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|tail|none",
+     "score": 1.83865,
+     "fail": false,
+     "be": 1.8794999999999997,
+     "be_off": 1.8837999999999997,
+     "regret": 1.83865,
+     "hw": 2.289753524685186,
+     "equivalent": true,
+     "safe": true,
+     "rank": 295
+    }
+   }
+  },
+  "mix-gaming-heavy-1.1": {
+   "n_equivalent": 256,
+   "rows": {
+    "exhaustive optimum": {
+     "cfg": "1pc|-|SP|FIFO|tail|none",
+     "score": 0.0,
+     "fail": false,
+     "be": 4.19045,
+     "be_off": 6.15111,
+     "regret": 0.0,
+     "hw": 0.0,
+     "equivalent": true,
+     "safe": false,
+     "rank": 1
+    },
+    "best shield-safe": {
+     "cfg": "1pc|-|WFQ-gbr|FIFO|late|none",
+     "score": 0.28979,
+     "fail": false,
+     "be": 4.255789999999999,
+     "be_off": 6.15111,
+     "regret": 0.28979,
+     "hw": 0.2713505869493862,
+     "equivalent": true,
+     "safe": true,
+     "rank": 89
+    },
+    "baseline": {
+     "cfg": "1pc|-|SP|FIFO|tail|none",
+     "score": 0.0,
+     "fail": false,
+     "be": 4.19045,
+     "be_off": 6.15111,
+     "regret": 0.0,
+     "hw": 0.0,
+     "equivalent": true,
+     "safe": false,
+     "rank": 1
+    },
+    "v3 recommendation": {
+     "cfg": "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|tail|none",
+     "score": 0.31172999999999995,
+     "fail": false,
+     "be": 4.246250000000001,
+     "be_off": 6.15111,
+     "regret": 0.31172999999999995,
+     "hw": 0.28097536806453977,
+     "equivalent": true,
+     "safe": true,
+     "rank": 113
+    }
+   }
+  },
+  "mix-be-heavy-1.1": {
+   "n_equivalent": 657,
+   "rows": {
+    "exhaustive optimum": {
+     "cfg": "4pc.JSQP-pkt|LQF|WFQ-gbr|FIFO|tail|none",
+     "score": 0.0,
+     "fail": false,
+     "be": 14.58629,
+     "be_off": 16.47637,
+     "regret": 0.0,
+     "hw": 0.0,
+     "equivalent": true,
+     "safe": true,
+     "rank": 1
+    },
+    "best shield-safe": {
+     "cfg": "4pc.JSQP-pkt|LQF|WFQ-gbr|FIFO|tail|none",
+     "score": 0.0,
+     "fail": false,
+     "be": 14.58629,
+     "be_off": 16.47637,
+     "regret": 0.0,
+     "hw": 0.0,
+     "equivalent": true,
+     "safe": true,
+     "rank": 1
+    },
+    "baseline": {
+     "cfg": "1pc|-|SP|FIFO|tail|none",
+     "score": 0.0,
+     "fail": false,
+     "be": 14.585969999999998,
+     "be_off": 16.47637,
+     "regret": 0.0,
+     "hw": 0.0,
+     "equivalent": true,
+     "safe": false,
+     "rank": 127
+    },
+    "v3 recommendation": {
+     "cfg": "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|tail|none",
+     "score": 0.0,
+     "fail": false,
+     "be": 14.55562,
+     "be_off": 16.47637,
+     "regret": 0.0,
+     "hw": 0.0,
+     "equivalent": true,
+     "safe": true,
+     "rank": 409
+    }
+   }
+  },
+  "mix-voice-heavy-1.1": {
+   "n_equivalent": 484,
+   "rows": {
+    "exhaustive optimum": {
+     "cfg": "1pc|-|SP|FIFO|tail|none",
+     "score": 0.0,
+     "fail": false,
+     "be": 1.6223200000000002,
+     "be_off": 2.2175399999999996,
+     "regret": 0.0,
+     "hw": 0.0,
+     "equivalent": true,
+     "safe": false,
+     "rank": 1
+    },
+    "best shield-safe": {
+     "cfg": "1pc|-|WFQ-gbr|FIFO|late|none",
+     "score": 0.15295,
+     "fail": false,
+     "be": 1.62513,
+     "be_off": 2.2175399999999996,
+     "regret": 0.15295,
+     "hw": 0.269248079612795,
+     "equivalent": true,
+     "safe": true,
+     "rank": 133
+    },
+    "baseline": {
+     "cfg": "1pc|-|SP|FIFO|tail|none",
+     "score": 0.0,
+     "fail": false,
+     "be": 1.6223200000000002,
+     "be_off": 2.2175399999999996,
+     "regret": 0.0,
+     "hw": 0.0,
+     "equivalent": true,
+     "safe": false,
+     "rank": 1
+    },
+    "v3 recommendation": {
+     "cfg": "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|tail|none",
+     "score": 0.25608,
+     "fail": false,
+     "be": 1.6186,
+     "be_off": 2.2175399999999996,
+     "regret": 0.25608,
+     "hw": 0.4515293324459549,
+     "equivalent": true,
+     "safe": true,
+     "rank": 219
+    }
+   }
+  }
+ },
+ "t4": {
+  "best_everywhere": 0,
+  "disjoint_pairs": [
+   [
+    "g0.70",
+    "g1.10"
+   ],
+   [
+    "g0.90",
+    "g1.10"
+   ],
+   [
+    "g0.90",
+    "m2x"
+   ],
+   [
+    "g1.10",
+    "m2x"
+   ],
+   [
+    "g1.10",
+    "m4x"
+   ],
+   [
+    "g1.10",
+    "mix-gaming-heavy-1.1"
+   ],
+   [
+    "g1.10",
+    "mix-voice-heavy-1.1"
+   ]
+  ],
+  "best_set_sizes": {
+   "g0.70": 387,
+   "g0.90": 15,
+   "g1.10": 2,
+   "m2x": 50,
+   "m4x": 314,
+   "mix-gaming-heavy-1.1": 256,
+   "mix-be-heavy-1.1": 657,
+   "mix-voice-heavy-1.1": 484
+  }
+ }
+}

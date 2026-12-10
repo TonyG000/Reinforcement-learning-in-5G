@@ -1,0 +1,13 @@
+s0_shield: update 25, reward -10.92, fail 0.00, shield 0.05, entropy 4.67, test picks changed 0, 450 s
+s0_shield: update 50, reward -6.45, fail 0.00, shield 0.00, entropy 2.61, test picks changed 0, 943 s
+s0_shield: update 75, reward -5.18, fail 0.00, shield 0.00, entropy 1.57, test picks changed 0, 1459 s
+s0_shield: update 100, reward -7.91, fail 0.00, shield 0.00, entropy 0.88, test picks changed 0, 1982 s
+s0_shield: update 125, reward -7.08, fail 0.00, shield 0.00, entropy 0.28, test picks changed 0, 2512 s
+s0_shield: update 150, reward -6.08, fail 0.00, shield 0.00, entropy 0.26, test picks changed 0, 3038 s
+s0_shield: update 175, reward -4.23, fail 0.00, shield 0.00, entropy 1.20, test picks changed 0, 3563 s
+s0_shield: update 200, reward -6.31, fail 0.00, shield 0.00, entropy 1.06, test picks changed 0, 4096 s
+s0_shield: update 225, reward -5.27, fail 0.00, shield 0.00, entropy 0.52, test picks changed 0, 4602 s
+s0_shield: update 250, reward -4.52, fail 0.00, shield 0.00, entropy 0.31, test picks changed 0, 5113 s
+s0_shield: update 275, reward -5.93, fail 0.00, shield 0.00, entropy 0.34, test picks changed 0, 5614 s
+s0_shield: update 300, reward -6.12, fail 0.00, shield 0.00, entropy 0.06, test picks changed 0, 6071 s
+s0_shield: done

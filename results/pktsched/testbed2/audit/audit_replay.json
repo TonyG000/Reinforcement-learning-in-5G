@@ -1,0 +1,50 @@
+[
+ {
+  "cfg": "4pc.JSQP-pkt|RR|EDF|FIFO|late|class",
+  "run": "audit13__g0.90__4pc.JSQP-pkt_RR_EDF_FIFO_late_class__20261013_220638",
+  "checker_events": 53285,
+  "checker_mismatches": 0,
+  "checker_first_errors": "{}",
+  "arrivals": 26397,
+  "voice_arrivals": 2617,
+  "voice_drop_late_testbed": 863,
+  "voice_drop_late_sim_same_arrivals": 617,
+  "voice_decisions_agreeing": 1771,
+  "voice_delay_p50_tb": 96.31295399999999,
+  "voice_delay_p50_sim": 84.12808749866318,
+  "voice_in_last_10ms_tb": 35.76923076923077,
+  "voice_in_last_10ms_sim": 40.9
+ },
+ {
+  "cfg": "1pc|-|EDF|FIFO|late|none",
+  "run": "audit13__g0.90__1pc_-_EDF_FIFO_late_none__20261013_220708",
+  "checker_events": 52543,
+  "checker_mismatches": 0,
+  "checker_first_errors": "{}",
+  "arrivals": 26352,
+  "voice_arrivals": 2613,
+  "voice_drop_late_testbed": 49,
+  "voice_drop_late_sim_same_arrivals": 67,
+  "voice_decisions_agreeing": 2575,
+  "voice_delay_p50_tb": 94.9946,
+  "voice_delay_p50_sim": 94.74784150014237,
+  "voice_in_last_10ms_tb": 68.09248554913296,
+  "voice_in_last_10ms_sim": 68.69599371563237
+ },
+ {
+  "cfg": "4pc.JSQP-pkt|RR|EDFV|FIFO|late|class",
+  "run": "audit13__g0.90__4pc.JSQP-pkt_RR_EDFV_FIFO_late_class__20261013_220739",
+  "checker_events": 52343,
+  "checker_mismatches": 2005,
+  "checker_first_errors": "{'outer': ['event 5394: class 0 model 1 (S [2071041000000, 2072427000000, 2064111000000], lens [1, 5, 0])', 'event 5428: class 0 model 1 (S [2083531000000, 2084917000000, 2078939000000], lens [1, 11, 0])', 'event 5461: class 0 model 1 (S [2098525000000, 2099911000000, 2084917000000], lens [1, 10, 8])', 'event 5472: class 0 model 1 (S [2103303000000, 2104689000000, 2084917000000], lens [1, 11, 8])', 'event 5484: class 0 model 1 (S [2113591000000, 2114977000000, 2084917000000], lens [1, 5, 8])']}",
+  "arrivals": 26310,
+  "voice_arrivals": 2609,
+  "voice_drop_late_testbed": 0,
+  "voice_drop_late_sim_same_arrivals": 0,
+  "voice_decisions_agreeing": 2609,
+  "voice_delay_p50_tb": 0.172609,
+  "voice_delay_p50_sim": 0.18148700082676328,
+  "voice_in_last_10ms_tb": 0.0,
+  "voice_in_last_10ms_sim": 0.0
+ }
+]

@@ -1,0 +1,221 @@
+{
+ "run": "prediction",
+ "policy": "fixed:1q|-|-|FIFO|tail|none",
+ "rep": 2,
+ "score_offset_ms": 0.0,
+ "method": [
+  "testbed results. Each 5-minute period of the live schedule is cut into ten 30-second pieces; each piece is one standard",
+  "simulator run (sim_one): its 30 s fall in the simulator's measured window, the 5 s before it (same period only) are the",
+  "warm-up. Flows and rates of the piece's scenario are the period's. Piece results are summed (packet-weighted) per period.",
+  "For a fixed configuration this is the simulator's prediction of the live run; for the agent, each piece uses the",
+  "configuration the agent was running at the piece's midpoint (switching losses are not simulated; labelled as such)."
+ ],
+ "periods": [
+  {
+   "period": 0,
+   "mix": [
+    4,
+    8,
+    0.3,
+    null
+   ],
+   "configs": [
+    "1q|-|-|FIFO|tail|none"
+   ],
+   "voice": 99.72331488765917,
+   "gaming": 99.84328370650707,
+   "gaming_heavy": NaN,
+   "be_mbps": 13.527661333333333,
+   "be_share_median": 0.7190568
+  },
+  {
+   "period": 1,
+   "mix": [
+    4,
+    8,
+    0.6,
+    null
+   ],
+   "configs": [
+    "1q|-|-|FIFO|tail|none"
+   ],
+   "voice": 94.54630308687246,
+   "gaming": 96.25949586081173,
+   "gaming_heavy": NaN,
+   "be_mbps": 8.499781333333335,
+   "be_share_median": 0.446292
+  },
+  {
+   "period": 2,
+   "mix": [
+    4,
+    8,
+    0.8,
+    null
+   ],
+   "configs": [
+    "1q|-|-|FIFO|tail|none"
+   ],
+   "voice": 77.18014534302287,
+   "gaming": 84.48701058753595,
+   "gaming_heavy": NaN,
+   "be_mbps": 4.933309333333334,
+   "be_share_median": 0.2575188
+  },
+  {
+   "period": 3,
+   "mix": [
+    4,
+    8,
+    0.95,
+    null
+   ],
+   "configs": [
+    "1q|-|-|FIFO|tail|none"
+   ],
+   "voice": 75.00500033335555,
+   "gaming": 84.91432490367583,
+   "gaming_heavy": NaN,
+   "be_mbps": 2.3221813333333334,
+   "be_share_median": 0.1214136
+  },
+  {
+   "period": 4,
+   "mix": [
+    4,
+    8,
+    1.05,
+    null
+   ],
+   "configs": [
+    "1q|-|-|FIFO|tail|none"
+   ],
+   "voice": 75.42836189079271,
+   "gaming": 84.78501074867106,
+   "gaming_heavy": NaN,
+   "be_mbps": 1.8081786666666666,
+   "be_share_median": 0.0953568
+  },
+  {
+   "period": 5,
+   "mix": [
+    4,
+    8,
+    0.8,
+    2
+   ],
+   "configs": [
+    "1q|-|-|FIFO|tail|none"
+   ],
+   "voice": 73.29821988132542,
+   "gaming": 83.85472870893943,
+   "gaming_heavy": 79.13818956672718,
+   "be_mbps": 4.916981333333334,
+   "be_share_median": 0.2533608
+  },
+  {
+   "period": 6,
+   "mix": [
+    12,
+    6,
+    0.6,
+    null
+   ],
+   "configs": [
+    "1q|-|-|FIFO|tail|none"
+   ],
+   "voice": 94.15461030735382,
+   "gaming": 96.86850339698665,
+   "gaming_heavy": NaN,
+   "be_mbps": 7.758954666666668,
+   "be_share_median": 0.4108104
+  },
+  {
+   "period": 7,
+   "mix": [
+    14,
+    4,
+    0.45,
+    null
+   ],
+   "configs": [
+    "1q|-|-|FIFO|tail|none"
+   ],
+   "voice": 88.96116883982742,
+   "gaming": 93.54006478777293,
+   "gaming_heavy": NaN,
+   "be_mbps": 10.106616000000002,
+   "be_share_median": 0.529452
+  },
+  {
+   "period": 8,
+   "mix": [
+    12,
+    6,
+    0.8,
+    null
+   ],
+   "configs": [
+    "1q|-|-|FIFO|tail|none"
+   ],
+   "voice": 75.30279796430874,
+   "gaming": 86.07227490618922,
+   "gaming_heavy": NaN,
+   "be_mbps": 4.1226986666666665,
+   "be_share_median": 0.2164932
+  },
+  {
+   "period": 9,
+   "mix": [
+    10,
+    8,
+    0.85,
+    4
+   ],
+   "configs": [
+    "1q|-|-|FIFO|tail|none"
+   ],
+   "voice": 76.44709647309821,
+   "gaming": 79.70200564839968,
+   "gaming_heavy": 92.967529296875,
+   "be_mbps": 3.5429679999999997,
+   "be_share_median": 0.18711
+  },
+  {
+   "period": 10,
+   "mix": [
+    8,
+    2,
+    0.25,
+    null
+   ],
+   "configs": [
+    "1q|-|-|FIFO|tail|none"
+   ],
+   "voice": 96.23724914994332,
+   "gaming": 98.4721469277658,
+   "gaming_heavy": NaN,
+   "be_mbps": 14.196242666666667,
+   "be_share_median": 0.752598
+  },
+  {
+   "period": 11,
+   "mix": [
+    4,
+    8,
+    0.9,
+    null
+   ],
+   "configs": [
+    "1q|-|-|FIFO|tail|none"
+   ],
+   "voice": 82.31215414360958,
+   "gaming": 86.59997641958626,
+   "gaming_heavy": NaN,
+   "be_mbps": 3.2166853333333334,
+   "be_share_median": 0.1679832
+  }
+ ],
+ "note": null,
+ "saved_at": "2026-10-14 13:17:34"
+}

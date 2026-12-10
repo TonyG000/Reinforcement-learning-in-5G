@@ -1,0 +1,57 @@
+check,item,round1_value,final_value,max_abs_diff,n,config_hash
+determinism: fixed_designs vs independent rerun,sla_mean_all,,,0.0,7200,1c661c53cda3
+determinism: fixed_designs vs independent rerun,sla_mean_voice,,,0.0,7200,1c661c53cda3
+determinism: fixed_designs vs independent rerun,sla_mean_gaming,,,0.0,7200,1c661c53cda3
+determinism: fixed_designs vs independent rerun,sla_worst_flow,,,0.0,7200,1c661c53cda3
+determinism: fixed_designs vs independent rerun,be_delivered,,,0.0,7200,1c661c53cda3
+determinism: fixed_designs vs independent rerun,starvation_rate,,,0.0,7200,1c661c53cda3
+determinism: fixed_designs vs independent rerun,worst_be_second,,,0.0,7200,1c661c53cda3
+determinism: fixed_designs vs independent rerun,gaming_delay_p95,,,0.0,7200,1c661c53cda3
+determinism: fixed_designs vs independent rerun,gaming_delay_p99,,,0.0,7200,1c661c53cda3
+determinism: fixed_designs vs independent rerun,gaming_delivery_ratio,,,0.0,7200,1c661c53cda3
+determinism: fixed_designs vs independent rerun,voice_delivery_ratio,,,0.0,7200,1c661c53cda3
+determinism: fixed_designs vs independent rerun,worst_flow_delivery_ratio,,,0.0,7200,1c661c53cda3
+determinism: fixed_designs vs independent rerun,be_delay_p50,,,0.0,7200,1c661c53cda3
+determinism: fixed_designs vs independent rerun,be_delay_p95,,,0.0,7200,1c661c53cda3
+determinism: fixed_designs vs independent rerun,be_delay_p99,,,0.0,7200,1c661c53cda3
+determinism: fixed_designs vs independent rerun,sla_worst_flow_p95delay,,,0.0,7200,1c661c53cda3
+determinism: fixed_designs vs independent rerun,sla_mean_gaming_p95delay,,,0.0,7200,1c661c53cda3
+determinism: fixed_designs vs independent rerun,sla_mean_voice_p95delay,,,0.0,7200,1c661c53cda3
+determinism: fixed_designs vs independent rerun,gaming_inprofile_delivery,,,0.0,7200,1c661c53cda3
+determinism: fixed_designs vs independent rerun,gaming_excess_delivery,,,0.0,7200,1c661c53cda3
+determinism: fixed_designs vs independent rerun,gaming_delay_fail_p95,,,0.0,7200,1c661c53cda3
+determinism: fixed_designs vs independent rerun,gaming_delay_fail_p95_only,,,0.0,7200,1c661c53cda3
+determinism: fixed_designs vs independent rerun,loss_voice_admission,,,0.0,7200,1c661c53cda3
+determinism: fixed_designs vs independent rerun,loss_voice_queue,,,0.0,7200,1c661c53cda3
+determinism: fixed_designs vs independent rerun,loss_gaming_admission,,,0.0,7200,1c661c53cda3
+determinism: fixed_designs vs independent rerun,loss_gaming_queue,,,0.0,7200,1c661c53cda3
+determinism: fixed_designs vs independent rerun,loss_be_admission,,,0.0,7200,1c661c53cda3
+determinism: fixed_designs vs independent rerun,loss_be_queue,,,0.0,7200,1c661c53cda3
+determinism: fixed_designs vs independent rerun,jitter_ms,,,0.0,7200,1c661c53cda3
+determinism: fixed_designs vs independent rerun,reordering,,,0.0,7200,1c661c53cda3
+determinism: fixed_designs vs independent rerun,rho,,,0.0,7200,1c661c53cda3
+determinism: fixed_designs vs independent rerun,gbr_load,,,0.0,7200,1c661c53cda3
+determinism: fixed_designs vs independent rerun,capacity_mbps,,,0.0,7200,1c661c53cda3
+determinism: fixed_designs vs independent rerun,gaming_peak_to_mean,,,0.0,7200,1c661c53cda3
+determinism: fixed_designs vs independent rerun,gaming_cv,,,0.0,7200,1c661c53cda3
+determinism: fixed_designs vs independent rerun,be_peak_to_mean,,,0.0,7200,1c661c53cda3
+determinism: fixed_designs vs independent rerun,be_cv,,,0.0,7200,1c661c53cda3
+"round-1 value (REVIEW_round1.md verification, 2 decimals) vs final fixed_designs.csv",S3 Q2/full - Q1 worst-flow SLA,1.68,1.6758,0.0042,,1c661c53cda3
+"round-1 value (REVIEW_round1.md verification, 2 decimals) vs final fixed_designs.csv",S3 Q2/full - Q1 gaming p95,8.4,8.3996,0.0004,,1c661c53cda3
+"round-1 value (REVIEW_round1.md verification, 2 decimals) vs final fixed_designs.csv",S3 Q2/full - Q1/scaled worst-flow SLA,0.55,0.5483,0.0017,,1c661c53cda3
+"round-1 value (REVIEW_round1.md verification, 2 decimals) vs final fixed_designs.csv",S3 Q2/full - Q1/scaled best-effort,-1.0,-0.9868,0.0132,,1c661c53cda3
+"round-1 value (REVIEW_round1.md verification, 2 decimals) vs final fixed_designs.csv",S3 K3/split - Q1 worst-flow SLA,-2.0,-2.0025,0.0025,,1c661c53cda3
+"round-1 value (REVIEW_round1.md verification, 2 decimals) vs final fixed_designs.csv",S4 O-SPF - O-SP worst-flow SLA,-5.81,-5.8096,0.0004,,1c661c53cda3
+"round-1 value (REVIEW_round1.md verification, 2 decimals) vs final fixed_designs.csv",S4 O-SPF - O-SP best-effort,5.26,5.2869,0.0269,,1c661c53cda3
+"round-1 value (REVIEW_round1.md verification, 2 decimals) vs final fixed_designs.csv",S4 O-SPF - O-SP starvation,-16.25,-16.2537,0.0037,,1c661c53cda3
+"round-1 value (REVIEW_round1.md verification, 2 decimals) vs final fixed_designs.csv",S4 O-WRR - O-SP worst-flow SLA,-70.24,-70.242,0.002,,1c661c53cda3
+"round-1 value (REVIEW_round1.md verification, 2 decimals) vs final fixed_designs.csv",S4 O-WFQ-D - O-WFQ worst-flow SLA,41.36,41.3627,0.0027,,1c661c53cda3
+"round-1 value (REVIEW_round1.md verification, 2 decimals) vs final fixed_designs.csv",O-SP-G voice SLA,83.34,83.3417,0.0017,,1c661c53cda3
+"round-1 value (REVIEW_round1.md verification, 2 decimals) vs final fixed_designs.csv",O-WRR gaming queue loss,12.56,12.5575,0.0025,,1c661c53cda3
+"round-1 value (REVIEW_round1.md verification, 2 decimals) vs final fixed_designs.csv",O-SP gaming queue loss,2.27,2.2735,0.0035,,1c661c53cda3
+"round-1 value (REVIEW_round1.md verification, 2 decimals) vs final fixed_designs.csv",ADM-2P@1 - ADM-0 under O-SP best-effort,-16.14,-16.0353,0.1047,,1c661c53cda3
+"round-1 value (REVIEW_round1.md verification, 2 decimals) vs final fixed_designs.csv",ADM-2P@1 - ADM-0 under O-SP starvation,6.48,6.4793,0.0007,,1c661c53cda3
+"round-1 value (REVIEW_round1.md verification, 2 decimals) vs final fixed_designs.csv",ADM-2P@1 - ADM-0 under O-WRR worst-flow SLA,38.58,38.584,0.004,,1c661c53cda3
+"round-1 value (REVIEW_round1.md verification, 2 decimals) vs final fixed_designs.csv",ADM-2P@1 - ADM-0 under O-WRR best-effort,-27.03,-26.9648,0.0652,,1c661c53cda3
+"round-1 value (REVIEW_round1.md verification, 2 decimals) vs final fixed_designs.csv",fixed Q1/O-SP worst-flow SLA,85.89,85.8864,0.0036,,1c661c53cda3
+"round-1 value (REVIEW_round1.md verification, 2 decimals) vs final fixed_designs.csv",fixed Q1/O-SP best-effort,48.33,48.2099,0.1201,,1c661c53cda3

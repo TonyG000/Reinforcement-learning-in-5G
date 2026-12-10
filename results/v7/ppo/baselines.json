@@ -1,0 +1,47 @@
+{
+ "best single safe (fixed)": {
+  "reward": 0.8862411569539281,
+  "penalty": 35.83403555951264,
+  "switches": 0.0
+ },
+ "threshold rule": {
+  "reward": 0.9000453859766425,
+  "penalty": 31.485703417357616,
+  "switches": 5.75
+ },
+ "bandit RL-UPF seed0 + two-in-a-row": {
+  "reward": 0.8959326887510805,
+  "penalty": 32.78120304340963,
+  "switches": 5.375
+ },
+ "bandit RL-UPF seed1 + two-in-a-row": {
+  "reward": 0.8823094556216367,
+  "penalty": 37.072521479184495,
+  "switches": 6.375
+ },
+ "bandit RL-UPF seed2 + two-in-a-row": {
+  "reward": 0.8944274239938661,
+  "penalty": 33.25536144193221,
+  "switches": 6.125
+ },
+ "bandit RL-PCF seed0 + two-in-a-row": {
+  "reward": 0.8140561317323082,
+  "penalty": 58.5723185043229,
+  "switches": 3.5
+ },
+ "bandit RL-PCF seed1 + two-in-a-row": {
+  "reward": 0.8172017721220969,
+  "penalty": 57.58144178153949,
+  "switches": 4.25
+ },
+ "bandit RL-PCF seed2 + two-in-a-row": {
+  "reward": 0.8216602101857529,
+  "penalty": 56.17703379148787,
+  "switches": 3.875
+ },
+ "dm7 (labelled reference) RL-UPF + two-in-a-row": {
+  "reward": 0.875702468940447,
+  "penalty": 39.15372228375917,
+  "switches": 5.75
+ }
+}

@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: rl-policy-server
+  labels:
+    app: open5gs
+    nf: rl-policy-server
+spec:
+  ports:
+    - name: http
+      port: 8090
+      targetPort: 8090
+      protocol: TCP
+  selector:
+    app: open5gs
+    nf: rl-policy-server

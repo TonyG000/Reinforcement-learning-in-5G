@@ -1,0 +1,64 @@
+{
+ "UPF": {
+  "name": "DQN RL-UPF seed0 best",
+  "mean_penalty": 38.99326758695219,
+  "arm": "dqn:results/v7/ppo/dqn_upf_seed0_best.zip",
+  "ranking": [
+   [
+    "DQN RL-UPF seed0 best",
+    38.99326758695219
+   ],
+   [
+    "PPO RL-UPF seed1 best",
+    42.17868810361376
+   ],
+   [
+    "PPO RL-UPF seed0 best",
+    48.60806851671147
+   ],
+   [
+    "PPO RL-UPF seed2 best",
+    49.37406783202164
+   ],
+   [
+    "DQN RL-UPF seed2 best",
+    49.79325994263023
+   ],
+   [
+    "DQN RL-UPF seed1 best",
+    57.37559305350777
+   ]
+  ]
+ },
+ "PCF": {
+  "name": "PPO RL-PCF seed0 best",
+  "mean_penalty": 50.22455635823062,
+  "arm": "ppopcf:results/v7/ppo/ppo_pcf_seed0_best.zip",
+  "ranking": [
+   [
+    "PPO RL-PCF seed0 best",
+    50.22455635823062
+   ],
+   [
+    "PPO RL-PCF seed2 best",
+    50.86680813344983
+   ],
+   [
+    "DQN RL-PCF seed2 best",
+    54.7502719042656
+   ],
+   [
+    "DQN RL-PCF seed1 best",
+    57.12873527638802
+   ],
+   [
+    "DQN RL-PCF seed0 best",
+    59.31462636977539
+   ],
+   [
+    "PPO RL-PCF seed1 best",
+    61.834855206844274
+   ]
+  ]
+ }
+}

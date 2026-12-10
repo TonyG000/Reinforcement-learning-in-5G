@@ -1,0 +1,29 @@
+ci_hi,ci_lo,d_balanced,d_gaming-heavy,d_video-heavy,d_voice-video,dqn_upf_lower_on,dqn_upf_minus,evaluation,mean,n_dists,note,policy,ppo_ci_hi,ppo_ci_lo,ppo_upf_minus
+5.69,3.01,72.03,54.96,34.68,35.79,1,4.28,A,49.37,4,,"static drop-late (fixed, bss)",-0.53,-2.96,-1.76
+-17.18,-23.97,111.91,76.81,52.58,55.95,4,-20.67,A,74.31,4,,static tail-drop twin of bss,-22.86,-30.59,-26.7
+5.8,-0.05,51.42,60.72,51.87,39.17,2,2.85,A,50.79,4,,best static tail-drop,-0.63,-5.79,-3.18
+6.37,0.59,49.91,61.25,50.51,39.23,3,3.42,A,50.22,4,,best static PCF-reach (tail-drop),-0.04,-5.27,-2.61
+18.35,11.31,37.67,47.1,40.74,30.4,0,14.67,A,38.98,4,,static strict-priority drop-late 1pc|-|SP|FIFO|late|none (PCF-reachable if the UPF default is drop-late),11.78,5.64,8.63
+8.22,4.58,61.32,57.04,34.71,36.37,1,6.28,A,47.36,4,,threshold rule,1.46,-0.95,0.25
+0.0,0.0,73.81,61.07,43.98,35.72,0,0.0,A,53.65,4,,DQN RL-UPF,-4.61,-7.66,-6.03
+5.54,-0.57,52.55,64.81,49.42,38.0,3,2.45,A,51.2,4,,DQN RL-PCF,-0.83,-6.38,-3.58
+7.66,4.61,65.58,55.02,35.47,34.37,0,6.03,A,47.61,4,,PPO RL-UPF,0.0,0.0,0.0
+2.13,-3.3,60.07,65.46,50.86,40.84,3,-0.66,A,54.31,4,,PPO RL-PCF,-4.46,-9.01,-6.7
+13.03,6.61,43.41,53.17,44.66,34.5,1,9.71,A,43.94,4,,"DQN RL-UPF, fresh runs, best checkpoint per seed",6.61,0.83,3.68
+6.58,0.79,49.74,61.84,49.87,38.59,3,3.63,A,50.01,4,,"DQN RL-PCF, fresh runs, best checkpoint per seed",0.22,-5.14,-2.4
+4.94,3.84,,,,,4,4.39,B,40.64,30,,"static drop-late (fixed, bss)",-0.82,-1.89,-1.35
+-18.52,-21.09,,,,,30,-19.77,B,64.81,30,,static tail-drop twin of bss,-24.11,-27.01,-25.51
+-3.08,-5.98,,,,,15,-4.5,B,49.54,30,,best static tail-drop,-8.89,-11.64,-10.24
+-3.49,-6.4,,,,,16,-4.91,B,49.95,30,,best static PCF-reach (tail-drop),-9.31,-12.06,-10.65
+8.78,6.04,,,,,10,7.42,B,37.61,30,,static strict-priority drop-late 1pc|-|SP|FIFO|late|none (PCF-reachable if the UPF default is drop-late),2.86,0.46,1.68
+7.12,5.56,,,,,3,6.35,B,38.69,30,,threshold rule,1.34,-0.07,0.6
+0.0,0.0,,,,,0,0.0,B,45.04,30,,DQN RL-UPF,-5.11,-6.35,-5.74
+-0.31,-2.51,,,,,19,-1.38,B,46.42,30,,DQN RL-PCF,-6.02,-8.21,-7.13
+6.35,5.11,,,,,5,5.74,B,39.29,30,,PPO RL-UPF,0.0,0.0,0.0
+-4.36,-7.03,,,,,18,-5.63,B,50.67,30,,PPO RL-PCF,-10.14,-12.66,-11.38
+0.0,0.0,74.37,54.89,35.4,36.77,0,,C,50.36,4,diff column = this arm minus static drop-late,static drop-late (fixed),,,
+-1.13,-4.6,61.83,56.1,35.32,37.14,2,,C,47.6,4,diff column = this arm minus static drop-late,threshold rule,,,
+-7.45,-15.08,38.18,46.16,41.64,30.69,3,,C,39.17,4,diff column = this arm minus static drop-late,DQN RL-UPF,,,
+6.65,-1.37,51.17,63.07,59.53,37.98,1,,C,52.94,4,diff column = this arm minus static drop-late,DQN RL-PCF,,,
+1.18,-2.53,74.54,58.2,35.79,30.29,1,,C,49.7,4,diff column = this arm minus static drop-late,PPO RL-UPF,,,
+3.45,-3.31,50.67,60.55,51.08,39.88,1,,C,50.54,4,diff column = this arm minus static drop-late,PPO RL-PCF,,,

@@ -1,0 +1,22 @@
+g0.90_s0_ent03: update 10, 640 runs, greedy 1pf|OHOL|WFQ-gbr|EDFSEND|CODEL|class, entropy 6.91, stable 3, 223 s
+g0.90_s0_ent03: update 20, 1280 runs, greedy 1pf|OHOL|WFQ-gbr|EDFSEND|late|class, entropy 5.44, stable 1, 406 s
+g0.90_s0_ent03: update 30, 1920 runs, greedy 1pf|OHOL|WFQ-gbr|EDFSEND|late|class, entropy 4.75, stable 1, 564 s
+g0.90_s0_ent03: update 40, 2560 runs, greedy 4pc.JSQP-flow|RR|WFQ-gbr|EDFSEND|late|class, entropy 5.25, stable 2, 709 s
+g0.90_s0_ent03: update 50, 3200 runs, greedy 4pc.JSQB-flow|RR|WFQ-gbr|FIFO|tail|class, entropy 5.28, stable 2, 856 s
+g0.90_s0_ent03: update 60, 3840 runs, greedy 1pf|RR|WFQ-gbr|FIFO|RED|class, entropy 4.56, stable 2, 1023 s
+g0.90_s0_ent03: update 70, 4480 runs, greedy 1pf|RR|WFQ-gbr|EDFSEND|RED|class, entropy 4.51, stable 9, 1206 s
+g0.90_s0_ent03: update 80, 5120 runs, greedy 1pf|RR|WFQ-gbr|EDFSEND|RED|class, entropy 3.86, stable 2, 1367 s
+g0.90_s0_ent03: update 90, 5760 runs, greedy 1pf|RR|WFQ-gbr|EDFSEND|RED|class, entropy 4.03, stable 12, 1519 s
+g0.90_s0_ent03: update 100, 6400 runs, greedy 1pf|RR|WFQ-gbr|FIFO|RED|class, entropy 3.42, stable 7, 1681 s
+g0.90_s0_ent03: finished after 100 updates, final 1pf|RR|WFQ-gbr|FIFO|RED|class, converged=False
+g0.90_s1_ent03: update 10, 640 runs, greedy 4pc.JSQP-flow|RR|WFQ-gbr|EDFSEND|CODEL|class, entropy 6.60, stable 5, 281 s
+g0.90_s1_ent03: update 20, 1280 runs, greedy 4pc.JSQP-flow|OHOL|WFQ-gbr|EDFSEND|late|class, entropy 5.06, stable 0, 490 s
+g0.90_s1_ent03: update 30, 1920 runs, greedy 1pf|OHOL|WFQ-gbr|EDFSEND|RED|class, entropy 4.87, stable 5, 681 s
+g0.90_s1_ent03: update 40, 2560 runs, greedy 1pf|OHOL|WFQ-gbr|EDFSEND|CODEL|class, entropy 4.57, stable 1, 860 s
+g0.90_s1_ent03: update 50, 3200 runs, greedy 4pc.JSQP-pkt|OHOL|WFQ-gbr|EDFSEND|late|class, entropy 4.24, stable 0, 998 s
+g0.90_s1_ent03: update 60, 3840 runs, greedy 4pc.JSQP-pkt|LQF|WFQ-gbr|EDFSEND|CODEL|class, entropy 4.59, stable 0, 1182 s
+g0.90_s1_ent03: update 70, 4480 runs, greedy 4pc.JSQP-pkt|LQF|WFQ-gbr|EDFSEND|late|class, entropy 4.27, stable 2, 1347 s
+g0.90_s1_ent03: update 80, 5120 runs, greedy 4pc.JSQB-flow|LQF|WFQ-gbr|EDFSEND|late|class, entropy 4.38, stable 4, 1503 s
+g0.90_s1_ent03: update 90, 5760 runs, greedy 4pc.JSQP-pkt|RR|WFQ-gbr|EDFSEND|late|class, entropy 4.14, stable 1, 1658 s
+g0.90_s1_ent03: update 100, 6400 runs, greedy 4pc.JSQB-flow|RR|SP|EDFSEND|CODEL|class, entropy 4.00, stable 2, 1831 s
+g0.90_s1_ent03: finished after 100 updates, final 4pc.JSQB-flow|RR|SP|EDFSEND|CODEL|class, converged=False

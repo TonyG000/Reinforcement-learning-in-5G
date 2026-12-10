@@ -1,0 +1,42 @@
+{
+ "b_pre": "1pc|-|WFQ-pdb|FIFO|late|none",
+ "b_post": "1pf|OHOL|SP|FIFO|late|none",
+ "arm": "static_late",
+ "scenario": "M3",
+ "train_seed": null,
+ "traffic_seed": 5,
+ "pre": [
+  "video-heavy",
+  1.2
+ ],
+ "post": [
+  "balanced",
+  1.2
+ ],
+ "switches": 0,
+ "flushed_pkts": 0,
+ "p99_qd_ms": {
+  "pre": {
+   "ptt": 0.5481625856259598,
+   "voice": 1.4389151408391871,
+   "gaming": 6.982866490079687,
+   "cvideo": 29.652679069380383,
+   "bvideo": 59.764667165549135,
+   "tcp": 36.15331906828993,
+   "igame": 3.0500442024890613,
+   "be": 9495.056363495165
+  },
+  "post": {
+   "ptt": 0.5482510314550381,
+   "voice": 0.5911503224274384,
+   "gaming": 19.90056289083668,
+   "cvideo": 29.6918998513911,
+   "bvideo": 59.71994139404842,
+   "tcp": 59.623969704816204,
+   "igame": 10.518206465837922,
+   "be": 9290.595812383237
+  }
+ },
+ "mean_pre": 61.89725336321236,
+ "mean_post": 119.14863721586669
+}

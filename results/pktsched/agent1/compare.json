@@ -1,0 +1,4235 @@
+{
+ "g0.70": {
+  "n_cfgs": 5280,
+  "n_pass": 4872,
+  "n_error": 0,
+  "optimum": {
+   "cid": "1pc|-|WFQ-gbr|FIFO|tail|none",
+   "summary": {
+    "n": 10,
+    "score": 0.0,
+    "fail": false,
+    "fail_reps": 0,
+    "be_mbps": 5.1710199999999995,
+    "be_off": 7.09671,
+    "voice": 0.0,
+    "gaming": 0.0
+   }
+  },
+  "n_equivalent_to_optimum": 322,
+  "equivalent_set": [
+   "1pc|-|WFQ-gbr|FIFO|tail|none",
+   "1pc|-|WFQ-gbr|FIFO|tail|flow",
+   "1pc|-|WFQ-gbr|FIFO|late|none",
+   "1pc|-|WFQ-gbr|FIFO|late|flow",
+   "1pc|-|WFQ-gbr|EDFSEND|tail|none",
+   "1pc|-|WFQ-gbr|EDFSEND|tail|flow",
+   "1pc|-|WFQ-gbr|EDFSEND|late|none",
+   "1pc|-|WFQ-gbr|EDFSEND|late|flow",
+   "4pc.JSQP-pkt|RR|WFQ-gbr|FIFO|tail|none",
+   "4pc.JSQP-pkt|RR|WFQ-gbr|FIFO|tail|flow",
+   "4pc.JSQP-pkt|RR|WFQ-gbr|FIFO|late|none",
+   "4pc.JSQP-pkt|RR|WFQ-gbr|FIFO|late|flow",
+   "4pc.JSQP-pkt|RR|WFQ-gbr|EDFSEND|tail|none",
+   "4pc.JSQP-pkt|RR|WFQ-gbr|EDFSEND|tail|flow",
+   "4pc.JSQP-pkt|RR|WFQ-gbr|EDFSEND|late|none",
+   "4pc.JSQP-pkt|RR|WFQ-gbr|EDFSEND|late|flow",
+   "4pc.JSQP-pkt|OHOL|WFQ-gbr|FIFO|tail|none",
+   "4pc.JSQP-pkt|OHOL|WFQ-gbr|FIFO|tail|flow",
+   "4pc.JSQP-pkt|OHOL|WFQ-gbr|FIFO|late|none",
+   "4pc.JSQP-pkt|OHOL|WFQ-gbr|FIFO|late|flow",
+   "4pc.JSQP-pkt|OHOL|WFQ-gbr|EDFSEND|tail|none",
+   "4pc.JSQP-pkt|OHOL|WFQ-gbr|EDFSEND|tail|flow",
+   "4pc.JSQP-pkt|OHOL|WFQ-gbr|EDFSEND|late|none",
+   "4pc.JSQP-pkt|OHOL|WFQ-gbr|EDFSEND|late|flow",
+   "4pc.JSQB-pkt|RR|WFQ-gbr|FIFO|tail|none",
+   "4pc.JSQB-pkt|RR|WFQ-gbr|FIFO|tail|flow",
+   "4pc.JSQB-pkt|RR|WFQ-gbr|FIFO|late|none",
+   "4pc.JSQB-pkt|RR|WFQ-gbr|FIFO|late|flow",
+   "4pc.JSQB-pkt|RR|WFQ-gbr|EDFSEND|tail|none",
+   "4pc.JSQB-pkt|RR|WFQ-gbr|EDFSEND|tail|flow",
+   "4pc.JSQB-pkt|RR|WFQ-gbr|EDFSEND|late|none",
+   "4pc.JSQB-pkt|RR|WFQ-gbr|EDFSEND|late|flow",
+   "4pc.JSQB-pkt|OHOL|WFQ-gbr|FIFO|tail|none",
+   "4pc.JSQB-pkt|OHOL|WFQ-gbr|FIFO|tail|flow",
+   "4pc.JSQB-pkt|OHOL|WFQ-gbr|FIFO|late|none",
+   "4pc.JSQB-pkt|OHOL|WFQ-gbr|FIFO|late|flow",
+   "4pc.JSQB-pkt|OHOL|WFQ-gbr|EDFSEND|tail|none",
+   "4pc.JSQB-pkt|OHOL|WFQ-gbr|EDFSEND|tail|flow",
+   "4pc.JSQB-pkt|OHOL|WFQ-gbr|EDFSEND|late|none",
+   "4pc.JSQB-pkt|OHOL|WFQ-gbr|EDFSEND|late|flow",
+   "4pc.RR-pkt|RR|WFQ-gbr|FIFO|tail|none",
+   "4pc.RR-pkt|RR|WFQ-gbr|FIFO|tail|flow",
+   "4pc.RR-pkt|RR|WFQ-gbr|FIFO|late|none",
+   "4pc.RR-pkt|RR|WFQ-gbr|FIFO|late|flow",
+   "4pc.RR-pkt|RR|WFQ-gbr|EDFSEND|tail|none",
+   "4pc.RR-pkt|RR|WFQ-gbr|EDFSEND|tail|flow",
+   "4pc.RR-pkt|RR|WFQ-gbr|EDFSEND|late|none",
+   "4pc.RR-pkt|RR|WFQ-gbr|EDFSEND|late|flow",
+   "4pc.RR-pkt|OHOL|WFQ-gbr|FIFO|tail|none",
+   "4pc.RR-pkt|OHOL|WFQ-gbr|FIFO|tail|flow"
+  ],
+  "sweep": {
+   "cid": "1pc|-|WFQ-gbr|EDFSEND|late|none",
+   "summary": {
+    "n": 10,
+    "score": 0.0,
+    "fail": false,
+    "fail_reps": 0,
+    "be_mbps": 5.1710199999999995,
+    "be_off": 7.09671,
+    "voice": 0.0,
+    "gaming": 0.0
+   },
+   "regret_pp": 0.0,
+   "regret_hw": 0.0,
+   "equivalent_to_optimum": true,
+   "n_sweep_cfgs": 275,
+   "rank": 7
+  },
+  "agents": [
+   {
+    "seed": 0,
+    "variant": "",
+    "cid": "4pc.RR-pkt|LQF|SP|EDFSEND|tail|none",
+    "converged": true,
+    "plateau_update": 1,
+    "optimal": true,
+    "settle_update": 25,
+    "policy": {
+     "queues+dispatch": {
+      "1pc": 0.1275509148836136,
+      "1pf": 0.006852396763861179,
+      "4pc.RR-pkt": 0.7532233595848083,
+      "4pc.RR-flow": 0.011650685220956802,
+      "4pc.JSQP-pkt": 0.0011099622352048755,
+      "4pc.JSQP-flow": 0.09406808763742447,
+      "4pc.JSQB-pkt": 0.0011104414006695151,
+      "4pc.JSQB-flow": 0.004434126429259777
+     },
+     "inner rule": {
+      "RR": 0.022096281871199608,
+      "LQF": 0.875684380531311,
+      "OHOL": 0.102219358086586
+     },
+     "outer rule": {
+      "SP": 0.9993689656257629,
+      "WFQ-gbr": 0.0005745228845626116,
+      "WFQ-prio": 2.7143454644829035e-05,
+      "WFQ-pdb": 1.844101643655449e-05,
+      "EDF": 1.0960955478367396e-05
+     },
+     "order in queue": {
+      "FIFO": 0.4587438702583313,
+      "EDFSEND": 0.5403850078582764,
+      "EDFVC": 0.000871122523676604
+     },
+     "drop policy": {
+      "tail": 0.8785967230796814,
+      "late": 0.11564575135707855,
+      "RED": 0.0033624176867306232,
+      "CODEL": 0.0023950885515660048
+     },
+     "token bucket": {
+      "none": 0.9614813923835754,
+      "flow": 0.03469390049576759,
+      "class": 0.003766733920201659,
+      "link": 5.790315117337741e-05
+     }
+    },
+    "last25_equivalent": 25,
+    "updates": 100,
+    "runs": 6400,
+    "seconds": 975.7234871387482,
+    "summary": {
+     "n": 10,
+     "score": 0.0,
+     "fail": false,
+     "fail_reps": 0,
+     "be_mbps": 5.1625700000000005,
+     "be_off": 7.09671,
+     "voice": 0.0,
+     "gaming": 0.0
+    },
+    "rank": 141,
+    "regret_pp": 0.0,
+    "regret_hw": 0.0,
+    "be_gap_mbps": -0.008450000000000023,
+    "be_gap_hw": 0.012818099793729193,
+    "equivalent_to_optimum": true,
+    "equivalent_to_sweep": true
+   },
+   {
+    "seed": 1,
+    "variant": "",
+    "cid": "1pc|-|SP|FIFO|tail|none",
+    "converged": true,
+    "plateau_update": 1,
+    "optimal": true,
+    "settle_update": 24,
+    "policy": {
+     "queues+dispatch": {
+      "1pc": 0.8733378052711487,
+      "1pf": 0.0619659461081028,
+      "4pc.RR-pkt": 0.005827723070979118,
+      "4pc.RR-flow": 0.0003551501431502402,
+      "4pc.JSQP-pkt": 0.00035535189090296626,
+      "4pc.JSQP-flow": 0.040138859301805496,
+      "4pc.JSQB-pkt": 0.0056622084230184555,
+      "4pc.JSQB-flow": 0.012357037514448166
+     },
+     "inner rule": {
+      "RR": 0.0013424425851553679,
+      "LQF": 0.9965674877166748,
+      "OHOL": 0.002089994726702571
+     },
+     "outer rule": {
+      "SP": 0.99662184715271,
+      "WFQ-gbr": 0.0032513479236513376,
+      "WFQ-prio": 3.169691262883134e-05,
+      "WFQ-pdb": 8.729074761504307e-05,
+      "EDF": 7.714670573477633e-06
+     },
+     "order in queue": {
+      "FIFO": 0.9867488741874695,
+      "EDFSEND": 0.00792029220610857,
+      "EDFVC": 0.0053308987990021706
+     },
+     "drop policy": {
+      "tail": 0.9976806640625,
+      "late": 0.0001432010467397049,
+      "RED": 0.0010816704016178846,
+      "CODEL": 0.001094380160793662
+     },
+     "token bucket": {
+      "none": 0.9989866614341736,
+      "flow": 9.27857545320876e-05,
+      "class": 0.000886328867636621,
+      "link": 3.422484951443039e-05
+     }
+    },
+    "last25_equivalent": 25,
+    "updates": 100,
+    "runs": 6400,
+    "seconds": 779.2367486953735,
+    "summary": {
+     "n": 10,
+     "score": 0.0,
+     "fail": false,
+     "fail_reps": 0,
+     "be_mbps": 5.16885,
+     "be_off": 7.09671,
+     "voice": 0.0,
+     "gaming": 0.0
+    },
+    "rank": 57,
+    "regret_pp": 0.0,
+    "regret_hw": 0.0,
+    "be_gap_mbps": -0.0021700000000000053,
+    "be_gap_hw": 0.005009880359809004,
+    "equivalent_to_optimum": true,
+    "equivalent_to_sweep": true
+   },
+   {
+    "seed": 2,
+    "variant": "",
+    "cid": "4pc.RR-pkt|RR|SP|FIFO|tail|none",
+    "converged": true,
+    "plateau_update": 1,
+    "optimal": true,
+    "settle_update": 29,
+    "policy": {
+     "queues+dispatch": {
+      "1pc": 0.001546376384794712,
+      "1pf": 0.0021909053903073072,
+      "4pc.RR-pkt": 0.8201332092285156,
+      "4pc.RR-flow": 0.002154797315597534,
+      "4pc.JSQP-pkt": 0.13696612417697906,
+      "4pc.JSQP-flow": 0.008128894492983818,
+      "4pc.JSQB-pkt": 0.01746661588549614,
+      "4pc.JSQB-flow": 0.01141299121081829
+     },
+     "inner rule": {
+      "RR": 0.8779204487800598,
+      "LQF": 0.02619350142776966,
+      "OHOL": 0.09588608890771866
+     },
+     "outer rule": {
+      "SP": 0.9939128756523132,
+      "WFQ-gbr": 0.006037476472556591,
+      "WFQ-prio": 2.9194948183430824e-06,
+      "WFQ-pdb": 3.178257247782312e-05,
+      "EDF": 1.4980986634327564e-05
+     },
+     "order in queue": {
+      "FIFO": 0.8854991793632507,
+      "EDFSEND": 0.11377743631601334,
+      "EDFVC": 0.0007234028889797628
+     },
+     "drop policy": {
+      "tail": 0.836078941822052,
+      "late": 0.15795394778251648,
+      "RED": 0.0026073341723531485,
+      "CODEL": 0.003359863068908453
+     },
+     "token bucket": {
+      "none": 0.9836053252220154,
+      "flow": 0.01568370871245861,
+      "class": 0.000702416873537004,
+      "link": 8.578187589591835e-06
+     }
+    },
+    "last25_equivalent": 25,
+    "updates": 100,
+    "runs": 6400,
+    "seconds": 1060.2300674915314,
+    "summary": {
+     "n": 10,
+     "score": 0.0,
+     "fail": false,
+     "fail_reps": 0,
+     "be_mbps": 5.16878,
+     "be_off": 7.09671,
+     "voice": 0.0,
+     "gaming": 0.0
+    },
+    "rank": 117,
+    "regret_pp": 0.0,
+    "regret_hw": 0.0,
+    "be_gap_mbps": -0.0022400000000000198,
+    "be_gap_hw": 0.005000356095959561,
+    "equivalent_to_optimum": true,
+    "equivalent_to_sweep": true
+   },
+   {
+    "seed": 3,
+    "variant": "",
+    "cid": "1pc|-|SP|EDFSEND|late|none",
+    "converged": true,
+    "plateau_update": 1,
+    "optimal": true,
+    "settle_update": 39,
+    "policy": {
+     "queues+dispatch": {
+      "1pc": 0.4785052239894867,
+      "1pf": 0.026837415993213654,
+      "4pc.RR-pkt": 0.3094457685947418,
+      "4pc.RR-flow": 0.0157840084284544,
+      "4pc.JSQP-pkt": 0.009757735766470432,
+      "4pc.JSQP-flow": 0.05912035331130028,
+      "4pc.JSQB-pkt": 0.02729755826294422,
+      "4pc.JSQB-flow": 0.07325190305709839
+     },
+     "inner rule": {
+      "RR": 0.04671352729201317,
+      "LQF": 0.7832569479942322,
+      "OHOL": 0.17002959549427032
+     },
+     "outer rule": {
+      "SP": 0.9939518570899963,
+      "WFQ-gbr": 0.005265920888632536,
+      "WFQ-prio": 3.710773307830095e-05,
+      "WFQ-pdb": 0.0006985141662880778,
+      "EDF": 4.652874849853106e-05
+     },
+     "order in queue": {
+      "FIFO": 0.004934095311909914,
+      "EDFSEND": 0.9940192699432373,
+      "EDFVC": 0.001046673976816237
+     },
+     "drop policy": {
+      "tail": 0.2360934317111969,
+      "late": 0.7515199184417725,
+      "RED": 0.009452646598219872,
+      "CODEL": 0.0029340488836169243
+     },
+     "token bucket": {
+      "none": 0.997398853302002,
+      "flow": 0.0023276042193174362,
+      "class": 0.000264735019300133,
+      "link": 8.750009328650776e-06
+     }
+    },
+    "last25_equivalent": 25,
+    "updates": 100,
+    "runs": 6400,
+    "seconds": 1050.3272523880005,
+    "summary": {
+     "n": 10,
+     "score": 0.0,
+     "fail": false,
+     "fail_reps": 0,
+     "be_mbps": 5.16885,
+     "be_off": 7.09671,
+     "voice": 0.0,
+     "gaming": 0.0
+    },
+    "rank": 63,
+    "regret_pp": 0.0,
+    "regret_hw": 0.0,
+    "be_gap_mbps": -0.0021700000000000053,
+    "be_gap_hw": 0.005009880359809004,
+    "equivalent_to_optimum": true,
+    "equivalent_to_sweep": true
+   },
+   {
+    "seed": 4,
+    "variant": "",
+    "cid": "4pc.JSQP-pkt|RR|SP|EDFSEND|late|none",
+    "converged": true,
+    "plateau_update": 1,
+    "optimal": true,
+    "settle_update": 26,
+    "policy": {
+     "queues+dispatch": {
+      "1pc": 0.0004394051793497056,
+      "1pf": 0.0062404354102909565,
+      "4pc.RR-pkt": 0.11596288532018661,
+      "4pc.RR-flow": 0.005483738146722317,
+      "4pc.JSQP-pkt": 0.7394678592681885,
+      "4pc.JSQP-flow": 0.02669396810233593,
+      "4pc.JSQB-pkt": 0.10429182648658752,
+      "4pc.JSQB-flow": 0.0014197787968441844
+     },
+     "inner rule": {
+      "RR": 0.6375526785850525,
+      "LQF": 0.004438620526343584,
+      "OHOL": 0.35800880193710327
+     },
+     "outer rule": {
+      "SP": 0.9948545694351196,
+      "WFQ-gbr": 0.003749903989955783,
+      "WFQ-prio": 3.988393655163236e-05,
+      "WFQ-pdb": 0.0013066026149317622,
+      "EDF": 4.9146863602800295e-05
+     },
+     "order in queue": {
+      "FIFO": 0.27849018573760986,
+      "EDFSEND": 0.7213501334190369,
+      "EDFVC": 0.000159685718244873
+     },
+     "drop policy": {
+      "tail": 0.47668975591659546,
+      "late": 0.5158922076225281,
+      "RED": 0.006103144027292728,
+      "CODEL": 0.0013149336446076632
+     },
+     "token bucket": {
+      "none": 0.943857729434967,
+      "flow": 0.05349456146359444,
+      "class": 0.0026338573079556227,
+      "link": 1.3854008102498483e-05
+     }
+    },
+    "last25_equivalent": 25,
+    "updates": 100,
+    "runs": 6400,
+    "seconds": 1199.411700963974,
+    "summary": {
+     "n": 10,
+     "score": 0.0,
+     "fail": false,
+     "fail_reps": 0,
+     "be_mbps": 5.16885,
+     "be_off": 7.09671,
+     "voice": 0.0,
+     "gaming": 0.0
+    },
+    "rank": 73,
+    "regret_pp": 0.0,
+    "regret_hw": 0.0,
+    "be_gap_mbps": -0.0021700000000000053,
+    "be_gap_hw": 0.005009880359809004,
+    "equivalent_to_optimum": true,
+    "equivalent_to_sweep": true
+   }
+  ],
+  "variants": [],
+  "baseline": {
+   "cid": "1pc|-|SP|FIFO|tail|none",
+   "summary": {
+    "n": 10,
+    "score": 0.0,
+    "fail": false,
+    "fail_reps": 0,
+    "be_mbps": 5.16885,
+    "be_off": 7.09671,
+    "voice": 0.0,
+    "gaming": 0.0
+   },
+   "rank": 57
+  },
+  "top10": [
+   [
+    "1pc|-|WFQ-gbr|FIFO|tail|none",
+    0.0,
+    false,
+    5.1710199999999995
+   ],
+   [
+    "1pc|-|WFQ-gbr|FIFO|tail|flow",
+    0.0,
+    false,
+    5.1710199999999995
+   ],
+   [
+    "1pc|-|WFQ-gbr|FIFO|late|none",
+    0.0,
+    false,
+    5.1710199999999995
+   ],
+   [
+    "1pc|-|WFQ-gbr|FIFO|late|flow",
+    0.0,
+    false,
+    5.1710199999999995
+   ],
+   [
+    "1pc|-|WFQ-gbr|EDFSEND|tail|none",
+    0.0,
+    false,
+    5.1710199999999995
+   ],
+   [
+    "1pc|-|WFQ-gbr|EDFSEND|tail|flow",
+    0.0,
+    false,
+    5.1710199999999995
+   ],
+   [
+    "1pc|-|WFQ-gbr|EDFSEND|late|none",
+    0.0,
+    false,
+    5.1710199999999995
+   ],
+   [
+    "1pc|-|WFQ-gbr|EDFSEND|late|flow",
+    0.0,
+    false,
+    5.1710199999999995
+   ],
+   [
+    "4pc.JSQP-pkt|RR|WFQ-gbr|FIFO|tail|none",
+    0.0,
+    false,
+    5.1710199999999995
+   ],
+   [
+    "4pc.JSQP-pkt|RR|WFQ-gbr|FIFO|tail|flow",
+    0.0,
+    false,
+    5.1710199999999995
+   ]
+  ]
+ },
+ "g0.90": {
+  "n_cfgs": 5280,
+  "n_pass": 4380,
+  "n_error": 0,
+  "optimum": {
+   "cid": "4pc.RR-pkt|OHOL|EDF|FIFO|CODEL|none",
+   "summary": {
+    "n": 10,
+    "score": 2.58871,
+    "fail": false,
+    "fail_reps": 0,
+    "be_mbps": 1.56402,
+    "be_off": 3.33598,
+    "voice": 0.025019999999999997,
+    "gaming": 2.5636900000000002
+   }
+  },
+  "n_equivalent_to_optimum": 4,
+  "equivalent_set": [
+   "4pc.RR-pkt|OHOL|EDF|FIFO|CODEL|none",
+   "4pc.RR-pkt|OHOL|EDF|EDFSEND|CODEL|none",
+   "1pf|OHOL|EDF|FIFO|CODEL|none",
+   "1pf|OHOL|EDF|EDFSEND|CODEL|none"
+  ],
+  "sweep": {
+   "cid": "1pc|-|WFQ-gbr|EDFSEND|late|none",
+   "summary": {
+    "n": 10,
+    "score": 5.6857,
+    "fail": false,
+    "fail_reps": 0,
+    "be_mbps": 2.40104,
+    "be_off": 3.33598,
+    "voice": 0.0,
+    "gaming": 5.6857
+   },
+   "regret_pp": 3.09699,
+   "regret_hw": 0.6126049163123982,
+   "equivalent_to_optimum": false,
+   "n_sweep_cfgs": 275,
+   "rank": 18
+  },
+  "agents": [
+   {
+    "seed": 0,
+    "variant": "",
+    "cid": "4pc.RR-pkt|OHOL|WFQ-gbr|EDFSEND|late|class",
+    "converged": true,
+    "plateau_update": 5,
+    "optimal": false,
+    "settle_update": null,
+    "policy": {
+     "queues+dispatch": {
+      "1pc": 0.00022926049132365733,
+      "1pf": 0.002123971236869693,
+      "4pc.RR-pkt": 0.9899247884750366,
+      "4pc.RR-flow": 0.0012804603902623057,
+      "4pc.JSQP-pkt": 5.468004383146763e-05,
+      "4pc.JSQP-flow": 0.0010578068904578686,
+      "4pc.JSQB-pkt": 0.00036927321343682706,
+      "4pc.JSQB-flow": 0.004959744866937399
+     },
+     "inner rule": {
+      "RR": 0.002220391994342208,
+      "LQF": 0.001215442200191319,
+      "OHOL": 0.9965642094612122
+     },
+     "outer rule": {
+      "SP": 0.03702554106712341,
+      "WFQ-gbr": 0.9623374342918396,
+      "WFQ-prio": 0.0002181215531891212,
+      "WFQ-pdb": 8.506952872266993e-05,
+      "EDF": 0.0003338394744787365
+     },
+     "order in queue": {
+      "FIFO": 0.0014285993529483676,
+      "EDFSEND": 0.9985014200210571,
+      "EDFVC": 6.999640027061105e-05
+     },
+     "drop policy": {
+      "tail": 0.01384138222783804,
+      "late": 0.9749831557273865,
+      "RED": 0.010792887769639492,
+      "CODEL": 0.0003826166212093085
+     },
+     "token bucket": {
+      "none": 4.817095032194629e-05,
+      "flow": 0.00019517964392434806,
+      "class": 0.9997077584266663,
+      "link": 4.882018401985988e-05
+     }
+    },
+    "last25_equivalent": 0,
+    "updates": 100,
+    "runs": 6400,
+    "seconds": 1275.5326795578003,
+    "summary": {
+     "n": 10,
+     "score": 6.17105,
+     "fail": false,
+     "fail_reps": 0,
+     "be_mbps": 2.4982800000000003,
+     "be_off": 3.33598,
+     "voice": 0.0,
+     "gaming": 6.17105
+    },
+    "rank": 168,
+    "regret_pp": 3.58234,
+    "regret_hw": 0.5195227914946701,
+    "be_gap_mbps": 0.9342599999999999,
+    "be_gap_hw": 0.08811961709602689,
+    "equivalent_to_optimum": false,
+    "equivalent_to_sweep": true
+   },
+   {
+    "seed": 1,
+    "variant": "",
+    "cid": "4pc.JSQB-flow|OHOL|SP|EDFSEND|late|class",
+    "converged": true,
+    "plateau_update": 5,
+    "optimal": false,
+    "settle_update": null,
+    "policy": {
+     "queues+dispatch": {
+      "1pc": 0.0036720363423228264,
+      "1pf": 0.26488780975341797,
+      "4pc.RR-pkt": 0.001864371239207685,
+      "4pc.RR-flow": 0.16145922243595123,
+      "4pc.JSQP-pkt": 0.1656033992767334,
+      "4pc.JSQP-flow": 0.01104479655623436,
+      "4pc.JSQB-pkt": 0.008310627192258835,
+      "4pc.JSQB-flow": 0.38315773010253906
+     },
+     "inner rule": {
+      "RR": 0.02895059809088707,
+      "LQF": 0.013503851369023323,
+      "OHOL": 0.9575455188751221
+     },
+     "outer rule": {
+      "SP": 0.5334469676017761,
+      "WFQ-gbr": 0.4661864638328552,
+      "WFQ-prio": 0.00015666455146856606,
+      "WFQ-pdb": 0.00014029318117536604,
+      "EDF": 6.962675979593769e-05
+     },
+     "order in queue": {
+      "FIFO": 0.0017015038756653666,
+      "EDFSEND": 0.9971652626991272,
+      "EDFVC": 0.0011332049034535885
+     },
+     "drop policy": {
+      "tail": 0.00041187313036061823,
+      "late": 0.49285784363746643,
+      "RED": 0.10159453749656677,
+      "CODEL": 0.4051356911659241
+     },
+     "token bucket": {
+      "none": 0.006924602203071117,
+      "flow": 0.00016576345660723746,
+      "class": 0.9926794767379761,
+      "link": 0.00023020429944153875
+     }
+    },
+    "last25_equivalent": 0,
+    "updates": 100,
+    "runs": 6400,
+    "seconds": 1251.5158126354218,
+    "summary": {
+     "n": 10,
+     "score": 6.17105,
+     "fail": false,
+     "fail_reps": 0,
+     "be_mbps": 2.46178,
+     "be_off": 3.33598,
+     "voice": 0.0,
+     "gaming": 6.17105
+    },
+    "rank": 247,
+    "regret_pp": 3.58234,
+    "regret_hw": 0.5195227914946701,
+    "be_gap_mbps": 0.8977599999999999,
+    "be_gap_hw": 0.10013037786409476,
+    "equivalent_to_optimum": false,
+    "equivalent_to_sweep": true
+   },
+   {
+    "seed": 2,
+    "variant": "",
+    "cid": "4pc.JSQB-flow|RR|WFQ-gbr|FIFO|late|class",
+    "converged": true,
+    "plateau_update": 11,
+    "optimal": false,
+    "settle_update": null,
+    "policy": {
+     "queues+dispatch": {
+      "1pc": 0.039421673864126205,
+      "1pf": 0.049404826015233994,
+      "4pc.RR-pkt": 0.0071199676021933556,
+      "4pc.RR-flow": 0.010127932764589787,
+      "4pc.JSQP-pkt": 0.02661960758268833,
+      "4pc.JSQP-flow": 0.07350214570760727,
+      "4pc.JSQB-pkt": 0.0001592359913047403,
+      "4pc.JSQB-flow": 0.7936446666717529
+     },
+     "inner rule": {
+      "RR": 0.962291955947876,
+      "LQF": 0.0005227122455835342,
+      "OHOL": 0.03718528151512146
+     },
+     "outer rule": {
+      "SP": 0.028682367876172066,
+      "WFQ-gbr": 0.9708398580551147,
+      "WFQ-prio": 1.4027521501702722e-05,
+      "WFQ-pdb": 0.00016412860713899136,
+      "EDF": 0.00029966834699735045
+     },
+     "order in queue": {
+      "FIFO": 0.7094715237617493,
+      "EDFSEND": 0.2901194095611572,
+      "EDFVC": 0.0004091324517503381
+     },
+     "drop policy": {
+      "tail": 0.00461549824103713,
+      "late": 0.6875443458557129,
+      "RED": 0.2838899791240692,
+      "CODEL": 0.02395016700029373
+     },
+     "token bucket": {
+      "none": 0.006452385801821947,
+      "flow": 0.0003434652171563357,
+      "class": 0.9929028153419495,
+      "link": 0.0003014117537532002
+     }
+    },
+    "last25_equivalent": 0,
+    "updates": 100,
+    "runs": 6400,
+    "seconds": 1695.1179337501526,
+    "summary": {
+     "n": 10,
+     "score": 6.17105,
+     "fail": false,
+     "fail_reps": 0,
+     "be_mbps": 2.40813,
+     "be_off": 3.33598,
+     "voice": 0.0,
+     "gaming": 6.17105
+    },
+    "rank": 298,
+    "regret_pp": 3.58234,
+    "regret_hw": 0.5195227914946701,
+    "be_gap_mbps": 0.84411,
+    "be_gap_hw": 0.09608285903106956,
+    "equivalent_to_optimum": false,
+    "equivalent_to_sweep": true
+   },
+   {
+    "seed": 3,
+    "variant": "",
+    "cid": "4pc.JSQB-flow|RR|SP|FIFO|late|class",
+    "converged": true,
+    "plateau_update": 7,
+    "optimal": false,
+    "settle_update": null,
+    "policy": {
+     "queues+dispatch": {
+      "1pc": 0.04792570695281029,
+      "1pf": 0.0023995887022465467,
+      "4pc.RR-pkt": 0.0011803357629105449,
+      "4pc.RR-flow": 0.06630615890026093,
+      "4pc.JSQP-pkt": 0.0007565899868495762,
+      "4pc.JSQP-flow": 0.14588361978530884,
+      "4pc.JSQB-pkt": 0.04433102905750275,
+      "4pc.JSQB-flow": 0.6912170052528381
+     },
+     "inner rule": {
+      "RR": 0.5375147461891174,
+      "LQF": 0.03198700770735741,
+      "OHOL": 0.43049824237823486
+     },
+     "outer rule": {
+      "SP": 0.7094779014587402,
+      "WFQ-gbr": 0.28965017199516296,
+      "WFQ-prio": 0.00016306035104207695,
+      "WFQ-pdb": 0.00041940988739952445,
+      "EDF": 0.00028939571348018944
+     },
+     "order in queue": {
+      "FIFO": 0.9951518774032593,
+      "EDFSEND": 0.004386339336633682,
+      "EDFVC": 0.0004616625083144754
+     },
+     "drop policy": {
+      "tail": 0.0006893342942930758,
+      "late": 0.7893491387367249,
+      "RED": 0.17185543477535248,
+      "CODEL": 0.03810611739754677
+     },
+     "token bucket": {
+      "none": 5.745442194893258e-06,
+      "flow": 8.471271576127037e-05,
+      "class": 0.999823272228241,
+      "link": 8.62555971252732e-05
+     }
+    },
+    "last25_equivalent": 0,
+    "updates": 100,
+    "runs": 6400,
+    "seconds": 1769.5294511318207,
+    "summary": {
+     "n": 10,
+     "score": 6.17105,
+     "fail": false,
+     "fail_reps": 0,
+     "be_mbps": 2.40794,
+     "be_off": 3.33598,
+     "voice": 0.0,
+     "gaming": 6.17105
+    },
+    "rank": 312,
+    "regret_pp": 3.58234,
+    "regret_hw": 0.5195227914946701,
+    "be_gap_mbps": 0.84392,
+    "be_gap_hw": 0.09598791247494445,
+    "equivalent_to_optimum": false,
+    "equivalent_to_sweep": true
+   },
+   {
+    "seed": 4,
+    "variant": "",
+    "cid": "4pc.JSQP-flow|OHOL|WFQ-gbr|FIFO|RED|class",
+    "converged": true,
+    "plateau_update": 1,
+    "optimal": false,
+    "settle_update": null,
+    "policy": {
+     "queues+dispatch": {
+      "1pc": 0.015527551993727684,
+      "1pf": 0.01962161809206009,
+      "4pc.RR-pkt": 0.03236384689807892,
+      "4pc.RR-flow": 0.07281077653169632,
+      "4pc.JSQP-pkt": 0.20399823784828186,
+      "4pc.JSQP-flow": 0.5015627145767212,
+      "4pc.JSQB-pkt": 0.029356753453612328,
+      "4pc.JSQB-flow": 0.12475858628749847
+     },
+     "inner rule": {
+      "RR": 0.09871432930231094,
+      "LQF": 0.07551559060811996,
+      "OHOL": 0.8257701396942139
+     },
+     "outer rule": {
+      "SP": 0.4871406555175781,
+      "WFQ-gbr": 0.5090792179107666,
+      "WFQ-prio": 0.0003180200874339789,
+      "WFQ-pdb": 0.0006834561936557293,
+      "EDF": 0.002778765046969056
+     },
+     "order in queue": {
+      "FIFO": 0.6964775323867798,
+      "EDFSEND": 0.2984389066696167,
+      "EDFVC": 0.0050835441797971725
+     },
+     "drop policy": {
+      "tail": 0.029831690713763237,
+      "late": 0.19471120834350586,
+      "RED": 0.722959041595459,
+      "CODEL": 0.05249801278114319
+     },
+     "token bucket": {
+      "none": 0.00021437695249915123,
+      "flow": 0.0005045419093221426,
+      "class": 0.9990251064300537,
+      "link": 0.0002559021522756666
+     }
+    },
+    "last25_equivalent": 0,
+    "updates": 100,
+    "runs": 6400,
+    "seconds": 1647.2503321170807,
+    "summary": {
+     "n": 10,
+     "score": 6.17105,
+     "fail": false,
+     "fail_reps": 0,
+     "be_mbps": 2.38577,
+     "be_off": 3.33598,
+     "voice": 0.0,
+     "gaming": 6.17105
+    },
+    "rank": 365,
+    "regret_pp": 3.58234,
+    "regret_hw": 0.5195227914946701,
+    "be_gap_mbps": 0.8217500000000001,
+    "be_gap_hw": 0.1011693769985068,
+    "equivalent_to_optimum": false,
+    "equivalent_to_sweep": true
+   }
+  ],
+  "variants": [
+   {
+    "seed": 0,
+    "variant": "_ent03",
+    "cid": "1pf|RR|WFQ-gbr|FIFO|RED|class",
+    "converged": true,
+    "plateau_update": 5,
+    "optimal": false,
+    "settle_update": null,
+    "policy": {
+     "queues+dispatch": {
+      "1pc": 0.17836503684520721,
+      "1pf": 0.6358729004859924,
+      "4pc.RR-pkt": 0.026479780673980713,
+      "4pc.RR-flow": 0.04914302006363869,
+      "4pc.JSQP-pkt": 0.0011085240403190255,
+      "4pc.JSQP-flow": 0.0784636065363884,
+      "4pc.JSQB-pkt": 0.009736061096191406,
+      "4pc.JSQB-flow": 0.020831014961004257
+     },
+     "inner rule": {
+      "RR": 0.8831149339675903,
+      "LQF": 0.005847602151334286,
+      "OHOL": 0.1110374927520752
+     },
+     "outer rule": {
+      "SP": 0.17428374290466309,
+      "WFQ-gbr": 0.8251477479934692,
+      "WFQ-prio": 0.0001245226594619453,
+      "WFQ-pdb": 0.0003511872491799295,
+      "EDF": 9.273209434468299e-05
+     },
+     "order in queue": {
+      "FIFO": 0.7656475305557251,
+      "EDFSEND": 0.23291654884815216,
+      "EDFVC": 0.001435959478840232
+     },
+     "drop policy": {
+      "tail": 0.07425282895565033,
+      "late": 0.041400615125894547,
+      "RED": 0.7350841164588928,
+      "CODEL": 0.14926239848136902
+     },
+     "token bucket": {
+      "none": 0.00010402519546914846,
+      "flow": 0.00015686229744460434,
+      "class": 0.9996949434280396,
+      "link": 4.4272015657043085e-05
+     }
+    },
+    "last25_equivalent": 0,
+    "updates": 100,
+    "runs": 6400,
+    "seconds": 1681.3981790542603,
+    "summary": {
+     "n": 10,
+     "score": 6.1819500000000005,
+     "fail": false,
+     "fail_reps": 0,
+     "be_mbps": 2.4001999999999994,
+     "be_off": 3.33598,
+     "voice": 0.0,
+     "gaming": 6.1819500000000005
+    },
+    "rank": 577,
+    "regret_pp": 3.59324,
+    "regret_hw": 0.5238122768146679,
+    "be_gap_mbps": 0.83618,
+    "be_gap_hw": 0.11530317201493462,
+    "equivalent_to_optimum": false,
+    "equivalent_to_sweep": true
+   },
+   {
+    "seed": 1,
+    "variant": "_ent03",
+    "cid": "4pc.JSQB-flow|RR|SP|EDFSEND|CODEL|class",
+    "converged": true,
+    "plateau_update": 5,
+    "optimal": false,
+    "settle_update": null,
+    "policy": {
+     "queues+dispatch": {
+      "1pc": 0.006783958524465561,
+      "1pf": 0.10213804990053177,
+      "4pc.RR-pkt": 0.009879757650196552,
+      "4pc.RR-flow": 0.027367951348423958,
+      "4pc.JSQP-pkt": 0.3301241397857666,
+      "4pc.JSQP-flow": 0.01796252653002739,
+      "4pc.JSQB-pkt": 0.011419505812227726,
+      "4pc.JSQB-flow": 0.49432405829429626
+     },
+     "inner rule": {
+      "RR": 0.6403681039810181,
+      "LQF": 0.3268180787563324,
+      "OHOL": 0.03281380608677864
+     },
+     "outer rule": {
+      "SP": 0.5305811762809753,
+      "WFQ-gbr": 0.4689331650733948,
+      "WFQ-prio": 0.00013346888590604067,
+      "WFQ-pdb": 7.385177013929933e-05,
+      "EDF": 0.00027827281155623496
+     },
+     "order in queue": {
+      "FIFO": 0.10855446010828018,
+      "EDFSEND": 0.8887668251991272,
+      "EDFVC": 0.0026787009555846453
+     },
+     "drop policy": {
+      "tail": 0.0006821402930654585,
+      "late": 0.303952157497406,
+      "RED": 0.1057448759675026,
+      "CODEL": 0.58962082862854
+     },
+     "token bucket": {
+      "none": 0.0010393416741862893,
+      "flow": 0.0007308160420507193,
+      "class": 0.9981511235237122,
+      "link": 7.868751708883792e-05
+     }
+    },
+    "last25_equivalent": 0,
+    "updates": 100,
+    "runs": 6400,
+    "seconds": 1831.080290555954,
+    "summary": {
+     "n": 10,
+     "score": 6.17105,
+     "fail": false,
+     "fail_reps": 0,
+     "be_mbps": 2.30093,
+     "be_off": 3.33598,
+     "voice": 0.0,
+     "gaming": 6.17105
+    },
+    "rank": 412,
+    "regret_pp": 3.58234,
+    "regret_hw": 0.5195227914946701,
+    "be_gap_mbps": 0.73691,
+    "be_gap_hw": 0.1037240474766406,
+    "equivalent_to_optimum": false,
+    "equivalent_to_sweep": false
+   }
+  ],
+  "baseline": {
+   "cid": "1pc|-|SP|FIFO|tail|none",
+   "summary": {
+    "n": 10,
+    "score": 1.67442,
+    "fail": true,
+    "fail_reps": 4,
+    "be_mbps": 1.3687099999999999,
+    "be_off": 3.33598,
+    "voice": 0.0,
+    "gaming": 1.67442
+   },
+   "rank": 4385
+  },
+  "top10": [
+   [
+    "4pc.RR-pkt|OHOL|EDF|FIFO|CODEL|none",
+    2.58871,
+    false,
+    1.56402
+   ],
+   [
+    "4pc.RR-pkt|OHOL|EDF|EDFSEND|CODEL|none",
+    2.58871,
+    false,
+    1.56402
+   ],
+   [
+    "1pf|OHOL|EDF|FIFO|CODEL|none",
+    3.0883899999999995,
+    false,
+    1.5374100000000002
+   ],
+   [
+    "1pf|OHOL|EDF|EDFSEND|CODEL|none",
+    3.0883899999999995,
+    false,
+    1.5374100000000002
+   ],
+   [
+    "4pc.RR-flow|RR|EDF|FIFO|late|none",
+    5.385299999999999,
+    false,
+    2.2527999999999997
+   ],
+   [
+    "4pc.RR-flow|RR|EDF|EDFSEND|late|none",
+    5.385299999999999,
+    false,
+    2.2527999999999997
+   ],
+   [
+    "4pc.JSQP-flow|RR|EDF|FIFO|late|none",
+    5.385299999999999,
+    false,
+    2.2527999999999997
+   ],
+   [
+    "4pc.JSQP-flow|RR|EDF|EDFSEND|late|none",
+    5.385299999999999,
+    false,
+    2.2527999999999997
+   ],
+   [
+    "4pc.JSQB-flow|RR|EDF|FIFO|late|none",
+    5.385299999999999,
+    false,
+    2.2527999999999997
+   ],
+   [
+    "4pc.JSQB-flow|RR|EDF|EDFSEND|late|none",
+    5.385299999999999,
+    false,
+    2.2527999999999997
+   ]
+  ]
+ },
+ "g1.10": {
+  "n_cfgs": 5280,
+  "n_pass": 3106,
+  "n_error": 0,
+  "optimum": {
+   "cid": "1pf|RR|EDF|FIFO|late|none",
+   "summary": {
+    "n": 10,
+    "score": 16.29921,
+    "fail": false,
+    "fail_reps": 0,
+    "be_mbps": 1.45544,
+    "be_off": 1.8837999999999997,
+    "voice": 0.00334,
+    "gaming": 16.29587
+   }
+  },
+  "n_equivalent_to_optimum": 2,
+  "equivalent_set": [
+   "1pf|RR|EDF|FIFO|late|none",
+   "1pf|RR|EDF|EDFSEND|late|none"
+  ],
+  "sweep": {
+   "cid": "4pc.JSQB-flow|RR|WFQ-gbr|EDFSEND|late|none",
+   "summary": {
+    "n": 10,
+    "score": 17.93718,
+    "fail": false,
+    "fail_reps": 0,
+    "be_mbps": 1.8370600000000004,
+    "be_off": 1.8837999999999997,
+    "voice": 0.0,
+    "gaming": 17.93718
+   },
+   "regret_pp": 1.63797,
+   "regret_hw": 0.11924043621736562,
+   "equivalent_to_optimum": false,
+   "n_sweep_cfgs": 275,
+   "rank": 10
+  },
+  "agents": [
+   {
+    "seed": 0,
+    "variant": "",
+    "cid": "4pc.RR-flow|OHOL|WFQ-gbr|FIFO|tail|class",
+    "converged": true,
+    "plateau_update": 66,
+    "optimal": false,
+    "settle_update": null,
+    "policy": {
+     "queues+dispatch": {
+      "1pc": 0.013954910449683666,
+      "1pf": 0.031930919736623764,
+      "4pc.RR-pkt": 0.03558648005127907,
+      "4pc.RR-flow": 0.6592713594436646,
+      "4pc.JSQP-pkt": 0.00023556975065730512,
+      "4pc.JSQP-flow": 0.2570492923259735,
+      "4pc.JSQB-pkt": 0.0006408065091818571,
+      "4pc.JSQB-flow": 0.0013306093169376254
+     },
+     "inner rule": {
+      "RR": 0.014177764765918255,
+      "LQF": 0.0011959552066400647,
+      "OHOL": 0.9846262335777283
+     },
+     "outer rule": {
+      "SP": 0.2717685103416443,
+      "WFQ-gbr": 0.7202665209770203,
+      "WFQ-prio": 0.005413065664470196,
+      "WFQ-pdb": 0.0013661179691553116,
+      "EDF": 0.0011857860954478383
+     },
+     "order in queue": {
+      "FIFO": 0.9992683529853821,
+      "EDFSEND": 0.0006862059235572815,
+      "EDFVC": 4.5359098294284195e-05
+     },
+     "drop policy": {
+      "tail": 0.4553299844264984,
+      "late": 0.15440955758094788,
+      "RED": 0.27417969703674316,
+      "CODEL": 0.11608076840639114
+     },
+     "token bucket": {
+      "none": 6.276267231442034e-05,
+      "flow": 8.050022006500512e-05,
+      "class": 0.8851749897003174,
+      "link": 0.1146816685795784
+     }
+    },
+    "last25_equivalent": 0,
+    "updates": 100,
+    "runs": 6400,
+    "seconds": 1642.247633934021,
+    "summary": {
+     "n": 10,
+     "score": 18.20769,
+     "fail": false,
+     "fail_reps": 0,
+     "be_mbps": 1.8837999999999997,
+     "be_off": 1.8837999999999997,
+     "voice": 0.0,
+     "gaming": 18.20769
+    },
+    "rank": 90,
+    "regret_pp": 1.9084799999999997,
+    "regret_hw": 0.16055523386332118,
+    "be_gap_mbps": 0.42835999999999996,
+    "be_gap_hw": 0.0398779644111181,
+    "equivalent_to_optimum": false,
+    "equivalent_to_sweep": true
+   },
+   {
+    "seed": 1,
+    "variant": "",
+    "cid": "4pc.JSQB-pkt|OHOL|WFQ-gbr|EDFSEND|CODEL|class",
+    "converged": true,
+    "plateau_update": 5,
+    "optimal": false,
+    "settle_update": null,
+    "policy": {
+     "queues+dispatch": {
+      "1pc": 0.004947572015225887,
+      "1pf": 0.004723787307739258,
+      "4pc.RR-pkt": 0.0027910456992685795,
+      "4pc.RR-flow": 0.06591838598251343,
+      "4pc.JSQP-pkt": 0.0014851175947114825,
+      "4pc.JSQP-flow": 0.10575085133314133,
+      "4pc.JSQB-pkt": 0.7678099870681763,
+      "4pc.JSQB-flow": 0.046573225408792496
+     },
+     "inner rule": {
+      "RR": 0.01785789430141449,
+      "LQF": 0.0009544162312522531,
+      "OHOL": 0.981187641620636
+     },
+     "outer rule": {
+      "SP": 9.777033483260311e-06,
+      "WFQ-gbr": 0.9997047781944275,
+      "WFQ-prio": 0.0002468092425260693,
+      "WFQ-pdb": 2.997698356921319e-05,
+      "EDF": 8.637488463136833e-06
+     },
+     "order in queue": {
+      "FIFO": 0.0007682979921810329,
+      "EDFSEND": 0.9986347556114197,
+      "EDFVC": 0.000596843077801168
+     },
+     "drop policy": {
+      "tail": 0.0023293604608625174,
+      "late": 0.18981967866420746,
+      "RED": 0.010069725103676319,
+      "CODEL": 0.7977812886238098
+     },
+     "token bucket": {
+      "none": 4.169517706031911e-05,
+      "flow": 5.007736763218418e-05,
+      "class": 0.9735723733901978,
+      "link": 0.026335859671235085
+     }
+    },
+    "last25_equivalent": 0,
+    "updates": 100,
+    "runs": 6400,
+    "seconds": 1745.7481153011322,
+    "summary": {
+     "n": 10,
+     "score": 18.2109,
+     "fail": false,
+     "fail_reps": 0,
+     "be_mbps": 1.7982899999999997,
+     "be_off": 1.8837999999999997,
+     "voice": 0.0,
+     "gaming": 18.2109
+    },
+    "rank": 489,
+    "regret_pp": 1.9116899999999997,
+    "regret_hw": 0.16138451013219507,
+    "be_gap_mbps": 0.34285,
+    "be_gap_hw": 0.03445300260914861,
+    "equivalent_to_optimum": false,
+    "equivalent_to_sweep": true
+   },
+   {
+    "seed": 2,
+    "variant": "",
+    "cid": "1pc|-|WFQ-gbr|FIFO|late|class",
+    "converged": true,
+    "plateau_update": 18,
+    "optimal": false,
+    "settle_update": null,
+    "policy": {
+     "queues+dispatch": {
+      "1pc": 0.7958906888961792,
+      "1pf": 0.0038844954688102007,
+      "4pc.RR-pkt": 0.07513444125652313,
+      "4pc.RR-flow": 0.0006675875629298389,
+      "4pc.JSQP-pkt": 0.042788755148649216,
+      "4pc.JSQP-flow": 0.0017752166604623199,
+      "4pc.JSQB-pkt": 0.005321933887898922,
+      "4pc.JSQB-flow": 0.07453691214323044
+     },
+     "inner rule": {
+      "RR": 0.2502979040145874,
+      "LQF": 0.6541935205459595,
+      "OHOL": 0.09550851583480835
+     },
+     "outer rule": {
+      "SP": 0.006459477823227644,
+      "WFQ-gbr": 0.992171049118042,
+      "WFQ-prio": 0.0004772675456479192,
+      "WFQ-pdb": 0.0005030788015574217,
+      "EDF": 0.0003890770021826029
+     },
+     "order in queue": {
+      "FIFO": 0.5027338862419128,
+      "EDFSEND": 0.4967065453529358,
+      "EDFVC": 0.0005595952970907092
+     },
+     "drop policy": {
+      "tail": 0.00243641110137105,
+      "late": 0.8737214803695679,
+      "RED": 0.11129920929670334,
+      "CODEL": 0.01254283171147108
+     },
+     "token bucket": {
+      "none": 0.00034620266524143517,
+      "flow": 0.0002819815999828279,
+      "class": 0.6004410982131958,
+      "link": 0.39893069863319397
+     }
+    },
+    "last25_equivalent": 0,
+    "updates": 100,
+    "runs": 6400,
+    "seconds": 1727.7732408046722,
+    "summary": {
+     "n": 10,
+     "score": 18.20769,
+     "fail": false,
+     "fail_reps": 0,
+     "be_mbps": 1.8837999999999997,
+     "be_off": 1.8837999999999997,
+     "voice": 0.0,
+     "gaming": 18.20769
+    },
+    "rank": 48,
+    "regret_pp": 1.9084799999999997,
+    "regret_hw": 0.16055523386332118,
+    "be_gap_mbps": 0.42835999999999996,
+    "be_gap_hw": 0.0398779644111181,
+    "equivalent_to_optimum": false,
+    "equivalent_to_sweep": true
+   },
+   {
+    "seed": 3,
+    "variant": "",
+    "cid": "4pc.RR-flow|RR|WFQ-gbr|FIFO|late|class",
+    "converged": false,
+    "plateau_update": 92,
+    "optimal": false,
+    "settle_update": null,
+    "policy": {
+     "queues+dispatch": {
+      "1pc": 0.33350884914398193,
+      "1pf": 0.00041746615897864103,
+      "4pc.RR-pkt": 0.0048952531069517136,
+      "4pc.RR-flow": 0.646159291267395,
+      "4pc.JSQP-pkt": 0.0006271405145525932,
+      "4pc.JSQP-flow": 0.013507097959518433,
+      "4pc.JSQB-pkt": 0.00026905565755441785,
+      "4pc.JSQB-flow": 0.0006159191834740341
+     },
+     "inner rule": {
+      "RR": 0.5618190169334412,
+      "LQF": 0.004680561367422342,
+      "OHOL": 0.4335004389286041
+     },
+     "outer rule": {
+      "SP": 0.0009891409426927567,
+      "WFQ-gbr": 0.9956120252609253,
+      "WFQ-prio": 0.002405822277069092,
+      "WFQ-pdb": 0.00025979260681197047,
+      "EDF": 0.0007332019740715623
+     },
+     "order in queue": {
+      "FIFO": 0.9982482194900513,
+      "EDFSEND": 0.0017338971374556422,
+      "EDFVC": 1.7880371160572395e-05
+     },
+     "drop policy": {
+      "tail": 0.0009518140577711165,
+      "late": 0.5162689089775085,
+      "RED": 0.19222339987754822,
+      "CODEL": 0.2905558943748474
+     },
+     "token bucket": {
+      "none": 3.416231265873648e-05,
+      "flow": 0.0005487012676894665,
+      "class": 0.7297704815864563,
+      "link": 0.26964664459228516
+     }
+    },
+    "last25_equivalent": 0,
+    "updates": 100,
+    "runs": 6400,
+    "seconds": 1684.6637198925018,
+    "summary": {
+     "n": 10,
+     "score": 18.20769,
+     "fail": false,
+     "fail_reps": 0,
+     "be_mbps": 1.8693000000000002,
+     "be_off": 1.8837999999999997,
+     "voice": 0.0,
+     "gaming": 18.20769
+    },
+    "rank": 257,
+    "regret_pp": 1.9084799999999997,
+    "regret_hw": 0.16055523386332118,
+    "be_gap_mbps": 0.41386,
+    "be_gap_hw": 0.03904650279764375,
+    "equivalent_to_optimum": false,
+    "equivalent_to_sweep": true
+   },
+   {
+    "seed": 4,
+    "variant": "",
+    "cid": "1pc|-|WFQ-pdb|FIFO|late|link",
+    "converged": true,
+    "plateau_update": 76,
+    "optimal": false,
+    "settle_update": null,
+    "policy": {
+     "queues+dispatch": {
+      "1pc": 0.4785754978656769,
+      "1pf": 0.07563099265098572,
+      "4pc.RR-pkt": 0.10992984473705292,
+      "4pc.RR-flow": 0.06794881820678711,
+      "4pc.JSQP-pkt": 0.024737684056162834,
+      "4pc.JSQP-flow": 0.10774258524179459,
+      "4pc.JSQB-pkt": 0.08404609560966492,
+      "4pc.JSQB-flow": 0.05138847604393959
+     },
+     "inner rule": {
+      "RR": 0.15130314230918884,
+      "LQF": 0.0017598398262634873,
+      "OHOL": 0.8469370007514954
+     },
+     "outer rule": {
+      "SP": 0.01998080313205719,
+      "WFQ-gbr": 0.35931873321533203,
+      "WFQ-prio": 0.05244942754507065,
+      "WFQ-pdb": 0.5087632536888123,
+      "EDF": 0.05948776751756668
+     },
+     "order in queue": {
+      "FIFO": 0.8448486924171448,
+      "EDFSEND": 0.15324394404888153,
+      "EDFVC": 0.0019073996227234602
+     },
+     "drop policy": {
+      "tail": 0.3027574419975281,
+      "late": 0.5624162554740906,
+      "RED": 0.11936255544424057,
+      "CODEL": 0.015463766641914845
+     },
+     "token bucket": {
+      "none": 0.0020779534243047237,
+      "flow": 0.0014928248710930347,
+      "class": 0.34284108877182007,
+      "link": 0.6535881161689758
+     }
+    },
+    "last25_equivalent": 0,
+    "updates": 100,
+    "runs": 6400,
+    "seconds": 1741.7402062416077,
+    "summary": {
+     "n": 10,
+     "score": 18.369549999999997,
+     "fail": true,
+     "fail_reps": 1,
+     "be_mbps": 1.7806900000000003,
+     "be_off": 1.8837999999999997,
+     "voice": 0.34189,
+     "gaming": 18.02766
+    },
+    "rank": 3599,
+    "regret_pp": 2.07034,
+    "regret_hw": 0.334688093455908,
+    "be_gap_mbps": 0.32524999999999993,
+    "be_gap_hw": 0.04618602058417678,
+    "equivalent_to_optimum": false,
+    "equivalent_to_sweep": false
+   }
+  ],
+  "variants": [],
+  "baseline": {
+   "cid": "1pc|-|SP|FIFO|tail|none",
+   "summary": {
+    "n": 10,
+    "score": 11.22112,
+    "fail": true,
+    "fail_reps": 10,
+    "be_mbps": 0.19622,
+    "be_off": 1.8837999999999997,
+    "voice": 0.0,
+    "gaming": 11.22112
+   },
+   "rank": 3112
+  },
+  "top10": [
+   [
+    "1pf|RR|EDF|FIFO|late|none",
+    16.29921,
+    false,
+    1.45544
+   ],
+   [
+    "1pf|RR|EDF|EDFSEND|late|none",
+    16.29921,
+    false,
+    1.45544
+   ],
+   [
+    "1pf|RR|EDF|FIFO|late|flow",
+    17.84109,
+    false,
+    1.52877
+   ],
+   [
+    "1pf|RR|EDF|EDFSEND|late|flow",
+    17.84109,
+    false,
+    1.52877
+   ],
+   [
+    "4pc.RR-flow|RR|WFQ-gbr|FIFO|late|none",
+    17.93718,
+    false,
+    1.8370600000000004
+   ],
+   [
+    "4pc.RR-flow|RR|WFQ-gbr|EDFSEND|late|none",
+    17.93718,
+    false,
+    1.8370600000000004
+   ],
+   [
+    "4pc.JSQP-flow|RR|WFQ-gbr|FIFO|late|none",
+    17.93718,
+    false,
+    1.8370600000000004
+   ],
+   [
+    "4pc.JSQP-flow|RR|WFQ-gbr|EDFSEND|late|none",
+    17.93718,
+    false,
+    1.8370600000000004
+   ],
+   [
+    "4pc.JSQB-flow|RR|WFQ-gbr|FIFO|late|none",
+    17.93718,
+    false,
+    1.8370600000000004
+   ],
+   [
+    "4pc.JSQB-flow|RR|WFQ-gbr|EDFSEND|late|none",
+    17.93718,
+    false,
+    1.8370600000000004
+   ]
+  ]
+ },
+ "m2x": {
+  "n_cfgs": 5280,
+  "n_pass": 4696,
+  "n_error": 0,
+  "optimum": {
+   "cid": "1pf|RR|SP|FIFO|tail|flow",
+   "summary": {
+    "n": 10,
+    "score": 0.0,
+    "fail": false,
+    "fail_reps": 0,
+    "be_mbps": 3.76344,
+    "be_off": 4.53274,
+    "voice": 0.0,
+    "gaming": 0.0
+   }
+  },
+  "n_equivalent_to_optimum": 217,
+  "equivalent_set": [
+   "1pf|RR|SP|FIFO|tail|flow",
+   "1pf|RR|SP|FIFO|late|flow",
+   "1pf|RR|SP|EDFSEND|tail|flow",
+   "1pf|RR|SP|EDFSEND|late|flow",
+   "1pf|RR|SP|EDFVC|tail|flow",
+   "1pf|RR|SP|FIFO|RED|flow",
+   "1pf|RR|SP|EDFSEND|RED|flow",
+   "1pf|RR|SP|EDFVC|RED|flow",
+   "1pf|OHOL|SP|FIFO|tail|flow",
+   "1pf|OHOL|SP|FIFO|late|flow",
+   "1pf|OHOL|SP|EDFSEND|tail|flow",
+   "1pf|OHOL|SP|EDFSEND|late|flow",
+   "1pf|OHOL|SP|EDFVC|tail|flow",
+   "1pf|LQF|SP|FIFO|late|flow",
+   "1pf|LQF|SP|EDFSEND|late|flow",
+   "1pf|OHOL|SP|FIFO|RED|flow",
+   "1pf|OHOL|SP|EDFSEND|RED|flow",
+   "1pf|OHOL|SP|EDFVC|RED|flow",
+   "1pf|LQF|SP|FIFO|tail|flow",
+   "1pf|LQF|SP|EDFSEND|tail|flow",
+   "1pf|LQF|SP|EDFVC|tail|flow",
+   "1pf|RR|WFQ-gbr|FIFO|RED|flow",
+   "1pf|RR|WFQ-gbr|EDFSEND|RED|flow",
+   "1pf|RR|WFQ-gbr|EDFVC|RED|flow",
+   "1pf|RR|WFQ-gbr|FIFO|CODEL|flow",
+   "1pf|RR|WFQ-gbr|EDFSEND|CODEL|flow",
+   "1pf|RR|WFQ-gbr|EDFVC|CODEL|flow",
+   "1pf|LQF|SP|FIFO|RED|flow",
+   "1pf|LQF|SP|EDFSEND|RED|flow",
+   "1pf|LQF|SP|EDFVC|RED|flow",
+   "4pc.RR-flow|RR|SP|FIFO|tail|flow",
+   "4pc.RR-flow|RR|SP|FIFO|late|flow",
+   "4pc.RR-flow|RR|SP|EDFSEND|tail|flow",
+   "4pc.RR-flow|RR|SP|EDFSEND|late|flow",
+   "4pc.JSQP-flow|RR|SP|FIFO|tail|flow",
+   "4pc.JSQP-flow|RR|SP|FIFO|late|flow",
+   "4pc.JSQP-flow|RR|SP|EDFSEND|tail|flow",
+   "4pc.JSQP-flow|RR|SP|EDFSEND|late|flow",
+   "4pc.JSQB-flow|RR|SP|FIFO|tail|flow",
+   "4pc.JSQB-flow|RR|SP|FIFO|late|flow",
+   "4pc.JSQB-flow|RR|SP|EDFSEND|tail|flow",
+   "4pc.JSQB-flow|RR|SP|EDFSEND|late|flow",
+   "4pc.RR-flow|RR|SP|EDFVC|tail|flow",
+   "4pc.JSQP-flow|RR|SP|EDFVC|tail|flow",
+   "4pc.JSQB-flow|RR|SP|EDFVC|tail|flow",
+   "4pc.RR-flow|OHOL|SP|FIFO|tail|flow",
+   "4pc.RR-flow|OHOL|SP|FIFO|late|flow",
+   "4pc.RR-flow|OHOL|SP|EDFSEND|tail|flow",
+   "4pc.RR-flow|OHOL|SP|EDFSEND|late|flow",
+   "4pc.JSQP-flow|OHOL|SP|FIFO|tail|flow"
+  ],
+  "sweep": {
+   "cid": "1pf|RR|SP|FIFO|tail|flow",
+   "summary": {
+    "n": 10,
+    "score": 0.0,
+    "fail": false,
+    "fail_reps": 0,
+    "be_mbps": 3.76344,
+    "be_off": 4.53274,
+    "voice": 0.0,
+    "gaming": 0.0
+   },
+   "regret_pp": 0.0,
+   "regret_hw": 0.0,
+   "equivalent_to_optimum": true,
+   "n_sweep_cfgs": 287,
+   "rank": 1
+  },
+  "agents": [
+   {
+    "seed": 0,
+    "variant": "",
+    "cid": "1pf|OHOL|SP|EDFSEND|tail|flow",
+    "converged": true,
+    "plateau_update": 6,
+    "optimal": true,
+    "settle_update": 24,
+    "policy": {
+     "queues+dispatch": {
+      "1pc": 8.473123307339847e-05,
+      "1pf": 0.997563362121582,
+      "4pc.RR-pkt": 2.2727332179783843e-05,
+      "4pc.RR-flow": 4.8046447773231193e-05,
+      "4pc.JSQP-pkt": 0.00023988931206986308,
+      "4pc.JSQP-flow": 0.0017811263678595424,
+      "4pc.JSQB-pkt": 8.134252857416868e-05,
+      "4pc.JSQB-flow": 0.00017871998716145754
+     },
+     "inner rule": {
+      "RR": 0.0004654578515328467,
+      "LQF": 0.00015544630878139287,
+      "OHOL": 0.99937903881073
+     },
+     "outer rule": {
+      "SP": 0.9995051622390747,
+      "WFQ-gbr": 0.00029321861802600324,
+      "WFQ-prio": 2.2657108274870552e-05,
+      "WFQ-pdb": 0.00013670854968950152,
+      "EDF": 4.2317507904954255e-05
+     },
+     "order in queue": {
+      "FIFO": 0.06927338987588882,
+      "EDFSEND": 0.929772675037384,
+      "EDFVC": 0.0009540311875753105
+     },
+     "drop policy": {
+      "tail": 0.5529021620750427,
+      "late": 0.44300687313079834,
+      "RED": 0.0022428997326642275,
+      "CODEL": 0.0018480204744264483
+     },
+     "token bucket": {
+      "none": 3.6681572964880615e-05,
+      "flow": 0.9999121427536011,
+      "class": 1.3129332728567533e-05,
+      "link": 3.797587851295248e-05
+     }
+    },
+    "last25_equivalent": 25,
+    "updates": 100,
+    "runs": 6400,
+    "seconds": 1424.5513019561768,
+    "summary": {
+     "n": 10,
+     "score": 0.0007700000000000001,
+     "fail": false,
+     "fail_reps": 0,
+     "be_mbps": 3.8118499999999997,
+     "be_off": 4.53274,
+     "voice": 0.0,
+     "gaming": 0.0007700000000000001
+    },
+    "rank": 16,
+    "regret_pp": 0.0007700000000000001,
+    "regret_hw": 0.0017417399999999999,
+    "be_gap_mbps": 0.048410000000000064,
+    "be_gap_hw": 0.031814162204659685,
+    "equivalent_to_optimum": true,
+    "equivalent_to_sweep": true
+   },
+   {
+    "seed": 1,
+    "variant": "",
+    "cid": "1pf|OHOL|SP|EDFSEND|tail|flow",
+    "converged": true,
+    "plateau_update": 6,
+    "optimal": true,
+    "settle_update": 25,
+    "policy": {
+     "queues+dispatch": {
+      "1pc": 0.00016499952471349388,
+      "1pf": 0.9757894277572632,
+      "4pc.RR-pkt": 0.000625512155238539,
+      "4pc.RR-flow": 0.00015151432307902724,
+      "4pc.JSQP-pkt": 0.00041499114013276994,
+      "4pc.JSQP-flow": 0.02186805009841919,
+      "4pc.JSQB-pkt": 0.0003167989198118448,
+      "4pc.JSQB-flow": 0.0006687376881018281
+     },
+     "inner rule": {
+      "RR": 0.0014922363916411996,
+      "LQF": 0.00012736373173538595,
+      "OHOL": 0.9983804225921631
+     },
+     "outer rule": {
+      "SP": 0.9997288584709167,
+      "WFQ-gbr": 0.00021160785399843007,
+      "WFQ-prio": 1.5039189747767523e-05,
+      "WFQ-pdb": 3.228670539101586e-05,
+      "EDF": 1.2142737432441209e-05
+     },
+     "order in queue": {
+      "FIFO": 0.0618373304605484,
+      "EDFSEND": 0.9379755258560181,
+      "EDFVC": 0.00018704263493418694
+     },
+     "drop policy": {
+      "tail": 0.9983046054840088,
+      "late": 0.0006716905045323074,
+      "RED": 0.0009465151815675199,
+      "CODEL": 7.725482282694429e-05
+     },
+     "token bucket": {
+      "none": 1.119844637287315e-05,
+      "flow": 0.9999140501022339,
+      "class": 1.4833789464319125e-05,
+      "link": 5.991190118947998e-05
+     }
+    },
+    "last25_equivalent": 25,
+    "updates": 100,
+    "runs": 6400,
+    "seconds": 2243.1148669719696,
+    "summary": {
+     "n": 10,
+     "score": 0.0007700000000000001,
+     "fail": false,
+     "fail_reps": 0,
+     "be_mbps": 3.8118499999999997,
+     "be_off": 4.53274,
+     "voice": 0.0,
+     "gaming": 0.0007700000000000001
+    },
+    "rank": 16,
+    "regret_pp": 0.0007700000000000001,
+    "regret_hw": 0.0017417399999999999,
+    "be_gap_mbps": 0.048410000000000064,
+    "be_gap_hw": 0.031814162204659685,
+    "equivalent_to_optimum": true,
+    "equivalent_to_sweep": true
+   },
+   {
+    "seed": 2,
+    "variant": "",
+    "cid": "1pf|OHOL|SP|FIFO|tail|flow",
+    "converged": true,
+    "plateau_update": 1,
+    "optimal": true,
+    "settle_update": 21,
+    "policy": {
+     "queues+dispatch": {
+      "1pc": 0.0009091908577829599,
+      "1pf": 0.9971035122871399,
+      "4pc.RR-pkt": 4.2051240598084405e-05,
+      "4pc.RR-flow": 0.0002612070820759982,
+      "4pc.JSQP-pkt": 8.565210009692237e-05,
+      "4pc.JSQP-flow": 0.00014744103827979416,
+      "4pc.JSQB-pkt": 0.00014650446246378124,
+      "4pc.JSQB-flow": 0.0013045074883848429
+     },
+     "inner rule": {
+      "RR": 0.000744736404158175,
+      "LQF": 0.00013207907613832504,
+      "OHOL": 0.9991231560707092
+     },
+     "outer rule": {
+      "SP": 0.9998434782028198,
+      "WFQ-gbr": 0.00011215134873054922,
+      "WFQ-prio": 2.128189407812897e-06,
+      "WFQ-pdb": 2.870593743864447e-05,
+      "EDF": 1.347251145489281e-05
+     },
+     "order in queue": {
+      "FIFO": 0.9895141124725342,
+      "EDFSEND": 0.009516753256320953,
+      "EDFVC": 0.0009691417799331248
+     },
+     "drop policy": {
+      "tail": 0.9928391575813293,
+      "late": 0.0057123866863548756,
+      "RED": 0.0010480292839929461,
+      "CODEL": 0.0004003910580649972
+     },
+     "token bucket": {
+      "none": 5.519260230357759e-05,
+      "flow": 0.9998742341995239,
+      "class": 1.925186916196253e-05,
+      "link": 5.127157783135772e-05
+     }
+    },
+    "last25_equivalent": 25,
+    "updates": 100,
+    "runs": 6400,
+    "seconds": 1004.4496562480927,
+    "summary": {
+     "n": 10,
+     "score": 0.0007700000000000001,
+     "fail": false,
+     "fail_reps": 0,
+     "be_mbps": 3.8118499999999997,
+     "be_off": 4.53274,
+     "voice": 0.0,
+     "gaming": 0.0007700000000000001
+    },
+    "rank": 14,
+    "regret_pp": 0.0007700000000000001,
+    "regret_hw": 0.0017417399999999999,
+    "be_gap_mbps": 0.048410000000000064,
+    "be_gap_hw": 0.031814162204659685,
+    "equivalent_to_optimum": true,
+    "equivalent_to_sweep": true
+   },
+   {
+    "seed": 3,
+    "variant": "",
+    "cid": "1pf|OHOL|SP|EDFSEND|late|flow",
+    "converged": true,
+    "plateau_update": 3,
+    "optimal": true,
+    "settle_update": 24,
+    "policy": {
+     "queues+dispatch": {
+      "1pc": 5.262599734123796e-05,
+      "1pf": 0.9962460398674011,
+      "4pc.RR-pkt": 0.0005621606251224875,
+      "4pc.RR-flow": 0.0023002768866717815,
+      "4pc.JSQP-pkt": 8.331491699209437e-05,
+      "4pc.JSQP-flow": 0.0001663671137066558,
+      "4pc.JSQB-pkt": 0.0003204187087249011,
+      "4pc.JSQB-flow": 0.00026879971846938133
+     },
+     "inner rule": {
+      "RR": 0.0013707948382943869,
+      "LQF": 0.0018208968685939908,
+      "OHOL": 0.9968082308769226
+     },
+     "outer rule": {
+      "SP": 0.9992327690124512,
+      "WFQ-gbr": 0.0004919592174701393,
+      "WFQ-prio": 2.474996836099308e-05,
+      "WFQ-pdb": 0.0002118712873198092,
+      "EDF": 3.8542075344594195e-05
+     },
+     "order in queue": {
+      "FIFO": 0.18733017146587372,
+      "EDFSEND": 0.812562882900238,
+      "EDFVC": 0.00010694227239582688
+     },
+     "drop policy": {
+      "tail": 0.014436809346079826,
+      "late": 0.9840450286865234,
+      "RED": 0.0011602753074839711,
+      "CODEL": 0.00035786794614978135
+     },
+     "token bucket": {
+      "none": 1.033055468724342e-05,
+      "flow": 0.9999420642852783,
+      "class": 3.602864671847783e-05,
+      "link": 1.1574506061151624e-05
+     }
+    },
+    "last25_equivalent": 25,
+    "updates": 100,
+    "runs": 6400,
+    "seconds": 1152.0221264362335,
+    "summary": {
+     "n": 10,
+     "score": 0.0007700000000000001,
+     "fail": false,
+     "fail_reps": 0,
+     "be_mbps": 3.8118499999999997,
+     "be_off": 4.53274,
+     "voice": 0.0,
+     "gaming": 0.0007700000000000001
+    },
+    "rank": 17,
+    "regret_pp": 0.0007700000000000001,
+    "regret_hw": 0.0017417399999999999,
+    "be_gap_mbps": 0.048410000000000064,
+    "be_gap_hw": 0.031814162204659685,
+    "equivalent_to_optimum": true,
+    "equivalent_to_sweep": true
+   },
+   {
+    "seed": 4,
+    "variant": "",
+    "cid": "1pf|OHOL|SP|FIFO|late|flow",
+    "converged": true,
+    "plateau_update": 4,
+    "optimal": true,
+    "settle_update": 21,
+    "policy": {
+     "queues+dispatch": {
+      "1pc": 0.0006712051690556109,
+      "1pf": 0.9970083832740784,
+      "4pc.RR-pkt": 5.551960566663183e-05,
+      "4pc.RR-flow": 0.0006838494446128607,
+      "4pc.JSQP-pkt": 7.234411896206439e-05,
+      "4pc.JSQP-flow": 0.00027306657284498215,
+      "4pc.JSQB-pkt": 0.0008230222738347948,
+      "4pc.JSQB-flow": 0.0004125129198655486
+     },
+     "inner rule": {
+      "RR": 0.0076135736890137196,
+      "LQF": 0.009071053005754948,
+      "OHOL": 0.9833153486251831
+     },
+     "outer rule": {
+      "SP": 0.9995143413543701,
+      "WFQ-gbr": 0.00030230681295506656,
+      "WFQ-prio": 1.5801977497176267e-05,
+      "WFQ-pdb": 0.00011376165639376268,
+      "EDF": 5.369089194573462e-05
+     },
+     "order in queue": {
+      "FIFO": 0.513266384601593,
+      "EDFSEND": 0.48630863428115845,
+      "EDFVC": 0.0004250244237482548
+     },
+     "drop policy": {
+      "tail": 0.21218866109848022,
+      "late": 0.7716217637062073,
+      "RED": 0.015240801498293877,
+      "CODEL": 0.0009487239876762033
+     },
+     "token bucket": {
+      "none": 0.00010861246846616268,
+      "flow": 0.9997742772102356,
+      "class": 9.672674786997959e-05,
+      "link": 2.039289211097639e-05
+     }
+    },
+    "last25_equivalent": 25,
+    "updates": 100,
+    "runs": 6400,
+    "seconds": 1096.7618165016174,
+    "summary": {
+     "n": 10,
+     "score": 0.0007700000000000001,
+     "fail": false,
+     "fail_reps": 0,
+     "be_mbps": 3.8118499999999997,
+     "be_off": 4.53274,
+     "voice": 0.0,
+     "gaming": 0.0007700000000000001
+    },
+    "rank": 15,
+    "regret_pp": 0.0007700000000000001,
+    "regret_hw": 0.0017417399999999999,
+    "be_gap_mbps": 0.048410000000000064,
+    "be_gap_hw": 0.031814162204659685,
+    "equivalent_to_optimum": true,
+    "equivalent_to_sweep": true
+   }
+  ],
+  "variants": [],
+  "baseline": {
+   "cid": "1pc|-|SP|FIFO|tail|none",
+   "summary": {
+    "n": 10,
+    "score": 0.58818,
+    "fail": true,
+    "fail_reps": 1,
+    "be_mbps": 2.3982200000000002,
+    "be_off": 4.53274,
+    "voice": 0.0,
+    "gaming": 0.58818
+   },
+   "rank": 4795
+  },
+  "top10": [
+   [
+    "1pf|RR|SP|FIFO|tail|flow",
+    0.0,
+    false,
+    3.76344
+   ],
+   [
+    "1pf|RR|SP|FIFO|late|flow",
+    0.0,
+    false,
+    3.76344
+   ],
+   [
+    "1pf|RR|SP|EDFSEND|tail|flow",
+    0.0,
+    false,
+    3.76344
+   ],
+   [
+    "1pf|RR|SP|EDFSEND|late|flow",
+    0.0,
+    false,
+    3.76344
+   ],
+   [
+    "1pf|RR|SP|EDFVC|tail|flow",
+    0.0,
+    false,
+    3.76344
+   ],
+   [
+    "1pf|RR|SP|FIFO|RED|flow",
+    0.0,
+    false,
+    3.7101099999999994
+   ],
+   [
+    "1pf|RR|SP|EDFSEND|RED|flow",
+    0.0,
+    false,
+    3.7101099999999994
+   ],
+   [
+    "1pf|RR|SP|EDFVC|RED|flow",
+    0.0,
+    false,
+    3.7101099999999994
+   ],
+   [
+    "1pf|RR|SP|FIFO|CODEL|flow",
+    0.0,
+    false,
+    3.65162
+   ],
+   [
+    "1pf|RR|SP|EDFSEND|CODEL|flow",
+    0.0,
+    false,
+    3.65162
+   ]
+  ]
+ },
+ "m4x": {
+  "n_cfgs": 5280,
+  "n_pass": 4830,
+  "n_error": 0,
+  "optimum": {
+   "cid": "1pf|OHOL|SP|FIFO|tail|flow",
+   "summary": {
+    "n": 10,
+    "score": 0.0,
+    "fail": false,
+    "fail_reps": 0,
+    "be_mbps": 1.8765099999999997,
+    "be_off": 1.8837999999999997,
+    "voice": 0.0,
+    "gaming": 0.0
+   }
+  },
+  "n_equivalent_to_optimum": 394,
+  "equivalent_set": [
+   "1pf|OHOL|SP|FIFO|tail|flow",
+   "1pf|OHOL|SP|FIFO|late|flow",
+   "1pf|OHOL|SP|EDFSEND|tail|flow",
+   "1pf|OHOL|SP|EDFSEND|late|flow",
+   "1pf|OHOL|SP|EDFVC|tail|flow",
+   "1pf|RR|EDF|FIFO|tail|flow",
+   "1pf|RR|EDF|FIFO|late|flow",
+   "1pf|RR|EDF|EDFSEND|tail|flow",
+   "1pf|RR|EDF|EDFSEND|late|flow",
+   "1pf|RR|EDF|FIFO|RED|flow",
+   "1pf|RR|EDF|EDFSEND|RED|flow",
+   "1pf|RR|SP|FIFO|tail|flow",
+   "1pf|RR|SP|FIFO|late|flow",
+   "1pf|RR|SP|EDFSEND|tail|flow",
+   "1pf|RR|SP|EDFSEND|late|flow",
+   "1pf|RR|SP|EDFVC|tail|flow",
+   "1pf|RR|SP|FIFO|RED|flow",
+   "1pf|RR|SP|EDFSEND|RED|flow",
+   "1pf|RR|SP|EDFVC|RED|flow",
+   "1pf|RR|EDF|FIFO|CODEL|flow",
+   "1pf|RR|EDF|EDFSEND|CODEL|flow",
+   "1pf|RR|SP|FIFO|CODEL|flow",
+   "1pf|RR|SP|EDFSEND|CODEL|flow",
+   "1pf|RR|SP|EDFVC|CODEL|flow",
+   "1pf|OHOL|SP|FIFO|RED|flow",
+   "1pf|OHOL|SP|EDFSEND|RED|flow",
+   "1pf|OHOL|SP|EDFVC|RED|flow",
+   "1pf|RR|WFQ-gbr|FIFO|tail|flow",
+   "1pf|RR|WFQ-gbr|FIFO|late|flow",
+   "1pf|RR|WFQ-gbr|FIFO|RED|flow",
+   "1pf|RR|WFQ-gbr|EDFSEND|tail|flow",
+   "1pf|RR|WFQ-gbr|EDFSEND|late|flow",
+   "1pf|RR|WFQ-gbr|EDFSEND|RED|flow",
+   "1pf|RR|WFQ-gbr|EDFVC|tail|flow",
+   "1pf|RR|WFQ-gbr|EDFVC|RED|flow",
+   "1pf|LQF|SP|FIFO|late|flow",
+   "1pf|LQF|SP|EDFSEND|late|flow",
+   "1pf|RR|WFQ-gbr|FIFO|CODEL|flow",
+   "1pf|RR|WFQ-gbr|EDFSEND|CODEL|flow",
+   "1pf|RR|WFQ-gbr|EDFVC|CODEL|flow",
+   "1pf|LQF|SP|FIFO|RED|flow",
+   "1pf|LQF|SP|EDFSEND|RED|flow",
+   "1pf|LQF|SP|EDFVC|RED|flow",
+   "1pf|LQF|SP|FIFO|tail|flow",
+   "1pf|LQF|SP|EDFSEND|tail|flow",
+   "1pf|LQF|SP|EDFVC|tail|flow",
+   "1pf|OHOL|WFQ-gbr|FIFO|tail|flow",
+   "1pf|OHOL|WFQ-gbr|FIFO|late|flow",
+   "1pf|OHOL|WFQ-gbr|EDFSEND|tail|flow",
+   "1pf|OHOL|WFQ-gbr|EDFSEND|late|flow"
+  ],
+  "sweep": {
+   "cid": "1pf|RR|SP|FIFO|tail|flow",
+   "summary": {
+    "n": 10,
+    "score": 0.0,
+    "fail": false,
+    "fail_reps": 0,
+    "be_mbps": 1.8621499999999997,
+    "be_off": 1.8837999999999997,
+    "voice": 0.0,
+    "gaming": 0.0
+   },
+   "regret_pp": 0.0,
+   "regret_hw": 0.0,
+   "equivalent_to_optimum": true,
+   "n_sweep_cfgs": 287,
+   "rank": 12
+  },
+  "agents": [
+   {
+    "seed": 0,
+    "variant": "",
+    "cid": "1pf|OHOL|SP|FIFO|tail|flow",
+    "converged": true,
+    "plateau_update": 2,
+    "optimal": true,
+    "settle_update": 2,
+    "policy": {
+     "queues+dispatch": {
+      "1pc": 0.019053468480706215,
+      "1pf": 0.9542968273162842,
+      "4pc.RR-pkt": 0.0032255761325359344,
+      "4pc.RR-flow": 0.013264983892440796,
+      "4pc.JSQP-pkt": 0.0016267290338873863,
+      "4pc.JSQP-flow": 0.006149826105684042,
+      "4pc.JSQB-pkt": 0.0005326879909262061,
+      "4pc.JSQB-flow": 0.0018499101279303432
+     },
+     "inner rule": {
+      "RR": 0.16725075244903564,
+      "LQF": 0.04673067480325699,
+      "OHOL": 0.7860185503959656
+     },
+     "outer rule": {
+      "SP": 0.6816222071647644,
+      "WFQ-gbr": 0.16557832062244415,
+      "WFQ-prio": 0.021593697369098663,
+      "WFQ-pdb": 0.06467832624912262,
+      "EDF": 0.06652746349573135
+     },
+     "order in queue": {
+      "FIFO": 0.5560986399650574,
+      "EDFSEND": 0.44302091002464294,
+      "EDFVC": 0.0008804411045275629
+     },
+     "drop policy": {
+      "tail": 0.5240197777748108,
+      "late": 0.3078676462173462,
+      "RED": 0.15717974305152893,
+      "CODEL": 0.010932795703411102
+     },
+     "token bucket": {
+      "none": 0.00024368292361032218,
+      "flow": 0.9992625117301941,
+      "class": 0.00015557321603409946,
+      "link": 0.0003381878195796162
+     }
+    },
+    "last25_equivalent": 25,
+    "updates": 100,
+    "runs": 6400,
+    "seconds": 2273.1107749938965,
+    "summary": {
+     "n": 10,
+     "score": 0.0,
+     "fail": false,
+     "fail_reps": 0,
+     "be_mbps": 1.8765099999999997,
+     "be_off": 1.8837999999999997,
+     "voice": 0.0,
+     "gaming": 0.0
+    },
+    "rank": 1,
+    "regret_pp": 0.0,
+    "regret_hw": 0.0,
+    "be_gap_mbps": 0.0,
+    "be_gap_hw": 0.0,
+    "equivalent_to_optimum": true,
+    "equivalent_to_sweep": true
+   },
+   {
+    "seed": 1,
+    "variant": "",
+    "cid": "1pf|OHOL|WFQ-gbr|FIFO|tail|flow",
+    "converged": true,
+    "plateau_update": 3,
+    "optimal": true,
+    "settle_update": 2,
+    "policy": {
+     "queues+dispatch": {
+      "1pc": 0.0001024984594550915,
+      "1pf": 0.9949321150779724,
+      "4pc.RR-pkt": 0.00021477807604242116,
+      "4pc.RR-flow": 0.0017973503563553095,
+      "4pc.JSQP-pkt": 0.00015496315609198064,
+      "4pc.JSQP-flow": 0.0010693813674151897,
+      "4pc.JSQB-pkt": 0.00025769436615519226,
+      "4pc.JSQB-flow": 0.0014712312258780003
+     },
+     "inner rule": {
+      "RR": 0.014501813799142838,
+      "LQF": 0.000749320606701076,
+      "OHOL": 0.984748899936676
+     },
+     "outer rule": {
+      "SP": 0.018849601969122887,
+      "WFQ-gbr": 0.9737057089805603,
+      "WFQ-prio": 0.0039392379112541676,
+      "WFQ-pdb": 0.0023684254847466946,
+      "EDF": 0.0011370551073923707
+     },
+     "order in queue": {
+      "FIFO": 0.5191161036491394,
+      "EDFSEND": 0.4801657795906067,
+      "EDFVC": 0.0007181726978160441
+     },
+     "drop policy": {
+      "tail": 0.6945940256118774,
+      "late": 0.24725046753883362,
+      "RED": 0.04567887261509895,
+      "CODEL": 0.012476642616093159
+     },
+     "token bucket": {
+      "none": 3.8308506191242486e-05,
+      "flow": 0.9998601675033569,
+      "class": 1.9407143554417416e-05,
+      "link": 8.216597052523866e-05
+     }
+    },
+    "last25_equivalent": 25,
+    "updates": 100,
+    "runs": 6400,
+    "seconds": 992.8264448642731,
+    "summary": {
+     "n": 10,
+     "score": 0.00842,
+     "fail": false,
+     "fail_reps": 0,
+     "be_mbps": 1.8837999999999997,
+     "be_off": 1.8837999999999997,
+     "voice": 0.0,
+     "gaming": 0.00842
+    },
+    "rank": 47,
+    "regret_pp": 0.00842,
+    "regret_hw": 0.018401857753216115,
+    "be_gap_mbps": 0.0072899999999999745,
+    "be_gap_hw": 0.008106566050825686,
+    "equivalent_to_optimum": true,
+    "equivalent_to_sweep": true
+   },
+   {
+    "seed": 2,
+    "variant": "",
+    "cid": "1pf|RR|WFQ-gbr|FIFO|tail|flow",
+    "converged": true,
+    "plateau_update": 1,
+    "optimal": true,
+    "settle_update": 1,
+    "policy": {
+     "queues+dispatch": {
+      "1pc": 0.2022520899772644,
+      "1pf": 0.7792231440544128,
+      "4pc.RR-pkt": 0.000734039640519768,
+      "4pc.RR-flow": 0.009912697598338127,
+      "4pc.JSQP-pkt": 0.0011086876038461924,
+      "4pc.JSQP-flow": 0.005321520380675793,
+      "4pc.JSQB-pkt": 0.0002857376239262521,
+      "4pc.JSQB-flow": 0.0011621058220043778
+     },
+     "inner rule": {
+      "RR": 0.7601062059402466,
+      "LQF": 0.0015997834270820022,
+      "OHOL": 0.23829400539398193
+     },
+     "outer rule": {
+      "SP": 0.3811611831188202,
+      "WFQ-gbr": 0.5448223352432251,
+      "WFQ-prio": 0.045080505311489105,
+      "WFQ-pdb": 0.0032440577633678913,
+      "EDF": 0.025691891089081764
+     },
+     "order in queue": {
+      "FIFO": 0.5349506139755249,
+      "EDFSEND": 0.29895028471946716,
+      "EDFVC": 0.16609904170036316
+     },
+     "drop policy": {
+      "tail": 0.6750755906105042,
+      "late": 0.0022730801720172167,
+      "RED": 0.2847772240638733,
+      "CODEL": 0.03787405043840408
+     },
+     "token bucket": {
+      "none": 0.0004140403470955789,
+      "flow": 0.9991766810417175,
+      "class": 0.0002298644103575498,
+      "link": 0.00017934462812263519
+     }
+    },
+    "last25_equivalent": 25,
+    "updates": 100,
+    "runs": 6400,
+    "seconds": 1120.1026220321655,
+    "summary": {
+     "n": 10,
+     "score": 0.00282,
+     "fail": false,
+     "fail_reps": 0,
+     "be_mbps": 1.8837999999999997,
+     "be_off": 1.8837999999999997,
+     "voice": 0.0,
+     "gaming": 0.00282
+    },
+    "rank": 28,
+    "regret_pp": 0.00282,
+    "regret_hw": 0.00637884,
+    "be_gap_mbps": 0.0072899999999999745,
+    "be_gap_hw": 0.008106566050825686,
+    "equivalent_to_optimum": true,
+    "equivalent_to_sweep": true
+   },
+   {
+    "seed": 3,
+    "variant": "",
+    "cid": "1pf|OHOL|WFQ-gbr|EDFSEND|tail|flow",
+    "converged": true,
+    "plateau_update": 1,
+    "optimal": true,
+    "settle_update": 1,
+    "policy": {
+     "queues+dispatch": {
+      "1pc": 0.00014465370622929186,
+      "1pf": 0.9948098659515381,
+      "4pc.RR-pkt": 0.00024203369684983045,
+      "4pc.RR-flow": 0.001956078689545393,
+      "4pc.JSQP-pkt": 0.00011962926510022953,
+      "4pc.JSQP-flow": 0.0016138666542246938,
+      "4pc.JSQB-pkt": 0.00026248718495480716,
+      "4pc.JSQB-flow": 0.0008513096836395562
+     },
+     "inner rule": {
+      "RR": 0.0027869394980371,
+      "LQF": 9.812983626034111e-05,
+      "OHOL": 0.997114896774292
+     },
+     "outer rule": {
+      "SP": 0.29573333263397217,
+      "WFQ-gbr": 0.6547750234603882,
+      "WFQ-prio": 0.011892590671777725,
+      "WFQ-pdb": 0.032071441411972046,
+      "EDF": 0.00552767887711525
+     },
+     "order in queue": {
+      "FIFO": 0.20243580639362335,
+      "EDFSEND": 0.795744776725769,
+      "EDFVC": 0.0018194596050307155
+     },
+     "drop policy": {
+      "tail": 0.6919384002685547,
+      "late": 0.28975269198417664,
+      "RED": 0.013848697766661644,
+      "CODEL": 0.004460189025849104
+     },
+     "token bucket": {
+      "none": 6.006097464705817e-06,
+      "flow": 0.999920129776001,
+      "class": 4.591355173033662e-05,
+      "link": 2.7963904358330183e-05
+     }
+    },
+    "last25_equivalent": 25,
+    "updates": 100,
+    "runs": 6400,
+    "seconds": 1103.108787059784,
+    "summary": {
+     "n": 10,
+     "score": 0.00842,
+     "fail": false,
+     "fail_reps": 0,
+     "be_mbps": 1.8837999999999997,
+     "be_off": 1.8837999999999997,
+     "voice": 0.0,
+     "gaming": 0.00842
+    },
+    "rank": 49,
+    "regret_pp": 0.00842,
+    "regret_hw": 0.018401857753216115,
+    "be_gap_mbps": 0.0072899999999999745,
+    "be_gap_hw": 0.008106566050825686,
+    "equivalent_to_optimum": true,
+    "equivalent_to_sweep": true
+   },
+   {
+    "seed": 4,
+    "variant": "",
+    "cid": "1pf|OHOL|WFQ-gbr|EDFVC|tail|flow",
+    "converged": true,
+    "plateau_update": 1,
+    "optimal": true,
+    "settle_update": 1,
+    "policy": {
+     "queues+dispatch": {
+      "1pc": 0.0008563287556171417,
+      "1pf": 0.9872362017631531,
+      "4pc.RR-pkt": 0.00040173711022362113,
+      "4pc.RR-flow": 0.00014759702025912702,
+      "4pc.JSQP-pkt": 0.00012309456360526383,
+      "4pc.JSQP-flow": 0.0005651107057929039,
+      "4pc.JSQB-pkt": 6.934225530130789e-05,
+      "4pc.JSQB-flow": 0.010600562207400799
+     },
+     "inner rule": {
+      "RR": 0.25077149271965027,
+      "LQF": 0.000655228563118726,
+      "OHOL": 0.7485733032226562
+     },
+     "outer rule": {
+      "SP": 0.04300636798143387,
+      "WFQ-gbr": 0.8517841696739197,
+      "WFQ-prio": 0.0018338757799938321,
+      "WFQ-pdb": 0.0017657331191003323,
+      "EDF": 0.10160983353853226
+     },
+     "order in queue": {
+      "FIFO": 0.2456003576517105,
+      "EDFSEND": 0.023490548133850098,
+      "EDFVC": 0.7309091091156006
+     },
+     "drop policy": {
+      "tail": 0.9835417866706848,
+      "late": 0.0006190649583004415,
+      "RED": 0.005248077213764191,
+      "CODEL": 0.010591070167720318
+     },
+     "token bucket": {
+      "none": 0.00027538271388038993,
+      "flow": 0.9993010759353638,
+      "class": 0.0003763207932934165,
+      "link": 4.7180634282995015e-05
+     }
+    },
+    "last25_equivalent": 25,
+    "updates": 100,
+    "runs": 6400,
+    "seconds": 1064.2928330898285,
+    "summary": {
+     "n": 10,
+     "score": 0.00842,
+     "fail": false,
+     "fail_reps": 0,
+     "be_mbps": 1.8837999999999997,
+     "be_off": 1.8837999999999997,
+     "voice": 0.0,
+     "gaming": 0.00842
+    },
+    "rank": 51,
+    "regret_pp": 0.00842,
+    "regret_hw": 0.018401857753216115,
+    "be_gap_mbps": 0.0072899999999999745,
+    "be_gap_hw": 0.008106566050825686,
+    "equivalent_to_optimum": true,
+    "equivalent_to_sweep": true
+   }
+  ],
+  "variants": [],
+  "baseline": {
+   "cid": "1pc|-|SP|FIFO|tail|none",
+   "summary": {
+    "n": 10,
+    "score": 6.3023299999999995,
+    "fail": true,
+    "fail_reps": 10,
+    "be_mbps": 0.42176,
+    "be_off": 1.8837999999999997,
+    "voice": 0.0,
+    "gaming": 6.3023299999999995
+   },
+   "rank": 5011
+  },
+  "top10": [
+   [
+    "1pf|OHOL|SP|FIFO|tail|flow",
+    0.0,
+    false,
+    1.8765099999999997
+   ],
+   [
+    "1pf|OHOL|SP|FIFO|late|flow",
+    0.0,
+    false,
+    1.8765099999999997
+   ],
+   [
+    "1pf|OHOL|SP|EDFSEND|tail|flow",
+    0.0,
+    false,
+    1.8765099999999997
+   ],
+   [
+    "1pf|OHOL|SP|EDFSEND|late|flow",
+    0.0,
+    false,
+    1.8765099999999997
+   ],
+   [
+    "1pf|OHOL|SP|EDFVC|tail|flow",
+    0.0,
+    false,
+    1.8765099999999997
+   ],
+   [
+    "1pf|RR|EDF|FIFO|tail|flow",
+    0.0,
+    false,
+    1.8697199999999998
+   ],
+   [
+    "1pf|RR|EDF|FIFO|late|flow",
+    0.0,
+    false,
+    1.8697199999999998
+   ],
+   [
+    "1pf|RR|EDF|EDFSEND|tail|flow",
+    0.0,
+    false,
+    1.8697199999999998
+   ],
+   [
+    "1pf|RR|EDF|EDFSEND|late|flow",
+    0.0,
+    false,
+    1.8697199999999998
+   ],
+   [
+    "1pf|RR|EDF|FIFO|RED|flow",
+    0.0,
+    false,
+    1.8687799999999999
+   ]
+  ]
+ },
+ "mix-gaming-heavy-1.1": {
+  "n_cfgs": 5280,
+  "n_pass": 4910,
+  "n_error": 0,
+  "optimum": {
+   "cid": "1pc|-|SP|FIFO|tail|none",
+   "summary": {
+    "n": 10,
+    "score": 0.0,
+    "fail": false,
+    "fail_reps": 0,
+    "be_mbps": 4.19045,
+    "be_off": 6.15111,
+    "voice": 0.0,
+    "gaming": 0.0
+   }
+  },
+  "n_equivalent_to_optimum": 306,
+  "equivalent_set": [
+   "1pc|-|SP|FIFO|tail|none",
+   "1pc|-|SP|FIFO|tail|flow",
+   "1pc|-|SP|FIFO|late|none",
+   "1pc|-|SP|FIFO|late|flow",
+   "1pc|-|SP|EDFSEND|tail|none",
+   "1pc|-|SP|EDFSEND|tail|flow",
+   "1pc|-|SP|EDFSEND|late|none",
+   "1pc|-|SP|EDFSEND|late|flow",
+   "4pc.JSQP-pkt|RR|SP|FIFO|tail|none",
+   "4pc.JSQP-pkt|RR|SP|FIFO|tail|flow",
+   "4pc.JSQP-pkt|RR|SP|FIFO|late|none",
+   "4pc.JSQP-pkt|RR|SP|FIFO|late|flow",
+   "4pc.JSQP-pkt|RR|SP|EDFSEND|tail|none",
+   "4pc.JSQP-pkt|RR|SP|EDFSEND|tail|flow",
+   "4pc.JSQP-pkt|RR|SP|EDFSEND|late|none",
+   "4pc.JSQP-pkt|RR|SP|EDFSEND|late|flow",
+   "4pc.JSQP-pkt|OHOL|SP|FIFO|tail|none",
+   "4pc.JSQP-pkt|OHOL|SP|FIFO|tail|flow",
+   "4pc.JSQP-pkt|OHOL|SP|FIFO|late|none",
+   "4pc.JSQP-pkt|OHOL|SP|FIFO|late|flow",
+   "4pc.JSQP-pkt|OHOL|SP|EDFSEND|tail|none",
+   "4pc.JSQP-pkt|OHOL|SP|EDFSEND|tail|flow",
+   "4pc.JSQP-pkt|OHOL|SP|EDFSEND|late|none",
+   "4pc.JSQP-pkt|OHOL|SP|EDFSEND|late|flow",
+   "4pc.JSQB-pkt|RR|SP|FIFO|tail|none",
+   "4pc.JSQB-pkt|RR|SP|FIFO|tail|flow",
+   "4pc.JSQB-pkt|RR|SP|FIFO|late|none",
+   "4pc.JSQB-pkt|RR|SP|FIFO|late|flow",
+   "4pc.JSQB-pkt|RR|SP|EDFSEND|tail|none",
+   "4pc.JSQB-pkt|RR|SP|EDFSEND|tail|flow",
+   "4pc.JSQB-pkt|RR|SP|EDFSEND|late|none",
+   "4pc.JSQB-pkt|RR|SP|EDFSEND|late|flow",
+   "4pc.JSQB-pkt|OHOL|SP|FIFO|tail|none",
+   "4pc.JSQB-pkt|OHOL|SP|FIFO|tail|flow",
+   "4pc.JSQB-pkt|OHOL|SP|FIFO|late|none",
+   "4pc.JSQB-pkt|OHOL|SP|FIFO|late|flow",
+   "4pc.JSQB-pkt|OHOL|SP|EDFSEND|tail|none",
+   "4pc.JSQB-pkt|OHOL|SP|EDFSEND|tail|flow",
+   "4pc.JSQB-pkt|OHOL|SP|EDFSEND|late|none",
+   "4pc.JSQB-pkt|OHOL|SP|EDFSEND|late|flow",
+   "4pc.RR-pkt|OHOL|SP|FIFO|tail|none",
+   "4pc.RR-pkt|OHOL|SP|FIFO|tail|flow",
+   "4pc.RR-pkt|OHOL|SP|FIFO|late|none",
+   "4pc.RR-pkt|OHOL|SP|FIFO|late|flow",
+   "4pc.RR-pkt|OHOL|SP|EDFSEND|tail|none",
+   "4pc.RR-pkt|OHOL|SP|EDFSEND|tail|flow",
+   "4pc.RR-pkt|OHOL|SP|EDFSEND|late|none",
+   "4pc.RR-pkt|OHOL|SP|EDFSEND|late|flow",
+   "4pc.RR-pkt|RR|SP|FIFO|tail|none",
+   "4pc.RR-pkt|RR|SP|FIFO|tail|flow"
+  ],
+  "sweep": {
+   "cid": "1pc|-|SP|EDFSEND|late|none",
+   "summary": {
+    "n": 10,
+    "score": 0.0,
+    "fail": false,
+    "fail_reps": 0,
+    "be_mbps": 4.19045,
+    "be_off": 6.15111,
+    "voice": 0.0,
+    "gaming": 0.0
+   },
+   "regret_pp": 0.0,
+   "regret_hw": 0.0,
+   "equivalent_to_optimum": true,
+   "n_sweep_cfgs": 217,
+   "rank": 7
+  },
+  "agents": [
+   {
+    "seed": 0,
+    "variant": "",
+    "cid": "1pc|-|SP|EDFSEND|tail|none",
+    "converged": true,
+    "plateau_update": 1,
+    "optimal": true,
+    "settle_update": 12,
+    "policy": {
+     "queues+dispatch": {
+      "1pc": 0.9006643891334534,
+      "1pf": 0.02459920570254326,
+      "4pc.RR-pkt": 0.001569851185195148,
+      "4pc.RR-flow": 0.014230589382350445,
+      "4pc.JSQP-pkt": 0.016831720247864723,
+      "4pc.JSQP-flow": 0.03530757501721382,
+      "4pc.JSQB-pkt": 0.003987869247794151,
+      "4pc.JSQB-flow": 0.0028088390827178955
+     },
+     "inner rule": {
+      "RR": 0.14002962410449982,
+      "LQF": 0.7542872428894043,
+      "OHOL": 0.10568306595087051
+     },
+     "outer rule": {
+      "SP": 0.9998815059661865,
+      "WFQ-gbr": 4.10075081163086e-05,
+      "WFQ-prio": 8.38576761452714e-06,
+      "WFQ-pdb": 5.376780973165296e-05,
+      "EDF": 1.5335272109950893e-05
+     },
+     "order in queue": {
+      "FIFO": 0.12544478476047516,
+      "EDFSEND": 0.8741353750228882,
+      "EDFVC": 0.0004198168753646314
+     },
+     "drop policy": {
+      "tail": 0.925369143486023,
+      "late": 0.0520620159804821,
+      "RED": 0.018287023529410362,
+      "CODEL": 0.0042817676439881325
+     },
+     "token bucket": {
+      "none": 0.9991193413734436,
+      "flow": 0.0008430877351202071,
+      "class": 2.7023686925531365e-05,
+      "link": 1.053954110830091e-05
+     }
+    },
+    "last25_equivalent": 25,
+    "updates": 100,
+    "runs": 6400,
+    "seconds": 1090.5861423015594,
+    "summary": {
+     "n": 10,
+     "score": 0.0,
+     "fail": false,
+     "fail_reps": 0,
+     "be_mbps": 4.19045,
+     "be_off": 6.15111,
+     "voice": 0.0,
+     "gaming": 0.0
+    },
+    "rank": 5,
+    "regret_pp": 0.0,
+    "regret_hw": 0.0,
+    "be_gap_mbps": 0.0,
+    "be_gap_hw": 0.0,
+    "equivalent_to_optimum": true,
+    "equivalent_to_sweep": true
+   },
+   {
+    "seed": 1,
+    "variant": "",
+    "cid": "1pc|-|SP|FIFO|tail|none",
+    "converged": true,
+    "plateau_update": 1,
+    "optimal": true,
+    "settle_update": 26,
+    "policy": {
+     "queues+dispatch": {
+      "1pc": 0.5305759310722351,
+      "1pf": 0.03511541336774826,
+      "4pc.RR-pkt": 0.001429177587851882,
+      "4pc.RR-flow": 0.002988620661199093,
+      "4pc.JSQP-pkt": 0.3557339012622833,
+      "4pc.JSQP-flow": 0.015093417838215828,
+      "4pc.JSQB-pkt": 0.021077508106827736,
+      "4pc.JSQB-flow": 0.037986017763614655
+     },
+     "inner rule": {
+      "RR": 0.7978940606117249,
+      "LQF": 0.012417560443282127,
+      "OHOL": 0.18968842923641205
+     },
+     "outer rule": {
+      "SP": 0.9997066855430603,
+      "WFQ-gbr": 0.00020234532712493092,
+      "WFQ-prio": 1.3567362657340709e-05,
+      "WFQ-pdb": 6.156452582217753e-05,
+      "EDF": 1.576383328938391e-05
+     },
+     "order in queue": {
+      "FIFO": 0.9548215866088867,
+      "EDFSEND": 0.04475817829370499,
+      "EDFVC": 0.00042018777457997203
+     },
+     "drop policy": {
+      "tail": 0.7920931577682495,
+      "late": 0.19127494096755981,
+      "RED": 0.0047666095197200775,
+      "CODEL": 0.011865351349115372
+     },
+     "token bucket": {
+      "none": 0.9996193647384644,
+      "flow": 0.00029911985620856285,
+      "class": 7.065974205033854e-05,
+      "link": 1.0853864296223037e-05
+     }
+    },
+    "last25_equivalent": 25,
+    "updates": 100,
+    "runs": 6400,
+    "seconds": 1031.6447010040283,
+    "summary": {
+     "n": 10,
+     "score": 0.0,
+     "fail": false,
+     "fail_reps": 0,
+     "be_mbps": 4.19045,
+     "be_off": 6.15111,
+     "voice": 0.0,
+     "gaming": 0.0
+    },
+    "rank": 1,
+    "regret_pp": 0.0,
+    "regret_hw": 0.0,
+    "be_gap_mbps": 0.0,
+    "be_gap_hw": 0.0,
+    "equivalent_to_optimum": true,
+    "equivalent_to_sweep": true
+   },
+   {
+    "seed": 2,
+    "variant": "",
+    "cid": "4pc.RR-pkt|OHOL|SP|FIFO|late|none",
+    "converged": true,
+    "plateau_update": 1,
+    "optimal": true,
+    "settle_update": 30,
+    "policy": {
+     "queues+dispatch": {
+      "1pc": 0.4424613118171692,
+      "1pf": 0.005171837285161018,
+      "4pc.RR-pkt": 0.460625559091568,
+      "4pc.RR-flow": 0.00799853540956974,
+      "4pc.JSQP-pkt": 0.06102544441819191,
+      "4pc.JSQP-flow": 0.001576247625052929,
+      "4pc.JSQB-pkt": 0.011203491128981113,
+      "4pc.JSQB-flow": 0.00993742048740387
+     },
+     "inner rule": {
+      "RR": 0.43317711353302,
+      "LQF": 0.0023404809180647135,
+      "OHOL": 0.5644823908805847
+     },
+     "outer rule": {
+      "SP": 0.9997842907905579,
+      "WFQ-gbr": 0.0001889874693006277,
+      "WFQ-prio": 2.2798674308432965e-06,
+      "WFQ-pdb": 1.0311631740478333e-05,
+      "EDF": 1.409410106134601e-05
+     },
+     "order in queue": {
+      "FIFO": 0.7950436472892761,
+      "EDFSEND": 0.20463718473911285,
+      "EDFVC": 0.0003192184376530349
+     },
+     "drop policy": {
+      "tail": 0.19765125215053558,
+      "late": 0.7902153134346008,
+      "RED": 0.0065980395302176476,
+      "CODEL": 0.005535402800887823
+     },
+     "token bucket": {
+      "none": 0.9841271042823792,
+      "flow": 0.015748916193842888,
+      "class": 9.45253050304018e-05,
+      "link": 2.9410977731458843e-05
+     }
+    },
+    "last25_equivalent": 25,
+    "updates": 100,
+    "runs": 6400,
+    "seconds": 1024.4786715507507,
+    "summary": {
+     "n": 10,
+     "score": 0.0,
+     "fail": false,
+     "fail_reps": 0,
+     "be_mbps": 4.190200000000001,
+     "be_off": 6.15111,
+     "voice": 0.0,
+     "gaming": 0.0
+    },
+    "rank": 43,
+    "regret_pp": 0.0,
+    "regret_hw": 0.0,
+    "be_gap_mbps": -0.0002499999999999947,
+    "be_gap_hw": 0.0002483626099073849,
+    "equivalent_to_optimum": true,
+    "equivalent_to_sweep": true
+   },
+   {
+    "seed": 3,
+    "variant": "",
+    "cid": "1pc|-|SP|EDFSEND|late|none",
+    "converged": true,
+    "plateau_update": 3,
+    "optimal": true,
+    "settle_update": 18,
+    "policy": {
+     "queues+dispatch": {
+      "1pc": 0.7131226062774658,
+      "1pf": 0.0046654148027300835,
+      "4pc.RR-pkt": 0.11799417436122894,
+      "4pc.RR-flow": 0.016333403065800667,
+      "4pc.JSQP-pkt": 0.017824681475758553,
+      "4pc.JSQP-flow": 0.09935934841632843,
+      "4pc.JSQB-pkt": 0.027474159374833107,
+      "4pc.JSQB-flow": 0.0032262480817735195
+     },
+     "inner rule": {
+      "RR": 0.7984545826911926,
+      "LQF": 0.1803193986415863,
+      "OHOL": 0.02122596651315689
+     },
+     "outer rule": {
+      "SP": 0.9997896552085876,
+      "WFQ-gbr": 8.034806523937732e-05,
+      "WFQ-prio": 9.075843081518542e-06,
+      "WFQ-pdb": 0.00010794190166052431,
+      "EDF": 1.29727513922262e-05
+     },
+     "order in queue": {
+      "FIFO": 0.3373109996318817,
+      "EDFSEND": 0.661770761013031,
+      "EDFVC": 0.0009182498906739056
+     },
+     "drop policy": {
+      "tail": 0.3773535192012787,
+      "late": 0.5950372219085693,
+      "RED": 0.01791786029934883,
+      "CODEL": 0.009691393002867699
+     },
+     "token bucket": {
+      "none": 0.9979904890060425,
+      "flow": 0.0018027446931228042,
+      "class": 0.00019912284915335476,
+      "link": 7.665599696338177e-06
+     }
+    },
+    "last25_equivalent": 25,
+    "updates": 100,
+    "runs": 6400,
+    "seconds": 879.8429706096649,
+    "summary": {
+     "n": 10,
+     "score": 0.0,
+     "fail": false,
+     "fail_reps": 0,
+     "be_mbps": 4.19045,
+     "be_off": 6.15111,
+     "voice": 0.0,
+     "gaming": 0.0
+    },
+    "rank": 7,
+    "regret_pp": 0.0,
+    "regret_hw": 0.0,
+    "be_gap_mbps": 0.0,
+    "be_gap_hw": 0.0,
+    "equivalent_to_optimum": true,
+    "equivalent_to_sweep": true
+   },
+   {
+    "seed": 4,
+    "variant": "",
+    "cid": "4pc.RR-pkt|RR|SP|FIFO|late|none",
+    "converged": true,
+    "plateau_update": 3,
+    "optimal": true,
+    "settle_update": 28,
+    "policy": {
+     "queues+dispatch": {
+      "1pc": 0.00940712634474039,
+      "1pf": 0.011852067895233631,
+      "4pc.RR-pkt": 0.5331528782844543,
+      "4pc.RR-flow": 0.01842651702463627,
+      "4pc.JSQP-pkt": 0.08430367708206177,
+      "4pc.JSQP-flow": 0.008753951638936996,
+      "4pc.JSQB-pkt": 0.28746241331100464,
+      "4pc.JSQB-flow": 0.04664140194654465
+     },
+     "inner rule": {
+      "RR": 0.984902560710907,
+      "LQF": 0.004342430736869574,
+      "OHOL": 0.010755067691206932
+     },
+     "outer rule": {
+      "SP": 0.9993259906768799,
+      "WFQ-gbr": 0.00027061894070357084,
+      "WFQ-prio": 3.143672802252695e-05,
+      "WFQ-pdb": 0.00031273477361537516,
+      "EDF": 5.9199290262768045e-05
+     },
+     "order in queue": {
+      "FIFO": 0.9044631123542786,
+      "EDFSEND": 0.09535714983940125,
+      "EDFVC": 0.00017972443311009556
+     },
+     "drop policy": {
+      "tail": 0.0728524848818779,
+      "late": 0.9234434366226196,
+      "RED": 0.002008976647630334,
+      "CODEL": 0.0016950546996667981
+     },
+     "token bucket": {
+      "none": 0.9969449639320374,
+      "flow": 0.0029575075022876263,
+      "class": 9.015204705065116e-05,
+      "link": 7.3137493927788455e-06
+     }
+    },
+    "last25_equivalent": 25,
+    "updates": 100,
+    "runs": 6400,
+    "seconds": 508.40311002731323,
+    "summary": {
+     "n": 10,
+     "score": 0.0,
+     "fail": false,
+     "fail_reps": 0,
+     "be_mbps": 4.1902,
+     "be_off": 6.15111,
+     "voice": 0.0,
+     "gaming": 0.0
+    },
+    "rank": 51,
+    "regret_pp": 0.0,
+    "regret_hw": 0.0,
+    "be_gap_mbps": -0.0002500000000000391,
+    "be_gap_hw": 0.00020854609562399965,
+    "equivalent_to_optimum": true,
+    "equivalent_to_sweep": true
+   }
+  ],
+  "variants": [],
+  "baseline": {
+   "cid": "1pc|-|SP|FIFO|tail|none",
+   "summary": {
+    "n": 10,
+    "score": 0.0,
+    "fail": false,
+    "fail_reps": 0,
+    "be_mbps": 4.19045,
+    "be_off": 6.15111,
+    "voice": 0.0,
+    "gaming": 0.0
+   },
+   "rank": 1
+  },
+  "top10": [
+   [
+    "1pc|-|SP|FIFO|tail|none",
+    0.0,
+    false,
+    4.19045
+   ],
+   [
+    "1pc|-|SP|FIFO|tail|flow",
+    0.0,
+    false,
+    4.19045
+   ],
+   [
+    "1pc|-|SP|FIFO|late|none",
+    0.0,
+    false,
+    4.19045
+   ],
+   [
+    "1pc|-|SP|FIFO|late|flow",
+    0.0,
+    false,
+    4.19045
+   ],
+   [
+    "1pc|-|SP|EDFSEND|tail|none",
+    0.0,
+    false,
+    4.19045
+   ],
+   [
+    "1pc|-|SP|EDFSEND|tail|flow",
+    0.0,
+    false,
+    4.19045
+   ],
+   [
+    "1pc|-|SP|EDFSEND|late|none",
+    0.0,
+    false,
+    4.19045
+   ],
+   [
+    "1pc|-|SP|EDFSEND|late|flow",
+    0.0,
+    false,
+    4.19045
+   ],
+   [
+    "4pc.JSQP-pkt|RR|SP|FIFO|tail|none",
+    0.0,
+    false,
+    4.19045
+   ],
+   [
+    "4pc.JSQP-pkt|RR|SP|FIFO|tail|flow",
+    0.0,
+    false,
+    4.19045
+   ]
+  ]
+ },
+ "mix-be-heavy-1.1": {
+  "n_cfgs": 5280,
+  "n_pass": 4920,
+  "n_error": 0,
+  "optimum": {
+   "cid": "4pc.JSQP-pkt|LQF|WFQ-gbr|FIFO|tail|none",
+   "summary": {
+    "n": 10,
+    "score": 0.0,
+    "fail": false,
+    "fail_reps": 0,
+    "be_mbps": 14.58629,
+    "be_off": 16.47637,
+    "voice": 0.0,
+    "gaming": 0.0
+   }
+  },
+  "n_equivalent_to_optimum": 400,
+  "equivalent_set": [
+   "4pc.JSQP-pkt|LQF|WFQ-gbr|FIFO|tail|none",
+   "4pc.JSQP-pkt|LQF|WFQ-gbr|FIFO|tail|flow",
+   "4pc.JSQP-pkt|LQF|WFQ-gbr|FIFO|tail|class",
+   "4pc.JSQP-pkt|LQF|WFQ-gbr|FIFO|late|none",
+   "4pc.JSQP-pkt|LQF|WFQ-gbr|FIFO|late|flow",
+   "4pc.JSQP-pkt|LQF|WFQ-gbr|FIFO|late|class",
+   "4pc.JSQP-pkt|LQF|WFQ-gbr|EDFSEND|tail|none",
+   "4pc.JSQP-pkt|LQF|WFQ-gbr|EDFSEND|tail|flow",
+   "4pc.JSQP-pkt|LQF|WFQ-gbr|EDFSEND|tail|class",
+   "4pc.JSQP-pkt|LQF|WFQ-gbr|EDFSEND|late|none",
+   "4pc.JSQP-pkt|LQF|WFQ-gbr|EDFSEND|late|flow",
+   "4pc.JSQP-pkt|LQF|WFQ-gbr|EDFSEND|late|class",
+   "4pc.JSQP-pkt|LQF|WFQ-gbr|EDFVC|tail|none",
+   "4pc.JSQP-pkt|LQF|WFQ-gbr|EDFVC|tail|flow",
+   "4pc.JSQP-pkt|LQF|WFQ-gbr|EDFVC|tail|class",
+   "4pc.JSQB-pkt|LQF|WFQ-gbr|FIFO|tail|none",
+   "4pc.JSQB-pkt|LQF|WFQ-gbr|FIFO|tail|flow",
+   "4pc.JSQB-pkt|LQF|WFQ-gbr|FIFO|tail|class",
+   "4pc.JSQB-pkt|LQF|WFQ-gbr|FIFO|late|none",
+   "4pc.JSQB-pkt|LQF|WFQ-gbr|FIFO|late|flow",
+   "4pc.JSQB-pkt|LQF|WFQ-gbr|FIFO|late|class",
+   "4pc.JSQB-pkt|LQF|WFQ-gbr|EDFSEND|tail|none",
+   "4pc.JSQB-pkt|LQF|WFQ-gbr|EDFSEND|tail|flow",
+   "4pc.JSQB-pkt|LQF|WFQ-gbr|EDFSEND|tail|class",
+   "4pc.JSQB-pkt|LQF|WFQ-gbr|EDFSEND|late|none",
+   "4pc.JSQB-pkt|LQF|WFQ-gbr|EDFSEND|late|flow",
+   "4pc.JSQB-pkt|LQF|WFQ-gbr|EDFSEND|late|class",
+   "4pc.JSQB-pkt|LQF|WFQ-gbr|EDFVC|tail|none",
+   "4pc.JSQB-pkt|LQF|WFQ-gbr|EDFVC|tail|flow",
+   "4pc.JSQB-pkt|LQF|WFQ-gbr|EDFVC|tail|class",
+   "1pc|-|WFQ-gbr|FIFO|tail|none",
+   "1pc|-|WFQ-gbr|FIFO|tail|flow",
+   "1pc|-|WFQ-gbr|FIFO|tail|class",
+   "1pc|-|WFQ-gbr|FIFO|late|none",
+   "1pc|-|WFQ-gbr|FIFO|late|flow",
+   "1pc|-|WFQ-gbr|FIFO|late|class",
+   "1pc|-|WFQ-gbr|EDFSEND|tail|none",
+   "1pc|-|WFQ-gbr|EDFSEND|tail|flow",
+   "1pc|-|WFQ-gbr|EDFSEND|tail|class",
+   "1pc|-|WFQ-gbr|EDFSEND|late|none",
+   "1pc|-|WFQ-gbr|EDFSEND|late|flow",
+   "1pc|-|WFQ-gbr|EDFSEND|late|class",
+   "4pc.JSQP-pkt|RR|WFQ-gbr|EDFVC|tail|none",
+   "4pc.JSQP-pkt|RR|WFQ-gbr|EDFVC|tail|flow",
+   "4pc.JSQP-pkt|RR|WFQ-gbr|EDFVC|tail|class",
+   "4pc.JSQP-pkt|RR|WFQ-gbr|FIFO|tail|none",
+   "4pc.JSQP-pkt|RR|WFQ-gbr|FIFO|tail|flow",
+   "4pc.JSQP-pkt|RR|WFQ-gbr|FIFO|tail|class",
+   "4pc.JSQP-pkt|RR|WFQ-gbr|FIFO|late|none",
+   "4pc.JSQP-pkt|RR|WFQ-gbr|FIFO|late|flow"
+  ],
+  "sweep": {
+   "cid": "1pc|-|WFQ-gbr|EDFSEND|late|none",
+   "summary": {
+    "n": 10,
+    "score": 0.0,
+    "fail": false,
+    "fail_reps": 0,
+    "be_mbps": 14.586260000000001,
+    "be_off": 16.47637,
+    "voice": 0.0,
+    "gaming": 0.0
+   },
+   "regret_pp": 0.0,
+   "regret_hw": 0.0,
+   "equivalent_to_optimum": true,
+   "n_sweep_cfgs": 217,
+   "rank": 40
+  },
+  "agents": [
+   {
+    "seed": 0,
+    "variant": "",
+    "cid": "1pc|-|WFQ-prio|EDFSEND|tail|flow",
+    "converged": true,
+    "plateau_update": 1,
+    "optimal": true,
+    "settle_update": 1,
+    "policy": {
+     "queues+dispatch": {
+      "1pc": 0.7582522630691528,
+      "1pf": 0.002827885327860713,
+      "4pc.RR-pkt": 0.1446106731891632,
+      "4pc.RR-flow": 0.004397979937493801,
+      "4pc.JSQP-pkt": 0.0592784658074379,
+      "4pc.JSQP-flow": 0.003147758776322007,
+      "4pc.JSQB-pkt": 0.023374319076538086,
+      "4pc.JSQB-flow": 0.004110623151063919
+     },
+     "inner rule": {
+      "RR": 0.03159191459417343,
+      "LQF": 0.43926262855529785,
+      "OHOL": 0.5291454792022705
+     },
+     "outer rule": {
+      "SP": 0.12697745859622955,
+      "WFQ-gbr": 0.14298704266548157,
+      "WFQ-prio": 0.569232702255249,
+      "WFQ-pdb": 0.16030050814151764,
+      "EDF": 0.000502255279570818
+     },
+     "order in queue": {
+      "FIFO": 0.09705976396799088,
+      "EDFSEND": 0.7584298849105835,
+      "EDFVC": 0.14451025426387787
+     },
+     "drop policy": {
+      "tail": 0.9895416498184204,
+      "late": 0.0011732043931260705,
+      "RED": 0.0008173970854841173,
+      "CODEL": 0.008467694744467735
+     },
+     "token bucket": {
+      "none": 0.10708382725715637,
+      "flow": 0.5479325652122498,
+      "class": 0.34475982189178467,
+      "link": 0.00022377987625077367
+     }
+    },
+    "last25_equivalent": 25,
+    "updates": 100,
+    "runs": 6400,
+    "seconds": 1513.0816836357117,
+    "summary": {
+     "n": 10,
+     "score": 0.0,
+     "fail": false,
+     "fail_reps": 0,
+     "be_mbps": 14.586069999999998,
+     "be_off": 16.47637,
+     "voice": 0.0,
+     "gaming": 0.0
+    },
+    "rank": 113,
+    "regret_pp": 0.0,
+    "regret_hw": 0.0,
+    "be_gap_mbps": -0.00022000000000019782,
+    "be_gap_hw": 0.0001382104829600721,
+    "equivalent_to_optimum": true,
+    "equivalent_to_sweep": true
+   },
+   {
+    "seed": 1,
+    "variant": "",
+    "cid": "4pc.JSQB-pkt|LQF|SP|EDFVC|tail|class",
+    "converged": true,
+    "plateau_update": 1,
+    "optimal": true,
+    "settle_update": 1,
+    "policy": {
+     "queues+dispatch": {
+      "1pc": 0.0014474914642050862,
+      "1pf": 0.00048415185301564634,
+      "4pc.RR-pkt": 7.351997919613495e-05,
+      "4pc.RR-flow": 0.0005156759289093316,
+      "4pc.JSQP-pkt": 0.0020986441522836685,
+      "4pc.JSQP-flow": 0.0008303136564791203,
+      "4pc.JSQB-pkt": 0.9907622933387756,
+      "4pc.JSQB-flow": 0.0037879778537899256
+     },
+     "inner rule": {
+      "RR": 0.02308787778019905,
+      "LQF": 0.9692180156707764,
+      "OHOL": 0.007694104220718145
+     },
+     "outer rule": {
+      "SP": 0.8393014073371887,
+      "WFQ-gbr": 0.15127836167812347,
+      "WFQ-prio": 0.006605473812669516,
+      "WFQ-pdb": 0.0025766901671886444,
+      "EDF": 0.00023805648379493505
+     },
+     "order in queue": {
+      "FIFO": 0.013176141306757927,
+      "EDFSEND": 0.41370540857315063,
+      "EDFVC": 0.5731183886528015
+     },
+     "drop policy": {
+      "tail": 0.9995624423027039,
+      "late": 0.00030484332819469273,
+      "RED": 4.795810309587978e-05,
+      "CODEL": 8.479899406665936e-05
+     },
+     "token bucket": {
+      "none": 0.006130744703114033,
+      "flow": 0.0012357946252450347,
+      "class": 0.9926215410232544,
+      "link": 1.19031155918492e-05
+     }
+    },
+    "last25_equivalent": 25,
+    "updates": 100,
+    "runs": 6400,
+    "seconds": 1585.7688307762146,
+    "summary": {
+     "n": 10,
+     "score": 0.0,
+     "fail": false,
+     "fail_reps": 0,
+     "be_mbps": 14.585969999999998,
+     "be_off": 16.47637,
+     "voice": 0.0,
+     "gaming": 0.0
+    },
+    "rank": 423,
+    "regret_pp": 0.0,
+    "regret_hw": 0.0,
+    "be_gap_mbps": -0.0003200000000001424,
+    "be_gap_hw": 0.00018713787858164565,
+    "equivalent_to_optimum": true,
+    "equivalent_to_sweep": true
+   },
+   {
+    "seed": 2,
+    "variant": "",
+    "cid": "4pc.RR-pkt|LQF|SP|EDFVC|tail|flow",
+    "converged": true,
+    "plateau_update": 1,
+    "optimal": true,
+    "settle_update": 1,
+    "policy": {
+     "queues+dispatch": {
+      "1pc": 0.019072385504841805,
+      "1pf": 0.04037634655833244,
+      "4pc.RR-pkt": 0.6204528212547302,
+      "4pc.RR-flow": 0.0010316278785467148,
+      "4pc.JSQP-pkt": 0.054509516805410385,
+      "4pc.JSQP-flow": 0.05464119464159012,
+      "4pc.JSQB-pkt": 0.014002435840666294,
+      "4pc.JSQB-flow": 0.19591374695301056
+     },
+     "inner rule": {
+      "RR": 0.0013338089920580387,
+      "LQF": 0.9973776340484619,
+      "OHOL": 0.0012886151671409607
+     },
+     "outer rule": {
+      "SP": 0.4816417098045349,
+      "WFQ-gbr": 0.03642813488841057,
+      "WFQ-prio": 0.43690359592437744,
+      "WFQ-pdb": 0.04493725672364235,
+      "EDF": 8.93648830242455e-05
+     },
+     "order in queue": {
+      "FIFO": 0.0851425975561142,
+      "EDFSEND": 0.21065129339694977,
+      "EDFVC": 0.704206109046936
+     },
+     "drop policy": {
+      "tail": 0.9992963075637817,
+      "late": 0.00019948952831327915,
+      "RED": 0.00023286328359972686,
+      "CODEL": 0.0002712733985390514
+     },
+     "token bucket": {
+      "none": 0.16728559136390686,
+      "flow": 0.8314077854156494,
+      "class": 0.001272255671210587,
+      "link": 3.4337721444899216e-05
+     }
+    },
+    "last25_equivalent": 25,
+    "updates": 100,
+    "runs": 6400,
+    "seconds": 1542.3732769489288,
+    "summary": {
+     "n": 10,
+     "score": 0.0,
+     "fail": false,
+     "fail_reps": 0,
+     "be_mbps": 14.585729999999998,
+     "be_off": 16.47637,
+     "voice": 0.0,
+     "gaming": 0.0
+    },
+    "rank": 608,
+    "regret_pp": 0.0,
+    "regret_hw": 0.0,
+    "be_gap_mbps": -0.0005599999999999384,
+    "be_gap_hw": 0.00022162983192699752,
+    "equivalent_to_optimum": true,
+    "equivalent_to_sweep": true
+   },
+   {
+    "seed": 3,
+    "variant": "",
+    "cid": "4pc.JSQB-pkt|LQF|SP|EDFSEND|late|none",
+    "converged": true,
+    "plateau_update": 1,
+    "optimal": true,
+    "settle_update": 1,
+    "policy": {
+     "queues+dispatch": {
+      "1pc": 6.787083111703396e-05,
+      "1pf": 0.0035355817526578903,
+      "4pc.RR-pkt": 0.0002909950853791088,
+      "4pc.RR-flow": 0.0017501339316368103,
+      "4pc.JSQP-pkt": 0.0793670266866684,
+      "4pc.JSQP-flow": 0.0013838178711012006,
+      "4pc.JSQB-pkt": 0.9131765961647034,
+      "4pc.JSQB-flow": 0.0004279541608411819
+     },
+     "inner rule": {
+      "RR": 0.011660193093121052,
+      "LQF": 0.968248188495636,
+      "OHOL": 0.02009160816669464
+     },
+     "outer rule": {
+      "SP": 0.4712234139442444,
+      "WFQ-gbr": 0.05108889192342758,
+      "WFQ-prio": 0.4238054156303406,
+      "WFQ-pdb": 0.0530107244849205,
+      "EDF": 0.0008716548327356577
+     },
+     "order in queue": {
+      "FIFO": 0.061400171369314194,
+      "EDFSEND": 0.9385004639625549,
+      "EDFVC": 9.936759306583554e-05
+     },
+     "drop policy": {
+      "tail": 0.008979523554444313,
+      "late": 0.9906418919563293,
+      "RED": 0.00015131334657780826,
+      "CODEL": 0.00022728128533344716
+     },
+     "token bucket": {
+      "none": 0.9842720031738281,
+      "flow": 0.015080752782523632,
+      "class": 0.0006325315916910768,
+      "link": 1.4684998859593179e-05
+     }
+    },
+    "last25_equivalent": 25,
+    "updates": 100,
+    "runs": 6400,
+    "seconds": 2483.34987783432,
+    "summary": {
+     "n": 10,
+     "score": 0.0,
+     "fail": false,
+     "fail_reps": 0,
+     "be_mbps": 14.585969999999998,
+     "be_off": 16.47637,
+     "voice": 0.0,
+     "gaming": 0.0
+    },
+    "rank": 418,
+    "regret_pp": 0.0,
+    "regret_hw": 0.0,
+    "be_gap_mbps": -0.0003200000000001424,
+    "be_gap_hw": 0.00018713787858164565,
+    "equivalent_to_optimum": true,
+    "equivalent_to_sweep": true
+   },
+   {
+    "seed": 4,
+    "variant": "",
+    "cid": "1pc|-|WFQ-prio|FIFO|tail|none",
+    "converged": true,
+    "plateau_update": 1,
+    "optimal": true,
+    "settle_update": 1,
+    "policy": {
+     "queues+dispatch": {
+      "1pc": 0.5257391333580017,
+      "1pf": 0.11803513020277023,
+      "4pc.RR-pkt": 0.009616047143936157,
+      "4pc.RR-flow": 0.026794997975230217,
+      "4pc.JSQP-pkt": 0.0017140398267656565,
+      "4pc.JSQP-flow": 0.027897916734218597,
+      "4pc.JSQB-pkt": 0.2556890547275543,
+      "4pc.JSQB-flow": 0.0345136858522892
+     },
+     "inner rule": {
+      "RR": 0.0005245970678515732,
+      "LQF": 0.9978395700454712,
+      "OHOL": 0.0016358293360099196
+     },
+     "outer rule": {
+      "SP": 0.018878445029258728,
+      "WFQ-gbr": 0.0047189947217702866,
+      "WFQ-prio": 0.9748971462249756,
+      "WFQ-pdb": 0.0013604327104985714,
+      "EDF": 0.00014497841766569763
+     },
+     "order in queue": {
+      "FIFO": 0.9704223275184631,
+      "EDFSEND": 0.005049505736678839,
+      "EDFVC": 0.024528205394744873
+     },
+     "drop policy": {
+      "tail": 0.994445264339447,
+      "late": 0.0007341895834542811,
+      "RED": 0.004739893134683371,
+      "CODEL": 8.070353214861825e-05
+     },
+     "token bucket": {
+      "none": 0.778824508190155,
+      "flow": 0.004025714471936226,
+      "class": 0.21708540618419647,
+      "link": 6.445299368351698e-05
+     }
+    },
+    "last25_equivalent": 25,
+    "updates": 100,
+    "runs": 6400,
+    "seconds": 858.8446662425995,
+    "summary": {
+     "n": 10,
+     "score": 0.0,
+     "fail": false,
+     "fail_reps": 0,
+     "be_mbps": 14.586069999999998,
+     "be_off": 16.47637,
+     "voice": 0.0,
+     "gaming": 0.0
+    },
+    "rank": 106,
+    "regret_pp": 0.0,
+    "regret_hw": 0.0,
+    "be_gap_mbps": -0.00022000000000019782,
+    "be_gap_hw": 0.0001382104829600721,
+    "equivalent_to_optimum": true,
+    "equivalent_to_sweep": true
+   }
+  ],
+  "variants": [],
+  "baseline": {
+   "cid": "1pc|-|SP|FIFO|tail|none",
+   "summary": {
+    "n": 10,
+    "score": 0.0,
+    "fail": false,
+    "fail_reps": 0,
+    "be_mbps": 14.585969999999998,
+    "be_off": 16.47637,
+    "voice": 0.0,
+    "gaming": 0.0
+   },
+   "rank": 316
+  },
+  "top10": [
+   [
+    "4pc.JSQP-pkt|LQF|WFQ-gbr|FIFO|tail|none",
+    0.0,
+    false,
+    14.58629
+   ],
+   [
+    "4pc.JSQP-pkt|LQF|WFQ-gbr|FIFO|tail|flow",
+    0.0,
+    false,
+    14.58629
+   ],
+   [
+    "4pc.JSQP-pkt|LQF|WFQ-gbr|FIFO|tail|class",
+    0.0,
+    false,
+    14.58629
+   ],
+   [
+    "4pc.JSQP-pkt|LQF|WFQ-gbr|FIFO|late|none",
+    0.0,
+    false,
+    14.58629
+   ],
+   [
+    "4pc.JSQP-pkt|LQF|WFQ-gbr|FIFO|late|flow",
+    0.0,
+    false,
+    14.58629
+   ],
+   [
+    "4pc.JSQP-pkt|LQF|WFQ-gbr|FIFO|late|class",
+    0.0,
+    false,
+    14.58629
+   ],
+   [
+    "4pc.JSQP-pkt|LQF|WFQ-gbr|EDFSEND|tail|none",
+    0.0,
+    false,
+    14.58629
+   ],
+   [
+    "4pc.JSQP-pkt|LQF|WFQ-gbr|EDFSEND|tail|flow",
+    0.0,
+    false,
+    14.58629
+   ],
+   [
+    "4pc.JSQP-pkt|LQF|WFQ-gbr|EDFSEND|tail|class",
+    0.0,
+    false,
+    14.58629
+   ],
+   [
+    "4pc.JSQP-pkt|LQF|WFQ-gbr|EDFSEND|late|none",
+    0.0,
+    false,
+    14.58629
+   ]
+  ]
+ },
+ "mix-voice-heavy-1.1": {
+  "n_cfgs": 5280,
+  "n_pass": 3086,
+  "n_error": 0,
+  "optimum": {
+   "cid": "1pc|-|SP|FIFO|tail|none",
+   "summary": {
+    "n": 10,
+    "score": 0.0,
+    "fail": false,
+    "fail_reps": 0,
+    "be_mbps": 1.6223200000000002,
+    "be_off": 2.2175399999999996,
+    "voice": 0.0,
+    "gaming": 0.0
+   }
+  },
+  "n_equivalent_to_optimum": 400,
+  "equivalent_set": [
+   "1pc|-|SP|FIFO|tail|none",
+   "1pc|-|SP|FIFO|tail|flow",
+   "1pc|-|SP|FIFO|late|none",
+   "1pc|-|SP|FIFO|late|flow",
+   "1pc|-|SP|EDFSEND|tail|none",
+   "1pc|-|SP|EDFSEND|tail|flow",
+   "1pc|-|SP|EDFSEND|late|none",
+   "1pc|-|SP|EDFSEND|late|flow",
+   "1pc|-|SP|EDFVC|tail|none",
+   "1pc|-|SP|EDFVC|tail|flow",
+   "4pc.JSQP-pkt|RR|SP|FIFO|tail|none",
+   "4pc.JSQP-pkt|RR|SP|FIFO|tail|flow",
+   "4pc.JSQP-pkt|RR|SP|FIFO|late|none",
+   "4pc.JSQP-pkt|RR|SP|FIFO|late|flow",
+   "4pc.JSQP-pkt|RR|SP|EDFSEND|tail|none",
+   "4pc.JSQP-pkt|RR|SP|EDFSEND|tail|flow",
+   "4pc.JSQP-pkt|RR|SP|EDFSEND|late|none",
+   "4pc.JSQP-pkt|RR|SP|EDFSEND|late|flow",
+   "4pc.JSQP-pkt|RR|SP|EDFVC|tail|none",
+   "4pc.JSQP-pkt|RR|SP|EDFVC|tail|flow",
+   "4pc.JSQP-pkt|OHOL|SP|FIFO|tail|none",
+   "4pc.JSQP-pkt|OHOL|SP|FIFO|tail|flow",
+   "4pc.JSQP-pkt|OHOL|SP|FIFO|late|none",
+   "4pc.JSQP-pkt|OHOL|SP|FIFO|late|flow",
+   "4pc.JSQP-pkt|OHOL|SP|EDFSEND|tail|none",
+   "4pc.JSQP-pkt|OHOL|SP|EDFSEND|tail|flow",
+   "4pc.JSQP-pkt|OHOL|SP|EDFSEND|late|none",
+   "4pc.JSQP-pkt|OHOL|SP|EDFSEND|late|flow",
+   "4pc.JSQP-pkt|OHOL|SP|EDFVC|tail|none",
+   "4pc.JSQP-pkt|OHOL|SP|EDFVC|tail|flow",
+   "4pc.JSQB-pkt|RR|SP|FIFO|tail|none",
+   "4pc.JSQB-pkt|RR|SP|FIFO|tail|flow",
+   "4pc.JSQB-pkt|RR|SP|FIFO|late|none",
+   "4pc.JSQB-pkt|RR|SP|FIFO|late|flow",
+   "4pc.JSQB-pkt|RR|SP|EDFSEND|tail|none",
+   "4pc.JSQB-pkt|RR|SP|EDFSEND|tail|flow",
+   "4pc.JSQB-pkt|RR|SP|EDFSEND|late|none",
+   "4pc.JSQB-pkt|RR|SP|EDFSEND|late|flow",
+   "4pc.JSQB-pkt|RR|SP|EDFVC|tail|none",
+   "4pc.JSQB-pkt|RR|SP|EDFVC|tail|flow",
+   "4pc.JSQB-pkt|OHOL|SP|FIFO|tail|none",
+   "4pc.JSQB-pkt|OHOL|SP|FIFO|tail|flow",
+   "4pc.JSQB-pkt|OHOL|SP|FIFO|late|none",
+   "4pc.JSQB-pkt|OHOL|SP|FIFO|late|flow",
+   "4pc.JSQB-pkt|OHOL|SP|EDFSEND|tail|none",
+   "4pc.JSQB-pkt|OHOL|SP|EDFSEND|tail|flow",
+   "4pc.JSQB-pkt|OHOL|SP|EDFSEND|late|none",
+   "4pc.JSQB-pkt|OHOL|SP|EDFSEND|late|flow",
+   "4pc.JSQB-pkt|OHOL|SP|EDFVC|tail|none",
+   "4pc.JSQB-pkt|OHOL|SP|EDFVC|tail|flow"
+  ],
+  "sweep": {
+   "cid": "1pc|-|SP|EDFSEND|late|none",
+   "summary": {
+    "n": 10,
+    "score": 0.0,
+    "fail": false,
+    "fail_reps": 0,
+    "be_mbps": 1.6223200000000002,
+    "be_off": 2.2175399999999996,
+    "voice": 0.0,
+    "gaming": 0.0
+   },
+   "regret_pp": 0.0,
+   "regret_hw": 0.0,
+   "equivalent_to_optimum": true,
+   "n_sweep_cfgs": 217,
+   "rank": 7
+  },
+  "agents": [
+   {
+    "seed": 0,
+    "variant": "",
+    "cid": "4pc.RR-flow|OHOL|SP|FIFO|tail|flow",
+    "converged": true,
+    "plateau_update": 1,
+    "optimal": true,
+    "settle_update": 1,
+    "policy": {
+     "queues+dispatch": {
+      "1pc": 0.1855953186750412,
+      "1pf": 0.13325998187065125,
+      "4pc.RR-pkt": 0.04104612022638321,
+      "4pc.RR-flow": 0.5290385484695435,
+      "4pc.JSQP-pkt": 0.02800336293876171,
+      "4pc.JSQP-flow": 0.05702565610408783,
+      "4pc.JSQB-pkt": 0.009878547862172127,
+      "4pc.JSQB-flow": 0.016152461990714073
+     },
+     "inner rule": {
+      "RR": 0.022298084571957588,
+      "LQF": 0.05446916073560715,
+      "OHOL": 0.9232327342033386
+     },
+     "outer rule": {
+      "SP": 0.9840420484542847,
+      "WFQ-gbr": 0.009282249957323074,
+      "WFQ-prio": 0.0019503729417920113,
+      "WFQ-pdb": 0.0045988475903868675,
+      "EDF": 0.00012642604997381568
+     },
+     "order in queue": {
+      "FIFO": 0.7650246620178223,
+      "EDFSEND": 0.014710543677210808,
+      "EDFVC": 0.22026482224464417
+     },
+     "drop policy": {
+      "tail": 0.7512854933738708,
+      "late": 0.0007663688156753778,
+      "RED": 0.14225801825523376,
+      "CODEL": 0.10569006204605103
+     },
+     "token bucket": {
+      "none": 0.07815445214509964,
+      "flow": 0.9147137999534607,
+      "class": 0.006944332737475634,
+      "link": 0.0001873547735158354
+     }
+    },
+    "last25_equivalent": 25,
+    "updates": 100,
+    "runs": 6400,
+    "seconds": 1257.6884841918945,
+    "summary": {
+     "n": 10,
+     "score": 0.0,
+     "fail": false,
+     "fail_reps": 0,
+     "be_mbps": 1.61432,
+     "be_off": 2.2175399999999996,
+     "voice": 0.0,
+     "gaming": 0.0
+    },
+    "rank": 122,
+    "regret_pp": 0.0,
+    "regret_hw": 0.0,
+    "be_gap_mbps": -0.008000000000000052,
+    "be_gap_hw": 0.004630198522741787,
+    "equivalent_to_optimum": true,
+    "equivalent_to_sweep": true
+   },
+   {
+    "seed": 1,
+    "variant": "",
+    "cid": "4pc.JSQP-pkt|OHOL|SP|FIFO|CODEL|none",
+    "converged": true,
+    "plateau_update": 2,
+    "optimal": true,
+    "settle_update": 2,
+    "policy": {
+     "queues+dispatch": {
+      "1pc": 0.028372257947921753,
+      "1pf": 0.25139203667640686,
+      "4pc.RR-pkt": 0.001408924232237041,
+      "4pc.RR-flow": 0.02283909171819687,
+      "4pc.JSQP-pkt": 0.4333650767803192,
+      "4pc.JSQP-flow": 0.2127475142478943,
+      "4pc.JSQB-pkt": 0.04670870676636696,
+      "4pc.JSQB-flow": 0.003166408510878682
+     },
+     "inner rule": {
+      "RR": 0.39723798632621765,
+      "LQF": 0.10711592435836792,
+      "OHOL": 0.49564608931541443
+     },
+     "outer rule": {
+      "SP": 0.948610246181488,
+      "WFQ-gbr": 0.017434729263186455,
+      "WFQ-prio": 0.013437407091259956,
+      "WFQ-pdb": 0.02001788467168808,
+      "EDF": 0.0004997630603611469
+     },
+     "order in queue": {
+      "FIFO": 0.889244019985199,
+      "EDFSEND": 0.0983726903796196,
+      "EDFVC": 0.012383274734020233
+     },
+     "drop policy": {
+      "tail": 0.019979268312454224,
+      "late": 0.0013676178641617298,
+      "RED": 0.013478699140250683,
+      "CODEL": 0.9651744365692139
+     },
+     "token bucket": {
+      "none": 0.8698731660842896,
+      "flow": 0.11620935797691345,
+      "class": 0.013743448071181774,
+      "link": 0.00017401717195753008
+     }
+    },
+    "last25_equivalent": 25,
+    "updates": 100,
+    "runs": 6400,
+    "seconds": 1287.020823955536,
+    "summary": {
+     "n": 10,
+     "score": 0.0,
+     "fail": false,
+     "fail_reps": 0,
+     "be_mbps": 1.58232,
+     "be_off": 2.2175399999999996,
+     "voice": 0.0,
+     "gaming": 0.0
+    },
+    "rank": 311,
+    "regret_pp": 0.0,
+    "regret_hw": 0.0,
+    "be_gap_mbps": -0.039999999999999994,
+    "be_gap_hw": 0.017845254281404883,
+    "equivalent_to_optimum": true,
+    "equivalent_to_sweep": true
+   },
+   {
+    "seed": 2,
+    "variant": "",
+    "cid": "4pc.RR-pkt|RR|SP|EDFSEND|tail|none",
+    "converged": true,
+    "plateau_update": 1,
+    "optimal": true,
+    "settle_update": 1,
+    "policy": {
+     "queues+dispatch": {
+      "1pc": 0.0032559658866375685,
+      "1pf": 0.11972356587648392,
+      "4pc.RR-pkt": 0.7812328934669495,
+      "4pc.RR-flow": 0.0011509610339999199,
+      "4pc.JSQP-pkt": 0.00921581033617258,
+      "4pc.JSQP-flow": 0.007062206976115704,
+      "4pc.JSQB-pkt": 0.004968911409378052,
+      "4pc.JSQB-flow": 0.07338964939117432
+     },
+     "inner rule": {
+      "RR": 0.5646343231201172,
+      "LQF": 0.3087962865829468,
+      "OHOL": 0.12656943500041962
+     },
+     "outer rule": {
+      "SP": 0.9796062111854553,
+      "WFQ-gbr": 0.014033997431397438,
+      "WFQ-prio": 0.0010618531377986073,
+      "WFQ-pdb": 0.005270607303828001,
+      "EDF": 2.722073986660689e-05
+     },
+     "order in queue": {
+      "FIFO": 0.07907267659902573,
+      "EDFSEND": 0.8658467531204224,
+      "EDFVC": 0.0550805926322937
+     },
+     "drop policy": {
+      "tail": 0.9814621210098267,
+      "late": 0.000530192453879863,
+      "RED": 0.009084436111152172,
+      "CODEL": 0.008923203684389591
+     },
+     "token bucket": {
+      "none": 0.6659484505653381,
+      "flow": 0.29620882868766785,
+      "class": 0.03780194744467735,
+      "link": 4.0690909372642636e-05
+     }
+    },
+    "last25_equivalent": 25,
+    "updates": 100,
+    "runs": 6400,
+    "seconds": 1302.9990587234497,
+    "summary": {
+     "n": 10,
+     "score": 0.0,
+     "fail": false,
+     "fail_reps": 0,
+     "be_mbps": 1.6221800000000002,
+     "be_off": 2.2175399999999996,
+     "voice": 0.0,
+     "gaming": 0.0
+    },
+    "rank": 65,
+    "regret_pp": 0.0,
+    "regret_hw": 0.0,
+    "be_gap_mbps": -0.0001400000000000512,
+    "be_gap_hw": 0.0003148796443087628,
+    "equivalent_to_optimum": true,
+    "equivalent_to_sweep": true
+   },
+   {
+    "seed": 3,
+    "variant": "",
+    "cid": "4pc.RR-pkt|LQF|SP|EDFSEND|late|none",
+    "converged": true,
+    "plateau_update": 1,
+    "optimal": true,
+    "settle_update": 1,
+    "policy": {
+     "queues+dispatch": {
+      "1pc": 0.008283529430627823,
+      "1pf": 0.27691224217414856,
+      "4pc.RR-pkt": 0.5570515990257263,
+      "4pc.RR-flow": 0.06091414764523506,
+      "4pc.JSQP-pkt": 0.017764810472726822,
+      "4pc.JSQP-flow": 0.029035691171884537,
+      "4pc.JSQB-pkt": 0.0016268357867375016,
+      "4pc.JSQB-flow": 0.04841119423508644
+     },
+     "inner rule": {
+      "RR": 0.36010193824768066,
+      "LQF": 0.40571853518486023,
+      "OHOL": 0.2341795712709427
+     },
+     "outer rule": {
+      "SP": 0.9314264059066772,
+      "WFQ-gbr": 0.003158078994601965,
+      "WFQ-prio": 0.04409079998731613,
+      "WFQ-pdb": 0.021249087527394295,
+      "EDF": 7.568276487290859e-05
+     },
+     "order in queue": {
+      "FIFO": 0.08706896007061005,
+      "EDFSEND": 0.9124882221221924,
+      "EDFVC": 0.00044282095041126013
+     },
+     "drop policy": {
+      "tail": 0.10126785188913345,
+      "late": 0.6050161719322205,
+      "RED": 0.11074566841125488,
+      "CODEL": 0.1829703003168106
+     },
+     "token bucket": {
+      "none": 0.7273306250572205,
+      "flow": 0.2532152831554413,
+      "class": 0.01940511167049408,
+      "link": 4.898513725493103e-05
+     }
+    },
+    "last25_equivalent": 25,
+    "updates": 100,
+    "runs": 6400,
+    "seconds": 1228.0069465637207,
+    "summary": {
+     "n": 10,
+     "score": 0.0,
+     "fail": false,
+     "fail_reps": 0,
+     "be_mbps": 1.61382,
+     "be_off": 2.2175399999999996,
+     "voice": 0.0,
+     "gaming": 0.0
+    },
+    "rank": 157,
+    "regret_pp": 0.0,
+    "regret_hw": 0.0,
+    "be_gap_mbps": -0.008500000000000018,
+    "be_gap_hw": 0.0067571189860768125,
+    "equivalent_to_optimum": true,
+    "equivalent_to_sweep": true
+   },
+   {
+    "seed": 4,
+    "variant": "",
+    "cid": "4pc.RR-flow|RR|SP|EDFSEND|tail|flow",
+    "converged": true,
+    "plateau_update": 1,
+    "optimal": true,
+    "settle_update": 1,
+    "policy": {
+     "queues+dispatch": {
+      "1pc": 0.003926804289221764,
+      "1pf": 0.11147192120552063,
+      "4pc.RR-pkt": 0.13102346658706665,
+      "4pc.RR-flow": 0.622723400592804,
+      "4pc.JSQP-pkt": 0.011551533825695515,
+      "4pc.JSQP-flow": 0.053297802805900574,
+      "4pc.JSQB-pkt": 0.03359978273510933,
+      "4pc.JSQB-flow": 0.03240528330206871
+     },
+     "inner rule": {
+      "RR": 0.5588257908821106,
+      "LQF": 0.029757531359791756,
+      "OHOL": 0.4114166498184204
+     },
+     "outer rule": {
+      "SP": 0.9904605746269226,
+      "WFQ-gbr": 0.0005312933353707194,
+      "WFQ-prio": 0.0032099077943712473,
+      "WFQ-pdb": 0.0057421778328716755,
+      "EDF": 5.5993044952629134e-05
+     },
+     "order in queue": {
+      "FIFO": 0.36995506286621094,
+      "EDFSEND": 0.6266239881515503,
+      "EDFVC": 0.0034209617879241705
+     },
+     "drop policy": {
+      "tail": 0.8629396557807922,
+      "late": 0.10207865387201309,
+      "RED": 0.0063264379277825356,
+      "CODEL": 0.02865532413125038
+     },
+     "token bucket": {
+      "none": 0.24599610269069672,
+      "flow": 0.7489380836486816,
+      "class": 0.005031866487115622,
+      "link": 3.4053919080179185e-05
+     }
+    },
+    "last25_equivalent": 25,
+    "updates": 100,
+    "runs": 6400,
+    "seconds": 1266.8303365707397,
+    "summary": {
+     "n": 10,
+     "score": 0.0,
+     "fail": false,
+     "fail_reps": 0,
+     "be_mbps": 1.61053,
+     "be_off": 2.2175399999999996,
+     "voice": 0.0,
+     "gaming": 0.0
+    },
+    "rank": 176,
+    "regret_pp": 0.0,
+    "regret_hw": 0.0,
+    "be_gap_mbps": -0.011790000000000056,
+    "be_gap_hw": 0.008591064882562628,
+    "equivalent_to_optimum": true,
+    "equivalent_to_sweep": true
+   }
+  ],
+  "variants": [],
+  "baseline": {
+   "cid": "1pc|-|SP|FIFO|tail|none",
+   "summary": {
+    "n": 10,
+    "score": 0.0,
+    "fail": false,
+    "fail_reps": 0,
+    "be_mbps": 1.6223200000000002,
+    "be_off": 2.2175399999999996,
+    "voice": 0.0,
+    "gaming": 0.0
+   },
+   "rank": 1
+  },
+  "top10": [
+   [
+    "1pc|-|SP|FIFO|tail|none",
+    0.0,
+    false,
+    1.6223200000000002
+   ],
+   [
+    "1pc|-|SP|FIFO|tail|flow",
+    0.0,
+    false,
+    1.6223200000000002
+   ],
+   [
+    "1pc|-|SP|FIFO|late|none",
+    0.0,
+    false,
+    1.6223200000000002
+   ],
+   [
+    "1pc|-|SP|FIFO|late|flow",
+    0.0,
+    false,
+    1.6223200000000002
+   ],
+   [
+    "1pc|-|SP|EDFSEND|tail|none",
+    0.0,
+    false,
+    1.6223200000000002
+   ],
+   [
+    "1pc|-|SP|EDFSEND|tail|flow",
+    0.0,
+    false,
+    1.6223200000000002
+   ],
+   [
+    "1pc|-|SP|EDFSEND|late|none",
+    0.0,
+    false,
+    1.6223200000000002
+   ],
+   [
+    "1pc|-|SP|EDFSEND|late|flow",
+    0.0,
+    false,
+    1.6223200000000002
+   ],
+   [
+    "1pc|-|SP|EDFVC|tail|none",
+    0.0,
+    false,
+    1.6223200000000002
+   ],
+   [
+    "1pc|-|SP|EDFVC|tail|flow",
+    0.0,
+    false,
+    1.6223200000000002
+   ]
+  ]
+ }
+}

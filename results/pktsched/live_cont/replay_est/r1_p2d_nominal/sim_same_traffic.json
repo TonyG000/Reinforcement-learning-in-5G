@@ -1,0 +1,233 @@
+{
+ "run": "replay-session-live_agent__r1__20261014_152601",
+ "policy": "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2d/ppo_s0_shield_nominal.zip",
+ "rep": 1,
+ "score_offset_ms": 0.0,
+ "method": [
+  "testbed results. Each 5-minute period of the live schedule is cut into ten 30-second pieces; each piece is one standard",
+  "simulator run (sim_one): its 30 s fall in the simulator's measured window, the 5 s before it (same period only) are the",
+  "warm-up. Flows and rates of the piece's scenario are the period's. Piece results are summed (packet-weighted) per period.",
+  "For a fixed configuration this is the simulator's prediction of the live run; for the agent, each piece uses the",
+  "configuration the agent was running at the piece's midpoint (switching losses are not simulated; labelled as such)."
+ ],
+ "periods": [
+  {
+   "period": 0,
+   "mix": [
+    4,
+    8,
+    0.3,
+    null
+   ],
+   "configs": [
+    "1pf|OHOL|WFQ-pdb|FIFO|late|flow",
+    "4pc.RR-flow|LQF|WFQ-pdb|FIFO|tail|class"
+   ],
+   "voice": 0.0,
+   "gaming": 0.0,
+   "gaming_heavy": NaN,
+   "be_mbps": 12.722077333333335,
+   "be_share_median": 0.6691608
+  },
+  {
+   "period": 1,
+   "mix": [
+    4,
+    8,
+    0.6,
+    null
+   ],
+   "configs": [
+    "1pc|-|WFQ-gbr|FIFO|tail|none"
+   ],
+   "voice": 0.0,
+   "gaming": 0.0,
+   "gaming_heavy": NaN,
+   "be_mbps": 7.0356,
+   "be_share_median": 0.36507239999999996
+  },
+  {
+   "period": 2,
+   "mix": [
+    4,
+    8,
+    0.8,
+    null
+   ],
+   "configs": [
+    "1pc|-|WFQ-gbr|FIFO|late|none"
+   ],
+   "voice": 0.0,
+   "gaming": 1.2430443186357785,
+   "gaming_heavy": NaN,
+   "be_mbps": 3.329074666666667,
+   "be_share_median": 0.14996520000000002
+  },
+  {
+   "period": 3,
+   "mix": [
+    4,
+    8,
+    0.95,
+    null
+   ],
+   "configs": [
+    "1pc|-|WFQ-gbr|FIFO|late|none",
+    "1pf|OHOL|WFQ-gbr|FIFO|late|none"
+   ],
+   "voice": 0.0,
+   "gaming": 12.731481481481481,
+   "gaming_heavy": NaN,
+   "be_mbps": 2.1057226666666664,
+   "be_share_median": 0.09480240000000001
+  },
+  {
+   "period": 4,
+   "mix": [
+    4,
+    8,
+    1.05,
+    null
+   ],
+   "configs": [
+    "1pc|-|WFQ-gbr|FIFO|late|none",
+    "1pf|OHOL|WFQ-gbr|FIFO|late|none"
+   ],
+   "voice": 0.0,
+   "gaming": 20.587854235659933,
+   "gaming_heavy": NaN,
+   "be_mbps": 1.8658293333333333,
+   "be_share_median": 0.094248
+  },
+  {
+   "period": 5,
+   "mix": [
+    4,
+    8,
+    0.8,
+    2
+   ],
+   "configs": [
+    "1pc|-|WFQ-gbr|FIFO|late|none",
+    "1pf|OHOL|WFQ-gbr|FIFO|late|flow",
+    "1pf|OHOL|WFQ-gbr|FIFO|late|none"
+   ],
+   "voice": 0.0,
+   "gaming": 0.05626898740169835,
+   "gaming_heavy": 32.814039069210345,
+   "be_mbps": 4.132232,
+   "be_share_median": 0.218988
+  },
+  {
+   "period": 6,
+   "mix": [
+    12,
+    6,
+    0.6,
+    null
+   ],
+   "configs": [
+    "1pc|-|WFQ-pdb|FIFO|late|none",
+    "1pc|-|WFQ-pdb|FIFO|tail|none",
+    "4pc.RR-pkt|OHOL|WFQ-pdb|FIFO|late|flow"
+   ],
+   "voice": 0.0,
+   "gaming": 0.0,
+   "gaming_heavy": NaN,
+   "be_mbps": 6.005410666666667,
+   "be_share_median": 0.3065832
+  },
+  {
+   "period": 7,
+   "mix": [
+    14,
+    4,
+    0.45,
+    null
+   ],
+   "configs": [
+    "1pc|-|WFQ-pdb|FIFO|late|none",
+    "1pc|-|WFQ-prio|FIFO|late|none"
+   ],
+   "voice": 0.0,
+   "gaming": 0.0,
+   "gaming_heavy": NaN,
+   "be_mbps": 8.661050666666664,
+   "be_share_median": 0.44435159999999996
+  },
+  {
+   "period": 8,
+   "mix": [
+    12,
+    6,
+    0.8,
+    null
+   ],
+   "configs": [
+    "1pc|-|WFQ-pdb|FIFO|late|none",
+    "1pf|OHOL|WFQ-pdb|FIFO|late|none"
+   ],
+   "voice": 0.0,
+   "gaming": 13.629736394841204,
+   "gaming_heavy": NaN,
+   "be_mbps": 3.1493973333333334,
+   "be_share_median": 0.133056
+  },
+  {
+   "period": 9,
+   "mix": [
+    10,
+    8,
+    0.85,
+    4
+   ],
+   "configs": [
+    "1pf|LQF|WFQ-gbr|FIFO|tail|flow",
+    "1pf|OHOL|WFQ-gbr|FIFO|tail|flow"
+   ],
+   "voice": 0.0,
+   "gaming": 0.47343940011763813,
+   "gaming_heavy": 71.45820706711194,
+   "be_mbps": 3.594309333333333,
+   "be_share_median": 0.1743588
+  },
+  {
+   "period": 10,
+   "mix": [
+    8,
+    2,
+    0.25,
+    null
+   ],
+   "configs": [
+    "4pc.RR-pkt|OHOL|WFQ-pdb|FIFO|late|none",
+    "4pc.RR-pkt|RR|WFQ-pdb|FIFO|tail|none",
+    "4pc.RR-pkt|RR|WFQ-prio|FIFO|tail|none"
+   ],
+   "voice": 0.0,
+   "gaming": 0.0,
+   "gaming_heavy": NaN,
+   "be_mbps": 13.024128,
+   "be_share_median": 0.641718
+  },
+  {
+   "period": 11,
+   "mix": [
+    4,
+    8,
+    0.9,
+    null
+   ],
+   "configs": [
+    "1pc|-|WFQ-gbr|FIFO|late|none"
+   ],
+   "voice": 0.0,
+   "gaming": 6.816025025720678,
+   "gaming_heavy": NaN,
+   "be_mbps": 2.418624,
+   "be_share_median": 0.0953568
+  }
+ ],
+ "note": "agent: configuration at each piece's midpoint; switching losses not simulated",
+ "saved_at": "2026-10-14 19:36:15"
+}

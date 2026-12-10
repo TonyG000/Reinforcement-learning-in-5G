@@ -1,0 +1,51 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: upf2-configmap
+  labels:
+    app: open5gs
+    nf: upf
+    name: upf2
+data:
+  upfcfg.yaml: |
+    logger:
+        level: info    # stdout only (kubelet rotates it); the file log grew to 1.8 GB and got the pod evicted (2026-10-04)
+
+    global:
+      max:
+        ue: 1024
+        
+    upf:
+      pfcp:
+        server:
+          - dev: n4
+      gtpu:
+        server:
+          - dev: n3
+      session:
+        - subnet: 10.42.0.1/16
+          dnn: streaming
+      metrics:
+        server:
+          - address: 0.0.0.0
+            port: 9090
+
+  wrapper.sh: |
+    #!/bin/bash   
+    ip tuntap add name ogstun mode tun;
+    ip addr add 10.42.0.1/16 dev ogstun;
+    sysctl -w net.ipv6.conf.all.disable_ipv6=1;
+    ip link set ogstun up;
+    sh -c "echo 1 > /proc/sys/net/ipv4/ip_forward";
+    iptables -t nat -A POSTROUTING -s 10.42.0.0/16 ! -o ogstun -j MASQUERADE;
+    # --- Shared downlink bottleneck on N3 (GTP-U egress toward gNB) ---
+    # Per-flow MBR token buckets are enforced inside upfd BEFORE GTP-U encap, so
+    # a qdisc on n3 egress sits AFTER MBR and acts as the shared post-MBR
+    # bottleneck: throttling non-GBR then frees capacity for GBR (controllability).
+    # 20mbit > total GBR (~10M) so GBR stays protectable, < ~30M offered so it
+    # congests. Tune capacity via the N3_RATE env on the deployment.
+    N3_RATE="${N3_RATE:-20mbit}";
+    tc qdisc replace dev n3 root handle 1: htb default 1;
+    tc class replace dev n3 parent 1: classid 1:1 htb rate "$N3_RATE" ceil "$N3_RATE" burst 15k;
+    /open5gs/install/bin/open5gs-upfd -c /open5gs/config/upfcfg.yaml
+

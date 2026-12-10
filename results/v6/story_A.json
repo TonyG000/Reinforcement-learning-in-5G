@@ -1,0 +1,84 @@
+{
+ "seed": 20261020,
+ "score": "score6",
+ "min_gap_bss": 2.0,
+ "source": "T-A/T-W test mixes (simulator-chosen hardness: best single safe >= 2.0 points behind the approximate oracle)",
+ "segments": [
+  {
+   "label": "light",
+   "mix": "ta101",
+   "part": "ta",
+   "ep": [
+    3,
+    2,
+    0.2007,
+    null,
+    0.2034
+   ],
+   "vg": 0.2178339219143195,
+   "gap_bss_sim": 0.0,
+   "oracle_sim": "1pc|-|SP|FIFO|tail|none"
+  },
+  {
+   "label": "overload",
+   "mix": "tw032",
+   "part": "tw",
+   "ep": [
+    8,
+    9,
+    1.2154,
+    2.406,
+    0.1041
+   ],
+   "vg": 1.26119035447141,
+   "gap_bss_sim": 2.072580000000002,
+   "oracle_sim": "4pc.RR-flow|RR|SP|FIFO|late|flow"
+  },
+  {
+   "label": "light",
+   "mix": "ta033",
+   "part": "ta",
+   "ep": [
+    4,
+    4,
+    0.4615,
+    null,
+    0.1163
+   ],
+   "vg": 0.48439584705335964,
+   "gap_bss_sim": 0.0,
+   "oracle_sim": "1pc|-|SP|FIFO|tail|none"
+  },
+  {
+   "label": "near capacity",
+   "mix": "ta069",
+   "part": "ta",
+   "ep": [
+    13,
+    5,
+    0.9235,
+    3.978,
+    0.2184
+   ],
+   "vg": 0.9978488494154926,
+   "gap_bss_sim": 2.42876,
+   "oracle_sim": "1pf|RR|SP|FIFO|late|none"
+  },
+  {
+   "label": "near capacity",
+   "mix": "ta142",
+   "part": "ta",
+   "ep": [
+    6,
+    7,
+    0.9183,
+    2.403,
+    0.3931
+   ],
+   "vg": 0.952625652145743,
+   "gap_bss_sim": 3.4095,
+   "oracle_sim": "1pf|RR|SP|FIFO|late|none"
+  }
+ ],
+ "jumps_light_overload": 2
+}

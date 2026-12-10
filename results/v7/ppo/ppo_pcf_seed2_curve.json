@@ -1,0 +1,104 @@
+{
+ "agent": "pcf",
+ "seed": 2,
+ "gamma": 0.9,
+ "n_envs": 2,
+ "curve": [
+  {
+   "steps": 4096,
+   "hours_of_traffic": 11.377777777777778,
+   "reward": 0.8030155956447311,
+   "penalty": 62.05008737190969,
+   "switches": 0.0,
+   "wall_s": 2460.3709785938263
+  },
+  {
+   "steps": 8192,
+   "hours_of_traffic": 22.755555555555556,
+   "reward": 0.8030155956447311,
+   "penalty": 62.05008737190969,
+   "switches": 0.0,
+   "wall_s": 4752.169220209122
+  },
+  {
+   "steps": 12288,
+   "hours_of_traffic": 34.13333333333333,
+   "reward": 0.8030155956447311,
+   "penalty": 62.05008737190969,
+   "switches": 0.0,
+   "wall_s": 6598.208637237549
+  },
+  {
+   "steps": 24576,
+   "hours_of_traffic": 68.26666666666667,
+   "reward": 0.8030155956447311,
+   "penalty": 62.05008737190969,
+   "switches": 0.0,
+   "wall_s": 8246.53595495224,
+   "extended": true
+  },
+  {
+   "steps": 36864,
+   "hours_of_traffic": 102.4,
+   "reward": 0.8030155956447311,
+   "penalty": 62.05008737190969,
+   "switches": 0.0,
+   "wall_s": 11380.491962432861,
+   "extended": true
+  },
+  {
+   "steps": 49152,
+   "hours_of_traffic": 136.53333333333333,
+   "reward": 0.8030155956447311,
+   "penalty": 62.05008737190969,
+   "switches": 0.0,
+   "wall_s": 15716.826057434082,
+   "extended": true
+  },
+  {
+   "steps": 61440,
+   "hours_of_traffic": 170.66666666666666,
+   "reward": 0.8030155956447311,
+   "penalty": 62.05008737190969,
+   "switches": 0.0,
+   "wall_s": 17272.086233854294,
+   "extended": true
+  },
+  {
+   "steps": 73728,
+   "hours_of_traffic": 204.8,
+   "reward": 0.8030155956447311,
+   "penalty": 62.05008737190969,
+   "switches": 0.0,
+   "wall_s": 20368.221423625946,
+   "extended": true
+  },
+  {
+   "steps": 86016,
+   "hours_of_traffic": 238.93333333333334,
+   "reward": 0.8030155956447311,
+   "penalty": 62.05008737190969,
+   "switches": 0.0,
+   "wall_s": 25283.66763973236,
+   "extended": true
+  },
+  {
+   "steps": 98304,
+   "hours_of_traffic": 273.06666666666666,
+   "reward": 0.8030155956447311,
+   "penalty": 62.05008737190969,
+   "switches": 0.0,
+   "wall_s": 31767.949532032013,
+   "extended": true
+  },
+  {
+   "steps": 110592,
+   "hours_of_traffic": 307.2,
+   "reward": 0.8035605408446299,
+   "penalty": 61.87842963394156,
+   "switches": 2.875,
+   "wall_s": 39817.51655960083,
+   "extended": true
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+phase,flow,sat_mean.winner,sat_mean.static,sat_mean.heuristic,sat_mean.agent,pct_sla_met.winner,pct_sla_met.static,pct_sla_met.heuristic,pct_sla_met.agent,pct_seconds_violated.winner,pct_seconds_violated.static,pct_seconds_violated.heuristic,pct_seconds_violated.agent,violation_severity_mean.winner,violation_severity_mean.static,violation_severity_mean.heuristic,violation_severity_mean.agent
+balanced,gaming,static,-998001.0,-998001.0,-998001.0,static,0.0,0.0,0.0,static,100.0,100.0,100.0,static,998001.0,998001.0,998001.0
+balanced,nongbr,agent,-821.7246958785526,-813.1424486321315,-810.9896889522701,static,50.0,50.0,50.0,static,100.0,100.0,100.0,agent,821.7246958785526,813.1424486321315,810.9896889522701
+balanced,overall,agent,-423224.92391553766,-423224.55610494135,-423224.4638438122,,,,,static,100.0,100.0,100.0,agent,423224.92391553766,423224.55610494135,423224.4638438122
+balanced,voice,static,-9801.0,-9801.0,-9801.0,static,0.0,0.0,0.0,static,100.0,100.0,100.0,static,9801.0,9801.0,9801.0
+pre_experiment,gaming,static,-998001.0,-998001.0,-998001.0,static,0.0,0.0,0.0,static,100.0,100.0,100.0,static,998001.0,998001.0,998001.0
+pre_experiment,overall,static,-442138.4999999999,-442138.4999999999,-442138.4999999999,,,,,static,100.0,100.0,100.0,static,442138.4999999999,442138.4999999999,442138.4999999999
+pre_experiment,voice,static,-9801.0,-9801.0,-9801.0,static,0.0,0.0,0.0,static,100.0,100.0,100.0,static,9801.0,9801.0,9801.0

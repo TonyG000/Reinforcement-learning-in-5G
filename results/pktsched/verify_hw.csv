@@ -1,0 +1,20 @@
+check,measured,expected,tolerance,unit,passed,note
+V1 pacing: delivered wire rate,20.0,20.0,0.04,Mbit/s,True,
+V2 bucket: green bytes,16592163,16592545,2011,B,True,"drop_tb 11928, other drops 0"
+V3 SP: gaming delivered,14.7814,15.0,0.1,Mbit/s,False,
+V3 SP: best-effort = C - gaming - voice,5.1055,4.8856,0.1,Mbit/s,False,
+V3 SP: voice queueing delay p99,1.25,<= 1.21 + radio jitter,,ms,True,radio emulator jitter allowance 2 ms
+V4 WFQ eq: gaming share,0.5,0.5,0.005,of link,True,
+V4 WFQ eq: total,20.0,20.0,0.04,Mbit/s,True,
+V4 WFQ 1to2: gaming share,0.3333,0.3333,0.005,of link,True,
+V4 WFQ 1to2: total,20.0,20.0,0.04,Mbit/s,True,
+V5 inner RR: one flow per queue,"[0, 1, 2, 3]",a permutation of 0..3,,,True,
+V5 inner RR: flow 0 (queue 0),4.999,5.0,0.1,Mbit/s,True,
+V5 inner RR: flow 1 (queue 1),4.999,5.0,0.1,Mbit/s,True,
+V5 inner RR: flow 2 (queue 2),4.9985,5.0,0.1,Mbit/s,True,
+V5 inner RR: flow 3 (queue 3),4.999,5.0,0.1,Mbit/s,True,
+V5 inner WRR: one flow per queue,"[0, 1, 2, 3]",a permutation of 0..3,,,True,
+V5 inner WRR: flow 0 (queue 0),1.9997,2.0,0.1,Mbit/s,True,
+V5 inner WRR: flow 1 (queue 1),4.0,4.0,0.1,Mbit/s,True,
+V5 inner WRR: flow 2 (queue 2),6.0008,6.0,0.1,Mbit/s,True,
+V5 inner WRR: flow 3 (queue 3),7.9994,8.0,0.1,Mbit/s,True,

@@ -1,0 +1,1094 @@
+{
+ "seed": 42,
+ "horizon": 40,
+ "actions_cycle": [
+  0.0,
+  0.2,
+  0.4,
+  0.6,
+  0.8,
+  1.0
+ ],
+ "rows": [
+  {
+   "t": 0,
+   "action": 0.0,
+   "voice": {
+    "throughput_mbps": 0.2030471707975443,
+    "delay_ms": 14.0,
+    "jitter_ms": 0.0,
+    "loss_frac": 0.001
+   },
+   "gaming": {
+    "throughput_mbps": 7.584006357503802,
+    "delay_ms": 12.0,
+    "jitter_ms": 0.0,
+    "loss_frac": 0.001
+   },
+   "nongbr": {
+    "throughput_mbps": 0.8,
+    "delay_ms": 16.0,
+    "jitter_ms": 0.0,
+    "loss_frac": 0.001
+   },
+   "congestion_level": 11.393034180935707,
+   "util": 0.6605425791001036,
+   "nongbr_mbr_mbps": 0.8,
+   "gaming_mbr_mbps": 13.5,
+   "voice_mbr_mbps": 0.9128000000000001
+  },
+  {
+   "t": 1,
+   "action": 0.2,
+   "voice": {
+    "throughput_mbps": 0.2088470987371765,
+    "delay_ms": 15.879624494644569,
+    "jitter_ms": 0.46990612366114215,
+    "loss_frac": 0.0036673035531770326
+   },
+   "gaming": {
+    "throughput_mbps": 7.216391028684452,
+    "delay_ms": 13.879624494644569,
+    "jitter_ms": 0.46990612366114215,
+    "loss_frac": 0.0014425317306848207
+   },
+   "nongbr": {
+    "throughput_mbps": 5.574761872578371,
+    "delay_ms": 17.87962449464457,
+    "jitter_ms": 0.4699061236611426,
+    "loss_frac": 0.007165473559806393
+   },
+   "congestion_level": 7.672714906362001,
+   "util": 1.0029490553572062,
+   "nongbr_mbr_mbps": 8.64,
+   "gaming_mbr_mbps": 13.5,
+   "voice_mbr_mbps": 0.9128000000000001
+  },
+  {
+   "t": 2,
+   "action": 0.4,
+   "voice": {
+    "throughput_mbps": 0.18796929501387738,
+    "delay_ms": 18.02176981044305,
+    "jitter_ms": 1.0054424526107626,
+    "loss_frac": 0.06712288626702928
+   },
+   "gaming": {
+    "throughput_mbps": 7.775333808784854,
+    "delay_ms": 16.021769810443054,
+    "jitter_ms": 1.0054424526107635,
+    "loss_frac": 0.01346829457463337
+   },
+   "nongbr": {
+    "throughput_mbps": 5.036696896201268,
+    "delay_ms": 20.02176981044305,
+    "jitter_ms": 1.0054424526107626,
+    "loss_frac": 0.1608447382557576
+   },
+   "congestion_level": 12.30467511165869,
+   "util": 1.08228777075715,
+   "nongbr_mbr_mbps": 16.48,
+   "gaming_mbr_mbps": 13.5,
+   "voice_mbr_mbps": 0.9128000000000001
+  },
+  {
+   "t": 3,
+   "action": 0.6,
+   "voice": {
+    "throughput_mbps": 0.17267667814725285,
+    "delay_ms": 19.48979161115755,
+    "jitter_ms": 1.3724479027893874,
+    "loss_frac": 0.09915075830290875
+   },
+   "gaming": {
+    "throughput_mbps": 8.177813354292557,
+    "delay_ms": 17.48979161115755,
+    "jitter_ms": 1.3724479027893874,
+    "loss_frac": 0.02182744864842269
+   },
+   "nongbr": {
+    "throughput_mbps": 4.64950996756019,
+    "delay_ms": 21.48979161115755,
+    "jitter_ms": 1.3724479027893874,
+    "loss_frac": 0.2550898182685545
+   },
+   "congestion_level": 15.460967780983086,
+   "util": 1.1366589485613907,
+   "nongbr_mbr_mbps": 24.32,
+   "gaming_mbr_mbps": 13.5,
+   "voice_mbr_mbps": 0.9128000000000001
+  },
+  {
+   "t": 4,
+   "action": 0.8,
+   "voice": {
+    "throughput_mbps": 0.17912371375206934,
+    "delay_ms": 19.521450691987525,
+    "jitter_ms": 1.3803626729968812,
+    "loss_frac": 0.10832861694545463
+   },
+   "gaming": {
+    "throughput_mbps": 8.273354546629989,
+    "delay_ms": 17.521450691987525,
+    "jitter_ms": 1.3803626729968812,
+    "loss_frac": 0.0220086511553942
+   },
+   "nongbr": {
+    "throughput_mbps": 4.5475217396179435,
+    "delay_ms": 21.521450691987525,
+    "jitter_ms": 1.3803626729968812,
+    "loss_frac": 0.260391773309991
+   },
+   "congestion_level": 15.542111231302936,
+   "util": 1.137831507110649,
+   "nongbr_mbr_mbps": 32.160000000000004,
+   "gaming_mbr_mbps": 13.5,
+   "voice_mbr_mbps": 0.9128000000000001
+  },
+  {
+   "t": 5,
+   "action": 1.0,
+   "voice": {
+    "throughput_mbps": 0.17941124008670484,
+    "delay_ms": 17.983350033569042,
+    "jitter_ms": 0.9958375083922606,
+    "loss_frac": 0.06367184878720411
+   },
+   "gaming": {
+    "throughput_mbps": 8.047687566101162,
+    "delay_ms": 15.983350033569042,
+    "jitter_ms": 0.9958375083922606,
+    "loss_frac": 0.013250720305567006
+   },
+   "nongbr": {
+    "throughput_mbps": 4.772901193812133,
+    "delay_ms": 19.983350033569042,
+    "jitter_ms": 0.9958375083922606,
+    "loss_frac": 0.1654570897539287
+   },
+   "congestion_level": 12.213643876036805,
+   "util": 1.0808648160581127,
+   "nongbr_mbr_mbps": 40.0,
+   "gaming_mbr_mbps": 13.5,
+   "voice_mbr_mbps": 0.9128000000000001
+  },
+  {
+   "t": 6,
+   "action": 0.0,
+   "voice": {
+    "throughput_mbps": 0.20878450301307275,
+    "delay_ms": 14.0,
+    "jitter_ms": 0.0,
+    "loss_frac": 0.001
+   },
+   "gaming": {
+    "throughput_mbps": 7.980029635605499,
+    "delay_ms": 12.0,
+    "jitter_ms": 0.0,
+    "loss_frac": 0.001
+   },
+   "nongbr": {
+    "throughput_mbps": 0.8,
+    "delay_ms": 16.0,
+    "jitter_ms": 0.0,
+    "loss_frac": 0.001
+   },
+   "congestion_level": 11.859059344442285,
+   "util": 0.6914472414321978,
+   "nongbr_mbr_mbps": 0.8,
+   "gaming_mbr_mbps": 13.5,
+   "voice_mbr_mbps": 0.9128000000000001
+  },
+  {
+   "t": 7,
+   "action": 0.2,
+   "voice": {
+    "throughput_mbps": 0.17480851331358427,
+    "delay_ms": 19.19753128276409,
+    "jitter_ms": 1.2993828206910223,
+    "loss_frac": 0.09615049538551507
+   },
+   "gaming": {
+    "throughput_mbps": 8.326396994529379,
+    "delay_ms": 17.197531282764093,
+    "jitter_ms": 1.2993828206910232,
+    "loss_frac": 0.020156464151148943
+   },
+   "nongbr": {
+    "throughput_mbps": 4.498794492157037,
+    "delay_ms": 21.19753128276409,
+    "jitter_ms": 1.2993828206910223,
+    "loss_frac": 0.24536250443273835
+   },
+   "congestion_level": 14.834096238688316,
+   "util": 1.1258344919542256,
+   "nongbr_mbr_mbps": 8.64,
+   "gaming_mbr_mbps": 13.5,
+   "voice_mbr_mbps": 0.9128000000000001
+  },
+  {
+   "t": 8,
+   "action": 0.4,
+   "voice": {
+    "throughput_mbps": 0.1545834979564192,
+    "delay_ms": 24.259913636841205,
+    "jitter_ms": 2.564978409210301,
+    "loss_frac": 0.21116714079509924
+   },
+   "gaming": {
+    "throughput_mbps": 10.856924060887227,
+    "delay_ms": 22.259913636841205,
+    "jitter_ms": 2.564978409210301,
+    "loss_frac": 0.15088428201130663
+   },
+   "nongbr": {
+    "throughput_mbps": 1.9884924411563532,
+    "delay_ms": 26.259913636841205,
+    "jitter_ms": 2.564978409210301,
+    "loss_frac": 0.5167650259437288
+   },
+   "congestion_level": 30.706215237049143,
+   "util": 1.3133301346978223,
+   "nongbr_mbr_mbps": 16.48,
+   "gaming_mbr_mbps": 13.5,
+   "voice_mbr_mbps": 0.9128000000000001
+  },
+  {
+   "t": 9,
+   "action": 0.6,
+   "voice": {
+    "throughput_mbps": 0.15588962675923698,
+    "delay_ms": 25.266812357471572,
+    "jitter_ms": 2.816703089367893,
+    "loss_frac": 0.23553853367225996
+   },
+   "gaming": {
+    "throughput_mbps": 10.961582253809752,
+    "delay_ms": 23.266812357471572,
+    "jitter_ms": 2.816703089367893,
+    "loss_frac": 0.17485031102651938
+   },
+   "nongbr": {
+    "throughput_mbps": 1.8825281194310115,
+    "delay_ms": 27.266812357471572,
+    "jitter_ms": 2.816703089367893,
+    "loss_frac": 0.5402921020761083
+   },
+   "congestion_level": 33.769520573572755,
+   "util": 1.3506226799063545,
+   "nongbr_mbr_mbps": 24.32,
+   "gaming_mbr_mbps": 13.5,
+   "voice_mbr_mbps": 0.9128000000000001
+  },
+  {
+   "t": 10,
+   "action": 0.8,
+   "voice": {
+    "throughput_mbps": 0.16846387008456568,
+    "delay_ms": 23.806119275207585,
+    "jitter_ms": 2.4515298188018964,
+    "loss_frac": 0.24015386460245713
+   },
+   "gaming": {
+    "throughput_mbps": 10.898511281249062,
+    "delay_ms": 21.806119275207585,
+    "jitter_ms": 2.4515298188018964,
+    "loss_frac": 0.14526377578621907
+   },
+   "nongbr": {
+    "throughput_mbps": 1.9330248486663717,
+    "delay_ms": 25.806119275207585,
+    "jitter_ms": 2.4515298188018964,
+    "loss_frac": 0.5050412239868083
+   },
+   "congestion_level": 29.62041080123221,
+   "util": 1.2965229361187995,
+   "nongbr_mbr_mbps": 32.160000000000004,
+   "gaming_mbr_mbps": 13.5,
+   "voice_mbr_mbps": 0.9128000000000001
+  },
+  {
+   "t": 11,
+   "action": 1.0,
+   "voice": {
+    "throughput_mbps": 0.14932260752274631,
+    "delay_ms": 25.80670543155892,
+    "jitter_ms": 2.9516763578897303,
+    "loss_frac": 0.22271980239912023
+   },
+   "gaming": {
+    "throughput_mbps": 10.951914039948486,
+    "delay_ms": 23.80670543155892,
+    "jitter_ms": 2.9516763578897303,
+    "loss_frac": 0.18371656283537566
+   },
+   "nongbr": {
+    "throughput_mbps": 1.898763352528768,
+    "delay_ms": 27.80670543155892,
+    "jitter_ms": 2.9516763578897303,
+    "loss_frac": 0.5516730459429615
+   },
+   "congestion_level": 35.19429176361374,
+   "util": 1.3706187196873674,
+   "nongbr_mbr_mbps": 40.0,
+   "gaming_mbr_mbps": 13.5,
+   "voice_mbr_mbps": 0.9128000000000001
+  },
+  {
+   "t": 12,
+   "action": 0.0,
+   "voice": {
+    "throughput_mbps": 0.18967192638673902,
+    "delay_ms": 16.740345231980065,
+    "jitter_ms": 0.6850863079950162,
+    "loss_frac": 0.04720624941599718
+   },
+   "gaming": {
+    "throughput_mbps": 12.106482126857422,
+    "delay_ms": 14.740345231980065,
+    "jitter_ms": 0.6850863079950162,
+    "loss_frac": 0.028896177969962328
+   },
+   "nongbr": {
+    "throughput_mbps": 0.7038459467558396,
+    "delay_ms": 18.740345231980065,
+    "jitter_ms": 0.6850863079950162,
+    "loss_frac": 0.12119256655520061
+   },
+   "congestion_level": 22.324053706446385,
+   "util": 1.0348276011844468,
+   "nongbr_mbr_mbps": 0.8,
+   "gaming_mbr_mbps": 13.5,
+   "voice_mbr_mbps": 0.9128000000000001
+  },
+  {
+   "t": 13,
+   "action": 0.2,
+   "voice": {
+    "throughput_mbps": 0.1559993194600493,
+    "delay_ms": 25.765600292783162,
+    "jitter_ms": 2.9414000731957906,
+    "loss_frac": 0.2455770392023599
+   },
+   "gaming": {
+    "throughput_mbps": 10.9944346527506,
+    "delay_ms": 23.765600292783162,
+    "jitter_ms": 2.9414000731957906,
+    "loss_frac": 0.1855775638295509
+   },
+   "nongbr": {
+    "throughput_mbps": 1.8495660277893493,
+    "delay_ms": 27.765600292783162,
+    "jitter_ms": 2.9414000731957906,
+    "loss_frac": 0.5508339730031298
+   },
+   "congestion_level": 35.22894771228617,
+   "util": 1.3690963071401172,
+   "nongbr_mbr_mbps": 8.64,
+   "gaming_mbr_mbps": 13.5,
+   "voice_mbr_mbps": 0.9128000000000001
+  },
+  {
+   "t": 14,
+   "action": 0.4,
+   "voice": {
+    "throughput_mbps": 0.15201734260501926,
+    "delay_ms": 24.871142074477913,
+    "jitter_ms": 2.717785518619478,
+    "loss_frac": 0.21475045163550768
+   },
+   "gaming": {
+    "throughput_mbps": 10.958730782184793,
+    "delay_ms": 22.871142074477913,
+    "jitter_ms": 2.717785518619478,
+    "loss_frac": 0.16769378275843452
+   },
+   "nongbr": {
+    "throughput_mbps": 1.8892518752101894,
+    "delay_ms": 26.871142074477913,
+    "jitter_ms": 2.717785518619478,
+    "loss_frac": 0.5314266584628614
+   },
+   "congestion_level": 32.66719060210516,
+   "util": 1.3359682249806635,
+   "nongbr_mbr_mbps": 16.48,
+   "gaming_mbr_mbps": 13.5,
+   "voice_mbr_mbps": 0.9128000000000001
+  },
+  {
+   "t": 15,
+   "action": 0.6,
+   "voice": {
+    "throughput_mbps": 0.15429858792341228,
+    "delay_ms": 25.658958606500008,
+    "jitter_ms": 2.914739651625002,
+    "loss_frac": 0.237851652444092
+   },
+   "gaming": {
+    "throughput_mbps": 11.016018373662781,
+    "delay_ms": 23.658958606500008,
+    "jitter_ms": 2.914739651625002,
+    "loss_frac": 0.1849986389879421
+   },
+   "nongbr": {
+    "throughput_mbps": 1.8296830384138083,
+    "delay_ms": 27.658958606500008,
+    "jitter_ms": 2.914739651625002,
+    "loss_frac": 0.548636562944252
+   },
+   "congestion_level": 35.25175217831665,
+   "util": 1.3651466150555558,
+   "nongbr_mbr_mbps": 24.32,
+   "gaming_mbr_mbps": 13.5,
+   "voice_mbr_mbps": 0.9128000000000001
+  },
+  {
+   "t": 16,
+   "action": 0.8,
+   "voice": {
+    "throughput_mbps": 0.15360850815351065,
+    "delay_ms": 26.878458055164486,
+    "jitter_ms": 3.2196145137911216,
+    "loss_frac": 0.2581732180948689
+   },
+   "gaming": {
+    "throughput_mbps": 10.235831906737365,
+    "delay_ms": 24.878458055164486,
+    "jitter_ms": 3.2196145137911216,
+    "loss_frac": 0.15088650173053603
+   },
+   "nongbr": {
+    "throughput_mbps": 2.610559585109124,
+    "delay_ms": 28.878458055164486,
+    "jitter_ms": 3.2196145137911216,
+    "loss_frac": 0.57210680297643
+   },
+   "congestion_level": 35.600561832911,
+   "util": 1.4103132613023883,
+   "nongbr_mbr_mbps": 32.160000000000004,
+   "gaming_mbr_mbps": 13.5,
+   "voice_mbr_mbps": 0.9128000000000001
+  },
+  {
+   "t": 17,
+   "action": 1.0,
+   "voice": {
+    "throughput_mbps": 0.15281881063618039,
+    "delay_ms": 27.152749346862887,
+    "jitter_ms": 3.2881873367157217,
+    "loss_frac": 0.26028614363115377
+   },
+   "gaming": {
+    "throughput_mbps": 9.821782536580614,
+    "delay_ms": 25.152749346862887,
+    "jitter_ms": 3.2881873367157217,
+    "loss_frac": 0.11819920623092502
+   },
+   "nongbr": {
+    "throughput_mbps": 3.025398652783205,
+    "delay_ms": 29.152749346862887,
+    "jitter_ms": 3.2881873367157217,
+    "loss_frac": 0.5769254121323751
+   },
+   "congestion_level": 34.512913291622766,
+   "util": 1.4204721980319588,
+   "nongbr_mbr_mbps": 40.0,
+   "gaming_mbr_mbps": 13.5,
+   "voice_mbr_mbps": 0.9128000000000001
+  },
+  {
+   "t": 18,
+   "action": 0.0,
+   "voice": {
+    "throughput_mbps": 0.19529627345707207,
+    "delay_ms": 15.441818059548678,
+    "jitter_ms": 0.3604545148871696,
+    "loss_frac": 0.001
+   },
+   "gaming": {
+    "throughput_mbps": 11.616673291053996,
+    "delay_ms": 13.441818059548678,
+    "jitter_ms": 0.3604545148871696,
+    "loss_frac": 0.001
+   },
+   "nongbr": {
+    "throughput_mbps": 0.8,
+    "delay_ms": 17.44181805954868,
+    "jitter_ms": 0.36045451488717006,
+    "loss_frac": 0.001
+   },
+   "congestion_level": 35.17320810669127,
+   "util": 0.9701515049623899,
+   "nongbr_mbr_mbps": 0.8,
+   "gaming_mbr_mbps": 13.5,
+   "voice_mbr_mbps": 0.9128000000000001
+  },
+  {
+   "t": 19,
+   "action": 0.2,
+   "voice": {
+    "throughput_mbps": 0.1487626935290314,
+    "delay_ms": 31.0351669292156,
+    "jitter_ms": 4.2587917323039,
+    "loss_frac": 0.30891765664751947
+   },
+   "gaming": {
+    "throughput_mbps": 9.659765665623702,
+    "delay_ms": 29.0351669292156,
+    "jitter_ms": 4.2587917323039,
+    "loss_frac": 0.1595937419047993
+   },
+   "nongbr": {
+    "throughput_mbps": 3.1914716408472676,
+    "delay_ms": 33.0351669292156,
+    "jitter_ms": 4.2587917323039,
+    "loss_frac": 0.6316167082352699
+   },
+   "congestion_level": 49.864932266586365,
+   "util": 1.5642654418228,
+   "nongbr_mbr_mbps": 8.64,
+   "gaming_mbr_mbps": 13.5,
+   "voice_mbr_mbps": 0.9128000000000001
+  },
+  {
+   "t": 20,
+   "action": 0.4,
+   "voice": {
+    "throughput_mbps": 0.12980939453810564,
+    "delay_ms": 36.71825928405412,
+    "jitter_ms": 5.67956482101353,
+    "loss_frac": 0.29232242376617923
+   },
+   "gaming": {
+    "throughput_mbps": 9.342530281461267,
+    "delay_ms": 34.71825928405412,
+    "jitter_ms": 5.67956482101353,
+    "loss_frac": 0.20919767257001798
+   },
+   "nongbr": {
+    "throughput_mbps": 3.527660324000627,
+    "delay_ms": 38.71825928405412,
+    "jitter_ms": 5.67956482101353,
+    "loss_frac": 0.682892257415993
+   },
+   "congestion_level": 56.71093680594238,
+   "util": 1.7747503438538563,
+   "nongbr_mbr_mbps": 16.48,
+   "gaming_mbr_mbps": 13.5,
+   "voice_mbr_mbps": 0.9128000000000001
+  },
+  {
+   "t": 21,
+   "action": 0.6,
+   "voice": {
+    "throughput_mbps": 0.13108233742879233,
+    "delay_ms": 41.48847157878693,
+    "jitter_ms": 6.872117894696732,
+    "loss_frac": 0.3642521046413028
+   },
+   "gaming": {
+    "throughput_mbps": 9.182506725557703,
+    "delay_ms": 39.48847157878693,
+    "jitter_ms": 6.872117894696732,
+    "loss_frac": 0.2620684926376499
+   },
+   "nongbr": {
+    "throughput_mbps": 3.6864109370135045,
+    "delay_ms": 43.48847157878693,
+    "jitter_ms": 6.872117894696732,
+    "loss_frac": 0.711550204679989
+   },
+   "congestion_level": 68.20792806996722,
+   "util": 1.9514248732884047,
+   "nongbr_mbr_mbps": 24.32,
+   "gaming_mbr_mbps": 13.5,
+   "voice_mbr_mbps": 0.9128000000000001
+  },
+  {
+   "t": 22,
+   "action": 0.8,
+   "voice": {
+    "throughput_mbps": 0.12691619066224719,
+    "delay_ms": 42.796335048095266,
+    "jitter_ms": 7.199083762023816,
+    "loss_frac": 0.35515798145994115
+   },
+   "gaming": {
+    "throughput_mbps": 8.887822631014767,
+    "delay_ms": 40.796335048095266,
+    "jitter_ms": 7.199083762023816,
+    "loss_frac": 0.24282083937838672
+   },
+   "nongbr": {
+    "throughput_mbps": 3.985261178322986,
+    "delay_ms": 44.796335048095266,
+    "jitter_ms": 7.199083762023816,
+    "loss_frac": 0.7179384666966678
+   },
+   "congestion_level": 69.67686133053847,
+   "util": 1.9998642610405655,
+   "nongbr_mbr_mbps": 32.160000000000004,
+   "gaming_mbr_mbps": 13.5,
+   "voice_mbr_mbps": 0.9128000000000001
+  },
+  {
+   "t": 23,
+   "action": 1.0,
+   "voice": {
+    "throughput_mbps": 0.1288829629781585,
+    "delay_ms": 41.443511365027945,
+    "jitter_ms": 6.860877841256986,
+    "loss_frac": 0.3503616889674982
+   },
+   "gaming": {
+    "throughput_mbps": 8.840466012981423,
+    "delay_ms": 39.443511365027945,
+    "jitter_ms": 6.860877841256986,
+    "loss_frac": 0.21410279906279026
+   },
+   "nongbr": {
+    "throughput_mbps": 4.03065102404042,
+    "delay_ms": 43.443511365027945,
+    "jitter_ms": 6.860877841256986,
+    "loss_frac": 0.7113210513609389
+   },
+   "congestion_level": 65.76116767589392,
+   "util": 1.9497596801862203,
+   "nongbr_mbr_mbps": 40.0,
+   "gaming_mbr_mbps": 13.5,
+   "voice_mbr_mbps": 0.9128000000000001
+  },
+  {
+   "t": 24,
+   "action": 0.0,
+   "voice": {
+    "throughput_mbps": 0.1853065087780035,
+    "delay_ms": 16.400442456650048,
+    "jitter_ms": 0.6001106141625119,
+    "loss_frac": 0.029819761593877524
+   },
+   "gaming": {
+    "throughput_mbps": 12.079283380774491,
+    "delay_ms": 14.40044245665005,
+    "jitter_ms": 0.6001106141625123,
+    "loss_frac": 0.018808406766882346
+   },
+   "nongbr": {
+    "throughput_mbps": 0.7354101104475045,
+    "delay_ms": 18.400442456650048,
+    "jitter_ms": 0.6001106141625119,
+    "loss_frac": 0.08173736194061945
+   },
+   "congestion_level": 68.41053374988054,
+   "util": 1.0222386095055573,
+   "nongbr_mbr_mbps": 0.8,
+   "gaming_mbr_mbps": 13.5,
+   "voice_mbr_mbps": 0.9128000000000001
+  },
+  {
+   "t": 25,
+   "action": 0.2,
+   "voice": {
+    "throughput_mbps": 0.144916494306418,
+    "delay_ms": 31.56499524422665,
+    "jitter_ms": 4.391248811056663,
+    "loss_frac": 0.30059838144672957
+   },
+   "gaming": {
+    "throughput_mbps": 9.714851542123487,
+    "delay_ms": 29.56499524422665,
+    "jitter_ms": 4.391248811056663,
+    "loss_frac": 0.1737569490216763
+   },
+   "nongbr": {
+    "throughput_mbps": 3.140231963570095,
+    "delay_ms": 33.56499524422665,
+    "jitter_ms": 4.391248811056663,
+    "loss_frac": 0.6375472264386465
+   },
+   "congestion_level": 79.08339553949936,
+   "util": 1.5838887127491352,
+   "nongbr_mbr_mbps": 8.64,
+   "gaming_mbr_mbps": 13.5,
+   "voice_mbr_mbps": 0.9128000000000001
+  },
+  {
+   "t": 26,
+   "action": 0.4,
+   "voice": {
+    "throughput_mbps": 0.12395456696757781,
+    "delay_ms": 47.99365349714641,
+    "jitter_ms": 8.498413374286603,
+    "loss_frac": 0.40002536315356785
+   },
+   "gaming": {
+    "throughput_mbps": 8.55725082225982,
+    "delay_ms": 45.99365349714641,
+    "jitter_ms": 8.498413374286603,
+    "loss_frac": 0.27669266644522356
+   },
+   "nongbr": {
+    "throughput_mbps": 4.318794610772604,
+    "delay_ms": 49.99365349714641,
+    "jitter_ms": 8.498413374286603,
+    "loss_frac": 0.7389372202201091
+   },
+   "congestion_level": 90.40261669251724,
+   "util": 2.1923575369313486,
+   "nongbr_mbr_mbps": 16.48,
+   "gaming_mbr_mbps": 13.5,
+   "voice_mbr_mbps": 0.9128000000000001
+  },
+  {
+   "t": 27,
+   "action": 0.6,
+   "voice": {
+    "throughput_mbps": 0.11475633426307627,
+    "delay_ms": 53.90859392944827,
+    "jitter_ms": 9.977148482362068,
+    "loss_frac": 0.4075782667221515
+   },
+   "gaming": {
+    "throughput_mbps": 8.152964360333158,
+    "delay_ms": 51.90859392944827,
+    "jitter_ms": 9.977148482362068,
+    "loss_frac": 0.30902509577021414
+   },
+   "nongbr": {
+    "throughput_mbps": 4.732279305403764,
+    "delay_ms": 55.90859392944827,
+    "jitter_ms": 9.977148482362068,
+    "loss_frac": 0.756728537563662
+   },
+   "congestion_level": 93.55229668619461,
+   "util": 2.4114294047943803,
+   "nongbr_mbr_mbps": 24.32,
+   "gaming_mbr_mbps": 13.5,
+   "voice_mbr_mbps": 0.9128000000000001
+  },
+  {
+   "t": 28,
+   "action": 0.8,
+   "voice": {
+    "throughput_mbps": 0.11026951750240903,
+    "delay_ms": 57.31219393382078,
+    "jitter_ms": 10.828048483455195,
+    "loss_frac": 0.41458978319634093
+   },
+   "gaming": {
+    "throughput_mbps": 8.048571559812993,
+    "delay_ms": 55.31219393382078,
+    "jitter_ms": 10.828048483455195,
+    "loss_frac": 0.3462284887089731
+   },
+   "nongbr": {
+    "throughput_mbps": 4.841158922684598,
+    "delay_ms": 59.31219393382078,
+    "jitter_ms": 10.828048483455195,
+    "loss_frac": 0.7649279849123797
+   },
+   "congestion_level": 100.0,
+   "util": 2.5374886642155845,
+   "nongbr_mbr_mbps": 32.160000000000004,
+   "gaming_mbr_mbps": 13.5,
+   "voice_mbr_mbps": 0.9128000000000001
+  },
+  {
+   "t": 29,
+   "action": 1.0,
+   "voice": {
+    "throughput_mbps": 0.10873980179594075,
+    "delay_ms": 61.98108842202552,
+    "jitter_ms": 11.99527210550638,
+    "loss_frac": 0.4576404309686614
+   },
+   "gaming": {
+    "throughput_mbps": 7.737053433215095,
+    "delay_ms": 59.98108842202552,
+    "jitter_ms": 11.99527210550638,
+    "loss_frac": 0.3713799343784592
+   },
+   "nongbr": {
+    "throughput_mbps": 5.154206764988964,
+    "delay_ms": 63.98108842202552,
+    "jitter_ms": 11.99527210550638,
+    "loss_frac": 0.7744092494689128
+   },
+   "congestion_level": 100.0,
+   "util": 2.7104106822972414,
+   "nongbr_mbr_mbps": 40.0,
+   "gaming_mbr_mbps": 13.5,
+   "voice_mbr_mbps": 0.9128000000000001
+  },
+  {
+   "t": 30,
+   "action": 0.0,
+   "voice": {
+    "throughput_mbps": 0.2066538510897279,
+    "delay_ms": 15.7515962095853,
+    "jitter_ms": 0.4378990523963249,
+    "loss_frac": 0.001
+   },
+   "gaming": {
+    "throughput_mbps": 11.940908709294346,
+    "delay_ms": 13.7515962095853,
+    "jitter_ms": 0.4378990523963249,
+    "loss_frac": 0.001
+   },
+   "nongbr": {
+    "throughput_mbps": 0.8,
+    "delay_ms": 17.7515962095853,
+    "jitter_ms": 0.4378990523963253,
+    "loss_frac": 0.001
+   },
+   "congestion_level": 92.69302709127764,
+   "util": 0.9959663507987749,
+   "nongbr_mbr_mbps": 0.8,
+   "gaming_mbr_mbps": 13.5,
+   "voice_mbr_mbps": 0.9128000000000001
+  },
+  {
+   "t": 31,
+   "action": 0.2,
+   "voice": {
+    "throughput_mbps": 0.14466474823764558,
+    "delay_ms": 29.97874294253348,
+    "jitter_ms": 3.99468573563337,
+    "loss_frac": 0.27478161730197087
+   },
+   "gaming": {
+    "throughput_mbps": 9.553541795864737,
+    "delay_ms": 27.97874294253348,
+    "jitter_ms": 3.99468573563337,
+    "loss_frac": 0.13151600258017465
+   },
+   "nongbr": {
+    "throughput_mbps": 3.3017934558976174,
+    "delay_ms": 31.97874294253348,
+    "jitter_ms": 3.99468573563337,
+    "loss_frac": 0.6188479796414795
+   },
+   "congestion_level": 95.48412735427709,
+   "util": 1.52513862750124,
+   "nongbr_mbr_mbps": 8.64,
+   "gaming_mbr_mbps": 13.5,
+   "voice_mbr_mbps": 0.9128000000000001
+  },
+  {
+   "t": 32,
+   "action": 0.4,
+   "voice": {
+    "throughput_mbps": 0.11974251594827895,
+    "delay_ms": 47.095959422886175,
+    "jitter_ms": 8.273989855721544,
+    "loss_frac": 0.3598874544873489
+   },
+   "gaming": {
+    "throughput_mbps": 8.508691940541727,
+    "delay_ms": 45.095959422886175,
+    "jitter_ms": 8.273989855721544,
+    "loss_frac": 0.2547316511149383
+   },
+   "nongbr": {
+    "throughput_mbps": 4.371565543509996,
+    "delay_ms": 49.095959422886175,
+    "jitter_ms": 8.273989855721544,
+    "loss_frac": 0.7357351005151702
+   },
+   "congestion_level": 100.0,
+   "util": 2.1591096082550436,
+   "nongbr_mbr_mbps": 16.48,
+   "gaming_mbr_mbps": 13.5,
+   "voice_mbr_mbps": 0.9128000000000001
+  },
+  {
+   "t": 33,
+   "action": 0.6,
+   "voice": {
+    "throughput_mbps": 0.10468887825043265,
+    "delay_ms": 64.15917594458575,
+    "jitter_ms": 12.539793986146439,
+    "loss_frac": 0.45273341319243693
+   },
+   "gaming": {
+    "throughput_mbps": 7.478435270848636,
+    "delay_ms": 62.159175944585755,
+    "jitter_ms": 12.539793986146439,
+    "loss_frac": 0.3657863601421486
+   },
+   "nongbr": {
+    "throughput_mbps": 5.416875850900931,
+    "delay_ms": 66.15917594458575,
+    "jitter_ms": 12.539793986146439,
+    "loss_frac": 0.7782666179728236
+   },
+   "congestion_level": 100.0,
+   "util": 2.791080590540213,
+   "nongbr_mbr_mbps": 24.32,
+   "gaming_mbr_mbps": 13.5,
+   "voice_mbr_mbps": 0.9128000000000001
+  },
+  {
+   "t": 34,
+   "action": 0.8,
+   "voice": {
+    "throughput_mbps": 0.09934532448911515,
+    "delay_ms": 71.47927851527695,
+    "jitter_ms": 14.369819628819236,
+    "loss_frac": 0.4952646126848653
+   },
+   "gaming": {
+    "throughput_mbps": 7.146266632202632,
+    "delay_ms": 69.47927851527695,
+    "jitter_ms": 14.369819628819236,
+    "loss_frac": 0.4266571213807748
+   },
+   "nongbr": {
+    "throughput_mbps": 5.754388043308252,
+    "delay_ms": 73.47927851527695,
+    "jitter_ms": 14.369819628819236,
+    "loss_frac": 0.7892048633997124
+   },
+   "congestion_level": 100.0,
+   "util": 3.062195500565813,
+   "nongbr_mbr_mbps": 32.160000000000004,
+   "gaming_mbr_mbps": 13.5,
+   "voice_mbr_mbps": 0.9128000000000001
+  },
+  {
+   "t": 35,
+   "action": 1.0,
+   "voice": {
+    "throughput_mbps": 0.0977075792575911,
+    "delay_ms": 73.69136605068985,
+    "jitter_ms": 14.922841512672463,
+    "loss_frac": 0.507391820767797
+   },
+   "gaming": {
+    "throughput_mbps": 6.790230556026687,
+    "delay_ms": 71.69136605068985,
+    "jitter_ms": 14.922841512672463,
+    "loss_frac": 0.4069283974326919
+   },
+   "nongbr": {
+    "throughput_mbps": 6.112061864715724,
+    "delay_ms": 75.69136605068985,
+    "jitter_ms": 14.922841512672463,
+    "loss_frac": 0.7920098130670511
+   },
+   "congestion_level": 100.0,
+   "util": 3.1441246685440682,
+   "nongbr_mbr_mbps": 40.0,
+   "gaming_mbr_mbps": 13.5,
+   "voice_mbr_mbps": 0.9128000000000001
+  },
+  {
+   "t": 36,
+   "action": 0.0,
+   "voice": {
+    "throughput_mbps": 0.20840308137457397,
+    "delay_ms": 14.851086917654614,
+    "jitter_ms": 0.21277172941365352,
+    "loss_frac": 0.001
+   },
+   "gaming": {
+    "throughput_mbps": 10.963607746084591,
+    "delay_ms": 12.851086917654614,
+    "jitter_ms": 0.21277172941365352,
+    "loss_frac": 0.001
+   },
+   "nongbr": {
+    "throughput_mbps": 0.8,
+    "delay_ms": 16.851086917654616,
+    "jitter_ms": 0.21277172941365396,
+    "loss_frac": 0.001
+   },
+   "congestion_level": 100.0,
+   "util": 0.9209239098045512,
+   "nongbr_mbr_mbps": 0.8,
+   "gaming_mbr_mbps": 13.5,
+   "voice_mbr_mbps": 0.9128000000000001
+  },
+  {
+   "t": 37,
+   "action": 0.2,
+   "voice": {
+    "throughput_mbps": 0.14361621349901277,
+    "delay_ms": 31.347612256180128,
+    "jitter_ms": 4.336903064045032,
+    "loss_frac": 0.2913543344915433
+   },
+   "gaming": {
+    "throughput_mbps": 9.695438090835873,
+    "delay_ms": 29.347612256180128,
+    "jitter_ms": 4.336903064045032,
+    "loss_frac": 0.16830967992457918
+   },
+   "nongbr": {
+    "throughput_mbps": 3.1609456956651147,
+    "delay_ms": 33.34761225618013,
+    "jitter_ms": 4.336903064045032,
+    "loss_frac": 0.6351498037424635
+   },
+   "congestion_level": 100.0,
+   "util": 1.5758374909696344,
+   "nongbr_mbr_mbps": 8.64,
+   "gaming_mbr_mbps": 13.5,
+   "voice_mbr_mbps": 0.9128000000000001
+  },
+  {
+   "t": 38,
+   "action": 0.4,
+   "voice": {
+    "throughput_mbps": 0.12280177277468135,
+    "delay_ms": 47.70782254463455,
+    "jitter_ms": 8.426955636158638,
+    "loss_frac": 0.3891975864718903
+   },
+   "gaming": {
+    "throughput_mbps": 8.541876759010066,
+    "delay_ms": 45.70782254463455,
+    "jitter_ms": 8.426955636158638,
+    "loss_frac": 0.26981919139086546
+   },
+   "nongbr": {
+    "throughput_mbps": 4.335321468215253,
+    "delay_ms": 49.70782254463455,
+    "jitter_ms": 8.426955636158638,
+    "loss_frac": 0.7379343769286861
+   },
+   "congestion_level": 100.0,
+   "util": 2.1817712053568354,
+   "nongbr_mbr_mbps": 16.48,
+   "gaming_mbr_mbps": 13.5,
+   "voice_mbr_mbps": 0.9128000000000001
+  },
+  {
+   "t": 39,
+   "action": 0.6,
+   "voice": {
+    "throughput_mbps": 0.10448813462291619,
+    "delay_ms": 66.64574754759154,
+    "jitter_ms": 13.161436886897885,
+    "loss_frac": 0.47912952636213524
+   },
+   "gaming": {
+    "throughput_mbps": 7.57680871203682,
+    "delay_ms": 64.64574754759154,
+    "jitter_ms": 13.161436886897885,
+    "loss_frac": 0.41641784204008286
+   },
+   "nongbr": {
+    "throughput_mbps": 5.318703153340264,
+    "delay_ms": 68.64574754759154,
+    "jitter_ms": 13.161436886897885,
+    "loss_frac": 0.7823033242869957
+   },
+   "congestion_level": 100.0,
+   "util": 2.883175835095983,
+   "nongbr_mbr_mbps": 24.32,
+   "gaming_mbr_mbps": 13.5,
+   "voice_mbr_mbps": 0.9128000000000001
+  }
+ ]
+}

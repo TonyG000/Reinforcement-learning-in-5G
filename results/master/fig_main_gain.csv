@@ -1,0 +1,85 @@
+policy,cell,vg_load,gain_over_best_single_safe
+oracle,grid-r0.6-g55,0.359,0.000
+oracle,grid-r0.6-g75,0.469,0.000
+oracle,grid-r0.6-g85,0.579,0.000
+oracle,grid-r0.8-g55,0.474,0.000
+oracle,grid-r0.8-g75,0.584,0.000
+oracle,grid-r0.8-g85,0.694,0.012
+oracle,grid-r1.0-g55,0.596,0.000
+oracle,grid-r1.0-g75,0.816,2.276
+oracle,grid-r1.0-g85,0.926,0.369
+oracle,grid-r1.2-g55,0.711,0.174
+oracle,grid-r1.2-g75,0.931,4.666
+oracle,grid-r1.2-g85,1.041,5.109
+tuned rule (R1),grid-r0.6-g55,0.359,0.000
+tuned rule (R1),grid-r0.6-g75,0.469,0.000
+tuned rule (R1),grid-r0.6-g85,0.579,-0.002
+tuned rule (R1),grid-r0.8-g55,0.474,0.000
+tuned rule (R1),grid-r0.8-g75,0.584,0.000
+tuned rule (R1),grid-r0.8-g85,0.694,0.012
+tuned rule (R1),grid-r1.0-g55,0.596,0.000
+tuned rule (R1),grid-r1.0-g75,0.816,2.276
+tuned rule (R1),grid-r1.0-g85,0.926,0.369
+tuned rule (R1),grid-r1.2-g55,0.711,0.174
+tuned rule (R1),grid-r1.2-g75,0.931,4.666
+tuned rule (R1),grid-r1.2-g85,1.041,5.100
+"PCF-reach (generous, drop-late default)",grid-r0.6-g55,0.359,0.000
+"PCF-reach (generous, drop-late default)",grid-r0.6-g75,0.469,0.000
+"PCF-reach (generous, drop-late default)",grid-r0.6-g85,0.579,0.000
+"PCF-reach (generous, drop-late default)",grid-r0.8-g55,0.474,0.000
+"PCF-reach (generous, drop-late default)",grid-r0.8-g75,0.584,0.000
+"PCF-reach (generous, drop-late default)",grid-r0.8-g85,0.694,0.012
+"PCF-reach (generous, drop-late default)",grid-r1.0-g55,0.596,0.000
+"PCF-reach (generous, drop-late default)",grid-r1.0-g75,0.816,2.276
+"PCF-reach (generous, drop-late default)",grid-r1.0-g85,0.926,0.369
+"PCF-reach (generous, drop-late default)",grid-r1.2-g55,0.711,0.174
+"PCF-reach (generous, drop-late default)",grid-r1.2-g75,0.931,4.666
+"PCF-reach (generous, drop-late default)",grid-r1.2-g85,1.041,5.100
+PCF-reach (drop-when-full default),grid-r0.6-g55,0.359,0.000
+PCF-reach (drop-when-full default),grid-r0.6-g75,0.469,0.000
+PCF-reach (drop-when-full default),grid-r0.6-g85,0.579,0.000
+PCF-reach (drop-when-full default),grid-r0.8-g55,0.474,0.000
+PCF-reach (drop-when-full default),grid-r0.8-g75,0.584,0.000
+PCF-reach (drop-when-full default),grid-r0.8-g85,0.694,0.012
+PCF-reach (drop-when-full default),grid-r1.0-g55,0.596,0.000
+PCF-reach (drop-when-full default),grid-r1.0-g75,0.816,0.093
+PCF-reach (drop-when-full default),grid-r1.0-g85,0.926,-32.907
+PCF-reach (drop-when-full default),grid-r1.2-g55,0.711,0.174
+PCF-reach (drop-when-full default),grid-r1.2-g75,0.931,-27.247
+PCF-reach (drop-when-full default),grid-r1.2-g85,1.041,-67.136
+"offline selector (best, 100 states per cell)",grid-r0.6-g55,0.359,0.000
+"offline selector (best, 100 states per cell)",grid-r0.6-g75,0.469,0.000
+"offline selector (best, 100 states per cell)",grid-r0.6-g85,0.579,-0.002
+"offline selector (best, 100 states per cell)",grid-r0.8-g55,0.474,0.000
+"offline selector (best, 100 states per cell)",grid-r0.8-g75,0.584,0.000
+"offline selector (best, 100 states per cell)",grid-r0.8-g85,0.694,0.012
+"offline selector (best, 100 states per cell)",grid-r1.0-g55,0.596,0.000
+"offline selector (best, 100 states per cell)",grid-r1.0-g75,0.816,2.276
+"offline selector (best, 100 states per cell)",grid-r1.0-g85,0.926,0.369
+"offline selector (best, 100 states per cell)",grid-r1.2-g55,0.711,0.174
+"offline selector (best, 100 states per cell)",grid-r1.2-g75,0.931,4.666
+"offline selector (best, 100 states per cell)",grid-r1.2-g85,1.041,5.092
+"online RL (M3) after 360 decisions, no gap",grid-r0.6-g55,0.359,0.000
+"online RL (M3) after 360 decisions, no gap",grid-r0.6-g75,0.469,0.000
+"online RL (M3) after 360 decisions, no gap",grid-r0.6-g85,0.579,-0.002
+"online RL (M3) after 360 decisions, no gap",grid-r0.8-g55,0.474,0.000
+"online RL (M3) after 360 decisions, no gap",grid-r0.8-g75,0.584,0.000
+"online RL (M3) after 360 decisions, no gap",grid-r0.8-g85,0.694,0.012
+"online RL (M3) after 360 decisions, no gap",grid-r1.0-g55,0.596,0.000
+"online RL (M3) after 360 decisions, no gap",grid-r1.0-g75,0.816,1.714
+"online RL (M3) after 360 decisions, no gap",grid-r1.0-g85,0.926,-0.566
+"online RL (M3) after 360 decisions, no gap",grid-r1.2-g55,0.711,0.174
+"online RL (M3) after 360 decisions, no gap",grid-r1.2-g75,0.931,4.011
+"online RL (M3) after 360 decisions, no gap",grid-r1.2-g85,1.041,2.252
+"online RL (M3) after 360 decisions, gap G1(1.8) ASSUMED",grid-r0.6-g55,0.359,0.000
+"online RL (M3) after 360 decisions, gap G1(1.8) ASSUMED",grid-r0.6-g75,0.469,0.000
+"online RL (M3) after 360 decisions, gap G1(1.8) ASSUMED",grid-r0.6-g85,0.579,-0.002
+"online RL (M3) after 360 decisions, gap G1(1.8) ASSUMED",grid-r0.8-g55,0.474,0.000
+"online RL (M3) after 360 decisions, gap G1(1.8) ASSUMED",grid-r0.8-g75,0.584,0.000
+"online RL (M3) after 360 decisions, gap G1(1.8) ASSUMED",grid-r0.8-g85,0.694,0.012
+"online RL (M3) after 360 decisions, gap G1(1.8) ASSUMED",grid-r1.0-g55,0.596,0.000
+"online RL (M3) after 360 decisions, gap G1(1.8) ASSUMED",grid-r1.0-g75,0.816,1.699
+"online RL (M3) after 360 decisions, gap G1(1.8) ASSUMED",grid-r1.0-g85,0.926,-0.558
+"online RL (M3) after 360 decisions, gap G1(1.8) ASSUMED",grid-r1.2-g55,0.711,0.174
+"online RL (M3) after 360 decisions, gap G1(1.8) ASSUMED",grid-r1.2-g75,0.931,4.017
+"online RL (M3) after 360 decisions, gap G1(1.8) ASSUMED",grid-r1.2-g85,1.041,2.252

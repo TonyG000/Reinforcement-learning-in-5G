@@ -1,0 +1,2726 @@
+{
+ "run": "live7_overhead_no_r1.0__r1__20261105_133944",
+ "policy": "fixed:1pf|OHOL|WFQ-pdb|FIFO|late|none",
+ "arm": "fixed",
+ "dist": "balanced",
+ "rep": 1,
+ "win_s": 10.0,
+ "settle_s": 20.0,
+ "objective": "sla",
+ "total": {
+  "n_windows": 28,
+  "mean_score": -53.97849812662282,
+  "mean_score7": -39.535347775971324,
+  "mean_sla": -53.97849812662282,
+  "voice_violation_share": 0.0,
+  "installs": 0,
+  "ptt_lol_pct": 0.0,
+  "ptt_delivery_ratio": 1.0,
+  "voice_lol_pct": 0.0,
+  "voice_delivery_ratio": 1.0,
+  "gaming_lol_pct": 0.9408642011922062,
+  "gaming_delivery_ratio": 0.9952623150152733,
+  "cvideo_lol_pct": 8.359159381408329,
+  "cvideo_delivery_ratio": 0.9235240606256842,
+  "bvideo_lol_pct": 29.615007780531382,
+  "bvideo_delivery_ratio": 0.711736115113442,
+  "tcp_lol_pct": 0.7982406125274905,
+  "tcp_delivery_ratio": 0.9934837501018164,
+  "igame_lol_pct": 0.0,
+  "igame_delivery_ratio": 1.0,
+  "be_lol_pct": 81.97398592551593,
+  "be_delivery_ratio": 0.2747884873883134,
+  "gaming_heavy_lol_pct": 51.687276563324154,
+  "gaming_heavy_delivery_ratio": 0.5548262321983238
+ },
+ "per_label": {
+  "rho1.0": {
+   "n_windows": 28,
+   "mean_score": -53.97849812662282,
+   "mean_score7": -39.535347775971324,
+   "mean_sla": -53.97849812662282,
+   "voice_violation_share": 0.0,
+   "installs": 0,
+   "ptt_lol_pct": 0.0,
+   "ptt_delivery_ratio": 1.0,
+   "voice_lol_pct": 0.0,
+   "voice_delivery_ratio": 1.0,
+   "gaming_lol_pct": 0.9408642011922062,
+   "gaming_delivery_ratio": 0.9952623150152733,
+   "cvideo_lol_pct": 8.359159381408329,
+   "cvideo_delivery_ratio": 0.9235240606256842,
+   "bvideo_lol_pct": 29.615007780531382,
+   "bvideo_delivery_ratio": 0.711736115113442,
+   "tcp_lol_pct": 0.7982406125274905,
+   "tcp_delivery_ratio": 0.9934837501018164,
+   "igame_lol_pct": 0.0,
+   "igame_delivery_ratio": 1.0,
+   "be_lol_pct": 81.97398592551593,
+   "be_delivery_ratio": 0.2747884873883134,
+   "gaming_heavy_lol_pct": 51.687276563324154,
+   "gaming_heavy_delivery_ratio": 0.5548262321983238
+  }
+ },
+ "windows": [
+  {
+   "t": 3.0,
+   "period": 0,
+   "label": "rho1.0",
+   "rho": 1.0,
+   "settle": true,
+   "ptt": {
+    "sent": 500,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.1144,
+    "offered_mbps": 0.1144
+   },
+   "voice": {
+    "sent": 2000,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.4576,
+    "offered_mbps": 0.4576
+   },
+   "gaming": {
+    "sent": 3323,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 3.1167208,
+    "offered_mbps": 3.1167208
+   },
+   "cvideo": {
+    "sent": 4713,
+    "lost_pct": 0.021217907914279653,
+    "late_pct": 0.042435815828559306,
+    "lol_pct": 0.06365372374283895,
+    "delivered_mbps": 4.9500576,
+    "offered_mbps": 4.9511664
+   },
+   "bvideo": {
+    "sent": 3666,
+    "lost_pct": 0.08183306055646482,
+    "late_pct": 0.0,
+    "lol_pct": 0.08183306055646482,
+    "delivered_mbps": 3.81808,
+    "offered_mbps": 3.8214064
+   },
+   "tcp": {
+    "sent": 1715,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 1.901592,
+    "offered_mbps": 1.901592
+   },
+   "igame": {
+    "sent": 2090,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 1.9685008,
+    "offered_mbps": 1.9685008
+   },
+   "be": {
+    "sent": 1818,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 2.0157984,
+    "offered_mbps": 2.0157984
+   },
+   "gaming_heavy": {
+    "sent": 5,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.00088,
+    "offered_mbps": 0.00088
+   },
+   "score7": -0.14548678429930378,
+   "sla": -0.029097356859860757,
+   "score": -0.029097356859860757,
+   "voice_violation": false,
+   "running": null,
+   "installs": 0
+  },
+  {
+   "t": 13.0,
+   "period": 0,
+   "label": "rho1.0",
+   "rho": 1.0,
+   "settle": true,
+   "ptt": {
+    "sent": 500,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.1144,
+    "offered_mbps": 0.1144
+   },
+   "voice": {
+    "sent": 2000,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.4576,
+    "offered_mbps": 0.4576
+   },
+   "gaming": {
+    "sent": 2994,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 2.6406503999999997,
+    "offered_mbps": 2.6406503999999997
+   },
+   "cvideo": {
+    "sent": 4554,
+    "lost_pct": 0.1976284584980237,
+    "late_pct": 0.06587615283267458,
+    "lol_pct": 0.2635046113306983,
+    "delivered_mbps": 4.7639512,
+    "offered_mbps": 4.7739304
+   },
+   "bvideo": {
+    "sent": 3722,
+    "lost_pct": 0.42987641053197206,
+    "late_pct": 0.05373455131649651,
+    "lol_pct": 0.4836109618484686,
+    "delivered_mbps": 3.8785808,
+    "offered_mbps": 3.8963216000000003
+   },
+   "tcp": {
+    "sent": 1773,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 1.9659023999999998,
+    "offered_mbps": 1.9659023999999998
+   },
+   "igame": {
+    "sent": 1969,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 1.8256096000000002,
+    "offered_mbps": 1.8256096000000002
+   },
+   "be": {
+    "sent": 1754,
+    "lost_pct": 0.0,
+    "late_pct": 24.230330672748003,
+    "lol_pct": 24.230330672748003,
+    "delivered_mbps": 1.9448352,
+    "offered_mbps": 1.9448352
+   },
+   "gaming_heavy": {
+    "sent": 775,
+    "lost_pct": 0.0,
+    "late_pct": 0.12903225806451613,
+    "lol_pct": 0.12903225806451613,
+    "delivered_mbps": 0.7777624000000001,
+    "offered_mbps": 0.7777624000000001
+   },
+   "score7": -0.7471155731791669,
+   "sla": -0.14942311463583338,
+   "score": -0.14942311463583338,
+   "voice_violation": false,
+   "running": null,
+   "installs": 0
+  },
+  {
+   "t": 23.0,
+   "period": 0,
+   "label": "rho1.0",
+   "rho": 1.0,
+   "settle": false,
+   "ptt": {
+    "sent": 500,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.1144,
+    "offered_mbps": 0.1144
+   },
+   "voice": {
+    "sent": 2000,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.4576,
+    "offered_mbps": 0.4576
+   },
+   "gaming": {
+    "sent": 3418,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 3.0964487999999997,
+    "offered_mbps": 3.0964487999999997
+   },
+   "cvideo": {
+    "sent": 4620,
+    "lost_pct": 0.12987012987012986,
+    "late_pct": 0.021645021645021644,
+    "lol_pct": 0.15151515151515152,
+    "delivered_mbps": 4.8343352,
+    "offered_mbps": 4.840988
+   },
+   "bvideo": {
+    "sent": 3755,
+    "lost_pct": 0.6125166444740346,
+    "late_pct": 0.0,
+    "lol_pct": 0.6125166444740346,
+    "delivered_mbps": 3.9014552,
+    "offered_mbps": 3.9269576
+   },
+   "tcp": {
+    "sent": 1737,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 1.9259856000000002,
+    "offered_mbps": 1.9259856000000002
+   },
+   "igame": {
+    "sent": 1038,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.8159744,
+    "offered_mbps": 0.8159744
+   },
+   "be": {
+    "sent": 1798,
+    "lost_pct": 0.0,
+    "late_pct": 18.409343715239153,
+    "lol_pct": 18.409343715239153,
+    "delivered_mbps": 1.9936224,
+    "offered_mbps": 1.9936224
+   },
+   "gaming_heavy": {
+    "sent": 787,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.7759416,
+    "offered_mbps": 0.7759416
+   },
+   "score7": -0.7640317959891861,
+   "sla": -0.15280635919783725,
+   "score": -0.15280635919783725,
+   "voice_violation": false,
+   "running": null,
+   "installs": 0
+  },
+  {
+   "t": 33.0,
+   "period": 0,
+   "label": "rho1.0",
+   "rho": 1.0,
+   "settle": false,
+   "ptt": {
+    "sent": 500,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.1144,
+    "offered_mbps": 0.1144
+   },
+   "voice": {
+    "sent": 2000,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.4576,
+    "offered_mbps": 0.4576
+   },
+   "gaming": {
+    "sent": 3725,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 3.4011728,
+    "offered_mbps": 3.4011728
+   },
+   "cvideo": {
+    "sent": 4637,
+    "lost_pct": 0.3450506793185249,
+    "late_pct": 0.06469700237222342,
+    "lol_pct": 0.4097476816907483,
+    "delivered_mbps": 4.843874400000001,
+    "offered_mbps": 4.8616152
+   },
+   "bvideo": {
+    "sent": 3745,
+    "lost_pct": 2.3497997329773033,
+    "late_pct": 0.13351134846461948,
+    "lol_pct": 2.4833110814419226,
+    "delivered_mbps": 3.827404,
+    "offered_mbps": 3.9231752
+   },
+   "tcp": {
+    "sent": 1782,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 1.9758816000000001,
+    "offered_mbps": 1.9758816000000001
+   },
+   "igame": {
+    "sent": 1841,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 1.514168,
+    "offered_mbps": 1.514168
+   },
+   "be": {
+    "sent": 1780,
+    "lost_pct": 0.0,
+    "late_pct": 40.168539325842694,
+    "lol_pct": 40.168539325842694,
+    "delivered_mbps": 1.973664,
+    "offered_mbps": 1.973664
+   },
+   "gaming_heavy": {
+    "sent": 731,
+    "lost_pct": 1.5047879616963065,
+    "late_pct": 1.094391244870041,
+    "lol_pct": 2.5991792065663475,
+    "delivered_mbps": 0.5559808,
+    "offered_mbps": 0.5681776
+   },
+   "score7": -2.8930587631326707,
+   "sla": -0.5786117526265342,
+   "score": -0.5786117526265342,
+   "voice_violation": false,
+   "running": null,
+   "installs": 0
+  },
+  {
+   "t": 43.0,
+   "period": 0,
+   "label": "rho1.0",
+   "rho": 1.0,
+   "settle": false,
+   "ptt": {
+    "sent": 500,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.1144,
+    "offered_mbps": 0.1144
+   },
+   "voice": {
+    "sent": 2000,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.4576,
+    "offered_mbps": 0.4576
+   },
+   "gaming": {
+    "sent": 3459,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 2.9363672000000003,
+    "offered_mbps": 2.9363672000000003
+   },
+   "cvideo": {
+    "sent": 4536,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 4.7393272,
+    "offered_mbps": 4.7393272
+   },
+   "bvideo": {
+    "sent": 3704,
+    "lost_pct": 0.1079913606911447,
+    "late_pct": 0.0,
+    "lol_pct": 0.1079913606911447,
+    "delivered_mbps": 3.8687592000000004,
+    "offered_mbps": 3.8731944
+   },
+   "tcp": {
+    "sent": 1690,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 1.873872,
+    "offered_mbps": 1.873872
+   },
+   "igame": {
+    "sent": 1746,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 1.4453896000000002,
+    "offered_mbps": 1.4453896000000002
+   },
+   "be": {
+    "sent": 1856,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 2.0579328,
+    "offered_mbps": 2.0579328
+   },
+   "gaming_heavy": {
+    "sent": 458,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.1482776,
+    "offered_mbps": 0.1482776
+   },
+   "score7": -0.1079913606911447,
+   "sla": -0.021598272138228944,
+   "score": -0.021598272138228944,
+   "voice_violation": false,
+   "running": null,
+   "installs": 0
+  },
+  {
+   "t": 53.0,
+   "period": 0,
+   "label": "rho1.0",
+   "rho": 1.0,
+   "settle": false,
+   "ptt": {
+    "sent": 500,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.1144,
+    "offered_mbps": 0.1144
+   },
+   "voice": {
+    "sent": 2000,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.4576,
+    "offered_mbps": 0.4576
+   },
+   "gaming": {
+    "sent": 3452,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 2.9197512000000003,
+    "offered_mbps": 2.9197512000000003
+   },
+   "cvideo": {
+    "sent": 4613,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 4.839784,
+    "offered_mbps": 4.839784
+   },
+   "bvideo": {
+    "sent": 3559,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 3.7245736000000003,
+    "offered_mbps": 3.7245736000000003
+   },
+   "tcp": {
+    "sent": 1741,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 1.9304208,
+    "offered_mbps": 1.9304208
+   },
+   "igame": {
+    "sent": 1397,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.7906856,
+    "offered_mbps": 0.7906856
+   },
+   "be": {
+    "sent": 1843,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 2.0435184,
+    "offered_mbps": 2.0435184
+   },
+   "gaming_heavy": {
+    "sent": 638,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.3198152,
+    "offered_mbps": 0.3198152
+   },
+   "score7": -0.0,
+   "sla": 0.0,
+   "score": 0.0,
+   "voice_violation": false,
+   "running": null,
+   "installs": 0
+  },
+  {
+   "t": 63.0,
+   "period": 0,
+   "label": "rho1.0",
+   "rho": 1.0,
+   "settle": false,
+   "ptt": {
+    "sent": 500,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.1144,
+    "offered_mbps": 0.1144
+   },
+   "voice": {
+    "sent": 2000,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.4576,
+    "offered_mbps": 0.4576
+   },
+   "gaming": {
+    "sent": 4193,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 3.7467824,
+    "offered_mbps": 3.7467824
+   },
+   "cvideo": {
+    "sent": 4818,
+    "lost_pct": 1.0585305105853051,
+    "late_pct": 0.24906600249066002,
+    "lol_pct": 1.307596513075965,
+    "delivered_mbps": 4.9966248,
+    "offered_mbps": 5.0531736
+   },
+   "bvideo": {
+    "sent": 3664,
+    "lost_pct": 9.252183406113538,
+    "late_pct": 0.7096069868995634,
+    "lol_pct": 9.9617903930131,
+    "delivered_mbps": 3.4647208,
+    "offered_mbps": 3.837764
+   },
+   "tcp": {
+    "sent": 1647,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 1.8261936,
+    "offered_mbps": 1.8261936
+   },
+   "igame": {
+    "sent": 2201,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 1.7566384,
+    "offered_mbps": 1.7566384
+   },
+   "be": {
+    "sent": 1811,
+    "lost_pct": 10.60187741579238,
+    "late_pct": 59.80121479845389,
+    "lol_pct": 70.40309221424627,
+    "delivered_mbps": 1.7951472,
+    "offered_mbps": 2.0080368
+   },
+   "gaming_heavy": {
+    "sent": 2175,
+    "lost_pct": 8.183908045977011,
+    "late_pct": 2.6206896551724137,
+    "lol_pct": 10.804597701149426,
+    "delivered_mbps": 1.8458903999999998,
+    "offered_mbps": 2.0432568
+   },
+   "score7": -11.269386906089064,
+   "sla": -22.253877381217812,
+   "score": -22.253877381217812,
+   "voice_violation": false,
+   "running": null,
+   "installs": 0
+  },
+  {
+   "t": 73.0,
+   "period": 0,
+   "label": "rho1.0",
+   "rho": 1.0,
+   "settle": false,
+   "ptt": {
+    "sent": 500,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.1144,
+    "offered_mbps": 0.1144
+   },
+   "voice": {
+    "sent": 2000,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.4576,
+    "offered_mbps": 0.4576
+   },
+   "gaming": {
+    "sent": 3883,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 3.3604312000000003,
+    "offered_mbps": 3.3604312000000003
+   },
+   "cvideo": {
+    "sent": 4499,
+    "lost_pct": 0.33340742387197153,
+    "late_pct": 0.04445432318292954,
+    "lol_pct": 0.3778617470549011,
+    "delivered_mbps": 4.6844888,
+    "offered_mbps": 4.7011208
+   },
+   "bvideo": {
+    "sent": 3787,
+    "lost_pct": 2.3765513599155006,
+    "late_pct": 0.2112490097702667,
+    "lol_pct": 2.587800369685767,
+    "delivered_mbps": 3.8767712000000003,
+    "offered_mbps": 3.976368
+   },
+   "tcp": {
+    "sent": 1791,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 1.9858608,
+    "offered_mbps": 1.9858608
+   },
+   "igame": {
+    "sent": 1732,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 1.1900256,
+    "offered_mbps": 1.1900256
+   },
+   "be": {
+    "sent": 1872,
+    "lost_pct": 1.0683760683760684,
+    "late_pct": 38.995726495726494,
+    "lol_pct": 40.06410256410256,
+    "delivered_mbps": 2.0534976,
+    "offered_mbps": 2.0756736
+   },
+   "gaming_heavy": {
+    "sent": 1235,
+    "lost_pct": 0.728744939271255,
+    "late_pct": 0.0,
+    "lol_pct": 0.728744939271255,
+    "delivered_mbps": 1.0131944,
+    "offered_mbps": 1.0231736
+   },
+   "score7": -2.9656621167406683,
+   "sla": -0.5931324233481337,
+   "score": -0.5931324233481337,
+   "voice_violation": false,
+   "running": null,
+   "installs": 0
+  },
+  {
+   "t": 83.0,
+   "period": 0,
+   "label": "rho1.0",
+   "rho": 1.0,
+   "settle": false,
+   "ptt": {
+    "sent": 500,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.1144,
+    "offered_mbps": 0.1144
+   },
+   "voice": {
+    "sent": 2000,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.4576,
+    "offered_mbps": 0.4576
+   },
+   "gaming": {
+    "sent": 4345,
+    "lost_pct": 0.0,
+    "late_pct": 0.06904487917146145,
+    "lol_pct": 0.06904487917146145,
+    "delivered_mbps": 3.9200488,
+    "offered_mbps": 3.9200488
+   },
+   "cvideo": {
+    "sent": 4726,
+    "lost_pct": 1.0579771476936097,
+    "late_pct": 0.14811680067710536,
+    "lol_pct": 1.2060939483707152,
+    "delivered_mbps": 4.90184,
+    "offered_mbps": 4.95728
+   },
+   "bvideo": {
+    "sent": 3602,
+    "lost_pct": 7.745696835091616,
+    "late_pct": 0.1943364797334814,
+    "lol_pct": 7.940033314825097,
+    "delivered_mbps": 3.456616,
+    "offered_mbps": 3.761304
+   },
+   "tcp": {
+    "sent": 1789,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 1.9836432,
+    "offered_mbps": 1.9836432
+   },
+   "igame": {
+    "sent": 1313,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.7004408000000001,
+    "offered_mbps": 0.7004408000000001
+   },
+   "be": {
+    "sent": 1767,
+    "lost_pct": 0.0,
+    "late_pct": 45.04810413129598,
+    "lol_pct": 45.04810413129598,
+    "delivered_mbps": 1.9592496000000001,
+    "offered_mbps": 1.9592496000000001
+   },
+   "gaming_heavy": {
+    "sent": 2302,
+    "lost_pct": 13.1624674196351,
+    "late_pct": 3.1711555169417895,
+    "lol_pct": 16.33362293657689,
+    "delivered_mbps": 1.8813168,
+    "offered_mbps": 2.2164968
+   },
+   "score7": -9.215172142367274,
+   "sla": -21.843034428473455,
+   "score": -21.843034428473455,
+   "voice_violation": false,
+   "running": null,
+   "installs": 0
+  },
+  {
+   "t": 93.0,
+   "period": 0,
+   "label": "rho1.0",
+   "rho": 1.0,
+   "settle": false,
+   "ptt": {
+    "sent": 500,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.1144,
+    "offered_mbps": 0.1144
+   },
+   "voice": {
+    "sent": 2000,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.4576,
+    "offered_mbps": 0.4576
+   },
+   "gaming": {
+    "sent": 4411,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 4.0609896,
+    "offered_mbps": 4.0609896
+   },
+   "cvideo": {
+    "sent": 4604,
+    "lost_pct": 3.2797567332754127,
+    "late_pct": 0.3475238922675934,
+    "lol_pct": 3.627280625543006,
+    "delivered_mbps": 4.653791200000001,
+    "offered_mbps": 4.82122
+   },
+   "bvideo": {
+    "sent": 3783,
+    "lost_pct": 17.04996034892942,
+    "late_pct": 0.5286809410520751,
+    "lol_pct": 17.578641289981498,
+    "delivered_mbps": 3.2639672,
+    "offered_mbps": 3.9631336
+   },
+   "tcp": {
+    "sent": 1777,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 1.9703376000000001,
+    "offered_mbps": 1.9703376000000001
+   },
+   "igame": {
+    "sent": 2277,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 1.84888,
+    "offered_mbps": 1.84888
+   },
+   "be": {
+    "sent": 1864,
+    "lost_pct": 36.1587982832618,
+    "late_pct": 49.94635193133047,
+    "lol_pct": 86.10515021459227,
+    "delivered_mbps": 1.319472,
+    "offered_mbps": 2.0668032
+   },
+   "gaming_heavy": {
+    "sent": 2478,
+    "lost_pct": 9.24132364810331,
+    "late_pct": 2.9459241323648104,
+    "lol_pct": 12.18724778046812,
+    "delivered_mbps": 2.2172608,
+    "offered_mbps": 2.471176
+   },
+   "score7": -21.205921915524502,
+   "sla": -54.2411843831049,
+   "score": -54.2411843831049,
+   "voice_violation": false,
+   "running": null,
+   "installs": 0
+  },
+  {
+   "t": 103.0,
+   "period": 0,
+   "label": "rho1.0",
+   "rho": 1.0,
+   "settle": false,
+   "ptt": {
+    "sent": 500,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.1144,
+    "offered_mbps": 0.1144
+   },
+   "voice": {
+    "sent": 2000,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.4576,
+    "offered_mbps": 0.4576
+   },
+   "gaming": {
+    "sent": 5004,
+    "lost_pct": 0.0,
+    "late_pct": 0.05995203836930456,
+    "lol_pct": 0.05995203836930456,
+    "delivered_mbps": 4.709912,
+    "offered_mbps": 4.709912
+   },
+   "cvideo": {
+    "sent": 4602,
+    "lost_pct": 6.888309430682312,
+    "late_pct": 0.9343763581051716,
+    "lol_pct": 7.822685788787484,
+    "delivered_mbps": 4.4618704000000005,
+    "offered_mbps": 4.81336
+   },
+   "bvideo": {
+    "sent": 3812,
+    "lost_pct": 36.46379853095488,
+    "late_pct": 0.7082896117523609,
+    "lol_pct": 37.17208814270724,
+    "delivered_mbps": 2.4802072,
+    "offered_mbps": 3.9878496
+   },
+   "tcp": {
+    "sent": 1718,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 1.9049184,
+    "offered_mbps": 1.9049184
+   },
+   "igame": {
+    "sent": 3154,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 2.8630032,
+    "offered_mbps": 2.8630032
+   },
+   "be": {
+    "sent": 1794,
+    "lost_pct": 100.0,
+    "late_pct": 0.0,
+    "lol_pct": 100.0,
+    "delivered_mbps": 0.0,
+    "offered_mbps": 1.9891872
+   },
+   "gaming_heavy": {
+    "sent": 3431,
+    "lost_pct": 27.980180705333723,
+    "late_pct": 8.452346254736229,
+    "lol_pct": 36.43252696006995,
+    "delivered_mbps": 2.4833136000000002,
+    "offered_mbps": 3.5475792000000004
+   },
+   "score7": -45.05472596986402,
+   "sla": -59.0109451939728,
+   "score": -59.0109451939728,
+   "voice_violation": false,
+   "running": null,
+   "installs": 0
+  },
+  {
+   "t": 113.0,
+   "period": 0,
+   "label": "rho1.0",
+   "rho": 1.0,
+   "settle": false,
+   "ptt": {
+    "sent": 500,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.1144,
+    "offered_mbps": 0.1144
+   },
+   "voice": {
+    "sent": 2000,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.4576,
+    "offered_mbps": 0.4576
+   },
+   "gaming": {
+    "sent": 4605,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 4.31752,
+    "offered_mbps": 4.31752
+   },
+   "cvideo": {
+    "sent": 4640,
+    "lost_pct": 6.487068965517241,
+    "late_pct": 0.6681034482758621,
+    "lol_pct": 7.155172413793103,
+    "delivered_mbps": 4.528672,
+    "offered_mbps": 4.8624208
+   },
+   "bvideo": {
+    "sent": 3789,
+    "lost_pct": 35.65584586962259,
+    "late_pct": 0.9501187648456056,
+    "lol_pct": 36.6059646344682,
+    "delivered_mbps": 2.4969343999999998,
+    "offered_mbps": 3.9618488
+   },
+   "tcp": {
+    "sent": 1782,
+    "lost_pct": 0.05611672278338945,
+    "late_pct": 0.1122334455667789,
+    "lol_pct": 0.16835016835016836,
+    "delivered_mbps": 1.9747728,
+    "offered_mbps": 1.9758816000000001
+   },
+   "igame": {
+    "sent": 2894,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 2.4943608,
+    "offered_mbps": 2.4943608
+   },
+   "be": {
+    "sent": 1798,
+    "lost_pct": 100.0,
+    "late_pct": 0.0,
+    "lol_pct": 100.0,
+    "delivered_mbps": 0.0,
+    "offered_mbps": 1.9936224
+   },
+   "gaming_heavy": {
+    "sent": 3630,
+    "lost_pct": 16.694214876033058,
+    "late_pct": 5.482093663911845,
+    "lol_pct": 22.176308539944902,
+    "delivered_mbps": 3.0933056,
+    "offered_mbps": 3.7652384
+   },
+   "score7": -43.92948721661147,
+   "sla": -58.7858974433223,
+   "score": -58.7858974433223,
+   "voice_violation": false,
+   "running": null,
+   "installs": 0
+  },
+  {
+   "t": 123.0,
+   "period": 0,
+   "label": "rho1.0",
+   "rho": 1.0,
+   "settle": false,
+   "ptt": {
+    "sent": 500,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.1144,
+    "offered_mbps": 0.1144
+   },
+   "voice": {
+    "sent": 2000,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.4576,
+    "offered_mbps": 0.4576
+   },
+   "gaming": {
+    "sent": 4843,
+    "lost_pct": 0.18583522609952507,
+    "late_pct": 0.22713194301053066,
+    "lol_pct": 0.41296716911005577,
+    "delivered_mbps": 4.5005136,
+    "offered_mbps": 4.5104928
+   },
+   "cvideo": {
+    "sent": 4564,
+    "lost_pct": 7.887817703768624,
+    "late_pct": 0.8545135845749343,
+    "lol_pct": 8.742331288343559,
+    "delivered_mbps": 4.3884904,
+    "offered_mbps": 4.787658400000001
+   },
+   "bvideo": {
+    "sent": 3697,
+    "lost_pct": 36.78658371652691,
+    "late_pct": 1.1090073032188261,
+    "lol_pct": 37.89559101974574,
+    "delivered_mbps": 2.384528,
+    "offered_mbps": 3.8640087999999997
+   },
+   "tcp": {
+    "sent": 1752,
+    "lost_pct": 0.1141552511415525,
+    "late_pct": 0.0,
+    "lol_pct": 0.1141552511415525,
+    "delivered_mbps": 1.9404,
+    "offered_mbps": 1.9426176000000002
+   },
+   "igame": {
+    "sent": 3399,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 3.125964,
+    "offered_mbps": 3.125964
+   },
+   "be": {
+    "sent": 1756,
+    "lost_pct": 100.0,
+    "late_pct": 0.0,
+    "lol_pct": 100.0,
+    "delivered_mbps": 0.0,
+    "offered_mbps": 1.9470528
+   },
+   "gaming_heavy": {
+    "sent": 4078,
+    "lost_pct": 36.145169200588526,
+    "late_pct": 7.282981853849926,
+    "lol_pct": 43.42815105443845,
+    "delivered_mbps": 2.5955672,
+    "offered_mbps": 4.2277904
+   },
+   "score7": -47.1650447283409,
+   "sla": -59.43300894566818,
+   "score": -59.43300894566818,
+   "voice_violation": false,
+   "running": null,
+   "installs": 0
+  },
+  {
+   "t": 133.0,
+   "period": 0,
+   "label": "rho1.0",
+   "rho": 1.0,
+   "settle": false,
+   "ptt": {
+    "sent": 500,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.1144,
+    "offered_mbps": 0.1144
+   },
+   "voice": {
+    "sent": 2000,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.4576,
+    "offered_mbps": 0.4576
+   },
+   "gaming": {
+    "sent": 5325,
+    "lost_pct": 0.056338028169014086,
+    "late_pct": 0.20657276995305165,
+    "lol_pct": 0.26291079812206575,
+    "delivered_mbps": 5.089320799999999,
+    "offered_mbps": 5.0926472
+   },
+   "cvideo": {
+    "sent": 4676,
+    "lost_pct": 5.966638152266895,
+    "late_pct": 0.6843455945252352,
+    "lol_pct": 6.6509837467921304,
+    "delivered_mbps": 4.5911376,
+    "offered_mbps": 4.900492799999999
+   },
+   "bvideo": {
+    "sent": 3861,
+    "lost_pct": 33.074333074333076,
+    "late_pct": 1.2173012173012172,
+    "lol_pct": 34.29163429163429,
+    "delivered_mbps": 2.6506872,
+    "offered_mbps": 4.0394368
+   },
+   "tcp": {
+    "sent": 1721,
+    "lost_pct": 0.40674026728646134,
+    "late_pct": 0.11621150493898896,
+    "lol_pct": 0.5229517722254503,
+    "delivered_mbps": 1.9004832,
+    "offered_mbps": 1.9082448
+   },
+   "igame": {
+    "sent": 2262,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 1.7780144,
+    "offered_mbps": 1.7780144
+   },
+   "be": {
+    "sent": 1776,
+    "lost_pct": 100.0,
+    "late_pct": 0.0,
+    "lol_pct": 100.0,
+    "delivered_mbps": 0.0,
+    "offered_mbps": 1.9692288
+   },
+   "gaming_heavy": {
+    "sent": 4103,
+    "lost_pct": 30.27053375578845,
+    "late_pct": 7.6773092858883745,
+    "lol_pct": 37.94784304167682,
+    "delivered_mbps": 2.8640192,
+    "offered_mbps": 4.235642400000001
+   },
+   "score7": -41.72848060877393,
+   "sla": -58.345696121754784,
+   "score": -58.345696121754784,
+   "voice_violation": false,
+   "running": null,
+   "installs": 0
+  },
+  {
+   "t": 143.0,
+   "period": 0,
+   "label": "rho1.0",
+   "rho": 1.0,
+   "settle": false,
+   "ptt": {
+    "sent": 500,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.1144,
+    "offered_mbps": 0.1144
+   },
+   "voice": {
+    "sent": 2000,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.4576,
+    "offered_mbps": 0.4576
+   },
+   "gaming": {
+    "sent": 5445,
+    "lost_pct": 0.0,
+    "late_pct": 0.018365472910927456,
+    "lol_pct": 0.018365472910927456,
+    "delivered_mbps": 5.170864,
+    "offered_mbps": 5.170864
+   },
+   "cvideo": {
+    "sent": 4696,
+    "lost_pct": 4.386712095400341,
+    "late_pct": 0.6601362862010222,
+    "lol_pct": 5.046848381601363,
+    "delivered_mbps": 4.697281599999999,
+    "offered_mbps": 4.9256944
+   },
+   "bvideo": {
+    "sent": 3722,
+    "lost_pct": 28.828586781300377,
+    "late_pct": 0.8597528210639441,
+    "lol_pct": 29.68833960236432,
+    "delivered_mbps": 2.7228904,
+    "offered_mbps": 3.8890464
+   },
+   "tcp": {
+    "sent": 1720,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 1.907136,
+    "offered_mbps": 1.907136
+   },
+   "igame": {
+    "sent": 1705,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 1.3165951999999999,
+    "offered_mbps": 1.3165951999999999
+   },
+   "be": {
+    "sent": 1805,
+    "lost_pct": 100.0,
+    "late_pct": 0.0,
+    "lol_pct": 100.0,
+    "delivered_mbps": 0.0,
+    "offered_mbps": 2.001384
+   },
+   "gaming_heavy": {
+    "sent": 4084,
+    "lost_pct": 26.46914789422135,
+    "late_pct": 8.12928501469148,
+    "lol_pct": 34.598432908912834,
+    "delivered_mbps": 3.0446672,
+    "offered_mbps": 4.24328
+   },
+   "score7": -34.75355345687661,
+   "sla": -56.95071069137532,
+   "score": -56.95071069137532,
+   "voice_violation": false,
+   "running": null,
+   "installs": 0
+  },
+  {
+   "t": 153.0,
+   "period": 0,
+   "label": "rho1.0",
+   "rho": 1.0,
+   "settle": false,
+   "ptt": {
+    "sent": 500,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.1144,
+    "offered_mbps": 0.1144
+   },
+   "voice": {
+    "sent": 2000,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.4576,
+    "offered_mbps": 0.4576
+   },
+   "gaming": {
+    "sent": 5367,
+    "lost_pct": 0.9875163033351966,
+    "late_pct": 0.689398174026458,
+    "lol_pct": 1.6769144773616547,
+    "delivered_mbps": 4.9822448,
+    "offered_mbps": 5.0410112
+   },
+   "cvideo": {
+    "sent": 4627,
+    "lost_pct": 12.383834017722066,
+    "late_pct": 0.9509401339961098,
+    "lol_pct": 13.334774151718175,
+    "delivered_mbps": 4.224524,
+    "offered_mbps": 4.8598664000000005
+   },
+   "bvideo": {
+    "sent": 3768,
+    "lost_pct": 42.8343949044586,
+    "late_pct": 0.9023354564755839,
+    "lol_pct": 43.73673036093418,
+    "delivered_mbps": 2.1947167999999997,
+    "offered_mbps": 3.9441336000000002
+   },
+   "tcp": {
+    "sent": 1667,
+    "lost_pct": 1.0197960407918416,
+    "late_pct": 0.41991601679664065,
+    "lol_pct": 1.4397120575884823,
+    "delivered_mbps": 1.82952,
+    "offered_mbps": 1.8483696
+   },
+   "igame": {
+    "sent": 4257,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 4.1374264,
+    "offered_mbps": 4.1374264
+   },
+   "be": {
+    "sent": 1798,
+    "lost_pct": 100.0,
+    "late_pct": 0.0,
+    "lol_pct": 100.0,
+    "delivered_mbps": 0.0,
+    "offered_mbps": 1.9936224
+   },
+   "gaming_heavy": {
+    "sent": 4048,
+    "lost_pct": 58.794466403162055,
+    "late_pct": 8.25098814229249,
+    "lol_pct": 67.04545454545455,
+    "delivered_mbps": 1.6019136,
+    "offered_mbps": 4.2297088
+   },
+   "score7": -60.18813104760249,
+   "sla": -62.037626209520496,
+   "score": -62.037626209520496,
+   "voice_violation": false,
+   "running": null,
+   "installs": 0
+  },
+  {
+   "t": 163.0,
+   "period": 0,
+   "label": "rho1.0",
+   "rho": 1.0,
+   "settle": false,
+   "ptt": {
+    "sent": 500,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.1144,
+    "offered_mbps": 0.1144
+   },
+   "voice": {
+    "sent": 2000,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.4576,
+    "offered_mbps": 0.4576
+   },
+   "gaming": {
+    "sent": 5686,
+    "lost_pct": 1.6355962011959198,
+    "late_pct": 1.5828350334154062,
+    "lol_pct": 3.218431234611326,
+    "delivered_mbps": 5.305761599999999,
+    "offered_mbps": 5.40888
+   },
+   "cvideo": {
+    "sent": 4492,
+    "lost_pct": 11.709706144256456,
+    "late_pct": 0.9349955476402493,
+    "lol_pct": 12.644701691896705,
+    "delivered_mbps": 4.1099816,
+    "offered_mbps": 4.693210400000001
+   },
+   "bvideo": {
+    "sent": 3817,
+    "lost_pct": 43.83023316740896,
+    "late_pct": 1.1003405816085932,
+    "lol_pct": 44.930573749017555,
+    "delivered_mbps": 2.1640888,
+    "offered_mbps": 3.9825984
+   },
+   "tcp": {
+    "sent": 1792,
+    "lost_pct": 2.34375,
+    "late_pct": 0.5580357142857143,
+    "lol_pct": 2.9017857142857144,
+    "delivered_mbps": 1.9404,
+    "offered_mbps": 1.9869696000000001
+   },
+   "igame": {
+    "sent": 4395,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 4.335412,
+    "offered_mbps": 4.335412
+   },
+   "be": {
+    "sent": 1893,
+    "lost_pct": 100.0,
+    "late_pct": 0.0,
+    "lol_pct": 100.0,
+    "delivered_mbps": 0.0,
+    "offered_mbps": 2.0989584
+   },
+   "gaming_heavy": {
+    "sent": 3893,
+    "lost_pct": 67.9681479578731,
+    "late_pct": 8.939121500128437,
+    "lol_pct": 76.90726945800154,
+    "delivered_mbps": 1.129768,
+    "offered_mbps": 4.0417984
+   },
+   "score7": -63.6954923898113,
+   "sla": -112.73909847796226,
+   "score": -112.73909847796226,
+   "voice_violation": false,
+   "running": null,
+   "installs": 0
+  },
+  {
+   "t": 173.0,
+   "period": 0,
+   "label": "rho1.0",
+   "rho": 1.0,
+   "settle": false,
+   "ptt": {
+    "sent": 500,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.1144,
+    "offered_mbps": 0.1144
+   },
+   "voice": {
+    "sent": 2000,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.4576,
+    "offered_mbps": 0.4576
+   },
+   "gaming": {
+    "sent": 5065,
+    "lost_pct": 1.4215202369200395,
+    "late_pct": 1.2043435340572557,
+    "lol_pct": 2.625863770977295,
+    "delivered_mbps": 4.6310696,
+    "offered_mbps": 4.710903200000001
+   },
+   "cvideo": {
+    "sent": 4701,
+    "lost_pct": 10.040416932567538,
+    "late_pct": 0.872154860667943,
+    "lol_pct": 10.912571793235482,
+    "delivered_mbps": 4.409156,
+    "offered_mbps": 4.9325095999999995
+   },
+   "bvideo": {
+    "sent": 3568,
+    "lost_pct": 27.41031390134529,
+    "late_pct": 0.7567264573991032,
+    "lol_pct": 28.167040358744394,
+    "delivered_mbps": 2.648444,
+    "offered_mbps": 3.7090472
+   },
+   "tcp": {
+    "sent": 1758,
+    "lost_pct": 0.3981797497155859,
+    "late_pct": 0.05688282138794084,
+    "lol_pct": 0.4550625711035267,
+    "delivered_mbps": 1.9415088,
+    "offered_mbps": 1.9492703999999998
+   },
+   "igame": {
+    "sent": 4506,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 4.4482935999999995,
+    "offered_mbps": 4.4482935999999995
+   },
+   "be": {
+    "sent": 1846,
+    "lost_pct": 100.0,
+    "late_pct": 0.0,
+    "lol_pct": 100.0,
+    "delivered_mbps": 0.0,
+    "offered_mbps": 2.0468448
+   },
+   "gaming_heavy": {
+    "sent": 2571,
+    "lost_pct": 65.69428238039673,
+    "late_pct": 7.895760404511863,
+    "lol_pct": 73.59004278490859,
+    "delivered_mbps": 0.6574871999999999,
+    "offered_mbps": 2.5104767999999997
+   },
+   "score7": -42.160538494060695,
+   "sla": -108.43210769881213,
+   "score": -108.43210769881213,
+   "voice_violation": false,
+   "running": null,
+   "installs": 0
+  },
+  {
+   "t": 183.0,
+   "period": 0,
+   "label": "rho1.0",
+   "rho": 1.0,
+   "settle": false,
+   "ptt": {
+    "sent": 500,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.1144,
+    "offered_mbps": 0.1144
+   },
+   "voice": {
+    "sent": 2000,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.4576,
+    "offered_mbps": 0.4576
+   },
+   "gaming": {
+    "sent": 4493,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 4.1205336,
+    "offered_mbps": 4.1205336
+   },
+   "cvideo": {
+    "sent": 4630,
+    "lost_pct": 5.745140388768898,
+    "late_pct": 0.4319654427645788,
+    "lol_pct": 6.177105831533478,
+    "delivered_mbps": 4.578693599999999,
+    "offered_mbps": 4.8736344
+   },
+   "bvideo": {
+    "sent": 3762,
+    "lost_pct": 28.149920255183414,
+    "late_pct": 1.036682615629984,
+    "lol_pct": 29.1866028708134,
+    "delivered_mbps": 2.7828168,
+    "offered_mbps": 3.9398896
+   },
+   "tcp": {
+    "sent": 1782,
+    "lost_pct": 0.1122334455667789,
+    "late_pct": 0.0,
+    "lol_pct": 0.1122334455667789,
+    "delivered_mbps": 1.973664,
+    "offered_mbps": 1.9758816000000001
+   },
+   "igame": {
+    "sent": 4202,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 4.090616,
+    "offered_mbps": 4.090616
+   },
+   "be": {
+    "sent": 1841,
+    "lost_pct": 100.0,
+    "late_pct": 0.0,
+    "lol_pct": 100.0,
+    "delivered_mbps": 0.0,
+    "offered_mbps": 2.0413008
+   },
+   "gaming_heavy": {
+    "sent": 1421,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 1.268796,
+    "offered_mbps": 1.268796
+   },
+   "score7": -35.475942147913656,
+   "sla": -57.095188429582734,
+   "score": -57.095188429582734,
+   "voice_violation": false,
+   "running": null,
+   "installs": 0
+  },
+  {
+   "t": 193.0,
+   "period": 0,
+   "label": "rho1.0",
+   "rho": 1.0,
+   "settle": false,
+   "ptt": {
+    "sent": 500,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.1144,
+    "offered_mbps": 0.1144
+   },
+   "voice": {
+    "sent": 2000,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.4576,
+    "offered_mbps": 0.4576
+   },
+   "gaming": {
+    "sent": 4491,
+    "lost_pct": 0.3562680917390336,
+    "late_pct": 0.22266755733689603,
+    "lol_pct": 0.5789356490759296,
+    "delivered_mbps": 4.1241408,
+    "offered_mbps": 4.1418816000000005
+   },
+   "cvideo": {
+    "sent": 4656,
+    "lost_pct": 11.855670103092784,
+    "late_pct": 0.9020618556701031,
+    "lol_pct": 12.757731958762887,
+    "delivered_mbps": 4.2711512,
+    "offered_mbps": 4.8832088
+   },
+   "bvideo": {
+    "sent": 3654,
+    "lost_pct": 35.57744937055282,
+    "late_pct": 0.9578544061302682,
+    "lol_pct": 36.53530377668309,
+    "delivered_mbps": 2.4013232,
+    "offered_mbps": 3.8182704
+   },
+   "tcp": {
+    "sent": 1823,
+    "lost_pct": 1.6456390565002743,
+    "late_pct": 0.603400987383434,
+    "lol_pct": 2.249040043883708,
+    "delivered_mbps": 1.9880783999999998,
+    "offered_mbps": 2.0213424
+   },
+   "igame": {
+    "sent": 4536,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 4.4948768,
+    "offered_mbps": 4.4948768
+   },
+   "be": {
+    "sent": 1781,
+    "lost_pct": 100.0,
+    "late_pct": 0.0,
+    "lol_pct": 100.0,
+    "delivered_mbps": 0.0,
+    "offered_mbps": 1.9747728
+   },
+   "gaming_heavy": {
+    "sent": 2896,
+    "lost_pct": 39.53729281767956,
+    "late_pct": 6.077348066298343,
+    "lol_pct": 45.6146408839779,
+    "delivered_mbps": 1.6381856000000001,
+    "offered_mbps": 2.9052928
+   },
+   "score7": -52.121011428405616,
+   "sla": -60.424202285681126,
+   "score": -60.424202285681126,
+   "voice_violation": false,
+   "running": null,
+   "installs": 0
+  },
+  {
+   "t": 203.0,
+   "period": 0,
+   "label": "rho1.0",
+   "rho": 1.0,
+   "settle": false,
+   "ptt": {
+    "sent": 500,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.1144,
+    "offered_mbps": 0.1144
+   },
+   "voice": {
+    "sent": 2000,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.4576,
+    "offered_mbps": 0.4576
+   },
+   "gaming": {
+    "sent": 5195,
+    "lost_pct": 1.174205967276227,
+    "late_pct": 1.231953801732435,
+    "lol_pct": 2.4061597690086622,
+    "delivered_mbps": 4.945001599999999,
+    "offered_mbps": 5.0126384
+   },
+   "cvideo": {
+    "sent": 4559,
+    "lost_pct": 12.546611098925203,
+    "late_pct": 1.2283395481465234,
+    "lol_pct": 13.774950647071726,
+    "delivered_mbps": 4.133396,
+    "offered_mbps": 4.767629599999999
+   },
+   "bvideo": {
+    "sent": 3686,
+    "lost_pct": 42.59359739555073,
+    "late_pct": 1.3022246337493217,
+    "lol_pct": 43.89582202930006,
+    "delivered_mbps": 2.1548208,
+    "offered_mbps": 3.8571288
+   },
+   "tcp": {
+    "sent": 1724,
+    "lost_pct": 0.4060324825986079,
+    "late_pct": 0.058004640371229696,
+    "lol_pct": 0.46403712296983757,
+    "delivered_mbps": 1.9038096,
+    "offered_mbps": 1.9115712
+   },
+   "igame": {
+    "sent": 4401,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 4.3285072,
+    "offered_mbps": 4.3285072
+   },
+   "be": {
+    "sent": 1821,
+    "lost_pct": 100.0,
+    "late_pct": 0.0,
+    "lol_pct": 100.0,
+    "delivered_mbps": 0.0,
+    "offered_mbps": 2.0191248
+   },
+   "gaming_heavy": {
+    "sent": 4027,
+    "lost_pct": 59.94536876086417,
+    "late_pct": 8.989322075987086,
+    "lol_pct": 68.93469083685126,
+    "delivered_mbps": 1.5132272,
+    "offered_mbps": 4.1735976
+   },
+   "score7": -60.540969568350285,
+   "sla": -112.10819391367005,
+   "score": -112.10819391367005,
+   "voice_violation": false,
+   "running": null,
+   "installs": 0
+  },
+  {
+   "t": 213.0,
+   "period": 0,
+   "label": "rho1.0",
+   "rho": 1.0,
+   "settle": false,
+   "ptt": {
+    "sent": 500,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.1144,
+    "offered_mbps": 0.1144
+   },
+   "voice": {
+    "sent": 2000,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.4576,
+    "offered_mbps": 0.4576
+   },
+   "gaming": {
+    "sent": 5205,
+    "lost_pct": 0.6532180595581172,
+    "late_pct": 0.44188280499519694,
+    "lol_pct": 1.095100864553314,
+    "delivered_mbps": 4.890988,
+    "offered_mbps": 4.928687200000001
+   },
+   "cvideo": {
+    "sent": 4577,
+    "lost_pct": 12.977933143980774,
+    "late_pct": 0.9831767533318768,
+    "lol_pct": 13.96110989731265,
+    "delivered_mbps": 4.134636,
+    "offered_mbps": 4.7932632
+   },
+   "bvideo": {
+    "sent": 3748,
+    "lost_pct": 43.729989327641405,
+    "late_pct": 1.0138740661686232,
+    "lol_pct": 44.74386339381003,
+    "delivered_mbps": 2.1375416,
+    "offered_mbps": 3.9195472000000002
+   },
+   "tcp": {
+    "sent": 1864,
+    "lost_pct": 2.736051502145923,
+    "late_pct": 0.5364806866952789,
+    "lol_pct": 3.272532188841202,
+    "delivered_mbps": 2.0102544,
+    "offered_mbps": 2.0668032
+   },
+   "igame": {
+    "sent": 4339,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 4.286752,
+    "offered_mbps": 4.286752
+   },
+   "be": {
+    "sent": 1812,
+    "lost_pct": 100.0,
+    "late_pct": 0.0,
+    "lol_pct": 100.0,
+    "delivered_mbps": 0.0,
+    "offered_mbps": 2.0091456
+   },
+   "gaming_heavy": {
+    "sent": 4083,
+    "lost_pct": 60.225324516287046,
+    "late_pct": 7.347538574577516,
+    "lol_pct": 67.57286309086456,
+    "delivered_mbps": 1.526508,
+    "offered_mbps": 4.2494128
+   },
+   "score7": -63.0726063445172,
+   "sla": -62.61452126890344,
+   "score": -62.61452126890344,
+   "voice_violation": false,
+   "running": null,
+   "installs": 0
+  },
+  {
+   "t": 223.0,
+   "period": 0,
+   "label": "rho1.0",
+   "rho": 1.0,
+   "settle": false,
+   "ptt": {
+    "sent": 500,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.1144,
+    "offered_mbps": 0.1144
+   },
+   "voice": {
+    "sent": 2000,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.4576,
+    "offered_mbps": 0.4576
+   },
+   "gaming": {
+    "sent": 5237,
+    "lost_pct": 0.6492266564827192,
+    "late_pct": 0.9165552797403094,
+    "lol_pct": 1.5657819362230285,
+    "delivered_mbps": 4.869852,
+    "offered_mbps": 4.9075512
+   },
+   "cvideo": {
+    "sent": 4623,
+    "lost_pct": 12.892061431970582,
+    "late_pct": 1.2329656067488644,
+    "lol_pct": 14.125027038719447,
+    "delivered_mbps": 4.183588,
+    "offered_mbps": 4.8444328
+   },
+   "bvideo": {
+    "sent": 3726,
+    "lost_pct": 43.31723027375201,
+    "late_pct": 1.1540526033279657,
+    "lol_pct": 44.47128287707998,
+    "delivered_mbps": 2.1523008,
+    "offered_mbps": 3.9031696
+   },
+   "tcp": {
+    "sent": 1800,
+    "lost_pct": 2.2222222222222223,
+    "late_pct": 0.5,
+    "lol_pct": 2.7222222222222223,
+    "delivered_mbps": 1.951488,
+    "offered_mbps": 1.99584
+   },
+   "igame": {
+    "sent": 4315,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 4.2346064000000005,
+    "offered_mbps": 4.2346064000000005
+   },
+   "be": {
+    "sent": 1806,
+    "lost_pct": 100.0,
+    "late_pct": 0.0,
+    "lol_pct": 100.0,
+    "delivered_mbps": 0.0,
+    "offered_mbps": 2.0024928
+   },
+   "gaming_heavy": {
+    "sent": 4043,
+    "lost_pct": 58.718773188226564,
+    "late_pct": 8.33539450902795,
+    "lol_pct": 67.05416769725451,
+    "delivered_mbps": 1.585372,
+    "offered_mbps": 4.2048096
+   },
+   "score7": -62.88431407424468,
+   "sla": -62.57686281484894,
+   "score": -62.57686281484894,
+   "voice_violation": false,
+   "running": null,
+   "installs": 0
+  },
+  {
+   "t": 233.0,
+   "period": 0,
+   "label": "rho1.0",
+   "rho": 1.0,
+   "settle": false,
+   "ptt": {
+    "sent": 500,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.1144,
+    "offered_mbps": 0.1144
+   },
+   "voice": {
+    "sent": 2000,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.4576,
+    "offered_mbps": 0.4576
+   },
+   "gaming": {
+    "sent": 5445,
+    "lost_pct": 0.8448117539026629,
+    "late_pct": 1.0101010101010102,
+    "lol_pct": 1.854912764003673,
+    "delivered_mbps": 5.0969584,
+    "offered_mbps": 5.1479632
+   },
+   "cvideo": {
+    "sent": 4636,
+    "lost_pct": 13.546160483175152,
+    "late_pct": 1.0785159620362381,
+    "lol_pct": 14.624676445211389,
+    "delivered_mbps": 4.1629976,
+    "offered_mbps": 4.859324
+   },
+   "bvideo": {
+    "sent": 3746,
+    "lost_pct": 44.07367859049653,
+    "late_pct": 1.2546716497597437,
+    "lol_pct": 45.32835024025627,
+    "delivered_mbps": 2.1334424,
+    "offered_mbps": 3.9209816
+   },
+   "tcp": {
+    "sent": 1689,
+    "lost_pct": 0.11841326228537596,
+    "late_pct": 0.0,
+    "lol_pct": 0.11841326228537596,
+    "delivered_mbps": 1.8705456,
+    "offered_mbps": 1.8727631999999999
+   },
+   "igame": {
+    "sent": 4510,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 4.4242064,
+    "offered_mbps": 4.4242064
+   },
+   "be": {
+    "sent": 1712,
+    "lost_pct": 100.0,
+    "late_pct": 0.0,
+    "lol_pct": 100.0,
+    "delivered_mbps": 0.0,
+    "offered_mbps": 1.8982656
+   },
+   "gaming_heavy": {
+    "sent": 4062,
+    "lost_pct": 65.3126538650911,
+    "late_pct": 9.15805022156573,
+    "lol_pct": 74.47070408665682,
+    "delivered_mbps": 1.3037328000000001,
+    "offered_mbps": 4.2325016
+   },
+   "score7": -61.92635271175671,
+   "sla": -62.38527054235134,
+   "score": -62.38527054235134,
+   "voice_violation": false,
+   "running": null,
+   "installs": 0
+  },
+  {
+   "t": 243.0,
+   "period": 0,
+   "label": "rho1.0",
+   "rho": 1.0,
+   "settle": false,
+   "ptt": {
+    "sent": 500,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.1144,
+    "offered_mbps": 0.1144
+   },
+   "voice": {
+    "sent": 2000,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.4576,
+    "offered_mbps": 0.4576
+   },
+   "gaming": {
+    "sent": 5409,
+    "lost_pct": 1.035311517840636,
+    "late_pct": 0.7949713440562026,
+    "lol_pct": 1.8302828618968385,
+    "delivered_mbps": 5.0180096,
+    "offered_mbps": 5.0801024
+   },
+   "cvideo": {
+    "sent": 4676,
+    "lost_pct": 13.751069289991445,
+    "late_pct": 1.1976047904191616,
+    "lol_pct": 14.948674080410607,
+    "delivered_mbps": 4.1857248,
+    "offered_mbps": 4.8986832
+   },
+   "bvideo": {
+    "sent": 3642,
+    "lost_pct": 41.4332784184514,
+    "late_pct": 0.9060955518945635,
+    "lol_pct": 42.33937397034597,
+    "delivered_mbps": 2.162988,
+    "offered_mbps": 3.801456
+   },
+   "tcp": {
+    "sent": 1714,
+    "lost_pct": 0.7584597432905484,
+    "late_pct": 0.058343057176196034,
+    "lol_pct": 0.8168028004667445,
+    "delivered_mbps": 1.8860688,
+    "offered_mbps": 1.9004832
+   },
+   "igame": {
+    "sent": 4506,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 4.424306400000001,
+    "offered_mbps": 4.424306400000001
+   },
+   "be": {
+    "sent": 1800,
+    "lost_pct": 100.0,
+    "late_pct": 0.0,
+    "lol_pct": 100.0,
+    "delivered_mbps": 0.0,
+    "offered_mbps": 1.99584
+   },
+   "gaming_heavy": {
+    "sent": 3815,
+    "lost_pct": 63.46002621231979,
+    "late_pct": 8.283093053735255,
+    "lol_pct": 71.74311926605505,
+    "delivered_mbps": 1.2731496,
+    "offered_mbps": 3.9486944
+   },
+   "score7": -59.93513371312016,
+   "sla": -61.98702674262403,
+   "score": -61.98702674262403,
+   "voice_violation": false,
+   "running": null,
+   "installs": 0
+  },
+  {
+   "t": 253.0,
+   "period": 0,
+   "label": "rho1.0",
+   "rho": 1.0,
+   "settle": false,
+   "ptt": {
+    "sent": 500,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.1144,
+    "offered_mbps": 0.1144
+   },
+   "voice": {
+    "sent": 2000,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.4576,
+    "offered_mbps": 0.4576
+   },
+   "gaming": {
+    "sent": 5630,
+    "lost_pct": 1.4387211367673178,
+    "late_pct": 1.2078152753108349,
+    "lol_pct": 2.6465364120781527,
+    "delivered_mbps": 5.3352784,
+    "offered_mbps": 5.4250912
+   },
+   "cvideo": {
+    "sent": 4719,
+    "lost_pct": 12.905276541640179,
+    "late_pct": 1.1231193049374868,
+    "lol_pct": 14.028395846577665,
+    "delivered_mbps": 4.2827304,
+    "offered_mbps": 4.957989599999999
+   },
+   "bvideo": {
+    "sent": 3816,
+    "lost_pct": 41.95492662473794,
+    "late_pct": 1.0482180293501049,
+    "lol_pct": 43.003144654088054,
+    "delivered_mbps": 2.2533824,
+    "offered_mbps": 3.9929872000000004
+   },
+   "tcp": {
+    "sent": 1755,
+    "lost_pct": 1.1396011396011396,
+    "late_pct": 0.2849002849002849,
+    "lol_pct": 1.4245014245014245,
+    "delivered_mbps": 1.923768,
+    "offered_mbps": 1.945944
+   },
+   "igame": {
+    "sent": 3927,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 3.7554504,
+    "offered_mbps": 3.7554504
+   },
+   "be": {
+    "sent": 1765,
+    "lost_pct": 100.0,
+    "late_pct": 0.0,
+    "lol_pct": 100.0,
+    "delivered_mbps": 0.0,
+    "offered_mbps": 1.957032
+   },
+   "gaming_heavy": {
+    "sent": 4069,
+    "lost_pct": 62.52150405505038,
+    "late_pct": 8.773654460555418,
+    "lol_pct": 71.2951585156058,
+    "delivered_mbps": 1.4064488,
+    "offered_mbps": 4.208650400000001
+   },
+   "score7": -61.1025783372453,
+   "sla": -112.22051566744906,
+   "score": -112.22051566744906,
+   "voice_violation": false,
+   "running": null,
+   "installs": 0
+  },
+  {
+   "t": 263.0,
+   "period": 0,
+   "label": "rho1.0",
+   "rho": 1.0,
+   "settle": false,
+   "ptt": {
+    "sent": 500,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.1144,
+    "offered_mbps": 0.1144
+   },
+   "voice": {
+    "sent": 2000,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.4576,
+    "offered_mbps": 0.4576
+   },
+   "gaming": {
+    "sent": 5474,
+    "lost_pct": 0.2009499451954695,
+    "late_pct": 0.2922908293752284,
+    "lol_pct": 0.49324077457069787,
+    "delivered_mbps": 5.11108,
+    "offered_mbps": 5.1232768
+   },
+   "cvideo": {
+    "sent": 4569,
+    "lost_pct": 6.369008535784635,
+    "late_pct": 0.9411249726417159,
+    "lol_pct": 7.310133508426351,
+    "delivered_mbps": 4.466585599999999,
+    "offered_mbps": 4.789246400000001
+   },
+   "bvideo": {
+    "sent": 3790,
+    "lost_pct": 37.54617414248021,
+    "late_pct": 1.1609498680738786,
+    "lol_pct": 38.70712401055409,
+    "delivered_mbps": 2.4183,
+    "offered_mbps": 3.9574528
+   },
+   "tcp": {
+    "sent": 1773,
+    "lost_pct": 0.6204173716864072,
+    "late_pct": 0.1692047377326565,
+    "lol_pct": 0.7896221094190637,
+    "delivered_mbps": 1.9537056000000002,
+    "offered_mbps": 1.9659023999999998
+   },
+   "igame": {
+    "sent": 3044,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 2.8335824,
+    "offered_mbps": 2.8335824
+   },
+   "be": {
+    "sent": 1791,
+    "lost_pct": 100.0,
+    "late_pct": 0.0,
+    "lol_pct": 100.0,
+    "delivered_mbps": 0.0,
+    "offered_mbps": 1.9858608
+   },
+   "gaming_heavy": {
+    "sent": 4065,
+    "lost_pct": 46.22386223862239,
+    "late_pct": 9.52029520295203,
+    "lol_pct": 55.744157441574416,
+    "delivered_mbps": 2.144116,
+    "offered_mbps": 4.2265432
+   },
+   "score7": -47.3001204029702,
+   "sla": -59.46002408059404,
+   "score": -59.46002408059404,
+   "voice_violation": false,
+   "running": null,
+   "installs": 0
+  },
+  {
+   "t": 273.0,
+   "period": 0,
+   "label": "rho1.0",
+   "rho": 1.0,
+   "settle": false,
+   "ptt": {
+    "sent": 500,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.1144,
+    "offered_mbps": 0.1144
+   },
+   "voice": {
+    "sent": 2000,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.4576,
+    "offered_mbps": 0.4576
+   },
+   "gaming": {
+    "sent": 4926,
+    "lost_pct": 0.1421031262687779,
+    "late_pct": 0.4060089321965083,
+    "lol_pct": 0.5481120584652862,
+    "delivered_mbps": 4.5330792,
+    "offered_mbps": 4.5408408
+   },
+   "cvideo": {
+    "sent": 4669,
+    "lost_pct": 12.743628185907047,
+    "late_pct": 1.0494752623688155,
+    "lol_pct": 13.793103448275861,
+    "delivered_mbps": 4.2400184,
+    "offered_mbps": 4.8997544
+   },
+   "bvideo": {
+    "sent": 3548,
+    "lost_pct": 38.528748590755356,
+    "late_pct": 1.0710259301014655,
+    "lol_pct": 39.59977452085682,
+    "delivered_mbps": 2.2183232000000004,
+    "offered_mbps": 3.6913088
+   },
+   "tcp": {
+    "sent": 1820,
+    "lost_pct": 1.978021978021978,
+    "late_pct": 0.27472527472527475,
+    "lol_pct": 2.2527472527472527,
+    "delivered_mbps": 1.9780992,
+    "offered_mbps": 2.018016
+   },
+   "igame": {
+    "sent": 4043,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 3.8974064,
+    "offered_mbps": 3.8974064
+   },
+   "be": {
+    "sent": 1802,
+    "lost_pct": 100.0,
+    "late_pct": 0.0,
+    "lol_pct": 100.0,
+    "delivered_mbps": 0.0,
+    "offered_mbps": 1.9980576
+   },
+   "gaming_heavy": {
+    "sent": 4050,
+    "lost_pct": 47.135802469135804,
+    "late_pct": 8.17283950617284,
+    "lol_pct": 55.30864197530864,
+    "delivered_mbps": 2.0974687999999997,
+    "offered_mbps": 4.2093464
+   },
+   "score7": -56.19373728034522,
+   "sla": -61.23874745606904,
+   "score": -61.23874745606904,
+   "voice_violation": false,
+   "running": null,
+   "installs": 0
+  },
+  {
+   "t": 283.0,
+   "period": 0,
+   "label": "rho1.0",
+   "rho": 1.0,
+   "settle": false,
+   "ptt": {
+    "sent": 500,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.1144,
+    "offered_mbps": 0.1144
+   },
+   "voice": {
+    "sent": 2000,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.4576,
+    "offered_mbps": 0.4576
+   },
+   "gaming": {
+    "sent": 5619,
+    "lost_pct": 0.8542445274959958,
+    "late_pct": 0.8186510055169959,
+    "lol_pct": 1.6728955330129915,
+    "delivered_mbps": 5.2772128,
+    "offered_mbps": 5.3304352
+   },
+   "cvideo": {
+    "sent": 4657,
+    "lost_pct": 13.463603178011596,
+    "late_pct": 1.2883830792355593,
+    "lol_pct": 14.751986257247156,
+    "delivered_mbps": 4.2066016,
+    "offered_mbps": 4.9018192
+   },
+   "bvideo": {
+    "sent": 3682,
+    "lost_pct": 42.28680065181966,
+    "late_pct": 0.8690928843020098,
+    "lol_pct": 43.155893536121674,
+    "delivered_mbps": 2.1574063999999997,
+    "offered_mbps": 3.8408352000000003
+   },
+   "tcp": {
+    "sent": 1753,
+    "lost_pct": 0.9697661152310325,
+    "late_pct": 0.17113519680547631,
+    "lol_pct": 1.1409013120365088,
+    "delivered_mbps": 1.9248768,
+    "offered_mbps": 1.9437263999999999
+   },
+   "igame": {
+    "sent": 4365,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 4.221216,
+    "offered_mbps": 4.221216
+   },
+   "be": {
+    "sent": 1780,
+    "lost_pct": 100.0,
+    "late_pct": 0.0,
+    "lol_pct": 100.0,
+    "delivered_mbps": 0.0,
+    "offered_mbps": 1.973664
+   },
+   "gaming_heavy": {
+    "sent": 4085,
+    "lost_pct": 67.66217870257037,
+    "late_pct": 8.053855569155447,
+    "lol_pct": 75.71603427172583,
+    "delivered_mbps": 1.1956128000000001,
+    "offered_mbps": 4.248868
+   },
+   "score7": -60.72167663841834,
+   "sla": -62.14433532768367,
+   "score": -62.14433532768367,
+   "voice_violation": false,
+   "running": null,
+   "installs": 0
+  },
+  {
+   "t": 293.0,
+   "period": 0,
+   "label": "rho1.0",
+   "rho": 1.0,
+   "settle": false,
+   "ptt": {
+    "sent": 499,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.1141712,
+    "offered_mbps": 0.1141712
+   },
+   "voice": {
+    "sent": 1996,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 0.4566848,
+    "offered_mbps": 0.4566848
+   },
+   "gaming": {
+    "sent": 5526,
+    "lost_pct": 0.2714440825190011,
+    "late_pct": 0.3619254433586681,
+    "lol_pct": 0.6333695258776691,
+    "delivered_mbps": 5.2253688,
+    "offered_mbps": 5.2420008
+   },
+   "cvideo": {
+    "sent": 4692,
+    "lost_pct": 13.29923273657289,
+    "late_pct": 1.0230179028132993,
+    "lol_pct": 14.322250639386189,
+    "delivered_mbps": 4.2370488,
+    "offered_mbps": 4.92894
+   },
+   "bvideo": {
+    "sent": 3673,
+    "lost_pct": 41.818676830928396,
+    "late_pct": 0.871222433977675,
+    "lol_pct": 42.689899264906074,
+    "delivered_mbps": 2.1880072000000004,
+    "offered_mbps": 3.8449608
+   },
+   "tcp": {
+    "sent": 1747,
+    "lost_pct": 0.8586147681740126,
+    "late_pct": 0.11448196908986835,
+    "lol_pct": 0.9730967372638809,
+    "delivered_mbps": 1.9204416000000002,
+    "offered_mbps": 1.9370736000000002
+   },
+   "igame": {
+    "sent": 4203,
+    "lost_pct": 0.0,
+    "late_pct": 0.0,
+    "lol_pct": 0.0,
+    "delivered_mbps": 4.08124,
+    "offered_mbps": 4.08124
+   },
+   "be": {
+    "sent": 1820,
+    "lost_pct": 89.23076923076923,
+    "late_pct": 10.76923076923077,
+    "lol_pct": 100.0,
+    "delivered_mbps": 0.21732479999999998,
+    "offered_mbps": 2.018016
+   },
+   "gaming_heavy": {
+    "sent": 4057,
+    "lost_pct": 64.33325117081587,
+    "late_pct": 7.9122504313532165,
+    "lol_pct": 72.24550160216909,
+    "delivered_mbps": 1.3248624,
+    "offered_mbps": 4.209590400000001
+   },
+   "score7": -58.618616167433814,
+   "sla": -61.723723233486766,
+   "score": -61.723723233486766,
+   "voice_violation": false,
+   "running": null,
+   "installs": 0
+  }
+ ],
+ "baseline_ms": {
+  "min": -34.651439499999995,
+  "max": -24.776981
+ },
+ "n_reinstall": 0,
+ "n_inplace": 0,
+ "n_policy_switches": 0,
+ "meter_done": true,
+ "sent": {
+  "1": [
+   14999,
+   14999,
+   106
+  ],
+  "2": [
+   14999,
+   14999,
+   1188
+  ],
+  "3": [
+   14999,
+   14999,
+   1105
+  ],
+  "4": [
+   14999,
+   14999,
+   1209
+  ],
+  "5": [
+   14999,
+   14999,
+   1347
+  ],
+  "6": [
+   86095,
+   86095,
+   400
+  ],
+  "7": [
+   47097,
+   47097,
+   739
+  ],
+  "8": [
+   46997,
+   46997,
+   159
+  ],
+  "9": [
+   47099,
+   47099,
+   864
+  ],
+  "10": [
+   69499,
+   69499,
+   1151
+  ],
+  "11": [
+   69482,
+   69482,
+   274
+  ],
+  "12": [
+   55729,
+   55729,
+   1648
+  ],
+  "13": [
+   55765,
+   55765,
+   284
+  ],
+  "14": [
+   26251,
+   26251,
+   750
+  ],
+  "15": [
+   26345,
+   26345,
+   952
+  ],
+  "16": [
+   47373,
+   47373,
+   1088
+  ],
+  "17": [
+   47194,
+   47194,
+   486
+  ],
+  "18": [
+   17941,
+   17941,
+   1021
+  ],
+  "19": [
+   18128,
+   18128,
+   2676
+  ],
+  "20": [
+   18091,
+   18091,
+   787
+  ]
+ }
+}

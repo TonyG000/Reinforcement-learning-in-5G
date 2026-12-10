@@ -1,0 +1,101 @@
+distribution,arm,rho,n_windows,mean,ci_lo,ci_hi
+balanced,fixed,0.6,22,0.00,-0.03,0.03
+balanced,rule,0.6,22,0.01,-0.02,0.03
+balanced,RL-PCF,0.6,22,0.09,0.06,0.11
+balanced,RL-UPF,0.6,22,0.10,0.05,0.15
+balanced,fixed,0.8,22,34.61,26.04,45.43
+balanced,rule,0.8,22,22.93,15.75,30.83
+balanced,RL-PCF,0.8,22,17.07,11.72,21.33
+balanced,RL-UPF,0.8,22,14.22,5.18,21.65
+balanced,fixed,1.0,22,88.93,80.76,96.49
+balanced,rule,1.0,22,59.75,48.75,69.45
+balanced,RL-PCF,1.0,22,52.78,47.07,61.13
+balanced,RL-UPF,1.0,22,32.11,27.13,36.44
+balanced,fixed,1.2,22,111.53,102.77,119.37
+balanced,rule,1.2,22,99.25,88.60,111.83
+balanced,RL-PCF,1.2,22,82.95,75.16,90.46
+balanced,RL-UPF,1.2,22,60.94,52.97,66.49
+balanced,fixed,1.4,22,136.78,132.90,140.47
+balanced,rule,1.4,22,127.22,122.66,130.98
+balanced,RL-PCF,1.4,22,102.97,98.34,108.88
+balanced,RL-UPF,1.4,22,83.55,81.73,85.72
+gaming-heavy,fixed,0.6,22,0.00,-0.00,0.00
+gaming-heavy,rule,0.6,22,0.00,-0.00,0.00
+gaming-heavy,RL-PCF,0.6,22,0.00,-0.00,0.01
+gaming-heavy,RL-UPF,0.6,22,0.01,0.00,0.02
+gaming-heavy,fixed,0.8,22,0.00,-4.62,3.19
+gaming-heavy,rule,0.8,22,0.01,-4.62,3.19
+gaming-heavy,RL-PCF,0.8,22,9.77,1.36,20.80
+gaming-heavy,RL-UPF,0.8,22,7.91,4.70,11.85
+gaming-heavy,fixed,1.0,22,52.02,45.48,58.20
+gaming-heavy,rule,1.0,22,52.86,46.45,58.81
+gaming-heavy,RL-PCF,1.0,22,49.19,39.54,58.38
+gaming-heavy,RL-UPF,1.0,22,30.72,27.53,35.53
+gaming-heavy,fixed,1.2,22,103.39,96.58,112.75
+gaming-heavy,rule,1.2,22,109.56,104.52,117.51
+gaming-heavy,RL-PCF,1.2,22,110.18,101.11,116.58
+gaming-heavy,RL-UPF,1.2,22,77.79,69.59,83.22
+gaming-heavy,fixed,1.4,22,119.06,113.35,125.99
+gaming-heavy,rule,1.4,22,118.06,112.19,125.18
+gaming-heavy,RL-PCF,1.4,22,146.22,139.42,153.69
+gaming-heavy,RL-UPF,1.4,22,114.35,103.46,121.21
+video-heavy,fixed,0.6,22,0.01,-0.00,0.02
+video-heavy,rule,0.6,22,0.01,-0.00,0.02
+video-heavy,RL-PCF,0.6,22,0.01,-0.00,0.02
+video-heavy,RL-UPF,0.6,22,0.30,0.27,0.34
+video-heavy,fixed,0.8,22,0.15,-4.63,4.19
+video-heavy,rule,0.8,22,0.14,-4.63,4.19
+video-heavy,RL-PCF,0.8,22,18.99,7.90,32.04
+video-heavy,RL-UPF,0.8,22,14.30,10.64,17.30
+video-heavy,fixed,1.0,22,42.69,40.07,45.93
+video-heavy,rule,1.0,22,42.65,40.03,45.91
+video-heavy,RL-PCF,1.0,22,54.12,46.94,59.86
+video-heavy,RL-UPF,1.0,22,34.14,29.12,39.44
+video-heavy,fixed,1.2,22,63.54,61.44,65.27
+video-heavy,rule,1.2,22,63.40,61.29,65.12
+video-heavy,RL-PCF,1.2,22,103.55,98.55,109.66
+video-heavy,RL-UPF,1.2,22,74.85,72.79,76.60
+video-heavy,fixed,1.4,22,70.62,68.90,72.64
+video-heavy,rule,1.4,22,70.41,68.70,72.41
+video-heavy,RL-PCF,1.4,22,120.99,114.77,126.41
+video-heavy,RL-UPF,1.4,22,84.62,82.56,86.89
+voice-video,fixed,0.6,22,0.00,-0.00,0.00
+voice-video,rule,0.6,22,0.00,-0.00,0.00
+voice-video,RL-PCF,0.6,22,0.00,-0.00,0.00
+voice-video,RL-UPF,0.6,22,0.03,0.02,0.04
+voice-video,fixed,0.8,22,0.00,-0.30,0.44
+voice-video,rule,0.8,22,0.00,-0.30,0.44
+voice-video,RL-PCF,0.8,22,1.56,-0.09,3.48
+voice-video,RL-UPF,0.8,22,10.66,9.09,12.00
+voice-video,fixed,1.0,22,43.12,37.33,47.64
+voice-video,rule,1.0,22,45.86,41.16,50.23
+voice-video,RL-PCF,1.0,22,28.56,24.87,32.95
+voice-video,RL-UPF,1.0,22,20.44,15.96,25.67
+voice-video,fixed,1.2,22,65.06,61.41,68.65
+voice-video,rule,1.2,22,64.86,61.20,68.49
+voice-video,RL-PCF,1.2,22,65.90,60.07,71.82
+voice-video,RL-UPF,1.2,22,44.61,42.61,46.84
+voice-video,fixed,1.4,22,75.65,74.17,77.12
+voice-video,rule,1.4,22,74.96,73.58,76.36
+voice-video,RL-PCF,1.4,22,93.88,92.04,96.09
+voice-video,RL-UPF,1.4,22,77.74,76.05,79.34
+mean of four,fixed,0.6,88,0.00,-0.01,0.02
+mean of four,rule,0.6,88,0.00,-0.01,0.02
+mean of four,RL-PCF,0.6,88,0.02,0.00,0.04
+mean of four,RL-UPF,0.6,88,0.11,0.07,0.15
+mean of four,fixed,0.8,88,8.69,4.63,13.23
+mean of four,rule,0.8,88,5.77,3.08,8.50
+mean of four,RL-PCF,0.8,88,11.85,7.37,17.28
+mean of four,RL-UPF,0.8,88,11.77,7.93,15.00
+mean of four,fixed,1.0,88,56.69,51.03,62.48
+mean of four,rule,1.0,88,50.28,46.04,53.75
+mean of four,RL-PCF,1.0,88,46.16,42.09,50.87
+mean of four,RL-UPF,1.0,88,29.35,26.07,32.82
+mean of four,fixed,1.2,88,85.88,79.84,91.63
+mean of four,rule,1.2,88,84.27,79.05,90.13
+mean of four,RL-PCF,1.2,88,90.64,84.61,96.57
+mean of four,RL-UPF,1.2,88,64.55,59.40,69.39
+mean of four,fixed,1.4,88,100.53,94.07,106.79
+mean of four,rule,1.4,88,97.66,92.44,102.77
+mean of four,RL-PCF,1.4,88,116.02,108.82,123.78
+mean of four,RL-UPF,1.4,88,90.07,85.10,94.84

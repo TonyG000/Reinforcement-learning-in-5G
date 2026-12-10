@@ -1,0 +1,22 @@
+{
+ "seed": 0,
+ "shield": false,
+ "updates": 300,
+ "runs": 7200,
+ "test_picks": {
+  "p2-v4-g8-0.30": "4pc.RR-flow|RR|WFQ-pdb|FIFO|late|none",
+  "p2-v4-g8-0.60": "4pc.RR-flow|RR|WFQ-pdb|FIFO|late|none",
+  "p2-v4-g8-0.80": "4pc.RR-flow|RR|WFQ-pdb|FIFO|late|none",
+  "p2-v4-g8-0.95": "4pc.RR-flow|RR|WFQ-pdb|FIFO|late|none",
+  "p2-v4-g8-1.05": "4pc.RR-flow|RR|WFQ-pdb|FIFO|late|none",
+  "p2-v4-g8-0.80-h2": "4pc.RR-flow|RR|WFQ-pdb|FIFO|late|none",
+  "p2-v12-g6-0.60": "4pc.RR-flow|RR|WFQ-pdb|FIFO|late|none",
+  "p2-v14-g4-0.45": "4pc.RR-flow|RR|WFQ-pdb|FIFO|late|none",
+  "p2-v12-g6-0.80": "4pc.RR-flow|RR|WFQ-pdb|FIFO|late|none",
+  "p2-v10-g8-0.85-h4": "4pc.RR-flow|RR|WFQ-pdb|FIFO|late|none",
+  "p2-v8-g2-0.25": "4pc.RR-flow|RR|WFQ-pdb|FIFO|late|none",
+  "p2-v4-g8-0.90": "4pc.RR-flow|RR|WFQ-pdb|FIFO|late|none"
+ },
+ "seconds": 4583.84778213501,
+ "space": "v3-792"
+}

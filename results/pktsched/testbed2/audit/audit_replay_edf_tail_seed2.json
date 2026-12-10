@@ -1,0 +1,18 @@
+[
+ {
+  "cfg": "4pc.JSQB-flow|OHOL|EDF|FIFO|tail|flow",
+  "run": "audit13__g0.90__4pc.JSQB-flow_OHOL_EDF_FIFO_tail_flow__20261013_221513",
+  "checker_events": 47373,
+  "checker_mismatches": 0,
+  "checker_first_errors": "{}",
+  "arrivals": 23694,
+  "voice_arrivals": 2614,
+  "voice_drop_late_testbed": 0,
+  "voice_drop_late_sim_same_arrivals": 0,
+  "voice_decisions_agreeing": 2614,
+  "voice_delay_p50_tb": 1.629731,
+  "voice_delay_p50_sim": 1.6140844999998905,
+  "voice_in_last_10ms_tb": 0.0,
+  "voice_in_last_10ms_sim": 0.0
+ }
+]

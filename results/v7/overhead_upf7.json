@@ -1,0 +1,209 @@
+[
+ {
+  "rho": 0.8,
+  "condition": "no agent",
+  "arm": "fixed:1pf|OHOL|WFQ-pdb|FIFO|late|none",
+  "run": "live7_overhead_no_r0.8__r1__20261105_163404",
+  "score": -13.265612190118366,
+  "installs": 0,
+  "upf_millicores": {
+   "n": 64,
+   "mean": 59.84475382573642,
+   "p50": 63.14658593838794,
+   "p95": 70.9712850579343,
+   "max": 74.17268632923862
+  },
+  "rtt_half_ms": {
+   "n": 306,
+   "mean": 1.1264183006535948,
+   "p50": 1.1225,
+   "p95": 1.49125,
+   "max": 2.38
+  },
+  "ping_sent": 326
+ },
+ {
+  "rho": 0.8,
+  "condition": "telemetry only",
+  "arm": "fixed:1pf|OHOL|WFQ-pdb|FIFO|late|none",
+  "run": "live7_overhead_telemetry_r0.8__r1__20261105_163939",
+  "score": -13.26371321472513,
+  "installs": 0,
+  "upf_millicores": {
+   "n": 64,
+   "mean": 74.84595198475395,
+   "p50": 76.8056249741738,
+   "p95": 91.5032101299761,
+   "max": 95.44698598612922
+  },
+  "rtt_half_ms": {
+   "n": 306,
+   "mean": 1.0959803921568627,
+   "p50": 1.085,
+   "p95": 1.5550000000000002,
+   "max": 2.315
+  },
+  "ping_sent": 326
+ },
+ {
+  "rho": 0.8,
+  "condition": "DQN RL-UPF agent",
+  "arm": "dqn:results/v7/ppo/dqn_upf_seed0_best.zip",
+  "run": "live7_overhead_DQN_r0.8__r1__20261105_164515",
+  "score": -96.58071174261663,
+  "installs": 10,
+  "upf_millicores": {
+   "n": 64,
+   "mean": 72.96901410568088,
+   "p50": 76.52527865953749,
+   "p95": 86.39702731283515,
+   "max": 93.0476597319144
+  },
+  "rtt_half_ms": {
+   "n": 286,
+   "mean": 1.1232062937062937,
+   "p50": 1.0725,
+   "p95": 1.6800000000000002,
+   "max": 3.33
+  },
+  "ping_sent": 306
+ },
+ {
+  "rho": 1.0,
+  "condition": "no agent",
+  "arm": "fixed:1pf|OHOL|WFQ-pdb|FIFO|late|none",
+  "run": "live7_overhead_no_r1.0__r1__20261105_165049",
+  "score": -54.021293956252556,
+  "installs": 0,
+  "upf_millicores": {
+   "n": 64,
+   "mean": 61.52348079750044,
+   "p50": 64.97984412351082,
+   "p95": 73.44071009372382,
+   "max": 79.47779575001051
+  },
+  "rtt_half_ms": {
+   "n": 306,
+   "mean": 1.1626176470588234,
+   "p50": 1.155,
+   "p95": 1.58875,
+   "max": 2.215
+  },
+  "ping_sent": 326
+ },
+ {
+  "rho": 1.0,
+  "condition": "telemetry only",
+  "arm": "fixed:1pf|OHOL|WFQ-pdb|FIFO|late|none",
+  "run": "live7_overhead_telemetry_r1.0__r1__20261105_165624",
+  "score": -54.00027547548859,
+  "installs": 0,
+  "upf_millicores": {
+   "n": 64,
+   "mean": 74.76815074217907,
+   "p50": 79.28861954155903,
+   "p95": 90.65801697079179,
+   "max": 97.31091061035256
+  },
+  "rtt_half_ms": {
+   "n": 306,
+   "mean": 1.0955833333333334,
+   "p50": 1.105,
+   "p95": 1.455,
+   "max": 1.73
+  },
+  "ping_sent": 326
+ },
+ {
+  "rho": 1.0,
+  "condition": "DQN RL-UPF agent",
+  "arm": "dqn:results/v7/ppo/dqn_upf_seed0_best.zip",
+  "run": "live7_overhead_DQN_r1.0__r1__20261105_170159",
+  "score": -90.13519512132197,
+  "installs": 4,
+  "upf_millicores": {
+   "n": 64,
+   "mean": 75.46553657224091,
+   "p50": 79.36771426169291,
+   "p95": 90.2410945867802,
+   "max": 94.96996881316417
+  },
+  "rtt_half_ms": {
+   "n": 306,
+   "mean": 1.150408496732026,
+   "p50": 1.14,
+   "p95": 1.535,
+   "max": 2.125
+  },
+  "ping_sent": 326
+ },
+ {
+  "rho": 1.2,
+  "condition": "no agent",
+  "arm": "fixed:1pf|OHOL|WFQ-pdb|FIFO|late|none",
+  "run": "live7_overhead_no_r1.2__r1__20261105_170734",
+  "score": -104.00296077344777,
+  "installs": 0,
+  "upf_millicores": {
+   "n": 64,
+   "mean": 65.89498792361297,
+   "p50": 70.97698545115104,
+   "p95": 77.42699045879637,
+   "max": 78.87643287974743
+  },
+  "rtt_half_ms": {
+   "n": 306,
+   "mean": 1.145797385620915,
+   "p50": 1.1425,
+   "p95": 1.52,
+   "max": 2.355
+  },
+  "ping_sent": 326
+ },
+ {
+  "rho": 1.2,
+  "condition": "telemetry only",
+  "arm": "fixed:1pf|OHOL|WFQ-pdb|FIFO|late|none",
+  "run": "live7_overhead_telemetry_r1.2__r1__20261105_171309",
+  "score": -103.9336043483956,
+  "installs": 0,
+  "upf_millicores": {
+   "n": 64,
+   "mean": 79.91377550961002,
+   "p50": 83.84404658776185,
+   "p95": 94.45219469695209,
+   "max": 99.55845130764413
+  },
+  "rtt_half_ms": {
+   "n": 306,
+   "mean": 1.0854901960784313,
+   "p50": 1.0725,
+   "p95": 1.505,
+   "max": 1.945
+  },
+  "ping_sent": 326
+ },
+ {
+  "rho": 1.2,
+  "condition": "DQN RL-UPF agent",
+  "arm": "dqn:results/v7/ppo/dqn_upf_seed0_best.zip",
+  "run": "live7_overhead_DQN_r1.2__r1__20261105_171844",
+  "score": -117.07975795601831,
+  "installs": 1,
+  "upf_millicores": {
+   "n": 64,
+   "mean": 79.11578179207595,
+   "p50": 82.65636646570394,
+   "p95": 91.69146420735275,
+   "max": 99.21999355633888
+  },
+  "rtt_half_ms": {
+   "n": 306,
+   "mean": 1.0974019607843137,
+   "p50": 1.095,
+   "p95": 1.47875,
+   "max": 1.95
+  },
+  "ping_sent": 326
+ }
+]

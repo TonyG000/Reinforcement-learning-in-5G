@@ -1,0 +1,21 @@
+distribution,arm,n_windows,mean,ci_lo,ci_hi
+balanced,fixed,110,74.37,69.40,79.41
+balanced,rule,110,61.83,57.32,66.04
+balanced,RL-PCF,110,51.17,48.66,54.08
+balanced,RL-UPF,110,38.18,33.31,43.30
+gaming-heavy,fixed,110,54.89,52.15,58.05
+gaming-heavy,rule,110,56.10,53.16,59.53
+gaming-heavy,RL-PCF,110,63.07,58.62,67.30
+gaming-heavy,RL-UPF,110,46.16,41.57,50.22
+video-heavy,fixed,110,35.40,32.93,38.11
+video-heavy,rule,110,35.32,32.83,38.07
+video-heavy,RL-PCF,110,59.53,53.99,64.89
+video-heavy,RL-UPF,110,41.64,39.29,43.85
+voice-video,fixed,110,36.77,34.70,39.23
+voice-video,rule,110,37.14,34.85,39.81
+voice-video,RL-PCF,110,37.98,35.05,40.93
+voice-video,RL-UPF,110,30.69,27.24,33.95
+mean of four,fixed,440,50.36,47.92,52.81
+mean of four,rule,440,47.60,45.75,49.47
+mean of four,RL-PCF,440,52.94,50.50,55.56
+mean of four,RL-UPF,440,39.17,36.91,41.31

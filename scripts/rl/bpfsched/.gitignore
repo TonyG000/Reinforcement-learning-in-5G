@@ -1,0 +1,4 @@
+*.o
+loader
+psctl
+btf.txt

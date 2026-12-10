@@ -1,0 +1,110 @@
+{
+ "flow_voice": 13860,
+ "flow_gaming": 1855640,
+ "class_voice": 13860,
+ "class_gaming": 31461,
+ "link": 30415,
+ "frame": 13860.0,
+ "per_seed": [
+  {
+   "scn": "m2x",
+   "rep": 6,
+   "flow_gaming": 774282.6666666813
+  },
+  {
+   "scn": "m2x",
+   "rep": 7,
+   "flow_gaming": 774282.6666666813
+  },
+  {
+   "scn": "m2x",
+   "rep": 8,
+   "flow_gaming": 1290165.6666666968
+  },
+  {
+   "scn": "m2x",
+   "rep": 9,
+   "flow_gaming": 1290165.6666666968
+  },
+  {
+   "scn": "m2x",
+   "rep": 10,
+   "flow_gaming": 1290165.6666666968
+  },
+  {
+   "scn": "m2x",
+   "rep": 11,
+   "flow_gaming": 1290165.6666666968
+  },
+  {
+   "scn": "m2x",
+   "rep": 12,
+   "flow_gaming": 1546366.6666666837
+  },
+  {
+   "scn": "m2x",
+   "rep": 13,
+   "flow_gaming": 1546366.6666666837
+  },
+  {
+   "scn": "m2x",
+   "rep": 14,
+   "flow_gaming": 1546366.6666666837
+  },
+  {
+   "scn": "m2x",
+   "rep": 15,
+   "flow_gaming": 1546366.6666666837
+  },
+  {
+   "scn": "m4x",
+   "rep": 6,
+   "flow_gaming": 1546366.6666666837
+  },
+  {
+   "scn": "m4x",
+   "rep": 7,
+   "flow_gaming": 1546366.6666666837
+  },
+  {
+   "scn": "m4x",
+   "rep": 8,
+   "flow_gaming": 1546366.6666666837
+  },
+  {
+   "scn": "m4x",
+   "rep": 9,
+   "flow_gaming": 1546366.6666666837
+  },
+  {
+   "scn": "m4x",
+   "rep": 10,
+   "flow_gaming": 1546366.6666666837
+  },
+  {
+   "scn": "m4x",
+   "rep": 11,
+   "flow_gaming": 1546366.6666666837
+  },
+  {
+   "scn": "m4x",
+   "rep": 12,
+   "flow_gaming": 1546366.6666666837
+  },
+  {
+   "scn": "m4x",
+   "rep": 13,
+   "flow_gaming": 1546366.6666666837
+  },
+  {
+   "scn": "m4x",
+   "rep": 14,
+   "flow_gaming": 1546366.6666666837
+  },
+  {
+   "scn": "m4x",
+   "rep": 15,
+   "flow_gaming": 1546366.6666666837
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"model": "mix-voice-heavy-1.1", "seed": 0, "updates": 100, "timesteps": 6400, "final_cid": "4pc.RR-flow|OHOL|SP|FIFO|tail|flow", "converged": false, "stable_updates": 10, "seconds": 1257.6884841918945}

@@ -1,0 +1,5802 @@
+{
+  "S_5UE": {
+    "static": {
+      "agg": {
+        "voice": {
+          "thr_mbps": 0.04263719433929244,
+          "loss_frac": 0.6447098976109216,
+          "delay_ms": 43.4228,
+          "tx_mbps": 0.12,
+          "n": 1
+        },
+        "gaming": {
+          "thr_mbps": 2.8566438213056684,
+          "loss_frac": 0.7619455593129847,
+          "delay_ms": 44.4855,
+          "tx_mbps": 12.0,
+          "n": 2
+        },
+        "nongbr": {
+          "thr_mbps": 19.999859806673747,
+          "loss_frac": 0.0,
+          "delay_ms": 1.6737,
+          "tx_mbps": 20.0,
+          "n": 2
+        }
+      },
+      "per_rep_scores": [
+        {
+          "sla_maxmin": 0.28597357399717066,
+          "gaming_sat": 0.28597357399717066,
+          "voice_sat": 0.6143656671986314,
+          "log_utility": 0.6846094648145397,
+          "sla_maxmin_old": 0.28597357399717066,
+          "gaming_sat_old": 0.28597357399717066,
+          "voice_sat_old": 0.6143656671986314,
+          "score_concave": 0.5347649708022868,
+          "score_convex": 0.2869597550928159,
+          "sla_rate": 0.3333333333333333,
+          "per_flow_ok": {
+            "voice": false,
+            "gaming": false,
+            "nongbr": true
+          }
+        },
+        {
+          "sla_maxmin": 0.2859862050204479,
+          "gaming_sat": 0.2859862050204479,
+          "voice_sat": 0.5354332556315152,
+          "log_utility": 0.6605069891039407,
+          "sla_maxmin_old": 0.2859862050204479,
+          "gaming_sat_old": 0.2859862050204479,
+          "voice_sat_old": 0.5354332556315152,
+          "score_concave": 0.5347767805546982,
+          "score_convex": 0.28698191537638823,
+          "sla_rate": 0.3333333333333333,
+          "per_flow_ok": {
+            "voice": false,
+            "gaming": false,
+            "nongbr": true
+          }
+        },
+        {
+          "sla_maxmin": 0.2846868453079092,
+          "gaming_sat": 0.2846868453079092,
+          "voice_sat": 0.9407566624764153,
+          "log_utility": 0.77267865726908,
+          "sla_maxmin_old": 0.2846868453079092,
+          "gaming_sat_old": 0.2846868453079092,
+          "voice_sat_old": 0.9407566624764153,
+          "score_concave": 0.5335605357482028,
+          "score_convex": 0.2847009965619493,
+          "sla_rate": 0.3333333333333333,
+          "per_flow_ok": {
+            "voice": false,
+            "gaming": false,
+            "nongbr": true
+          }
+        },
+        {
+          "sla_maxmin": 0.2849026657972291,
+          "gaming_sat": 0.2849026657972291,
+          "voice_sat": 0.9044937014343156,
+          "log_utility": 0.7636888642819825,
+          "sla_maxmin_old": 0.2849026657972291,
+          "gaming_sat_old": 0.2849026657972291,
+          "voice_sat_old": 0.9044937014343156,
+          "score_concave": 0.5337627429834618,
+          "score_convex": 0.28508002926920006,
+          "sla_rate": 0.3333333333333333,
+          "per_flow_ok": {
+            "voice": false,
+            "gaming": false,
+            "nongbr": true
+          }
+        },
+        {
+          "sla_maxmin": 0.28677262053007724,
+          "gaming_sat": 0.28677262053007724,
+          "voice_sat": 0.3359815210163439,
+          "log_utility": 0.5938857324101596,
+          "sla_maxmin_old": 0.28677262053007724,
+          "gaming_sat_old": 0.28677262053007724,
+          "voice_sat_old": 0.3359815210163439,
+          "score_concave": 0.5355115503236856,
+          "score_convex": 0.28836114111520944,
+          "sla_rate": 0.3333333333333333,
+          "per_flow_ok": {
+            "voice": false,
+            "gaming": false,
+            "nongbr": true
+          }
+        }
+      ],
+      "score_stats": {
+        "sla_maxmin": {
+          "mean": 0.28566438213056683,
+          "std": 0.0008606904125612984,
+          "ci95": 0.0010685169723425318,
+          "n": 5
+        },
+        "gaming_sat": {
+          "mean": 0.28566438213056683,
+          "std": 0.0008606904125612984,
+          "ci95": 0.0010685169723425318,
+          "n": 5
+        },
+        "voice_sat": {
+          "mean": 0.6662061615514443,
+          "std": 0.25543895171625963,
+          "ci95": 0.31711850314908563,
+          "n": 5
+        },
+        "log_utility": {
+          "mean": 0.6950739415759405,
+          "std": 0.07462226991159934,
+          "ci95": 0.09264093192114023,
+          "n": 5
+        },
+        "score_concave": {
+          "mean": 0.534475316082467,
+          "std": 0.0008051623390328951,
+          "ci95": 0.0009995808158097584,
+          "n": 5
+        },
+        "score_convex": {
+          "mean": 0.28641676748311257,
+          "std": 0.0015104267123235632,
+          "ci95": 0.001875141809462546,
+          "n": 5
+        },
+        "sla_rate": {
+          "mean": 0.3333333333333333,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 5
+        },
+        "sla_maxmin_old": {
+          "mean": 0.28566438213056683,
+          "std": 0.0008606904125612984,
+          "ci95": 0.0010685169723425318,
+          "n": 5
+        },
+        "gaming_sat_old": {
+          "mean": 0.28566438213056683,
+          "std": 0.0008606904125612984,
+          "ci95": 0.0010685169723425318,
+          "n": 5
+        },
+        "voice_sat_old": {
+          "mean": 0.6662061615514443,
+          "std": 0.25543895171625963,
+          "ci95": 0.31711850314908563,
+          "n": 5
+        }
+      },
+      "kpi_stats": {
+        "voice": {
+          "thr_mbps": {
+            "mean": 0.04263719433929244,
+            "std": 0.016348092909840614,
+            "ci95": 0.020295584201541476,
+            "n": 5
+          },
+          "loss_frac": {
+            "mean": 0.6447098976109216,
+            "std": 0.13622432220232128,
+            "ci95": 0.16911772014036608,
+            "n": 5
+          },
+          "delay_ms": {
+            "mean": 43.4228,
+            "std": 1.3825618250190488,
+            "ci95": 1.7164020346752806,
+            "n": 5
+          }
+        },
+        "gaming": {
+          "thr_mbps": {
+            "mean": 2.8566438213056684,
+            "std": 0.008606904125612944,
+            "ci95": 0.010685169723425269,
+            "n": 5
+          },
+          "loss_frac": {
+            "mean": 0.7619455593129847,
+            "std": 0.000717167675406612,
+            "ci95": 0.000890338525913147,
+            "n": 5
+          },
+          "delay_ms": {
+            "mean": 44.4855,
+            "std": 0.8667090053760822,
+            "ci95": 1.07598884431689,
+            "n": 5
+          }
+        },
+        "nongbr": {
+          "thr_mbps": {
+            "mean": 19.999859806673747,
+            "std": 6.579313996317791e-05,
+            "ci95": 8.167987662968937e-05,
+            "n": 5
+          },
+          "loss_frac": {
+            "mean": 0.0,
+            "std": 0.0,
+            "ci95": 0.0,
+            "n": 5
+          },
+          "delay_ms": {
+            "mean": 1.6737,
+            "std": 0.040088339950663965,
+            "ci95": 0.04976826859596384,
+            "n": 5
+          }
+        }
+      },
+      "link_util_stats": {
+        "mean": 1.0002566438330527,
+        "std": 2.2482025538938598e-05,
+        "ci95": 2.7910646511684332e-05,
+        "n": 5
+      },
+      "manifest": {
+        "label": "S_5UE",
+        "policy": "static",
+        "policy_def": "PCF never acts: best-effort reduction 1.0 (provisioned MBR)",
+        "model": null,
+        "mix": {
+          "voice": 1,
+          "gaming": 2,
+          "nongbr": 2
+        },
+        "tx_per_ue_mbps": {
+          "voice": 0.12,
+          "gaming": 12.0,
+          "nongbr": 20.0
+        },
+        "capacity_mbps": 53.43,
+        "rho": 1.2,
+        "gbr_share": 0.375495945102932,
+        "nominal_rho": 1.2,
+        "sweep": "S",
+        "value": 5,
+        "plan_section": "stress",
+        "point": {
+          "sweep": "S",
+          "value": 5,
+          "mix": [
+            1,
+            2,
+            2
+          ],
+          "tx": {
+            "voice": 0.12,
+            "gaming": 12.0,
+            "nongbr": 20.0
+          },
+          "capacity_mbps": 53.43333333333334,
+          "rho": 1.2,
+          "gbr_share": 0.375495945102932,
+          "label": "S_5UE",
+          "plan_section": "stress",
+          "duty": {
+            "voice": 1.0,
+            "gaming": 1.0,
+            "nongbr": 1.0
+          },
+          "bursty_gaming_flows": 0,
+          "on_rate": {},
+          "note": "system scale: per-UE rate shrinks with N so rho stays at the anchor; GBR flows are judged against min(tx, GBR)",
+          "aggregate_tx_mbps": 64.12,
+          "gbr_sum_mbps": 20.064,
+          "feasible": true,
+          "mbr_mbps": {
+            "voice": 0.128,
+            "gaming": 20.0,
+            "nongbr": 20.0
+          },
+          "heuristic_can_bind": true,
+          "baseline_mix": [
+            1,
+            2,
+            2
+          ],
+          "gbr_mbps": {
+            "voice": 0.064,
+            "gaming": 10.0,
+            "nongbr": 0.0
+          },
+          "tx_baseline_mbps": {
+            "voice": 0.12,
+            "gaming": 12.0,
+            "nongbr": 20.0
+          },
+          "pdb_ms": {
+            "voice": 100.0,
+            "gaming": 50.0
+          },
+          "fiveqi": {
+            "voice": 1,
+            "gaming": 3,
+            "nongbr": 9
+          },
+          "anchor_rho": 1.2,
+          "anchor_capacity_mbps": 53.433
+        },
+        "dur_s": 60,
+        "tail_s": 0,
+        "reps_good": 5,
+        "reps_attempted": 5,
+        "tc_verified": true,
+        "tunnels": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "qfi_map": {
+          "1": "default",
+          "2": "voice",
+          "3": "gaming",
+          "4": "nongbr"
+        },
+        "images": {
+          "mlflow": "fatemehshafieiardestani/my-fastapi-mlflow-app:latest",
+          "nwdaf-database": "mongo:latest",
+          "nwdaf-engine-bot-detection": "fatemehshafieiardestani/nwdaf-engine-bot-detection:latest",
+          "nwdaf-engine-congestion": "fatemehshafieiardestani/nwdaf-engine-congestion:latest",
+          "nwdaf-nbi-events": "fatemehshafieiardestani/oai-nwdaf-nbi-events:latest",
+          "nwdaf-sbi": "fatemehshafieiardestani/oai-nwdaf-sbi:upf_qos_1",
+          "oai-nwdaf-nbi-gateway": "kong:latest",
+          "open5gs-amf": "ghcr.io/niloysh/open5gs:v2.7.0",
+          "open5gs-ausf": "ghcr.io/niloysh/open5gs:v2.7.0",
+          "open5gs-bsf": "ghcr.io/niloysh/open5gs:v2.7.0",
+          "open5gs-nrf": "ghcr.io/niloysh/open5gs:v2.7.0",
+          "open5gs-nssf": "ghcr.io/niloysh/open5gs:v2.7.0",
+          "open5gs-pcf": "ghcr.io/alyelaswad/open5gs:pcf_policy_rl_v15",
+          "open5gs-scp": "ghcr.io/niloysh/open5gs:v2.7.0",
+          "open5gs-smf2": "ghcr.io/alyelaswad/open5gs:pcf_policy_rl_v14",
+          "open5gs-udm": "ghcr.io/niloysh/open5gs:v2.7.0",
+          "open5gs-udr": "ghcr.io/niloysh/open5gs:v2.7.0",
+          "open5gs-upf2": "ghcr.io/alyelaswad/open5gs:pcf_policy_rl_v14",
+          "postgresql": "postgres:13",
+          "rl-policy-server": "ghcr.io/alyelaswad/rl-policy-server:v2",
+          "ueransim-gnb": "ghcr.io/niloysh/ueransim:v3.2.6",
+          "ueransim-ue1": "ghcr.io/fatemeshafiee/ueransim:v3.2.6",
+          "upf-subscriber": "fatemehshafieiardestani/test_upf:qos_flow_3"
+        },
+        "git_rev": "7503f81",
+        "pdb_ms": {
+          "voice": 100.0,
+          "gaming": 50.0
+        },
+        "gbr_mbps": {
+          "voice": 0.064,
+          "gaming": 10.0
+        },
+        "be_mbr_mbps": 20.0,
+        "queue": {
+          "design": "strict2",
+          "weights": null,
+          "limits_total_pkts": {
+            "gbr": 128,
+            "be": 1500
+          },
+          "flows": {
+            "voice": 1,
+            "gaming": 2,
+            "be": 2
+          }
+        },
+        "tx_per_ue_list_mbps": {
+          "voice": [
+            0.12
+          ],
+          "gaming": [
+            12.0,
+            12.0
+          ],
+          "nongbr": [
+            20.0,
+            20.0
+          ]
+        },
+        "heuristic_can_bind": true,
+        "nwdaf_inputs": {
+          "cong_mean": {
+            "mean": 7.25,
+            "std": 0.5,
+            "ci95": 0.7955,
+            "n": 4
+          },
+          "conf_mean": {
+            "mean": 100.0,
+            "std": 0.0,
+            "ci95": 0.0,
+            "n": 4
+          },
+          "frac_conf_gt40": {
+            "mean": 1.0,
+            "std": 0.0,
+            "ci95": 0.0,
+            "n": 4
+          },
+          "per_rep": [
+            {
+              "cong": {
+                "mean": 8.0,
+                "std": 0.0,
+                "ci95": 0.0,
+                "n": 2
+              },
+              "conf": {
+                "mean": 100.0,
+                "std": 0.0,
+                "ci95": 0.0,
+                "n": 2
+              },
+              "frac_conf_gt40": 1.0
+            },
+            {
+              "cong": {
+                "mean": 7.0,
+                "std": 0.0,
+                "ci95": 0.0,
+                "n": 3
+              },
+              "conf": {
+                "mean": 100.0,
+                "std": 0.0,
+                "ci95": 0.0,
+                "n": 3
+              },
+              "frac_conf_gt40": 1.0
+            },
+            {
+              "cong": {
+                "mean": NaN,
+                "std": NaN,
+                "ci95": NaN,
+                "n": 0
+              },
+              "conf": {
+                "mean": NaN,
+                "std": NaN,
+                "ci95": NaN,
+                "n": 0
+              },
+              "frac_conf_gt40": NaN
+            },
+            {
+              "cong": {
+                "mean": 7.0,
+                "std": 0.0,
+                "ci95": 0.0,
+                "n": 3
+              },
+              "conf": {
+                "mean": 100.0,
+                "std": 0.0,
+                "ci95": 0.0,
+                "n": 3
+              },
+              "frac_conf_gt40": 1.0
+            },
+            {
+              "cong": {
+                "mean": 7.0,
+                "std": 0.0,
+                "ci95": 0.0,
+                "n": 3
+              },
+              "conf": {
+                "mean": 100.0,
+                "std": 0.0,
+                "ci95": 0.0,
+                "n": 3
+              },
+              "frac_conf_gt40": 1.0
+            }
+          ]
+        },
+        "margin": "delivered / min(transmission rate, target) (plan \u00a73.3); *_old = delivered / target",
+        "timestamp_utc": "2026-09-17T13:37:50Z"
+      },
+      "sla_maxmin_old": 0.28566438213056683,
+      "gaming_sat_old": 0.28566438213056683,
+      "voice_sat_old": 0.6662061615514443,
+      "sla_maxmin": 0.28566438213056683,
+      "gaming_sat": 0.28566438213056683,
+      "voice_sat": 0.6662061615514443,
+      "log_utility": 0.699693666565825,
+      "score_concave": 0.5344758012581737,
+      "score_convex": 0.28641722205015685,
+      "sla_rate": 0.3333333333333333,
+      "per_flow_ok": {
+        "voice": false,
+        "gaming": false,
+        "nongbr": true
+      },
+      "reps": 5,
+      "applied_reduction": 1.0,
+      "agent_frac": 0.8,
+      "qer_config": {
+        "voice": {
+          "qfi": 1,
+          "gbr_dl_mbps": 0.064,
+          "mbr_dl_mbps": 0.128,
+          "effective_mbr_dl_mbps": 0.128
+        },
+        "gaming": {
+          "qfi": 3,
+          "gbr_dl_mbps": 10.0,
+          "mbr_dl_mbps": 20.0,
+          "effective_mbr_dl_mbps": 20.0
+        },
+        "nongbr": {
+          "qfi": 9,
+          "gbr_dl_mbps": 0.0,
+          "mbr_dl_mbps": 20.0,
+          "effective_mbr_dl_mbps": 20.0
+        }
+      },
+      "per_rep": [
+        {
+          "voice": {
+            "thr_mbps": 0.03931940270071241,
+            "loss_frac": 0.6723549488054608,
+            "delay_ms": 44.1195,
+            "n": 1,
+            "tx_mbps": 0.12
+          },
+          "gaming": {
+            "thr_mbps": 2.8597357399717067,
+            "loss_frac": 0.7616885961169798,
+            "delay_ms": 45.0105,
+            "n": 2,
+            "tx_mbps": 12.0
+          },
+          "nongbr": {
+            "thr_mbps": 19.999849573061677,
+            "loss_frac": 0.0,
+            "delay_ms": 1.6195,
+            "n": 2,
+            "tx_mbps": 20.0
+          }
+        },
+        {
+          "voice": {
+            "thr_mbps": 0.03426772836041698,
+            "loss_frac": 0.714448236632537,
+            "delay_ms": 41.445,
+            "n": 1,
+            "tx_mbps": 0.12
+          },
+          "gaming": {
+            "thr_mbps": 2.8598620502044794,
+            "loss_frac": 0.7616772189702544,
+            "delay_ms": 43.8875,
+            "n": 2,
+            "tx_mbps": 12.0
+          },
+          "nongbr": {
+            "thr_mbps": 19.999825410658122,
+            "loss_frac": 0.0,
+            "delay_ms": 1.7,
+            "n": 2,
+            "tx_mbps": 20.0
+          }
+        },
+        {
+          "voice": {
+            "thr_mbps": 0.06020842639849058,
+            "loss_frac": 0.49829351535836175,
+            "delay_ms": 44.6905,
+            "n": 1,
+            "tx_mbps": 0.12
+          },
+          "gaming": {
+            "thr_mbps": 2.846868453079092,
+            "loss_frac": 0.7627596878057661,
+            "delay_ms": 45.7645,
+            "n": 2,
+            "tx_mbps": 12.0
+          },
+          "nongbr": {
+            "thr_mbps": 19.999781243379733,
+            "loss_frac": 0.0,
+            "delay_ms": 1.724,
+            "n": 2,
+            "tx_mbps": 20.0
+          }
+        },
+        {
+          "voice": {
+            "thr_mbps": 0.0578875968917962,
+            "loss_frac": 0.5176336746302617,
+            "delay_ms": 42.5235,
+            "n": 1,
+            "tx_mbps": 0.12
+          },
+          "gaming": {
+            "thr_mbps": 2.849026657972291,
+            "loss_frac": 0.7625804946867818,
+            "delay_ms": 43.9475,
+            "n": 2,
+            "tx_mbps": 12.0
+          },
+          "nongbr": {
+            "thr_mbps": 19.999887737891314,
+            "loss_frac": 0.0,
+            "delay_ms": 1.6655,
+            "n": 2,
+            "tx_mbps": 20.0
+          }
+        },
+        {
+          "voice": {
+            "thr_mbps": 0.02150281734504601,
+            "loss_frac": 0.8208191126279865,
+            "delay_ms": 44.3355,
+            "n": 1,
+            "tx_mbps": 0.12
+          },
+          "gaming": {
+            "thr_mbps": 2.867726205300772,
+            "loss_frac": 0.7610217989851412,
+            "delay_ms": 43.8175,
+            "n": 2,
+            "tx_mbps": 12.0
+          },
+          "nongbr": {
+            "thr_mbps": 19.999955068377893,
+            "loss_frac": 0.0,
+            "delay_ms": 1.6595,
+            "n": 2,
+            "tx_mbps": 20.0
+          }
+        }
+      ],
+      "per_rep_applied": [
+        1.0,
+        1.0,
+        NaN,
+        1.0,
+        1.0
+      ],
+      "aggregate_ran_thr": {
+        "voice_mbps": 0.04263719433929244,
+        "gaming_mbps": 5.713287642611337,
+        "nongbr_mbps": 39.999719613347494,
+        "total_mbps": 45.75564445029813
+      },
+      "link_util": 1.0002566438330527,
+      "under_utilized": false,
+      "offered": {
+        "voice": {
+          "per_ue_mbps": 0.12,
+          "n": 1,
+          "total_mbps": 0.12,
+          "per_ue_list_mbps": [
+            0.12
+          ]
+        },
+        "gaming": {
+          "per_ue_mbps": 12.0,
+          "n": 2,
+          "total_mbps": 24.0,
+          "per_ue_list_mbps": [
+            12.0,
+            12.0
+          ]
+        },
+        "nongbr": {
+          "per_ue_mbps": 20.0,
+          "n": 2,
+          "total_mbps": 40.0,
+          "per_ue_list_mbps": [
+            20.0,
+            20.0
+          ]
+        },
+        "total_mbps": 64.12
+      },
+      "tc": {
+        "rate_bps": 53430000.0,
+        "dur_s": 60,
+        "sent_bytes": 400827843.6,
+        "sent_pkts": 672567.2,
+        "dropped_pkts": 269670.8,
+        "overlimits": 0,
+        "gbr_sent_bytes": 50175904.6,
+        "gbr_sent_pkts": 84007.4,
+        "gbr_dropped_pkts": 269670.8,
+        "gbr_overlimits": 20,
+        "be_sent_bytes": 350651939,
+        "be_sent_pkts": 588559.8,
+        "be_dropped_pkts": 0,
+        "be_overlimits": 42.8,
+        "upf_sndbuf_errors": 269670.8,
+        "gbr_backlog_pkts": 0,
+        "be_backlog_pkts": 0,
+        "hidden_socket_drops_pkts": 0
+      },
+      "drop_attribution": {
+        "offered_bytes": 480900000.00000006,
+        "admitted_bytes": 400827843.6,
+        "tc_dropped_pkts": 269670.8,
+        "upf_qer_drop_bytes": 0,
+        "upf_qer_drop_bytes_RAW_dropstat": 0,
+        "air_loss_bytes": 13124083.156097353,
+        "delivered_bytes": 343167333.377236,
+        "admitted_to_link_bytes": 356291416.5333333,
+        "shaped_pre_bottleneck_bytes": 124608583.46666674,
+        "bottleneck_air_bytes": 13124083.156097353,
+        "reconcile_residual_bytes": 0.0,
+        "qer_shaped_bytes": 0.0,
+        "tc_bottleneck_bytes": 124608583.4666667
+      },
+      "upf_qer_class": {},
+      "per_rep_extras": [
+        {
+          "per_ue": {
+            "voice": [
+              {
+                "idx": 0,
+                "thr_mbps": 0.03931940270071241,
+                "loss_frac": 0.6723549488054608
+              }
+            ],
+            "gaming": [
+              {
+                "idx": 0,
+                "thr_mbps": 2.0368954079029056,
+                "loss_frac": 0.8302586594308013
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 3.6825760720405074,
+                "loss_frac": 0.6931185328031583
+              }
+            ],
+            "nongbr": [
+              {
+                "idx": 0,
+                "thr_mbps": 19.99985307288658,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 19.999846073236775,
+                "loss_frac": 0.0
+              }
+            ]
+          },
+          "aggregate_ran_thr": {
+            "voice_mbps": 0.03931940270071241,
+            "gaming_mbps": 5.719471479943413,
+            "nongbr_mbps": 39.999699146123355,
+            "total_mbps": 45.75849002876748
+          },
+          "link_util": 1.0002931336951775,
+          "under_utilized": false,
+          "tc": {
+            "rate_bps": 53430000.0,
+            "dur_s": 60,
+            "sent_bytes": 400842466,
+            "sent_pkts": 672618,
+            "dropped_pkts": 269650,
+            "overlimits": 0,
+            "gbr_sent_bytes": 50190573,
+            "gbr_sent_pkts": 84048,
+            "gbr_dropped_pkts": 269650,
+            "gbr_overlimits": 23,
+            "be_sent_bytes": 350651893,
+            "be_sent_pkts": 588570,
+            "be_dropped_pkts": 0,
+            "be_overlimits": 23,
+            "upf_sndbuf_errors": 269650,
+            "gbr_backlog_pkts": 0,
+            "be_backlog_pkts": 0,
+            "hidden_socket_drops_pkts": 0
+          },
+          "drop_attribution": {
+            "offered_bytes": 480900000.00000006,
+            "admitted_bytes": 400842466,
+            "tc_dropped_pkts": 269650,
+            "upf_qer_drop_bytes": 0,
+            "upf_qer_drop_bytes_RAW_dropstat": 0,
+            "air_loss_bytes": 57653790.78424388,
+            "delivered_bytes": 343188675.2157561,
+            "admitted_to_link_bytes": 356304414.2222222,
+            "shaped_pre_bottleneck_bytes": 124595585.77777785,
+            "bottleneck_air_bytes": 13115739.00646609,
+            "reconcile_residual_bytes": 0.0
+          },
+          "upf_qer": {},
+          "upf_qer_class": {}
+        },
+        {
+          "per_ue": {
+            "voice": [
+              {
+                "idx": 0,
+                "thr_mbps": 0.03426772836041698,
+                "loss_frac": 0.714448236632537
+              }
+            ],
+            "gaming": [
+              {
+                "idx": 0,
+                "thr_mbps": 3.706454418865117,
+                "loss_frac": 0.691127532126218
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 2.013269681543842,
+                "loss_frac": 0.8322269058142908
+              }
+            ],
+            "nongbr": [
+              {
+                "idx": 0,
+                "thr_mbps": 19.999795079433216,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 19.999855741883028,
+                "loss_frac": 0.0
+              }
+            ]
+          },
+          "aggregate_ran_thr": {
+            "voice_mbps": 0.03426772836041698,
+            "gaming_mbps": 5.719724100408959,
+            "nongbr_mbps": 39.999650821316244,
+            "total_mbps": 45.753642650085624
+          },
+          "link_util": 1.0002316226838854,
+          "under_utilized": false,
+          "tc": {
+            "rate_bps": 53430000.0,
+            "dur_s": 60,
+            "sent_bytes": 400817817,
+            "sent_pkts": 672533,
+            "dropped_pkts": 269699,
+            "overlimits": 0,
+            "gbr_sent_bytes": 50161697,
+            "gbr_sent_pkts": 83972,
+            "gbr_dropped_pkts": 269699,
+            "gbr_overlimits": 30,
+            "be_sent_bytes": 350656120,
+            "be_sent_pkts": 588561,
+            "be_dropped_pkts": 0,
+            "be_overlimits": 38,
+            "upf_sndbuf_errors": 269699,
+            "gbr_backlog_pkts": 0,
+            "be_backlog_pkts": 0,
+            "hidden_socket_drops_pkts": 0
+          },
+          "drop_attribution": {
+            "offered_bytes": 480900000.00000006,
+            "admitted_bytes": 400817817,
+            "tc_dropped_pkts": 269699,
+            "upf_qer_drop_bytes": 0,
+            "upf_qer_drop_bytes_RAW_dropstat": 0,
+            "air_loss_bytes": 57665497.12435782,
+            "delivered_bytes": 343152319.8756422,
+            "admitted_to_link_bytes": 356282504.0,
+            "shaped_pre_bottleneck_bytes": 124617496.00000006,
+            "bottleneck_air_bytes": 13130184.12435782,
+            "reconcile_residual_bytes": 0.0
+          },
+          "upf_qer": {},
+          "upf_qer_class": {}
+        },
+        {
+          "per_ue": {
+            "voice": [
+              {
+                "idx": 0,
+                "thr_mbps": 0.06020842639849058,
+                "loss_frac": 0.49829351535836175
+              }
+            ],
+            "gaming": [
+              {
+                "idx": 0,
+                "thr_mbps": 3.648424782963832,
+                "loss_frac": 0.6959633194529775
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 2.045312123194353,
+                "loss_frac": 0.8295560561585547
+              }
+            ],
+            "nongbr": [
+              {
+                "idx": 0,
+                "thr_mbps": 19.99978141003692,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 19.999781076722545,
+                "loss_frac": 0.0
+              }
+            ]
+          },
+          "aggregate_ran_thr": {
+            "voice_mbps": 0.06020842639849058,
+            "gaming_mbps": 5.693736906158184,
+            "nongbr_mbps": 39.999562486759466,
+            "total_mbps": 45.75350781931614
+          },
+          "link_util": 1.0002521579636907,
+          "under_utilized": false,
+          "tc": {
+            "rate_bps": 53430000.0,
+            "dur_s": 60,
+            "sent_bytes": 400826046,
+            "sent_pkts": 672573,
+            "dropped_pkts": 269667,
+            "overlimits": 0,
+            "gbr_sent_bytes": 50176341,
+            "gbr_sent_pkts": 84026,
+            "gbr_dropped_pkts": 269667,
+            "gbr_overlimits": 22,
+            "be_sent_bytes": 350649705,
+            "be_sent_pkts": 588547,
+            "be_dropped_pkts": 0,
+            "be_overlimits": 67,
+            "upf_sndbuf_errors": 269667,
+            "gbr_backlog_pkts": 0,
+            "be_backlog_pkts": 0,
+            "hidden_socket_drops_pkts": 0
+          },
+          "drop_attribution": {
+            "offered_bytes": 480900000.00000006,
+            "admitted_bytes": 400826046,
+            "tc_dropped_pkts": 269667,
+            "upf_qer_drop_bytes": 0,
+            "upf_qer_drop_bytes_RAW_dropstat": 0,
+            "air_loss_bytes": 57674737.355128944,
+            "delivered_bytes": 343151308.64487106,
+            "admitted_to_link_bytes": 356289818.6666666,
+            "shaped_pre_bottleneck_bytes": 124610181.33333343,
+            "bottleneck_air_bytes": 13138510.02179557,
+            "reconcile_residual_bytes": 0.0
+          },
+          "upf_qer": {},
+          "upf_qer_class": {}
+        },
+        {
+          "per_ue": {
+            "voice": [
+              {
+                "idx": 0,
+                "thr_mbps": 0.0578875968917962,
+                "loss_frac": 0.5176336746302617
+              }
+            ],
+            "gaming": [
+              {
+                "idx": 0,
+                "thr_mbps": 3.5233703355841515,
+                "loss_frac": 0.7063849637062826
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 2.1746829803604304,
+                "loss_frac": 0.818776025667281
+              }
+            ],
+            "nongbr": [
+              {
+                "idx": 0,
+                "thr_mbps": 19.99988940448096,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 19.999886071301667,
+                "loss_frac": 0.0
+              }
+            ]
+          },
+          "aggregate_ran_thr": {
+            "voice_mbps": 0.0578875968917962,
+            "gaming_mbps": 5.698053315944582,
+            "nongbr_mbps": 39.99977547578263,
+            "total_mbps": 45.75571638861901
+          },
+          "link_util": 1.0002500143489925,
+          "under_utilized": false,
+          "tc": {
+            "rate_bps": 53430000.0,
+            "dur_s": 60,
+            "sent_bytes": 400825187,
+            "sent_pkts": 672559,
+            "dropped_pkts": 269672,
+            "overlimits": 0,
+            "gbr_sent_bytes": 50174204,
+            "gbr_sent_pkts": 83998,
+            "gbr_dropped_pkts": 269672,
+            "gbr_overlimits": 18,
+            "be_sent_bytes": 350650983,
+            "be_sent_pkts": 588561,
+            "be_dropped_pkts": 0,
+            "be_overlimits": 38,
+            "upf_sndbuf_errors": 269672,
+            "gbr_backlog_pkts": 0,
+            "be_backlog_pkts": 0,
+            "hidden_socket_drops_pkts": 0
+          },
+          "drop_attribution": {
+            "offered_bytes": 480900000.00000006,
+            "admitted_bytes": 400825187,
+            "tc_dropped_pkts": 269672,
+            "upf_qer_drop_bytes": 0,
+            "upf_qer_drop_bytes_RAW_dropstat": 0,
+            "air_loss_bytes": 57657314.08535743,
+            "delivered_bytes": 343167872.9146426,
+            "admitted_to_link_bytes": 356289055.1111111,
+            "shaped_pre_bottleneck_bytes": 124610944.88888896,
+            "bottleneck_air_bytes": 13121182.196468532,
+            "reconcile_residual_bytes": 0.0
+          },
+          "upf_qer": {},
+          "upf_qer_class": {}
+        },
+        {
+          "per_ue": {
+            "voice": [
+              {
+                "idx": 0,
+                "thr_mbps": 0.02150281734504601,
+                "loss_frac": 0.8208191126279865
+              }
+            ],
+            "gaming": [
+              {
+                "idx": 0,
+                "thr_mbps": 3.4235788006582473,
+                "loss_frac": 0.7147017998953286
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 2.3118736099432975,
+                "loss_frac": 0.807341798074954
+              }
+            ],
+            "nongbr": [
+              {
+                "idx": 0,
+                "thr_mbps": 19.99992740280346,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 19.999982733952322,
+                "loss_frac": 0.0
+              }
+            ]
+          },
+          "aggregate_ran_thr": {
+            "voice_mbps": 0.02150281734504601,
+            "gaming_mbps": 5.735452410601544,
+            "nongbr_mbps": 39.99991013675579,
+            "total_mbps": 45.75686536470238
+          },
+          "link_util": 1.0002562904735168,
+          "under_utilized": false,
+          "tc": {
+            "rate_bps": 53430000.0,
+            "dur_s": 60,
+            "sent_bytes": 400827702,
+            "sent_pkts": 672553,
+            "dropped_pkts": 269666,
+            "overlimits": 0,
+            "gbr_sent_bytes": 50176708,
+            "gbr_sent_pkts": 83993,
+            "gbr_dropped_pkts": 269666,
+            "gbr_overlimits": 7,
+            "be_sent_bytes": 350650994,
+            "be_sent_pkts": 588560,
+            "be_dropped_pkts": 0,
+            "be_overlimits": 48,
+            "upf_sndbuf_errors": 269666,
+            "gbr_backlog_pkts": 0,
+            "be_backlog_pkts": 0,
+            "hidden_socket_drops_pkts": 0
+          },
+          "drop_attribution": {
+            "offered_bytes": 480900000.00000006,
+            "admitted_bytes": 400827702,
+            "tc_dropped_pkts": 269666,
+            "upf_qer_drop_bytes": 0,
+            "upf_qer_drop_bytes_RAW_dropstat": 0,
+            "air_loss_bytes": 57651211.76473212,
+            "delivered_bytes": 343176490.2352679,
+            "admitted_to_link_bytes": 356291290.6666666,
+            "shaped_pre_bottleneck_bytes": 124608709.33333343,
+            "bottleneck_air_bytes": 13114800.43139875,
+            "reconcile_residual_bytes": 0.0
+          },
+          "upf_qer": {},
+          "upf_qer_class": {}
+        }
+      ]
+    }
+  },
+  "S_10UE": {
+    "static": {
+      "agg": {
+        "voice": {
+          "thr_mbps": 0.016683523908170794,
+          "loss_frac": 0.7219567690557451,
+          "delay_ms": 44.7303,
+          "tx_mbps": 0.06,
+          "n": 2
+        },
+        "gaming": {
+          "thr_mbps": 1.4305631584474985,
+          "loss_frac": 0.7615721890058436,
+          "delay_ms": 45.1565,
+          "tx_mbps": 6.0,
+          "n": 4
+        },
+        "nongbr": {
+          "thr_mbps": 9.999926490959739,
+          "loss_frac": 0.0,
+          "delay_ms": 1.5988,
+          "tx_mbps": 10.0,
+          "n": 4
+        }
+      },
+      "per_rep_scores": [
+        {
+          "sla_maxmin": 0.19398225626246227,
+          "gaming_sat": 0.23901138419276283,
+          "voice_sat": 0.19398225626246227,
+          "log_utility": 0.5216569467046356,
+          "sla_maxmin_old": 0.1434068305156577,
+          "gaming_sat_old": 0.1434068305156577,
+          "voice_sat_old": 0.18185836524605836,
+          "score_concave": 0.4888879055496902,
+          "score_convex": 0.05045949854050534,
+          "sla_rate": 0.3333333333333333,
+          "per_flow_ok": {
+            "voice": false,
+            "gaming": false,
+            "nongbr": true
+          }
+        },
+        {
+          "sla_maxmin": 0.23807274103084064,
+          "gaming_sat": 0.23807274103084064,
+          "voice_sat": 0.3140056431166561,
+          "log_utility": 0.5673558505984809,
+          "sla_maxmin_old": 0.14284364461850438,
+          "gaming_sat_old": 0.14284364461850438,
+          "voice_sat_old": 0.29438029042186503,
+          "score_concave": 0.4879269832985676,
+          "score_convex": 0.049770604610347075,
+          "sla_rate": 0.3333333333333333,
+          "per_flow_ok": {
+            "voice": false,
+            "gaming": false,
+            "nongbr": true
+          }
+        },
+        {
+          "sla_maxmin": 0.23752765814290208,
+          "gaming_sat": 0.23752765814290208,
+          "voice_sat": 0.4636247463658037,
+          "log_utility": 0.61900216085925,
+          "sla_maxmin_old": 0.14251659488574125,
+          "gaming_sat_old": 0.14251659488574125,
+          "voice_sat_old": 0.43464819971794094,
+          "score_concave": 0.48736809307021944,
+          "score_convex": 0.04937241743802261,
+          "sla_rate": 0.3333333333333333,
+          "per_flow_ok": {
+            "voice": false,
+            "gaming": false,
+            "nongbr": true
+          }
+        },
+        {
+          "sla_maxmin": 0.21275197717911504,
+          "gaming_sat": 0.23868624329339042,
+          "voice_sat": 0.21275197717911504,
+          "log_utility": 0.5290317778758684,
+          "sla_maxmin_old": 0.14321174597603425,
+          "gaming_sat_old": 0.14321174597603425,
+          "voice_sat_old": 0.19945497860542033,
+          "score_concave": 0.4885552612482956,
+          "score_convex": 0.05022041130719028,
+          "sla_rate": 0.3333333333333333,
+          "per_flow_ok": {
+            "voice": false,
+            "gaming": false,
+            "nongbr": true
+          }
+        },
+        {
+          "sla_maxmin": 0.20592903609019572,
+          "gaming_sat": 0.23883793871301937,
+          "voice_sat": 0.20592903609019572,
+          "log_utility": 0.5263774945515193,
+          "sla_maxmin_old": 0.1433027632278116,
+          "gaming_sat_old": 0.1433027632278116,
+          "voice_sat_old": 0.19305847133455847,
+          "score_concave": 0.48871048557711483,
+          "score_convex": 0.0503318978358146,
+          "sla_rate": 0.3333333333333333,
+          "per_flow_ok": {
+            "voice": false,
+            "gaming": false,
+            "nongbr": true
+          }
+        }
+      ],
+      "score_stats": {
+        "sla_maxmin": {
+          "mean": 0.21765273374110314,
+          "std": 0.019581517581936558,
+          "ci95": 0.024309767571661846,
+          "n": 5
+        },
+        "gaming_sat": {
+          "mean": 0.23842719307458307,
+          "std": 0.000614796226921204,
+          "ci95": 0.0007632479616480813,
+          "n": 5
+        },
+        "voice_sat": {
+          "mean": 0.27805873180284657,
+          "std": 0.11430599846044741,
+          "ci95": 0.1419068896469771,
+          "n": 5
+        },
+        "log_utility": {
+          "mean": 0.5526848461179509,
+          "std": 0.04131434234219247,
+          "ci95": 0.0512903075827609,
+          "n": 5
+        },
+        "score_concave": {
+          "mean": 0.48828974574877754,
+          "std": 0.000629753103651965,
+          "ci95": 0.0007818163997377933,
+          "n": 5
+        },
+        "score_convex": {
+          "mean": 0.05003096594637598,
+          "std": 0.0004504342055726889,
+          "ci95": 0.0005591982744942743,
+          "n": 5
+        },
+        "sla_rate": {
+          "mean": 0.3333333333333333,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 5
+        },
+        "sla_maxmin_old": {
+          "mean": 0.14305631584474984,
+          "std": 0.00036887773615271896,
+          "ci95": 0.0004579487769888445,
+          "n": 5
+        },
+        "gaming_sat_old": {
+          "mean": 0.14305631584474984,
+          "std": 0.00036887773615271896,
+          "ci95": 0.0004579487769888445,
+          "n": 5
+        },
+        "voice_sat_old": {
+          "mean": 0.2606800610651686,
+          "std": 0.10716187355666944,
+          "ci95": 0.13303770904404105,
+          "n": 5
+        }
+      },
+      "kpi_stats": {
+        "voice": {
+          "thr_mbps": {
+            "mean": 0.016683523908170794,
+            "std": 0.006858359907626845,
+            "ci95": 0.008514413378818628,
+            "n": 5
+          },
+          "loss_frac": {
+            "mean": 0.7219567690557451,
+            "std": 0.1142986659958235,
+            "ci95": 0.14189778664921462,
+            "n": 5
+          },
+          "delay_ms": {
+            "mean": 44.7303,
+            "std": 0.9622127883165964,
+            "ci95": 1.1945534425807154,
+            "n": 5
+          }
+        },
+        "gaming": {
+          "thr_mbps": {
+            "mean": 1.4305631584474985,
+            "std": 0.0036887773615272537,
+            "ci95": 0.004579487769888525,
+            "n": 5
+          },
+          "loss_frac": {
+            "mean": 0.7615721890058436,
+            "std": 0.0006152500342915682,
+            "ci95": 0.0007638113475884048,
+            "n": 5
+          },
+          "delay_ms": {
+            "mean": 45.1565,
+            "std": 0.8259126013083956,
+            "ci95": 1.0253415389435858,
+            "n": 5
+          }
+        },
+        "nongbr": {
+          "thr_mbps": {
+            "mean": 9.999926490959739,
+            "std": 3.1468009333227866e-05,
+            "ci95": 3.9066430353658046e-05,
+            "n": 5
+          },
+          "loss_frac": {
+            "mean": 0.0,
+            "std": 0.0,
+            "ci95": 0.0,
+            "n": 5
+          },
+          "delay_ms": {
+            "mean": 1.5988,
+            "std": 0.13691356762571044,
+            "ci95": 0.16997339416932278,
+            "n": 5
+          }
+        }
+      },
+      "link_util_stats": {
+        "mean": 1.0002808210119158,
+        "std": 1.88435114274612e-05,
+        "ci95": 2.3393558804558844e-05,
+        "n": 5
+      },
+      "manifest": {
+        "label": "S_10UE",
+        "policy": "static",
+        "policy_def": "PCF never acts: best-effort reduction 1.0 (provisioned MBR)",
+        "model": null,
+        "mix": {
+          "voice": 2,
+          "gaming": 4,
+          "nongbr": 4
+        },
+        "tx_per_ue_mbps": {
+          "voice": 0.06,
+          "gaming": 6.0,
+          "nongbr": 10.0
+        },
+        "capacity_mbps": 53.43,
+        "rho": 1.2,
+        "gbr_share": 0.750991890205864,
+        "nominal_rho": 1.2,
+        "sweep": "S",
+        "value": 10,
+        "plan_section": "stress",
+        "point": {
+          "sweep": "S",
+          "value": 10,
+          "mix": [
+            2,
+            4,
+            4
+          ],
+          "tx": {
+            "voice": 0.06,
+            "gaming": 6.0,
+            "nongbr": 10.0
+          },
+          "capacity_mbps": 53.43333333333334,
+          "rho": 1.2,
+          "gbr_share": 0.750991890205864,
+          "label": "S_10UE",
+          "plan_section": "stress",
+          "duty": {
+            "voice": 1.0,
+            "gaming": 1.0,
+            "nongbr": 1.0
+          },
+          "bursty_gaming_flows": 0,
+          "on_rate": {},
+          "note": "system scale: per-UE rate shrinks with N so rho stays at the anchor; GBR flows are judged against min(tx, GBR)",
+          "aggregate_tx_mbps": 64.12,
+          "gbr_sum_mbps": 40.128,
+          "feasible": true,
+          "mbr_mbps": {
+            "voice": 0.128,
+            "gaming": 20.0,
+            "nongbr": 10.0
+          },
+          "heuristic_can_bind": true,
+          "baseline_mix": [
+            1,
+            2,
+            2
+          ],
+          "gbr_mbps": {
+            "voice": 0.064,
+            "gaming": 10.0,
+            "nongbr": 0.0
+          },
+          "tx_baseline_mbps": {
+            "voice": 0.12,
+            "gaming": 12.0,
+            "nongbr": 20.0
+          },
+          "pdb_ms": {
+            "voice": 100.0,
+            "gaming": 50.0
+          },
+          "fiveqi": {
+            "voice": 1,
+            "gaming": 3,
+            "nongbr": 9
+          },
+          "anchor_rho": 1.2,
+          "anchor_capacity_mbps": 53.433
+        },
+        "dur_s": 60,
+        "tail_s": 0,
+        "reps_good": 5,
+        "reps_attempted": 5,
+        "tc_verified": true,
+        "tunnels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "qfi_map": {
+          "1": "default",
+          "2": "voice",
+          "3": "gaming",
+          "4": "nongbr"
+        },
+        "images": {
+          "mlflow": "fatemehshafieiardestani/my-fastapi-mlflow-app:latest",
+          "nwdaf-database": "mongo:latest",
+          "nwdaf-engine-bot-detection": "fatemehshafieiardestani/nwdaf-engine-bot-detection:latest",
+          "nwdaf-engine-congestion": "fatemehshafieiardestani/nwdaf-engine-congestion:latest",
+          "nwdaf-nbi-events": "fatemehshafieiardestani/oai-nwdaf-nbi-events:latest",
+          "nwdaf-sbi": "fatemehshafieiardestani/oai-nwdaf-sbi:upf_qos_1",
+          "oai-nwdaf-nbi-gateway": "kong:latest",
+          "open5gs-amf": "ghcr.io/niloysh/open5gs:v2.7.0",
+          "open5gs-ausf": "ghcr.io/niloysh/open5gs:v2.7.0",
+          "open5gs-bsf": "ghcr.io/niloysh/open5gs:v2.7.0",
+          "open5gs-nrf": "ghcr.io/niloysh/open5gs:v2.7.0",
+          "open5gs-nssf": "ghcr.io/niloysh/open5gs:v2.7.0",
+          "open5gs-pcf": "ghcr.io/alyelaswad/open5gs:pcf_policy_rl_v15",
+          "open5gs-scp": "ghcr.io/niloysh/open5gs:v2.7.0",
+          "open5gs-smf2": "ghcr.io/alyelaswad/open5gs:pcf_policy_rl_v14",
+          "open5gs-udm": "ghcr.io/niloysh/open5gs:v2.7.0",
+          "open5gs-udr": "ghcr.io/niloysh/open5gs:v2.7.0",
+          "open5gs-upf2": "ghcr.io/alyelaswad/open5gs:pcf_policy_rl_v14",
+          "postgresql": "postgres:13",
+          "rl-policy-server": "ghcr.io/alyelaswad/rl-policy-server:v2",
+          "ueransim-gnb": "ghcr.io/niloysh/ueransim:v3.2.6",
+          "ueransim-ue1": "ghcr.io/fatemeshafiee/ueransim:v3.2.6",
+          "upf-subscriber": "fatemehshafieiardestani/test_upf:qos_flow_3"
+        },
+        "git_rev": "7503f81",
+        "pdb_ms": {
+          "voice": 100.0,
+          "gaming": 50.0
+        },
+        "gbr_mbps": {
+          "voice": 0.064,
+          "gaming": 10.0
+        },
+        "be_mbr_mbps": 10.0,
+        "queue": {
+          "design": "strict2",
+          "weights": null,
+          "limits_total_pkts": {
+            "gbr": 128,
+            "be": 1500
+          },
+          "flows": {
+            "voice": 2,
+            "gaming": 4,
+            "be": 4
+          }
+        },
+        "tx_per_ue_list_mbps": {
+          "voice": [
+            0.06,
+            0.06
+          ],
+          "gaming": [
+            6.0,
+            6.0,
+            6.0,
+            6.0
+          ],
+          "nongbr": [
+            10.0,
+            10.0,
+            10.0,
+            10.0
+          ]
+        },
+        "heuristic_can_bind": true,
+        "nwdaf_inputs": {
+          "cong_mean": {
+            "mean": 8.685714285714285,
+            "std": 3.3930300707810543,
+            "ci95": 8.42943424683013,
+            "n": 3
+          },
+          "conf_mean": {
+            "mean": 96.57142857142857,
+            "std": 0.9897433186107835,
+            "ci95": 2.458857142857134,
+            "n": 3
+          },
+          "frac_conf_gt40": {
+            "mean": 1.0,
+            "std": 0.0,
+            "ci95": 0.0,
+            "n": 3
+          },
+          "per_rep": [
+            {
+              "cong": {
+                "mean": NaN,
+                "std": NaN,
+                "ci95": NaN,
+                "n": 0
+              },
+              "conf": {
+                "mean": NaN,
+                "std": NaN,
+                "ci95": NaN,
+                "n": 0
+              },
+              "frac_conf_gt40": NaN
+            },
+            {
+              "cong": {
+                "mean": 5.428571428571429,
+                "std": 0.5345224838248488,
+                "ci95": 0.49436865530385193,
+                "n": 7
+              },
+              "conf": {
+                "mean": 97.71428571428571,
+                "std": 2.138089935299395,
+                "ci95": 1.9774746212154077,
+                "n": 7
+              },
+              "frac_conf_gt40": 1.0
+            },
+            {
+              "cong": {
+                "mean": 8.428571428571429,
+                "std": 3.2071349029490928,
+                "ci95": 2.9662119318231115,
+                "n": 7
+              },
+              "conf": {
+                "mean": 96.0,
+                "std": 0.0,
+                "ci95": 0.0,
+                "n": 7
+              },
+              "frac_conf_gt40": 1.0
+            },
+            {
+              "cong": {
+                "mean": 12.2,
+                "std": 1.6431676725154984,
+                "ci95": 2.0399350577898305,
+                "n": 5
+              },
+              "conf": {
+                "mean": 96.0,
+                "std": 0.0,
+                "ci95": 0.0,
+                "n": 5
+              },
+              "frac_conf_gt40": 1.0
+            },
+            {
+              "cong": {
+                "mean": NaN,
+                "std": NaN,
+                "ci95": NaN,
+                "n": 0
+              },
+              "conf": {
+                "mean": NaN,
+                "std": NaN,
+                "ci95": NaN,
+                "n": 0
+              },
+              "frac_conf_gt40": NaN
+            }
+          ]
+        },
+        "margin": "delivered / min(transmission rate, target) (plan \u00a73.3); *_old = delivered / target",
+        "timestamp_utc": "2026-09-17T13:43:08Z"
+      },
+      "sla_maxmin_old": 0.14305631584474984,
+      "gaming_sat_old": 0.14305631584474984,
+      "voice_sat_old": 0.26068006106516867,
+      "sla_maxmin": 0.23842719307458307,
+      "gaming_sat": 0.23842719307458307,
+      "voice_sat": 0.27805873180284657,
+      "log_utility": 0.5541543968579312,
+      "score_concave": 0.4882900706287023,
+      "score_convex": 0.05003027005097652,
+      "sla_rate": 0.3333333333333333,
+      "per_flow_ok": {
+        "voice": false,
+        "gaming": false,
+        "nongbr": true
+      },
+      "reps": 5,
+      "applied_reduction": 1.0,
+      "agent_frac": 0.6,
+      "qer_config": {
+        "voice": {
+          "qfi": 1,
+          "gbr_dl_mbps": 0.064,
+          "mbr_dl_mbps": 0.128,
+          "effective_mbr_dl_mbps": 0.128
+        },
+        "gaming": {
+          "qfi": 3,
+          "gbr_dl_mbps": 10.0,
+          "mbr_dl_mbps": 20.0,
+          "effective_mbr_dl_mbps": 20.0
+        },
+        "nongbr": {
+          "qfi": 9,
+          "gbr_dl_mbps": 0.0,
+          "mbr_dl_mbps": 10.0,
+          "effective_mbr_dl_mbps": 10.0
+        }
+      },
+      "per_rep": [
+        {
+          "voice": {
+            "thr_mbps": 0.011638935375747736,
+            "loss_frac": 0.8060295790671216,
+            "delay_ms": 46.257,
+            "n": 2,
+            "tx_mbps": 0.06
+          },
+          "gaming": {
+            "thr_mbps": 1.434068305156577,
+            "loss_frac": 0.7609876669624775,
+            "delay_ms": 45.652,
+            "n": 4,
+            "tx_mbps": 6.0
+          },
+          "nongbr": {
+            "thr_mbps": 9.999925503499327,
+            "loss_frac": 0.0,
+            "delay_ms": 1.8395,
+            "n": 4,
+            "tx_mbps": 10.0
+          }
+        },
+        {
+          "voice": {
+            "thr_mbps": 0.018840338586999364,
+            "loss_frac": 0.6860068259385664,
+            "delay_ms": 43.988,
+            "n": 2,
+            "tx_mbps": 0.06
+          },
+          "gaming": {
+            "thr_mbps": 1.4284364461850438,
+            "loss_frac": 0.7619269219313126,
+            "delay_ms": 46.2485,
+            "n": 4,
+            "tx_mbps": 6.0
+          },
+          "nongbr": {
+            "thr_mbps": 9.999913489768767,
+            "loss_frac": 0.0,
+            "delay_ms": 1.536,
+            "n": 4,
+            "tx_mbps": 10.0
+          }
+        },
+        {
+          "voice": {
+            "thr_mbps": 0.02781748478194822,
+            "loss_frac": 0.5364050056882821,
+            "delay_ms": 44.881,
+            "n": 2,
+            "tx_mbps": 0.06
+          },
+          "gaming": {
+            "thr_mbps": 1.4251659488574124,
+            "loss_frac": 0.7624724099483469,
+            "delay_ms": 45.1605,
+            "n": 4,
+            "tx_mbps": 6.0
+          },
+          "nongbr": {
+            "thr_mbps": 9.999964801589252,
+            "loss_frac": 0.0,
+            "delay_ms": 1.58,
+            "n": 4,
+            "tx_mbps": 10.0
+          }
+        },
+        {
+          "voice": {
+            "thr_mbps": 0.012765118630746902,
+            "loss_frac": 0.7872582480091013,
+            "delay_ms": 44.688,
+            "n": 2,
+            "tx_mbps": 0.06
+          },
+          "gaming": {
+            "thr_mbps": 1.4321174597603425,
+            "loss_frac": 0.7613127747760631,
+            "delay_ms": 44.4705,
+            "n": 4,
+            "tx_mbps": 6.0
+          },
+          "nongbr": {
+            "thr_mbps": 9.999882490900674,
+            "loss_frac": 0.0,
+            "delay_ms": 1.5125,
+            "n": 4,
+            "tx_mbps": 10.0
+          }
+        },
+        {
+          "voice": {
+            "thr_mbps": 0.012355742165411743,
+            "loss_frac": 0.7940841865756542,
+            "delay_ms": 43.8375,
+            "n": 2,
+            "tx_mbps": 0.06
+          },
+          "gaming": {
+            "thr_mbps": 1.4330276322781161,
+            "loss_frac": 0.7611611714110178,
+            "delay_ms": 44.251,
+            "n": 4,
+            "tx_mbps": 6.0
+          },
+          "nongbr": {
+            "thr_mbps": 9.999946169040678,
+            "loss_frac": 0.0,
+            "delay_ms": 1.526,
+            "n": 4,
+            "tx_mbps": 10.0
+          }
+        }
+      ],
+      "per_rep_applied": [
+        NaN,
+        1.0,
+        1.0,
+        1.0,
+        NaN
+      ],
+      "aggregate_ran_thr": {
+        "voice_mbps": 0.03336704781634159,
+        "gaming_mbps": 5.722252633789994,
+        "nongbr_mbps": 39.999705963838956,
+        "total_mbps": 45.755325645445296
+      },
+      "link_util": 1.0002808210119158,
+      "under_utilized": false,
+      "offered": {
+        "voice": {
+          "per_ue_mbps": 0.06,
+          "n": 2,
+          "total_mbps": 0.12,
+          "per_ue_list_mbps": [
+            0.06,
+            0.06
+          ]
+        },
+        "gaming": {
+          "per_ue_mbps": 6.0,
+          "n": 4,
+          "total_mbps": 24.0,
+          "per_ue_list_mbps": [
+            6.0,
+            6.0,
+            6.0,
+            6.0
+          ]
+        },
+        "nongbr": {
+          "per_ue_mbps": 10.0,
+          "n": 4,
+          "total_mbps": 40.0,
+          "per_ue_list_mbps": [
+            10.0,
+            10.0,
+            10.0,
+            10.0
+          ]
+        },
+        "total_mbps": 64.12
+      },
+      "tc": {
+        "rate_bps": 53430000.0,
+        "dur_s": 60,
+        "sent_bytes": 400837532,
+        "sent_pkts": 672706.8,
+        "dropped_pkts": 269681.2,
+        "overlimits": 0,
+        "gbr_sent_bytes": 50176928,
+        "gbr_sent_pkts": 84094,
+        "gbr_dropped_pkts": 269681.2,
+        "gbr_overlimits": 18,
+        "be_sent_bytes": 350660604,
+        "be_sent_pkts": 588612.8,
+        "be_dropped_pkts": 0,
+        "be_overlimits": 67,
+        "upf_sndbuf_errors": 269681.2,
+        "gbr_backlog_pkts": 0,
+        "be_backlog_pkts": 0,
+        "hidden_socket_drops_pkts": 0
+      },
+      "drop_attribution": {
+        "offered_bytes": 480900000.00000006,
+        "admitted_bytes": 400837532,
+        "tc_dropped_pkts": 269681.2,
+        "upf_qer_drop_bytes": 0,
+        "upf_qer_drop_bytes_RAW_dropstat": 0,
+        "air_loss_bytes": 13135086.103604734,
+        "delivered_bytes": 343164942.3408397,
+        "admitted_to_link_bytes": 356300028.4444444,
+        "shaped_pre_bottleneck_bytes": 124599971.55555564,
+        "bottleneck_air_bytes": 13135086.10360471,
+        "reconcile_residual_bytes": 0.0,
+        "qer_shaped_bytes": 0.0,
+        "tc_bottleneck_bytes": 124599971.55555564
+      },
+      "upf_qer_class": {},
+      "per_rep_extras": [
+        {
+          "per_ue": {
+            "voice": [
+              {
+                "idx": 0,
+                "thr_mbps": 0.008942466387546795,
+                "loss_frac": 0.850967007963595
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 0.014335404363948678,
+                "loss_frac": 0.7610921501706485
+              }
+            ],
+            "gaming": [
+              {
+                "idx": 0,
+                "thr_mbps": 0.8571887599890832,
+                "loss_frac": 0.8571347304707944
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 0.8660610211433173,
+                "loss_frac": 0.8556556761553691
+              },
+              {
+                "idx": 2,
+                "thr_mbps": 0.7773187458785127,
+                "loss_frac": 0.870446219309623
+              },
+              {
+                "idx": 3,
+                "thr_mbps": 3.235704693615395,
+                "loss_frac": 0.46071404191412385
+              }
+            ],
+            "nongbr": [
+              {
+                "idx": 0,
+                "thr_mbps": 9.999899338212074,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 9.99997450104418,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 2,
+                "thr_mbps": 9.99991367072702,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 3,
+                "thr_mbps": 9.999914504014036,
+                "loss_frac": 0.0
+              }
+            ]
+          },
+          "aggregate_ran_thr": {
+            "voice_mbps": 0.023277870751495473,
+            "gaming_mbps": 5.736273220626308,
+            "nongbr_mbps": 39.99970201399731,
+            "total_mbps": 45.75925310537511
+          },
+          "link_util": 1.0002825029633788,
+          "under_utilized": false,
+          "tc": {
+            "rate_bps": 53430000.0,
+            "dur_s": 60,
+            "sent_bytes": 400838206,
+            "sent_pkts": 672681,
+            "dropped_pkts": 269662,
+            "overlimits": 0,
+            "gbr_sent_bytes": 50185527,
+            "gbr_sent_pkts": 84125,
+            "gbr_dropped_pkts": 269662,
+            "gbr_overlimits": 21,
+            "be_sent_bytes": 350652679,
+            "be_sent_pkts": 588556,
+            "be_dropped_pkts": 0,
+            "be_overlimits": 69,
+            "upf_sndbuf_errors": 269662,
+            "gbr_backlog_pkts": 0,
+            "be_backlog_pkts": 0,
+            "hidden_socket_drops_pkts": 0
+          },
+          "drop_attribution": {
+            "offered_bytes": 480900000.00000006,
+            "admitted_bytes": 400838206,
+            "tc_dropped_pkts": 269662,
+            "upf_qer_drop_bytes": 0,
+            "upf_qer_drop_bytes_RAW_dropstat": 0,
+            "air_loss_bytes": 57643807.70968664,
+            "delivered_bytes": 343194398.29031336,
+            "admitted_to_link_bytes": 356300627.5555555,
+            "shaped_pre_bottleneck_bytes": 124599372.44444454,
+            "bottleneck_air_bytes": 13106229.26524216,
+            "reconcile_residual_bytes": 0.0
+          },
+          "upf_qer": {},
+          "upf_qer_class": {}
+        },
+        {
+          "per_ue": {
+            "voice": [
+              {
+                "idx": 0,
+                "thr_mbps": 0.02853356157587212,
+                "loss_frac": 0.5244596131968146
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 0.009147115598126606,
+                "loss_frac": 0.8475540386803185
+              }
+            ],
+            "gaming": [
+              {
+                "idx": 0,
+                "thr_mbps": 0.7849845834453917,
+                "loss_frac": 0.869169510807736
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 0.7748141202205943,
+                "loss_frac": 0.8708646188850967
+              },
+              {
+                "idx": 2,
+                "thr_mbps": 1.1654629261520058,
+                "loss_frac": 0.8057565415244596
+              },
+              {
+                "idx": 3,
+                "thr_mbps": 2.9884841549221837,
+                "loss_frac": 0.5019170165079582
+              }
+            ],
+            "nongbr": [
+              {
+                "idx": 0,
+                "thr_mbps": 9.99991034064057,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 9.999912173808399,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 2,
+                "thr_mbps": 9.99985154326509,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 3,
+                "thr_mbps": 9.999979901361012,
+                "loss_frac": 0.0
+              }
+            ]
+          },
+          "aggregate_ran_thr": {
+            "voice_mbps": 0.03768067717399873,
+            "gaming_mbps": 5.713745784740175,
+            "nongbr_mbps": 39.99965395907507,
+            "total_mbps": 45.75108042098924
+          },
+          "link_util": 1.000287389107243,
+          "under_utilized": false,
+          "tc": {
+            "rate_bps": 53430000.0,
+            "dur_s": 60,
+            "sent_bytes": 400840164,
+            "sent_pkts": 672728,
+            "dropped_pkts": 269704,
+            "overlimits": 0,
+            "gbr_sent_bytes": 50171636,
+            "gbr_sent_pkts": 84091,
+            "gbr_dropped_pkts": 269704,
+            "gbr_overlimits": 1,
+            "be_sent_bytes": 350668528,
+            "be_sent_pkts": 588637,
+            "be_dropped_pkts": 0,
+            "be_overlimits": 67,
+            "upf_sndbuf_errors": 269704,
+            "gbr_backlog_pkts": 0,
+            "be_backlog_pkts": 0,
+            "hidden_socket_drops_pkts": 0
+          },
+          "drop_attribution": {
+            "offered_bytes": 480900000.00000006,
+            "admitted_bytes": 400840164,
+            "tc_dropped_pkts": 269704,
+            "upf_qer_drop_bytes": 0,
+            "upf_qer_drop_bytes_RAW_dropstat": 0,
+            "air_loss_bytes": 57707060.842580736,
+            "delivered_bytes": 343133103.15741926,
+            "admitted_to_link_bytes": 356302368.0,
+            "shaped_pre_bottleneck_bytes": 124597632.00000006,
+            "bottleneck_air_bytes": 13169264.842580736,
+            "reconcile_residual_bytes": 0.0
+          },
+          "upf_qer": {},
+          "upf_qer_class": {}
+        },
+        {
+          "per_ue": {
+            "voice": [
+              {
+                "idx": 0,
+                "thr_mbps": 0.014335391462632413,
+                "loss_frac": 0.7610921501706485
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 0.04129957810126403,
+                "loss_frac": 0.3117178612059158
+              }
+            ],
+            "gaming": [
+              {
+                "idx": 0,
+                "thr_mbps": 0.9763772231276843,
+                "loss_frac": 0.8372698932805425
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 0.7827811333689393,
+                "loss_frac": 0.869536032038592
+              },
+              {
+                "idx": 2,
+                "thr_mbps": 0.8112474675007215,
+                "loss_frac": 0.8647916808883427
+              },
+              {
+                "idx": 3,
+                "thr_mbps": 3.130257971432304,
+                "loss_frac": 0.4782920335859103
+              }
+            ],
+            "nongbr": [
+              {
+                "idx": 0,
+                "thr_mbps": 9.999964334830079,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 9.999966868501051,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 2,
+                "thr_mbps": 9.999960834990665,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 3,
+                "thr_mbps": 9.999967168035212,
+                "loss_frac": 0.0
+              }
+            ]
+          },
+          "aggregate_ran_thr": {
+            "voice_mbps": 0.05563496956389644,
+            "gaming_mbps": 5.70066379542965,
+            "nongbr_mbps": 39.99985920635701,
+            "total_mbps": 45.756157971350554
+          },
+          "link_util": 1.0002834088215111,
+          "under_utilized": false,
+          "tc": {
+            "rate_bps": 53430000.0,
+            "dur_s": 60,
+            "sent_bytes": 400838569,
+            "sent_pkts": 672710,
+            "dropped_pkts": 269671,
+            "overlimits": 0,
+            "gbr_sent_bytes": 50179276,
+            "gbr_sent_pkts": 84097,
+            "gbr_dropped_pkts": 269671,
+            "gbr_overlimits": 20,
+            "be_sent_bytes": 350659293,
+            "be_sent_pkts": 588613,
+            "be_dropped_pkts": 0,
+            "be_overlimits": 63,
+            "upf_sndbuf_errors": 269671,
+            "gbr_backlog_pkts": 0,
+            "be_backlog_pkts": 0,
+            "hidden_socket_drops_pkts": 0
+          },
+          "drop_attribution": {
+            "offered_bytes": 480900000.00000006,
+            "admitted_bytes": 400838569,
+            "tc_dropped_pkts": 269671,
+            "upf_qer_drop_bytes": 0,
+            "upf_qer_drop_bytes_RAW_dropstat": 0,
+            "air_loss_bytes": 57667384.21487087,
+            "delivered_bytes": 343171184.78512913,
+            "admitted_to_link_bytes": 356300950.2222222,
+            "shaped_pre_bottleneck_bytes": 124599049.77777785,
+            "bottleneck_air_bytes": 13129765.43709308,
+            "reconcile_residual_bytes": 0.0
+          },
+          "upf_qer": {},
+          "upf_qer_class": {}
+        },
+        {
+          "per_ue": {
+            "voice": [
+              {
+                "idx": 0,
+                "thr_mbps": 0.012765098420493391,
+                "loss_frac": 0.7872582480091013
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 0.012765138841000414,
+                "loss_frac": 0.7872582480091013
+              }
+            ],
+            "gaming": [
+              {
+                "idx": 0,
+                "thr_mbps": 0.9908489684392447,
+                "loss_frac": 0.8348578970123103
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 2.814985530569479,
+                "loss_frac": 0.5308325938061756
+              },
+              {
+                "idx": 2,
+                "thr_mbps": 1.0223182366681283,
+                "loss_frac": 0.829612942862994
+              },
+              {
+                "idx": 3,
+                "thr_mbps": 0.9003171033645178,
+                "loss_frac": 0.8499476654227723
+              }
+            ],
+            "nongbr": [
+              {
+                "idx": 0,
+                "thr_mbps": 9.99985420971449,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 9.999960668331706,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 2,
+                "thr_mbps": 9.999857709431494,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 3,
+                "thr_mbps": 9.999857376125005,
+                "loss_frac": 0.0
+              }
+            ]
+          },
+          "aggregate_ran_thr": {
+            "voice_mbps": 0.025530237261493803,
+            "gaming_mbps": 5.72846983904137,
+            "nongbr_mbps": 39.9995299636027,
+            "total_mbps": 45.75353003990556
+          },
+          "link_util": 1.0002498197017906,
+          "under_utilized": false,
+          "tc": {
+            "rate_bps": 53430000.0,
+            "dur_s": 60,
+            "sent_bytes": 400825109,
+            "sent_pkts": 672675,
+            "dropped_pkts": 269705,
+            "overlimits": 0,
+            "gbr_sent_bytes": 50161824,
+            "gbr_sent_pkts": 84040,
+            "gbr_dropped_pkts": 269705,
+            "gbr_overlimits": 20,
+            "be_sent_bytes": 350663285,
+            "be_sent_pkts": 588635,
+            "be_dropped_pkts": 0,
+            "be_overlimits": 56,
+            "upf_sndbuf_errors": 269705,
+            "gbr_backlog_pkts": 0,
+            "be_backlog_pkts": 0,
+            "hidden_socket_drops_pkts": 0
+          },
+          "drop_attribution": {
+            "offered_bytes": 480900000.00000006,
+            "admitted_bytes": 400825109,
+            "tc_dropped_pkts": 269705,
+            "upf_qer_drop_bytes": 0,
+            "upf_qer_drop_bytes_RAW_dropstat": 0,
+            "air_loss_bytes": 57673633.70070827,
+            "delivered_bytes": 343151475.29929173,
+            "admitted_to_link_bytes": 356288985.77777773,
+            "shaped_pre_bottleneck_bytes": 124611014.22222233,
+            "bottleneck_air_bytes": 13137510.478486001,
+            "reconcile_residual_bytes": 0.0
+          },
+          "upf_qer": {},
+          "upf_qer_class": {}
+        },
+        {
+          "per_ue": {
+            "voice": [
+              {
+                "idx": 0,
+                "thr_mbps": 0.010376092868191071,
+                "loss_frac": 0.82707622298066
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 0.014335391462632413,
+                "loss_frac": 0.7610921501706485
+              }
+            ],
+            "gaming": [
+              {
+                "idx": 0,
+                "thr_mbps": 1.01904198325267,
+                "loss_frac": 0.8301590552256127
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 0.7766376103179176,
+                "loss_frac": 0.8705599927185019
+              },
+              {
+                "idx": 2,
+                "thr_mbps": 1.192295324880467,
+                "loss_frac": 0.8012833640521538
+              },
+              {
+                "idx": 3,
+                "thr_mbps": 2.7441356106614094,
+                "loss_frac": 0.5426422736478029
+              }
+            ],
+            "nongbr": [
+              {
+                "idx": 0,
+                "thr_mbps": 9.999933669653743,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 9.99993266970551,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 2,
+                "thr_mbps": 9.99995716849486,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 3,
+                "thr_mbps": 9.999961168308602,
+                "loss_frac": 0.0
+              }
+            ]
+          },
+          "aggregate_ran_thr": {
+            "voice_mbps": 0.024711484330823486,
+            "gaming_mbps": 5.7321105291124645,
+            "nongbr_mbps": 39.99978467616271,
+            "total_mbps": 45.756606689606
+          },
+          "link_util": 1.000300984465656,
+          "under_utilized": false,
+          "tc": {
+            "rate_bps": 53430000.0,
+            "dur_s": 60,
+            "sent_bytes": 400845612,
+            "sent_pkts": 672740,
+            "dropped_pkts": 269664,
+            "overlimits": 0,
+            "gbr_sent_bytes": 50186377,
+            "gbr_sent_pkts": 84117,
+            "gbr_dropped_pkts": 269664,
+            "gbr_overlimits": 28,
+            "be_sent_bytes": 350659235,
+            "be_sent_pkts": 588623,
+            "be_dropped_pkts": 0,
+            "be_overlimits": 80,
+            "upf_sndbuf_errors": 269664,
+            "gbr_backlog_pkts": 0,
+            "be_backlog_pkts": 0,
+            "hidden_socket_drops_pkts": 0
+          },
+          "drop_attribution": {
+            "offered_bytes": 480900000.00000006,
+            "admitted_bytes": 400845612,
+            "tc_dropped_pkts": 269664,
+            "upf_qer_drop_bytes": 0,
+            "upf_qer_drop_bytes_RAW_dropstat": 0,
+            "air_loss_bytes": 57671061.82795495,
+            "delivered_bytes": 343174550.17204505,
+            "admitted_to_link_bytes": 356307210.6666666,
+            "shaped_pre_bottleneck_bytes": 124592789.33333343,
+            "bottleneck_air_bytes": 13132660.494621575,
+            "reconcile_residual_bytes": 0.0
+          },
+          "upf_qer": {},
+          "upf_qer_class": {}
+        }
+      ]
+    }
+  },
+  "S_20UE": {
+    "static": {
+      "agg": {
+        "voice": {
+          "thr_mbps": 0.006529246254472327,
+          "loss_frac": 0.7826136363636363,
+          "delay_ms": 43.6817,
+          "tx_mbps": 0.03,
+          "n": 4
+        },
+        "gaming": {
+          "thr_mbps": 0.7173828029080311,
+          "loss_frac": 0.7608731186154528,
+          "delay_ms": 43.6559,
+          "tx_mbps": 3.0,
+          "n": 8
+        },
+        "nongbr": {
+          "thr_mbps": 4.999449355401069,
+          "loss_frac": 0.00010887920455082185,
+          "delay_ms": 1.7382,
+          "tx_mbps": 5.0,
+          "n": 8
+        }
+      },
+      "per_rep_scores": [
+        {
+          "sla_maxmin": 0.22241903294449936,
+          "gaming_sat": 0.23900676162208465,
+          "voice_sat": 0.22241903294449936,
+          "log_utility": 0.5329743239966945,
+          "sla_maxmin_old": 0.0717020284866254,
+          "gaming_sat_old": 0.0717020284866254,
+          "voice_sat_old": 0.10425892169273407,
+          "score_concave": 0.48888317788821967,
+          "score_convex": 0.0015441164434348922,
+          "sla_rate": 0.3333333333333333,
+          "per_flow_ok": {
+            "voice": false,
+            "gaming": false,
+            "nongbr": true
+          }
+        },
+        {
+          "sla_maxmin": 0.23898405667896203,
+          "gaming_sat": 0.23898405667896203,
+          "voice_sat": 0.24858451625691744,
+          "log_utility": 0.5431503676716078,
+          "sla_maxmin_old": 0.07169521700368861,
+          "gaming_sat_old": 0.07169521700368861,
+          "voice_sat_old": 0.11652399199543005,
+          "score_concave": 0.4888599561008879,
+          "score_convex": 0.0015430937952640993,
+          "sla_rate": 0.3333333333333333,
+          "per_flow_ok": {
+            "voice": false,
+            "gaming": false,
+            "nongbr": true
+          }
+        },
+        {
+          "sla_maxmin": 0.22184147002619992,
+          "gaming_sat": 0.23901872851840641,
+          "voice_sat": 0.22184147002619992,
+          "log_utility": 0.5327517023806909,
+          "sla_maxmin_old": 0.07170561855552192,
+          "gaming_sat_old": 0.07170561855552192,
+          "voice_sat_old": 0.1039881890747812,
+          "score_concave": 0.4888954167492332,
+          "score_convex": 0.0015446556361569696,
+          "sla_rate": 0.3333333333333333,
+          "per_flow_ok": {
+            "voice": false,
+            "gaming": false,
+            "nongbr": true
+          }
+        },
+        {
+          "sla_maxmin": 0.22185968235393289,
+          "gaming_sat": 0.23954574489919564,
+          "voice_sat": 0.22185968235393289,
+          "log_utility": 0.532963376954568,
+          "sla_maxmin_old": 0.0718637234697587,
+          "gaming_sat_old": 0.0718637234697587,
+          "voice_sat_old": 0.10399672610340603,
+          "score_concave": 0.4894341068000836,
+          "score_convex": 0.001568534829393607,
+          "sla_rate": 0.3333333333333333,
+          "per_flow_ok": {
+            "voice": false,
+            "gaming": false,
+            "nongbr": true
+          }
+        },
+        {
+          "sla_maxmin": 0.17350300749717154,
+          "gaming_sat": 0.23908271312806992,
+          "voice_sat": 0.17350300749717154,
+          "log_utility": 0.513364678306088,
+          "sla_maxmin_old": 0.07172481393842098,
+          "gaming_sat_old": 0.07172481393842098,
+          "voice_sat_old": 0.08132953476429916,
+          "score_concave": 0.4889608503020154,
+          "score_convex": 0.001547540870750294,
+          "sla_rate": 0.3333333333333333,
+          "per_flow_ok": {
+            "voice": false,
+            "gaming": false,
+            "nongbr": true
+          }
+        }
+      ],
+      "score_stats": {
+        "sla_maxmin": {
+          "mean": 0.21572144990015316,
+          "std": 0.024716067222128636,
+          "ci95": 0.030684130938338407,
+          "n": 5
+        },
+        "gaming_sat": {
+          "mean": 0.23912760096934374,
+          "std": 0.00023660071116044233,
+          "ci95": 0.0002937314879468818,
+          "n": 5
+        },
+        "voice_sat": {
+          "mean": 0.21764154181574422,
+          "std": 0.02722101397412091,
+          "ci95": 0.03379393451027888,
+          "n": 5
+        },
+        "log_utility": {
+          "mean": 0.5310408898619299,
+          "std": 0.01083338487545725,
+          "ci95": 0.013449267516408566,
+          "n": 5
+        },
+        "score_concave": {
+          "mean": 0.48900670156808795,
+          "std": 0.0002418440682946351,
+          "ci95": 0.00030024093200269,
+          "n": 5
+        },
+        "score_convex": {
+          "mean": 0.0015495883149999725,
+          "std": 1.0719304096072811e-05,
+          "ci95": 1.3307640228348523e-05,
+          "n": 5
+        },
+        "sla_rate": {
+          "mean": 0.3333333333333333,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 5
+        },
+        "sla_maxmin_old": {
+          "mean": 0.07173828029080312,
+          "std": 7.098021334813401e-05,
+          "ci95": 8.811944638406617e-05,
+          "n": 5
+        },
+        "gaming_sat_old": {
+          "mean": 0.07173828029080312,
+          "std": 7.098021334813401e-05,
+          "ci95": 8.811944638406617e-05,
+          "n": 5
+        },
+        "voice_sat_old": {
+          "mean": 0.1020194727261301,
+          "std": 0.012759850300369175,
+          "ci95": 0.015840906801693224,
+          "n": 5
+        }
+      },
+      "kpi_stats": {
+        "voice": {
+          "thr_mbps": {
+            "mean": 0.006529246254472327,
+            "std": 0.0008166304192236272,
+            "ci95": 0.0010138180353083664,
+            "n": 5
+          },
+          "loss_frac": {
+            "mean": 0.7826136363636363,
+            "std": 0.0271915220972814,
+            "ci95": 0.03375732137913516,
+            "n": 5
+          },
+          "delay_ms": {
+            "mean": 43.6817,
+            "std": 1.2059116157496785,
+            "ci95": 1.4970969930279867,
+            "n": 5
+          }
+        },
+        "gaming": {
+          "thr_mbps": {
+            "mean": 0.7173828029080311,
+            "std": 0.000709802133481327,
+            "ci95": 0.0008811944638406453,
+            "n": 5
+          },
+          "loss_frac": {
+            "mean": 0.7608731186154528,
+            "std": 0.00023542656068192133,
+            "ci95": 0.0002922738212922129,
+            "n": 5
+          },
+          "delay_ms": {
+            "mean": 43.6559,
+            "std": 1.4722923622704853,
+            "ci95": 1.827799350819714,
+            "n": 5
+          }
+        },
+        "nongbr": {
+          "thr_mbps": {
+            "mean": 4.999449355401069,
+            "std": 0.00025546924836052114,
+            "ci95": 0.00031715611537076955,
+            "n": 5
+          },
+          "loss_frac": {
+            "mean": 0.00010887920455082185,
+            "std": 5.056008639967006e-05,
+            "ci95": 6.276857468457588e-05,
+            "n": 5
+          },
+          "delay_ms": {
+            "mean": 1.7382,
+            "std": 0.04118646622374883,
+            "ci95": 0.051131553864908155,
+            "n": 5
+          }
+        }
+      },
+      "link_util_stats": {
+        "mean": 1.0004230397404703,
+        "std": 5.920753862364318e-05,
+        "ci95": 7.35040834505439e-05,
+        "n": 5
+      },
+      "manifest": {
+        "label": "S_20UE",
+        "policy": "static",
+        "policy_def": "PCF never acts: best-effort reduction 1.0 (provisioned MBR)",
+        "model": null,
+        "mix": {
+          "voice": 4,
+          "gaming": 8,
+          "nongbr": 8
+        },
+        "tx_per_ue_mbps": {
+          "voice": 0.03,
+          "gaming": 3.0,
+          "nongbr": 5.0
+        },
+        "capacity_mbps": 53.43,
+        "rho": 1.2,
+        "gbr_share": 1.501983780411728,
+        "nominal_rho": 1.2,
+        "sweep": "S",
+        "value": 20,
+        "plan_section": "stress",
+        "point": {
+          "sweep": "S",
+          "value": 20,
+          "mix": [
+            4,
+            8,
+            8
+          ],
+          "tx": {
+            "voice": 0.03,
+            "gaming": 3.0,
+            "nongbr": 5.0
+          },
+          "capacity_mbps": 53.43333333333334,
+          "rho": 1.2,
+          "gbr_share": 1.501983780411728,
+          "label": "S_20UE",
+          "plan_section": "stress",
+          "duty": {
+            "voice": 1.0,
+            "gaming": 1.0,
+            "nongbr": 1.0
+          },
+          "bursty_gaming_flows": 0,
+          "on_rate": {},
+          "note": "system scale: per-UE rate shrinks with N so rho stays at the anchor; GBR flows are judged against min(tx, GBR)",
+          "aggregate_tx_mbps": 64.12,
+          "gbr_sum_mbps": 80.256,
+          "feasible": false,
+          "mbr_mbps": {
+            "voice": 0.128,
+            "gaming": 20.0,
+            "nongbr": 5.0
+          },
+          "heuristic_can_bind": true,
+          "baseline_mix": [
+            1,
+            2,
+            2
+          ],
+          "gbr_mbps": {
+            "voice": 0.064,
+            "gaming": 10.0,
+            "nongbr": 0.0
+          },
+          "tx_baseline_mbps": {
+            "voice": 0.12,
+            "gaming": 12.0,
+            "nongbr": 20.0
+          },
+          "pdb_ms": {
+            "voice": 100.0,
+            "gaming": 50.0
+          },
+          "fiveqi": {
+            "voice": 1,
+            "gaming": 3,
+            "nongbr": 9
+          },
+          "anchor_rho": 1.2,
+          "anchor_capacity_mbps": 53.433
+        },
+        "dur_s": 60,
+        "tail_s": 0,
+        "reps_good": 5,
+        "reps_attempted": 5,
+        "tc_verified": true,
+        "tunnels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "qfi_map": {
+          "1": "default",
+          "2": "voice",
+          "3": "gaming",
+          "4": "nongbr"
+        },
+        "images": {
+          "mlflow": "fatemehshafieiardestani/my-fastapi-mlflow-app:latest",
+          "nwdaf-database": "mongo:latest",
+          "nwdaf-engine-bot-detection": "fatemehshafieiardestani/nwdaf-engine-bot-detection:latest",
+          "nwdaf-engine-congestion": "fatemehshafieiardestani/nwdaf-engine-congestion:latest",
+          "nwdaf-nbi-events": "fatemehshafieiardestani/oai-nwdaf-nbi-events:latest",
+          "nwdaf-sbi": "fatemehshafieiardestani/oai-nwdaf-sbi:upf_qos_1",
+          "oai-nwdaf-nbi-gateway": "kong:latest",
+          "open5gs-amf": "ghcr.io/niloysh/open5gs:v2.7.0",
+          "open5gs-ausf": "ghcr.io/niloysh/open5gs:v2.7.0",
+          "open5gs-bsf": "ghcr.io/niloysh/open5gs:v2.7.0",
+          "open5gs-nrf": "ghcr.io/niloysh/open5gs:v2.7.0",
+          "open5gs-nssf": "ghcr.io/niloysh/open5gs:v2.7.0",
+          "open5gs-pcf": "ghcr.io/alyelaswad/open5gs:pcf_policy_rl_v15",
+          "open5gs-scp": "ghcr.io/niloysh/open5gs:v2.7.0",
+          "open5gs-smf2": "ghcr.io/alyelaswad/open5gs:pcf_policy_rl_v14",
+          "open5gs-udm": "ghcr.io/niloysh/open5gs:v2.7.0",
+          "open5gs-udr": "ghcr.io/niloysh/open5gs:v2.7.0",
+          "open5gs-upf2": "ghcr.io/alyelaswad/open5gs:pcf_policy_rl_v14",
+          "postgresql": "postgres:13",
+          "rl-policy-server": "ghcr.io/alyelaswad/rl-policy-server:v2",
+          "ueransim-gnb": "ghcr.io/niloysh/ueransim:v3.2.6",
+          "ueransim-ue1": "ghcr.io/fatemeshafiee/ueransim:v3.2.6",
+          "upf-subscriber": "fatemehshafieiardestani/test_upf:qos_flow_3"
+        },
+        "git_rev": "7503f81",
+        "pdb_ms": {
+          "voice": 100.0,
+          "gaming": 50.0
+        },
+        "gbr_mbps": {
+          "voice": 0.064,
+          "gaming": 10.0
+        },
+        "be_mbr_mbps": 5.0,
+        "queue": {
+          "design": "strict2",
+          "weights": null,
+          "limits_total_pkts": {
+            "gbr": 128,
+            "be": 1500
+          },
+          "flows": {
+            "voice": 4,
+            "gaming": 8,
+            "be": 8
+          }
+        },
+        "tx_per_ue_list_mbps": {
+          "voice": [
+            0.03,
+            0.03,
+            0.03,
+            0.03
+          ],
+          "gaming": [
+            3.0,
+            3.0,
+            3.0,
+            3.0,
+            3.0,
+            3.0,
+            3.0,
+            3.0
+          ],
+          "nongbr": [
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0
+          ]
+        },
+        "heuristic_can_bind": true,
+        "nwdaf_inputs": {
+          "cong_mean": {
+            "mean": 11.92,
+            "std": 0.7293833011524188,
+            "ci95": 0.905503797010261,
+            "n": 5
+          },
+          "conf_mean": {
+            "mean": 99.68,
+            "std": 0.7155417527999302,
+            "ci95": 0.8883199999999968,
+            "n": 5
+          },
+          "frac_conf_gt40": {
+            "mean": 1.0,
+            "std": 0.0,
+            "ci95": 0.0,
+            "n": 5
+          },
+          "per_rep": [
+            {
+              "cong": {
+                "mean": 11.6,
+                "std": 2.1908902300206643,
+                "ci95": 2.7199134103864404,
+                "n": 5
+              },
+              "conf": {
+                "mean": 98.4,
+                "std": 2.1908902300206643,
+                "ci95": 2.7199134103864404,
+                "n": 5
+              },
+              "frac_conf_gt40": 1.0
+            },
+            {
+              "cong": {
+                "mean": 12.0,
+                "std": 0.0,
+                "ci95": 0.0,
+                "n": 3
+              },
+              "conf": {
+                "mean": 100.0,
+                "std": 0.0,
+                "ci95": 0.0,
+                "n": 3
+              },
+              "frac_conf_gt40": 1.0
+            },
+            {
+              "cong": {
+                "mean": 11.0,
+                "std": 0.0,
+                "ci95": 0.0,
+                "n": 3
+              },
+              "conf": {
+                "mean": 100.0,
+                "std": 0.0,
+                "ci95": 0.0,
+                "n": 3
+              },
+              "frac_conf_gt40": 1.0
+            },
+            {
+              "cong": {
+                "mean": 12.0,
+                "std": 0.0,
+                "ci95": 0.0,
+                "n": 2
+              },
+              "conf": {
+                "mean": 100.0,
+                "std": 0.0,
+                "ci95": 0.0,
+                "n": 2
+              },
+              "frac_conf_gt40": 1.0
+            },
+            {
+              "cong": {
+                "mean": 13.0,
+                "std": 0.0,
+                "ci95": 0.0,
+                "n": 3
+              },
+              "conf": {
+                "mean": 100.0,
+                "std": 0.0,
+                "ci95": 0.0,
+                "n": 3
+              },
+              "frac_conf_gt40": 1.0
+            }
+          ]
+        },
+        "margin": "delivered / min(transmission rate, target) (plan \u00a73.3); *_old = delivered / target",
+        "timestamp_utc": "2026-09-17T13:48:28Z"
+      },
+      "sla_maxmin_old": 0.07173828029080312,
+      "gaming_sat_old": 0.07173828029080312,
+      "voice_sat_old": 0.1020194727261301,
+      "sla_maxmin": 0.21764154181574424,
+      "gaming_sat": 0.2391276009693437,
+      "voice_sat": 0.21764154181574424,
+      "log_utility": 0.5311380811419318,
+      "score_concave": 0.4890067494108274,
+      "score_convex": 0.0015495672741241966,
+      "sla_rate": 0.3333333333333333,
+      "per_flow_ok": {
+        "voice": false,
+        "gaming": false,
+        "nongbr": true
+      },
+      "reps": 5,
+      "applied_reduction": 1.0,
+      "agent_frac": 1.0,
+      "qer_config": {
+        "voice": {
+          "qfi": 1,
+          "gbr_dl_mbps": 0.064,
+          "mbr_dl_mbps": 0.128,
+          "effective_mbr_dl_mbps": 0.128
+        },
+        "gaming": {
+          "qfi": 3,
+          "gbr_dl_mbps": 10.0,
+          "mbr_dl_mbps": 20.0,
+          "effective_mbr_dl_mbps": 20.0
+        },
+        "nongbr": {
+          "qfi": 9,
+          "gbr_dl_mbps": 0.0,
+          "mbr_dl_mbps": 5.0,
+          "effective_mbr_dl_mbps": 5.0
+        }
+      },
+      "per_rep": [
+        {
+          "voice": {
+            "thr_mbps": 0.006672570988334981,
+            "loss_frac": 0.7778409090909091,
+            "delay_ms": 43.8095,
+            "n": 4,
+            "tx_mbps": 0.03
+          },
+          "gaming": {
+            "thr_mbps": 0.7170202848662539,
+            "loss_frac": 0.7609930874276474,
+            "delay_ms": 41.818,
+            "n": 8,
+            "tx_mbps": 3.0
+          },
+          "nongbr": {
+            "thr_mbps": 4.9992062815945,
+            "loss_frac": 0.00015700425207831387,
+            "delay_ms": 1.7655,
+            "n": 8,
+            "tx_mbps": 5.0
+          }
+        },
+        {
+          "voice": {
+            "thr_mbps": 0.007457535487707523,
+            "loss_frac": 0.7517045454545453,
+            "delay_ms": 43.992,
+            "n": 4,
+            "tx_mbps": 0.03
+          },
+          "gaming": {
+            "thr_mbps": 0.716952170036886,
+            "loss_frac": 0.7610165888927503,
+            "delay_ms": 42.541,
+            "n": 8,
+            "tx_mbps": 3.0
+          },
+          "nongbr": {
+            "thr_mbps": 4.999605057406962,
+            "loss_frac": 7.338459433638157e-05,
+            "delay_ms": 1.7225,
+            "n": 8,
+            "tx_mbps": 5.0
+          }
+        },
+        {
+          "voice": {
+            "thr_mbps": 0.006655244100785997,
+            "loss_frac": 0.7784090909090909,
+            "delay_ms": 44.8925,
+            "n": 4,
+            "tx_mbps": 0.03
+          },
+          "gaming": {
+            "thr_mbps": 0.7170561855552192,
+            "loss_frac": 0.7609802334654887,
+            "delay_ms": 45.042,
+            "n": 8,
+            "tx_mbps": 3.0
+          },
+          "nongbr": {
+            "thr_mbps": 4.999446833839147,
+            "loss_frac": 0.00011092359845950765,
+            "delay_ms": 1.686,
+            "n": 8,
+            "tx_mbps": 5.0
+          }
+        },
+        {
+          "voice": {
+            "thr_mbps": 0.006655790470617986,
+            "loss_frac": 0.7784090909090909,
+            "delay_ms": 44.057,
+            "n": 4,
+            "tx_mbps": 0.03
+          },
+          "gaming": {
+            "thr_mbps": 0.7186372346975869,
+            "loss_frac": 0.7604569761833706,
+            "delay_ms": 45.1105,
+            "n": 8,
+            "tx_mbps": 3.0
+          },
+          "nongbr": {
+            "thr_mbps": 4.999199612931941,
+            "loss_frac": 0.0001587149771973123,
+            "delay_ms": 1.792,
+            "n": 8,
+            "tx_mbps": 5.0
+          }
+        },
+        {
+          "voice": {
+            "thr_mbps": 0.005205090224915146,
+            "loss_frac": 0.8267045454545454,
+            "delay_ms": 41.6575,
+            "n": 4,
+            "tx_mbps": 0.03
+          },
+          "gaming": {
+            "thr_mbps": 0.7172481393842097,
+            "loss_frac": 0.7609187071080072,
+            "delay_ms": 43.768,
+            "n": 8,
+            "tx_mbps": 3.0
+          },
+          "nongbr": {
+            "thr_mbps": 4.999788991232794,
+            "loss_frac": 4.436860068259385e-05,
+            "delay_ms": 1.725,
+            "n": 8,
+            "tx_mbps": 5.0
+          }
+        }
+      ],
+      "per_rep_applied": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "aggregate_ran_thr": {
+        "voice_mbps": 0.026116985017889307,
+        "gaming_mbps": 5.739062423264249,
+        "nongbr_mbps": 39.99559484320855,
+        "total_mbps": 45.76077425149069
+      },
+      "link_util": 1.0004230397404703,
+      "under_utilized": false,
+      "offered": {
+        "voice": {
+          "per_ue_mbps": 0.03,
+          "n": 4,
+          "total_mbps": 0.12,
+          "per_ue_list_mbps": [
+            0.03,
+            0.03,
+            0.03,
+            0.03
+          ]
+        },
+        "gaming": {
+          "per_ue_mbps": 3.0,
+          "n": 8,
+          "total_mbps": 24.0,
+          "per_ue_list_mbps": [
+            3.0,
+            3.0,
+            3.0,
+            3.0,
+            3.0,
+            3.0,
+            3.0,
+            3.0
+          ]
+        },
+        "nongbr": {
+          "per_ue_mbps": 5.0,
+          "n": 8,
+          "total_mbps": 40.0,
+          "per_ue_list_mbps": [
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0,
+            5.0
+          ]
+        },
+        "total_mbps": 64.12
+      },
+      "tc": {
+        "rate_bps": 53430000.0,
+        "dur_s": 60,
+        "sent_bytes": 400894522.6,
+        "sent_pkts": 672872.4,
+        "dropped_pkts": 269556,
+        "overlimits": 0,
+        "gbr_sent_bytes": 50260781.6,
+        "gbr_sent_pkts": 84278.2,
+        "gbr_dropped_pkts": 269556,
+        "gbr_overlimits": 11.2,
+        "be_sent_bytes": 350633741,
+        "be_sent_pkts": 588594.2,
+        "be_dropped_pkts": 0,
+        "be_overlimits": 63.8,
+        "upf_sndbuf_errors": 269556,
+        "gbr_backlog_pkts": 0,
+        "be_backlog_pkts": 0,
+        "hidden_socket_drops_pkts": 0
+      },
+      "drop_attribution": {
+        "offered_bytes": 480900000.00000006,
+        "admitted_bytes": 400894522.6,
+        "tc_dropped_pkts": 269556,
+        "upf_qer_drop_bytes": 0,
+        "upf_qer_drop_bytes_RAW_dropstat": 0,
+        "air_loss_bytes": 13144879.869375408,
+        "delivered_bytes": 343205806.88618016,
+        "admitted_to_link_bytes": 356350686.75555557,
+        "shaped_pre_bottleneck_bytes": 124549313.24444452,
+        "bottleneck_air_bytes": 13144879.869375383,
+        "reconcile_residual_bytes": 0.0,
+        "qer_shaped_bytes": 0.0,
+        "tc_bottleneck_bytes": 124549313.24444449
+      },
+      "upf_qer_class": {},
+      "per_rep_extras": [
+        {
+          "per_ue": {
+            "voice": [
+              {
+                "idx": 0,
+                "thr_mbps": 0.005529204385426222,
+                "loss_frac": 0.8159090909090909
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 0.008054908193031942,
+                "loss_frac": 0.731818181818182
+              },
+              {
+                "idx": 2,
+                "thr_mbps": 0.0062800405594841,
+                "loss_frac": 0.7909090909090909
+              },
+              {
+                "idx": 3,
+                "thr_mbps": 0.006826130815397659,
+                "loss_frac": 0.7727272727272727
+              }
+            ],
+            "gaming": [
+              {
+                "idx": 0,
+                "thr_mbps": 0.8550910384810028,
+                "loss_frac": 0.7149715585893059
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 0.8218736560307266,
+                "loss_frac": 0.7260460988873467
+              },
+              {
+                "idx": 2,
+                "thr_mbps": 0.6671276928932701,
+                "loss_frac": 0.7776235551105853
+              },
+              {
+                "idx": 3,
+                "thr_mbps": 0.616881913830306,
+                "loss_frac": 0.7943752986416074
+              },
+              {
+                "idx": 4,
+                "thr_mbps": 0.7494455234404711,
+                "loss_frac": 0.7501706639967233
+              },
+              {
+                "idx": 5,
+                "thr_mbps": 0.6650007885203961,
+                "loss_frac": 0.7783339780199777
+              },
+              {
+                "idx": 6,
+                "thr_mbps": 0.6660303787006653,
+                "loss_frac": 0.7779926733259005
+              },
+              {
+                "idx": 7,
+                "thr_mbps": 0.6947112870331933,
+                "loss_frac": 0.7684308728497315
+              }
+            ],
+            "nongbr": [
+              {
+                "idx": 0,
+                "thr_mbps": 4.998861403167273,
+                "loss_frac": 0.00021844196270103488
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 4.999934288514686,
+                "loss_frac": 1.3652249890782e-05
+              },
+              {
+                "idx": 2,
+                "thr_mbps": 4.998266573217754,
+                "loss_frac": 0.000354958497160332
+              },
+              {
+                "idx": 3,
+                "thr_mbps": 4.999468635503537,
+                "loss_frac": 0.00010922247252372175
+              },
+              {
+                "idx": 4,
+                "thr_mbps": 4.998682156096222,
+                "loss_frac": 0.00025940337224383917
+              },
+              {
+                "idx": 5,
+                "thr_mbps": 4.999754191432727,
+                "loss_frac": 4.095898640161652e-05
+              },
+              {
+                "idx": 6,
+                "thr_mbps": 4.999299555623048,
+                "loss_frac": 0.00013652622668814678
+              },
+              {
+                "idx": 7,
+                "thr_mbps": 4.999383449200754,
+                "loss_frac": 0.000122870249017038
+              }
+            ]
+          },
+          "aggregate_ran_thr": {
+            "voice_mbps": 0.026690283953339923,
+            "gaming_mbps": 5.736162278930031,
+            "nongbr_mbps": 39.993650252756,
+            "total_mbps": 45.75650281563937
+          },
+          "link_util": 1.0003806875038992,
+          "under_utilized": false,
+          "tc": {
+            "rate_bps": 53430000.0,
+            "dur_s": 60,
+            "sent_bytes": 400877551,
+            "sent_pkts": 672824,
+            "dropped_pkts": 269529,
+            "overlimits": 0,
+            "gbr_sent_bytes": 50263662,
+            "gbr_sent_pkts": 84267,
+            "gbr_dropped_pkts": 269529,
+            "gbr_overlimits": 3,
+            "be_sent_bytes": 350613889,
+            "be_sent_pkts": 588557,
+            "be_dropped_pkts": 0,
+            "be_overlimits": 111,
+            "upf_sndbuf_errors": 269529,
+            "gbr_backlog_pkts": 0,
+            "be_backlog_pkts": 0,
+            "hidden_socket_drops_pkts": 0
+          },
+          "drop_attribution": {
+            "offered_bytes": 480900000.00000006,
+            "admitted_bytes": 400877551,
+            "tc_dropped_pkts": 269529,
+            "upf_qer_drop_bytes": 0,
+            "upf_qer_drop_bytes_RAW_dropstat": 0,
+            "air_loss_bytes": 57703779.882704735,
+            "delivered_bytes": 343173771.11729527,
+            "admitted_to_link_bytes": 356335600.8888889,
+            "shaped_pre_bottleneck_bytes": 124564399.11111116,
+            "bottleneck_air_bytes": 13161829.77159363,
+            "reconcile_residual_bytes": 0.0
+          },
+          "upf_qer": {},
+          "upf_qer_class": {}
+        },
+        {
+          "per_ue": {
+            "voice": [
+              {
+                "idx": 0,
+                "thr_mbps": 0.009966410428999498,
+                "loss_frac": 0.668181818181818
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 0.0068942757343328715,
+                "loss_frac": 0.7704545454545455
+              },
+              {
+                "idx": 2,
+                "thr_mbps": 0.0058702742972055666,
+                "loss_frac": 0.8045454545454546
+              },
+              {
+                "idx": 3,
+                "thr_mbps": 0.007099181490292156,
+                "loss_frac": 0.7636363636363636
+              }
+            ],
+            "gaming": [
+              {
+                "idx": 0,
+                "thr_mbps": 0.6596172982391807,
+                "loss_frac": 0.780126513151907
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 0.6912144210632657,
+                "loss_frac": 0.7695965778516007
+              },
+              {
+                "idx": 2,
+                "thr_mbps": 1.0843219083998816,
+                "loss_frac": 0.638564634673584
+              },
+              {
+                "idx": 3,
+                "thr_mbps": 0.9119814119151662,
+                "loss_frac": 0.6960043687994903
+              },
+              {
+                "idx": 4,
+                "thr_mbps": 0.5507392096686967,
+                "loss_frac": 0.8164194047510694
+              },
+              {
+                "idx": 5,
+                "thr_mbps": 0.7225094011747193,
+                "loss_frac": 0.7591644480851936
+              },
+              {
+                "idx": 6,
+                "thr_mbps": 0.5824993510224116,
+                "loss_frac": 0.8058343004073087
+              },
+              {
+                "idx": 7,
+                "thr_mbps": 0.5327343588117666,
+                "loss_frac": 0.822422463421849
+              }
+            ],
+            "nongbr": [
+              {
+                "idx": 0,
+                "thr_mbps": 4.9996559727918015,
+                "loss_frac": 5.461049067525872e-05
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 4.999965901076391,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 2,
+                "thr_mbps": 4.999110622353024,
+                "loss_frac": 0.00017748894107367158
+              },
+              {
+                "idx": 3,
+                "thr_mbps": 4.9997860419415785,
+                "loss_frac": 4.095842719639565e-05
+              },
+              {
+                "idx": 4,
+                "thr_mbps": 4.999895886656284,
+                "loss_frac": 1.3652995467205506e-05
+              },
+              {
+                "idx": 5,
+                "thr_mbps": 4.998459083515848,
+                "loss_frac": 0.00030036590027852114
+              },
+              {
+                "idx": 6,
+                "thr_mbps": 4.9999715675319605,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 7,
+                "thr_mbps": 4.99999538338881,
+                "loss_frac": 0.0
+              }
+            ]
+          },
+          "aggregate_ran_thr": {
+            "voice_mbps": 0.029830141950830093,
+            "gaming_mbps": 5.735617360295088,
+            "nongbr_mbps": 39.996840459255694,
+            "total_mbps": 45.76228796150161
+          },
+          "link_util": 1.0003851269573898,
+          "under_utilized": false,
+          "tc": {
+            "rate_bps": 53430000.0,
+            "dur_s": 60,
+            "sent_bytes": 400879330,
+            "sent_pkts": 672861,
+            "dropped_pkts": 269594,
+            "overlimits": 0,
+            "gbr_sent_bytes": 50245026,
+            "gbr_sent_pkts": 84264,
+            "gbr_dropped_pkts": 269594,
+            "gbr_overlimits": 19,
+            "be_sent_bytes": 350634304,
+            "be_sent_pkts": 588597,
+            "be_dropped_pkts": 0,
+            "be_overlimits": 51,
+            "upf_sndbuf_errors": 269594,
+            "gbr_backlog_pkts": 0,
+            "be_backlog_pkts": 0,
+            "hidden_socket_drops_pkts": 0
+          },
+          "drop_attribution": {
+            "offered_bytes": 480900000.00000006,
+            "admitted_bytes": 400879330,
+            "tc_dropped_pkts": 269594,
+            "upf_qer_drop_bytes": 0,
+            "upf_qer_drop_bytes_RAW_dropstat": 0,
+            "air_loss_bytes": 57662170.28873789,
+            "delivered_bytes": 343217159.7112621,
+            "admitted_to_link_bytes": 356337182.2222222,
+            "shaped_pre_bottleneck_bytes": 124562817.77777785,
+            "bottleneck_air_bytes": 13120022.510960102,
+            "reconcile_residual_bytes": 0.0
+          },
+          "upf_qer": {},
+          "upf_qer_class": {}
+        },
+        {
+          "per_ue": {
+            "voice": [
+              {
+                "idx": 0,
+                "thr_mbps": 0.00593848757944005,
+                "loss_frac": 0.8022727272727274
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 0.005597480906940832,
+                "loss_frac": 0.8136363636363636
+              },
+              {
+                "idx": 2,
+                "thr_mbps": 0.006825833801179027,
+                "loss_frac": 0.7727272727272727
+              },
+              {
+                "idx": 3,
+                "thr_mbps": 0.008259174115584078,
+                "loss_frac": 0.725
+              }
+            ],
+            "gaming": [
+              {
+                "idx": 0,
+                "thr_mbps": 0.7189095510671567,
+                "loss_frac": 0.7603640500568829
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 0.7782875750635032,
+                "loss_frac": 0.7405688282138795
+              },
+              {
+                "idx": 2,
+                "thr_mbps": 0.7354946476642775,
+                "loss_frac": 0.754835039817975
+              },
+              {
+                "idx": 3,
+                "thr_mbps": 0.7017332996889696,
+                "loss_frac": 0.766087193956494
+              },
+              {
+                "idx": 4,
+                "thr_mbps": 0.8444292891598637,
+                "loss_frac": 0.7185210466439135
+              },
+              {
+                "idx": 5,
+                "thr_mbps": 0.6186591229970807,
+                "loss_frac": 0.7937790115591153
+              },
+              {
+                "idx": 6,
+                "thr_mbps": 0.7044644486497162,
+                "loss_frac": 0.7651770273960135
+              },
+              {
+                "idx": 7,
+                "thr_mbps": 0.6344715501511864,
+                "loss_frac": 0.788509670079636
+              }
+            ],
+            "nongbr": [
+              {
+                "idx": 0,
+                "thr_mbps": 5.000004566246115,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 4.9979034415186705,
+                "loss_frac": 0.00042321974661424196
+              },
+              {
+                "idx": 2,
+                "thr_mbps": 4.999578279343057,
+                "loss_frac": 8.191126279863479e-05
+              },
+              {
+                "idx": 3,
+                "thr_mbps": 5.000003233034708,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 4,
+                "thr_mbps": 4.999255784898787,
+                "loss_frac": 0.0001501726986033939
+              },
+              {
+                "idx": 5,
+                "thr_mbps": 5.00004297970513,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 6,
+                "thr_mbps": 4.998813150000688,
+                "loss_frac": 0.00023208507965979058
+              },
+              {
+                "idx": 7,
+                "thr_mbps": 4.9999732359660225,
+                "loss_frac": 0.0
+              }
+            ]
+          },
+          "aggregate_ran_thr": {
+            "voice_mbps": 0.026620976403143988,
+            "gaming_mbps": 5.736449484441754,
+            "nongbr_mbps": 39.995574670713175,
+            "total_mbps": 45.758645131558076
+          },
+          "link_util": 1.000404269761058,
+          "under_utilized": false,
+          "tc": {
+            "rate_bps": 53430000.0,
+            "dur_s": 60,
+            "sent_bytes": 400887001,
+            "sent_pkts": 672873,
+            "dropped_pkts": 269592,
+            "overlimits": 0,
+            "gbr_sent_bytes": 50241748,
+            "gbr_sent_pkts": 84246,
+            "gbr_dropped_pkts": 269592,
+            "gbr_overlimits": 10,
+            "be_sent_bytes": 350645253,
+            "be_sent_pkts": 588627,
+            "be_dropped_pkts": 0,
+            "be_overlimits": 57,
+            "upf_sndbuf_errors": 269592,
+            "gbr_backlog_pkts": 0,
+            "be_backlog_pkts": 0,
+            "hidden_socket_drops_pkts": 0
+          },
+          "drop_attribution": {
+            "offered_bytes": 480900000.00000006,
+            "admitted_bytes": 400887001,
+            "tc_dropped_pkts": 269592,
+            "upf_qer_drop_bytes": 0,
+            "upf_qer_drop_bytes_RAW_dropstat": 0,
+            "air_loss_bytes": 57697162.513314426,
+            "delivered_bytes": 343189838.4866856,
+            "admitted_to_link_bytes": 356344000.8888889,
+            "shaped_pre_bottleneck_bytes": 124555999.11111116,
+            "bottleneck_air_bytes": 13154162.402203321,
+            "reconcile_residual_bytes": 0.0
+          },
+          "upf_qer": {},
+          "upf_qer_class": {}
+        },
+        {
+          "per_ue": {
+            "voice": [
+              {
+                "idx": 0,
+                "thr_mbps": 0.006416874374331249,
+                "loss_frac": 0.7863636363636364
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 0.007236043555323713,
+                "loss_frac": 0.759090909090909
+              },
+              {
+                "idx": 2,
+                "thr_mbps": 0.007304308360635817,
+                "loss_frac": 0.7568181818181821
+              },
+              {
+                "idx": 3,
+                "thr_mbps": 0.0056659355921811665,
+                "loss_frac": 0.8113636363636364
+              }
+            ],
+            "gaming": [
+              {
+                "idx": 0,
+                "thr_mbps": 0.5691792353765923,
+                "loss_frac": 0.8102714633535849
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 0.5694673881277902,
+                "loss_frac": 0.8101804446264821
+              },
+              {
+                "idx": 2,
+                "thr_mbps": 0.9314105299086952,
+                "loss_frac": 0.6895351218513209
+              },
+              {
+                "idx": 3,
+                "thr_mbps": 0.6487857902380629,
+                "loss_frac": 0.7837395044030311
+              },
+              {
+                "idx": 4,
+                "thr_mbps": 0.6785550485912978,
+                "loss_frac": 0.773818463148793
+              },
+              {
+                "idx": 5,
+                "thr_mbps": 0.7993994557455195,
+                "loss_frac": 0.733536613116097
+              },
+              {
+                "idx": 6,
+                "thr_mbps": 0.9350447619861266,
+                "loss_frac": 0.688322031584217
+              },
+              {
+                "idx": 7,
+                "thr_mbps": 0.6172556676066104,
+                "loss_frac": 0.7942521673834391
+              }
+            ],
+            "nongbr": [
+              {
+                "idx": 0,
+                "thr_mbps": 4.998186734028957,
+                "loss_frac": 0.0003686308776145486
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 4.99830260190434,
+                "loss_frac": 0.0003276674175711652
+              },
+              {
+                "idx": 2,
+                "thr_mbps": 4.999007501644928,
+                "loss_frac": 0.00020479493200808256
+              },
+              {
+                "idx": 3,
+                "thr_mbps": 4.999912153717361,
+                "loss_frac": 1.3652809065465219e-05
+              },
+              {
+                "idx": 4,
+                "thr_mbps": 4.999899017068915,
+                "loss_frac": 2.7306363748071488e-05
+              },
+              {
+                "idx": 5,
+                "thr_mbps": 4.99997363376486,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 6,
+                "thr_mbps": 4.999662596025346,
+                "loss_frac": 6.82640453273261e-05
+              },
+              {
+                "idx": 7,
+                "thr_mbps": 4.998652665300821,
+                "loss_frac": 0.00025940337224383917
+              }
+            ]
+          },
+          "aggregate_ran_thr": {
+            "voice_mbps": 0.026623161882471946,
+            "gaming_mbps": 5.749097877580695,
+            "nongbr_mbps": 39.993596903455526,
+            "total_mbps": 45.76931794291869
+          },
+          "link_util": 1.0005251631418055,
+          "under_utilized": false,
+          "tc": {
+            "rate_bps": 53430000.0,
+            "dur_s": 60,
+            "sent_bytes": 400935446,
+            "sent_pkts": 672938,
+            "dropped_pkts": 269429,
+            "overlimits": 0,
+            "gbr_sent_bytes": 50332567,
+            "gbr_sent_pkts": 84407,
+            "gbr_dropped_pkts": 269429,
+            "gbr_overlimits": 16,
+            "be_sent_bytes": 350602879,
+            "be_sent_pkts": 588531,
+            "be_dropped_pkts": 0,
+            "be_overlimits": 61,
+            "upf_sndbuf_errors": 269429,
+            "gbr_backlog_pkts": 0,
+            "be_backlog_pkts": 0,
+            "hidden_socket_drops_pkts": 0
+          },
+          "drop_attribution": {
+            "offered_bytes": 480900000.00000006,
+            "admitted_bytes": 400935446,
+            "tc_dropped_pkts": 269429,
+            "upf_qer_drop_bytes": 0,
+            "upf_qer_drop_bytes_RAW_dropstat": 0,
+            "air_loss_bytes": 57665561.428109825,
+            "delivered_bytes": 343269884.5718902,
+            "admitted_to_link_bytes": 356387063.1111111,
+            "shaped_pre_bottleneck_bytes": 124512936.88888896,
+            "bottleneck_air_bytes": 13117178.53922093,
+            "reconcile_residual_bytes": 0.0
+          },
+          "upf_qer": {},
+          "upf_qer_class": {}
+        },
+        {
+          "per_ue": {
+            "voice": [
+              {
+                "idx": 0,
+                "thr_mbps": 0.004641899845771091,
+                "loss_frac": 0.8454545454545455
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 0.0055293188341372845,
+                "loss_frac": 0.8159090909090909
+              },
+              {
+                "idx": 2,
+                "thr_mbps": 0.004983301054961606,
+                "loss_frac": 0.8340909090909091
+              },
+              {
+                "idx": 3,
+                "thr_mbps": 0.005665841164790602,
+                "loss_frac": 0.8113636363636364
+              }
+            ],
+            "gaming": [
+              {
+                "idx": 0,
+                "thr_mbps": 0.6669912238242466,
+                "loss_frac": 0.7776690634386092
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 0.8533966879006797,
+                "loss_frac": 0.715533914309768
+              },
+              {
+                "idx": 2,
+                "thr_mbps": 0.7603687813281036,
+                "loss_frac": 0.746547134178252
+              },
+              {
+                "idx": 3,
+                "thr_mbps": 0.6191178796095207,
+                "loss_frac": 0.7936291240045505
+              },
+              {
+                "idx": 4,
+                "thr_mbps": 0.6082645350893209,
+                "loss_frac": 0.7972468714448236
+              },
+              {
+                "idx": 5,
+                "thr_mbps": 0.8158408136751656,
+                "loss_frac": 0.7280546075085325
+              },
+              {
+                "idx": 6,
+                "thr_mbps": 0.8639623558710718,
+                "loss_frac": 0.712013651877133
+              },
+              {
+                "idx": 7,
+                "thr_mbps": 0.5500428377755688,
+                "loss_frac": 0.816655290102389
+              }
+            ],
+            "nongbr": [
+              {
+                "idx": 0,
+                "thr_mbps": 4.999163975337847,
+                "loss_frac": 0.00016382252559726964
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 5.000012431868445,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 2,
+                "thr_mbps": 4.9998132192508695,
+                "loss_frac": 4.0955631399317396e-05
+              },
+              {
+                "idx": 3,
+                "thr_mbps": 4.999807803350615,
+                "loss_frac": 4.0955631399317396e-05
+              },
+              {
+                "idx": 4,
+                "thr_mbps": 4.999680616000993,
+                "loss_frac": 6.8259385665529e-05
+              },
+              {
+                "idx": 5,
+                "thr_mbps": 5.000019414671162,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 6,
+                "thr_mbps": 4.9999371566352115,
+                "loss_frac": 1.36518771331058e-05
+              },
+              {
+                "idx": 7,
+                "thr_mbps": 4.9998773127472065,
+                "loss_frac": 2.73037542662116e-05
+              }
+            ]
+          },
+          "aggregate_ran_thr": {
+            "voice_mbps": 0.020820360899660585,
+            "gaming_mbps": 5.737985115073678,
+            "nongbr_mbps": 39.99831192986235,
+            "total_mbps": 45.75711740583569
+          },
+          "link_util": 1.0004199513381995,
+          "under_utilized": false,
+          "tc": {
+            "rate_bps": 53430000.0,
+            "dur_s": 60,
+            "sent_bytes": 400893285,
+            "sent_pkts": 672866,
+            "dropped_pkts": 269636,
+            "overlimits": 0,
+            "gbr_sent_bytes": 50220905,
+            "gbr_sent_pkts": 84207,
+            "gbr_dropped_pkts": 269636,
+            "gbr_overlimits": 8,
+            "be_sent_bytes": 350672380,
+            "be_sent_pkts": 588659,
+            "be_dropped_pkts": 0,
+            "be_overlimits": 39,
+            "upf_sndbuf_errors": 269636,
+            "gbr_backlog_pkts": 0,
+            "be_backlog_pkts": 0,
+            "hidden_socket_drops_pkts": 0
+          },
+          "drop_attribution": {
+            "offered_bytes": 480900000.00000006,
+            "admitted_bytes": 400893285,
+            "tc_dropped_pkts": 269636,
+            "upf_qer_drop_bytes": 0,
+            "upf_qer_drop_bytes_RAW_dropstat": 0,
+            "air_loss_bytes": 57714904.45623231,
+            "delivered_bytes": 343178380.5437677,
+            "admitted_to_link_bytes": 356349586.6666666,
+            "shaped_pre_bottleneck_bytes": 124550413.33333343,
+            "bottleneck_air_bytes": 13171206.122898936,
+            "reconcile_residual_bytes": 0.0
+          },
+          "upf_qer": {},
+          "upf_qer_class": {}
+        }
+      ]
+    }
+  },
+  "S_30UE": {
+    "static": {
+      "agg": {
+        "voice": {
+          "thr_mbps": 0.005292444094463598,
+          "loss_frac": 0.7356663029261761,
+          "delay_ms": 44.029599999999995,
+          "tx_mbps": 0.02,
+          "n": 6
+        },
+        "gaming": {
+          "thr_mbps": 0.4774222401635019,
+          "loss_frac": 0.7612878852226337,
+          "delay_ms": 44.6566,
+          "tx_mbps": 2.0,
+          "n": 12
+        },
+        "nongbr": {
+          "thr_mbps": 3.3332178938261157,
+          "loss_frac": 2.5255355359518983e-05,
+          "delay_ms": 1.9135,
+          "tx_mbps": 3.33333,
+          "n": 12
+        }
+      },
+      "per_rep_scores": [
+        {
+          "sla_maxmin": 0.2395458595041275,
+          "gaming_sat": 0.2395458595041275,
+          "voice_sat": 0.2457471743571424,
+          "log_utility": 0.5422743164965452,
+          "sla_maxmin_old": 0.0479091719008255,
+          "gaming_sat_old": 0.0479091719008255,
+          "voice_sat_old": 0.076795991986607,
+          "score_concave": 0.4894342238790903,
+          "score_convex": 4.838043824153887e-05,
+          "sla_rate": 0.3333333333333333,
+          "per_flow_ok": {
+            "voice": false,
+            "gaming": false,
+            "nongbr": true
+          }
+        },
+        {
+          "sla_maxmin": 0.23873017930618576,
+          "gaming_sat": 0.23873017930618576,
+          "voice_sat": 0.25311833624555446,
+          "log_utility": 0.5447948776709116,
+          "sla_maxmin_old": 0.04774603586123715,
+          "gaming_sat_old": 0.04774603586123715,
+          "voice_sat_old": 0.07909948007673577,
+          "score_concave": 0.48860022442297935,
+          "score_convex": 4.668565726060358e-05,
+          "sla_rate": 0.3333333333333333,
+          "per_flow_ok": {
+            "voice": false,
+            "gaming": false,
+            "nongbr": true
+          }
+        },
+        {
+          "sla_maxmin": 0.23868519035280494,
+          "gaming_sat": 0.23868519035280494,
+          "voice_sat": 0.301502370009546,
+          "log_utility": 0.5629958381790027,
+          "sla_maxmin_old": 0.04773703807056099,
+          "gaming_sat_old": 0.04773703807056099,
+          "voice_sat_old": 0.09421949062798313,
+          "score_concave": 0.48855418364067354,
+          "score_convex": 4.6593597883106074e-05,
+          "sla_rate": 0.3333333333333333,
+          "per_flow_ok": {
+            "voice": false,
+            "gaming": false,
+            "nongbr": true
+          }
+        },
+        {
+          "sla_maxmin": 0.23836736579859488,
+          "gaming_sat": 0.23836736579859488,
+          "voice_sat": 0.2753112287261897,
+          "log_utility": 0.5530962418950415,
+          "sla_maxmin_old": 0.047673473159718975,
+          "gaming_sat_old": 0.047673473159718975,
+          "voice_sat_old": 0.08603475897693427,
+          "score_concave": 0.488228804761246,
+          "score_convex": 4.594741953666136e-05,
+          "sla_rate": 0.3333333333333333,
+          "per_flow_ok": {
+            "voice": false,
+            "gaming": false,
+            "nongbr": true
+          }
+        },
+        {
+          "sla_maxmin": 0.23822700544704165,
+          "gaming_sat": 0.23822700544704165,
+          "voice_sat": 0.2474319142774669,
+          "log_utility": 0.5424123013243833,
+          "sla_maxmin_old": 0.04764540108940833,
+          "gaming_sat_old": 0.04764540108940833,
+          "voice_sat_old": 0.07732247321170842,
+          "score_concave": 0.4880850391551063,
+          "score_convex": 4.566436726588244e-05,
+          "sla_rate": 0.3333333333333333,
+          "per_flow_ok": {
+            "voice": false,
+            "gaming": false,
+            "nongbr": true
+          }
+        }
+      ],
+      "score_stats": {
+        "sla_maxmin": {
+          "mean": 0.23871112008175094,
+          "std": 0.0005124352385610922,
+          "ci95": 0.0006361703832618505,
+          "n": 5
+        },
+        "gaming_sat": {
+          "mean": 0.23871112008175094,
+          "std": 0.0005124352385610922,
+          "ci95": 0.0006361703832618505,
+          "n": 5
+        },
+        "voice_sat": {
+          "mean": 0.2646222047231799,
+          "std": 0.023761911079308806,
+          "ci95": 0.02949957953868486,
+          "n": 5
+        },
+        "log_utility": {
+          "mean": 0.5491147151131769,
+          "std": 0.008929061155036526,
+          "ci95": 0.011085116380986106,
+          "n": 5
+        },
+        "score_concave": {
+          "mean": 0.4885804951718191,
+          "std": 0.0005241891488354852,
+          "ci95": 0.0006507624507884369,
+          "n": 5
+        },
+        "score_convex": {
+          "mean": 4.6654296037558465e-05,
+          "std": 1.0563933998681175e-06,
+          "ci95": 1.3114753699540288e-06,
+          "n": 5
+        },
+        "sla_rate": {
+          "mean": 0.3333333333333333,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 5
+        },
+        "sla_maxmin_old": {
+          "mean": 0.04774222401635019,
+          "std": 0.000102487047712218,
+          "ci95": 0.00012723407665236953,
+          "n": 5
+        },
+        "gaming_sat_old": {
+          "mean": 0.04774222401635019,
+          "std": 0.000102487047712218,
+          "ci95": 0.00012723407665236953,
+          "n": 5
+        },
+        "voice_sat_old": {
+          "mean": 0.08269443897599371,
+          "std": 0.007425597212284003,
+          "ci95": 0.009218618605839021,
+          "n": 5
+        }
+      },
+      "kpi_stats": {
+        "voice": {
+          "thr_mbps": {
+            "mean": 0.005292444094463598,
+            "std": 0.00047523822158617633,
+            "ci95": 0.0005899915907736975,
+            "n": 5
+          },
+          "loss_frac": {
+            "mean": 0.7356663029261761,
+            "std": 0.02396895363488944,
+            "ci95": 0.029756615612755596,
+            "n": 5
+          },
+          "delay_ms": {
+            "mean": 44.029599999999995,
+            "std": 1.4901384331665293,
+            "ci95": 1.8499546221736782,
+            "n": 5
+          }
+        },
+        "gaming": {
+          "thr_mbps": {
+            "mean": 0.4774222401635019,
+            "std": 0.0010248704771221844,
+            "ci95": 0.001272340766523701,
+            "n": 5
+          },
+          "loss_frac": {
+            "mean": 0.7612878852226337,
+            "std": 0.000515128641882701,
+            "ci95": 0.0006395141490578911,
+            "n": 5
+          },
+          "delay_ms": {
+            "mean": 44.6566,
+            "std": 0.8756988209424511,
+            "ci95": 1.0871493851695628,
+            "n": 5
+          }
+        },
+        "nongbr": {
+          "thr_mbps": {
+            "mean": 3.3332178938261157,
+            "std": 7.01691970449755e-05,
+            "ci95": 8.711259807702794e-05,
+            "n": 5
+          },
+          "loss_frac": {
+            "mean": 2.5255355359518983e-05,
+            "std": 2.4474140733647595e-05,
+            "ci95": 3.0383787684563856e-05,
+            "n": 5
+          },
+          "delay_ms": {
+            "mean": 1.9135,
+            "std": 0.12507947473506595,
+            "ci95": 0.1552817827357736,
+            "n": 5
+          }
+        }
+      },
+      "link_util_stats": {
+        "mean": 1.000475935367147,
+        "std": 2.2124239094548478e-05,
+        "ci95": 2.7466467184570348e-05,
+        "n": 5
+      },
+      "manifest": {
+        "label": "S_30UE",
+        "policy": "static",
+        "policy_def": "PCF never acts: best-effort reduction 1.0 (provisioned MBR)",
+        "model": null,
+        "mix": {
+          "voice": 6,
+          "gaming": 12,
+          "nongbr": 12
+        },
+        "tx_per_ue_mbps": {
+          "voice": 0.02,
+          "gaming": 2.0,
+          "nongbr": 3.33333
+        },
+        "capacity_mbps": 53.43,
+        "rho": 1.2,
+        "gbr_share": 2.252975670617592,
+        "nominal_rho": 1.2,
+        "sweep": "S",
+        "value": 30,
+        "plan_section": "stress",
+        "point": {
+          "sweep": "S",
+          "value": 30,
+          "mix": [
+            6,
+            12,
+            12
+          ],
+          "tx": {
+            "voice": 0.02,
+            "gaming": 2.0,
+            "nongbr": 3.3333333333333335
+          },
+          "capacity_mbps": 53.43333333333334,
+          "rho": 1.2,
+          "gbr_share": 2.252975670617592,
+          "label": "S_30UE",
+          "plan_section": "stress",
+          "duty": {
+            "voice": 1.0,
+            "gaming": 1.0,
+            "nongbr": 1.0
+          },
+          "bursty_gaming_flows": 0,
+          "on_rate": {},
+          "note": "system scale: per-UE rate shrinks with N so rho stays at the anchor; GBR flows are judged against min(tx, GBR)",
+          "aggregate_tx_mbps": 64.12,
+          "gbr_sum_mbps": 120.384,
+          "feasible": false,
+          "mbr_mbps": {
+            "voice": 0.128,
+            "gaming": 20.0,
+            "nongbr": 3.3333333333333335
+          },
+          "heuristic_can_bind": true,
+          "baseline_mix": [
+            1,
+            2,
+            2
+          ],
+          "gbr_mbps": {
+            "voice": 0.064,
+            "gaming": 10.0,
+            "nongbr": 0.0
+          },
+          "tx_baseline_mbps": {
+            "voice": 0.12,
+            "gaming": 12.0,
+            "nongbr": 20.0
+          },
+          "pdb_ms": {
+            "voice": 100.0,
+            "gaming": 50.0
+          },
+          "fiveqi": {
+            "voice": 1,
+            "gaming": 3,
+            "nongbr": 9
+          },
+          "anchor_rho": 1.2,
+          "anchor_capacity_mbps": 53.433
+        },
+        "dur_s": 60,
+        "tail_s": 0,
+        "reps_good": 5,
+        "reps_attempted": 5,
+        "tc_verified": true,
+        "tunnels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29
+        ],
+        "qfi_map": {
+          "1": "default",
+          "2": "voice",
+          "3": "gaming",
+          "4": "nongbr"
+        },
+        "images": {
+          "mlflow": "fatemehshafieiardestani/my-fastapi-mlflow-app:latest",
+          "nwdaf-database": "mongo:latest",
+          "nwdaf-engine-bot-detection": "fatemehshafieiardestani/nwdaf-engine-bot-detection:latest",
+          "nwdaf-engine-congestion": "fatemehshafieiardestani/nwdaf-engine-congestion:latest",
+          "nwdaf-nbi-events": "fatemehshafieiardestani/oai-nwdaf-nbi-events:latest",
+          "nwdaf-sbi": "fatemehshafieiardestani/oai-nwdaf-sbi:upf_qos_1",
+          "oai-nwdaf-nbi-gateway": "kong:latest",
+          "open5gs-amf": "ghcr.io/niloysh/open5gs:v2.7.0",
+          "open5gs-ausf": "ghcr.io/niloysh/open5gs:v2.7.0",
+          "open5gs-bsf": "ghcr.io/niloysh/open5gs:v2.7.0",
+          "open5gs-nrf": "ghcr.io/niloysh/open5gs:v2.7.0",
+          "open5gs-nssf": "ghcr.io/niloysh/open5gs:v2.7.0",
+          "open5gs-pcf": "ghcr.io/alyelaswad/open5gs:pcf_policy_rl_v15",
+          "open5gs-scp": "ghcr.io/niloysh/open5gs:v2.7.0",
+          "open5gs-smf2": "ghcr.io/alyelaswad/open5gs:pcf_policy_rl_v14",
+          "open5gs-udm": "ghcr.io/niloysh/open5gs:v2.7.0",
+          "open5gs-udr": "ghcr.io/niloysh/open5gs:v2.7.0",
+          "open5gs-upf2": "ghcr.io/alyelaswad/open5gs:pcf_policy_rl_v14",
+          "postgresql": "postgres:13",
+          "rl-policy-server": "ghcr.io/alyelaswad/rl-policy-server:v2",
+          "ueransim-gnb": "ghcr.io/niloysh/ueransim:v3.2.6",
+          "ueransim-ue1": "ghcr.io/fatemeshafiee/ueransim:v3.2.6",
+          "upf-subscriber": "fatemehshafieiardestani/test_upf:qos_flow_3"
+        },
+        "git_rev": "7503f81",
+        "pdb_ms": {
+          "voice": 100.0,
+          "gaming": 50.0
+        },
+        "gbr_mbps": {
+          "voice": 0.064,
+          "gaming": 10.0
+        },
+        "be_mbr_mbps": 3.3333333333333335,
+        "queue": {
+          "design": "strict2",
+          "weights": null,
+          "limits_total_pkts": {
+            "gbr": 128,
+            "be": 1500
+          },
+          "flows": {
+            "voice": 6,
+            "gaming": 12,
+            "be": 12
+          }
+        },
+        "tx_per_ue_list_mbps": {
+          "voice": [
+            0.02,
+            0.02,
+            0.02,
+            0.02,
+            0.02,
+            0.02
+          ],
+          "gaming": [
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ],
+          "nongbr": [
+            3.33333,
+            3.33333,
+            3.33333,
+            3.33333,
+            3.33333,
+            3.33333,
+            3.33333,
+            3.33333,
+            3.33333,
+            3.33333,
+            3.33333,
+            3.33333
+          ]
+        },
+        "heuristic_can_bind": true,
+        "nwdaf_inputs": {
+          "cong_mean": {
+            "mean": 6.333333333333333,
+            "std": 1.2472191289246473,
+            "ci95": 1.5483788224390624,
+            "n": 5
+          },
+          "conf_mean": {
+            "mean": 100.0,
+            "std": 0.0,
+            "ci95": 0.0,
+            "n": 5
+          },
+          "frac_conf_gt40": {
+            "mean": 1.0,
+            "std": 0.0,
+            "ci95": 0.0,
+            "n": 5
+          },
+          "per_rep": [
+            {
+              "cong": {
+                "mean": 7.666666666666667,
+                "std": 2.309401076758503,
+                "ci95": 5.737333333333333,
+                "n": 3
+              },
+              "conf": {
+                "mean": 100.0,
+                "std": 0.0,
+                "ci95": 0.0,
+                "n": 3
+              },
+              "frac_conf_gt40": 1.0
+            },
+            {
+              "cong": {
+                "mean": 5.0,
+                "std": 0.0,
+                "ci95": NaN,
+                "n": 1
+              },
+              "conf": {
+                "mean": 100.0,
+                "std": 0.0,
+                "ci95": NaN,
+                "n": 1
+              },
+              "frac_conf_gt40": 1.0
+            },
+            {
+              "cong": {
+                "mean": 5.0,
+                "std": 0.0,
+                "ci95": 0.0,
+                "n": 3
+              },
+              "conf": {
+                "mean": 100.0,
+                "std": 0.0,
+                "ci95": 0.0,
+                "n": 3
+              },
+              "frac_conf_gt40": 1.0
+            },
+            {
+              "cong": {
+                "mean": 7.0,
+                "std": 0.0,
+                "ci95": 0.0,
+                "n": 3
+              },
+              "conf": {
+                "mean": 100.0,
+                "std": 0.0,
+                "ci95": 0.0,
+                "n": 3
+              },
+              "frac_conf_gt40": 1.0
+            },
+            {
+              "cong": {
+                "mean": 7.0,
+                "std": 0.0,
+                "ci95": NaN,
+                "n": 1
+              },
+              "conf": {
+                "mean": 100.0,
+                "std": 0.0,
+                "ci95": NaN,
+                "n": 1
+              },
+              "frac_conf_gt40": 1.0
+            }
+          ]
+        },
+        "margin": "delivered / min(transmission rate, target) (plan \u00a73.3); *_old = delivered / target",
+        "timestamp_utc": "2026-09-17T13:54:05Z"
+      },
+      "sla_maxmin_old": 0.047742224016350185,
+      "gaming_sat_old": 0.047742224016350185,
+      "voice_sat_old": 0.08269443897599371,
+      "sla_maxmin": 0.23871112008175094,
+      "gaming_sat": 0.23871112008175094,
+      "voice_sat": 0.2646222047231799,
+      "log_utility": 0.5491820773070781,
+      "score_concave": 0.48858072012897824,
+      "score_convex": 4.664663906439494e-05,
+      "sla_rate": 0.3333333333333333,
+      "per_flow_ok": {
+        "voice": false,
+        "gaming": false,
+        "nongbr": true
+      },
+      "reps": 5,
+      "applied_reduction": 1.0,
+      "agent_frac": 1.0,
+      "qer_config": {
+        "voice": {
+          "qfi": 1,
+          "gbr_dl_mbps": 0.064,
+          "mbr_dl_mbps": 0.128,
+          "effective_mbr_dl_mbps": 0.128
+        },
+        "gaming": {
+          "qfi": 3,
+          "gbr_dl_mbps": 10.0,
+          "mbr_dl_mbps": 20.0,
+          "effective_mbr_dl_mbps": 20.0
+        },
+        "nongbr": {
+          "qfi": 9,
+          "gbr_dl_mbps": 0.0,
+          "mbr_dl_mbps": 3.3333333333333335,
+          "effective_mbr_dl_mbps": 3.3333333333333335
+        }
+      },
+      "per_rep": [
+        {
+          "voice": {
+            "thr_mbps": 0.004914943487142848,
+            "loss_frac": 0.7542662116040956,
+            "delay_ms": 44.5335,
+            "n": 6,
+            "tx_mbps": 0.02
+          },
+          "gaming": {
+            "thr_mbps": 0.479091719008255,
+            "loss_frac": 0.7604481782726363,
+            "delay_ms": 43.683,
+            "n": 12,
+            "tx_mbps": 2.0
+          },
+          "nongbr": {
+            "thr_mbps": 3.333172383550488,
+            "loss_frac": 3.4132372169311985e-06,
+            "delay_ms": 2.1185,
+            "n": 12,
+            "tx_mbps": 3.33333
+          }
+        },
+        {
+          "voice": {
+            "thr_mbps": 0.005062366724911089,
+            "loss_frac": 0.7476066649640515,
+            "delay_ms": 42.9535,
+            "n": 6,
+            "tx_mbps": 0.02
+          },
+          "gaming": {
+            "thr_mbps": 0.4774603586123715,
+            "loss_frac": 0.7612684656133824,
+            "delay_ms": 44.637,
+            "n": 12,
+            "tx_mbps": 2.0
+          },
+          "nongbr": {
+            "thr_mbps": 3.3331890753234497,
+            "loss_frac": 4.7780917666653014e-05,
+            "delay_ms": 1.896,
+            "n": 12,
+            "tx_mbps": 3.33333
+          }
+        },
+        {
+          "voice": {
+            "thr_mbps": 0.0060300474001909205,
+            "loss_frac": 0.6985210466439135,
+            "delay_ms": 43.1295,
+            "n": 6,
+            "tx_mbps": 0.02
+          },
+          "gaming": {
+            "thr_mbps": 0.4773703807056099,
+            "loss_frac": 0.761315460262052,
+            "delay_ms": 45.771,
+            "n": 12,
+            "tx_mbps": 2.0
+          },
+          "nongbr": {
+            "thr_mbps": 3.3333208737834967,
+            "loss_frac": 0.0,
+            "delay_ms": 1.8645,
+            "n": 12,
+            "tx_mbps": 3.33333
+          }
+        },
+        {
+          "voice": {
+            "thr_mbps": 0.005506224574523794,
+            "loss_frac": 0.7246871444823663,
+            "delay_ms": 46.4355,
+            "n": 6,
+            "tx_mbps": 0.02
+          },
+          "gaming": {
+            "thr_mbps": 0.47673473159718976,
+            "loss_frac": 0.7616349374793302,
+            "delay_ms": 43.9365,
+            "n": 12,
+            "tx_mbps": 2.0
+          },
+          "nongbr": {
+            "thr_mbps": 3.3331498194834777,
+            "loss_frac": 5.289925340011628e-05,
+            "delay_ms": 1.9085,
+            "n": 12,
+            "tx_mbps": 3.33333
+          }
+        },
+        {
+          "voice": {
+            "thr_mbps": 0.0049486382855493385,
+            "loss_frac": 0.7532504469364538,
+            "delay_ms": 43.096,
+            "n": 6,
+            "tx_mbps": 0.02
+          },
+          "gaming": {
+            "thr_mbps": 0.4764540108940833,
+            "loss_frac": 0.7617723844857676,
+            "delay_ms": 45.2555,
+            "n": 12,
+            "tx_mbps": 2.0
+          },
+          "nongbr": {
+            "thr_mbps": 3.333257316989666,
+            "loss_frac": 2.218336851389442e-05,
+            "delay_ms": 1.78,
+            "n": 12,
+            "tx_mbps": 3.33333
+          }
+        }
+      ],
+      "per_rep_applied": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "aggregate_ran_thr": {
+        "voice_mbps": 0.03175466456678159,
+        "gaming_mbps": 5.729066881962023,
+        "nongbr_mbps": 39.998614725913384,
+        "total_mbps": 45.75943627244219
+      },
+      "link_util": 1.000475935367147,
+      "under_utilized": false,
+      "offered": {
+        "voice": {
+          "per_ue_mbps": 0.02,
+          "n": 6,
+          "total_mbps": 0.12,
+          "per_ue_list_mbps": [
+            0.02,
+            0.02,
+            0.02,
+            0.02,
+            0.02,
+            0.02
+          ]
+        },
+        "gaming": {
+          "per_ue_mbps": 2.0,
+          "n": 12,
+          "total_mbps": 24.0,
+          "per_ue_list_mbps": [
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ]
+        },
+        "nongbr": {
+          "per_ue_mbps": 3.33333,
+          "n": 12,
+          "total_mbps": 39.99996,
+          "per_ue_list_mbps": [
+            3.33333,
+            3.33333,
+            3.33333,
+            3.33333,
+            3.33333,
+            3.33333,
+            3.33333,
+            3.33333,
+            3.33333,
+            3.33333,
+            3.33333,
+            3.33333
+          ]
+        },
+        "total_mbps": 64.11996
+      },
+      "tc": {
+        "rate_bps": 53430000.0,
+        "dur_s": 60,
+        "sent_bytes": 400915719.2,
+        "sent_pkts": 673001.4,
+        "dropped_pkts": 269638.2,
+        "overlimits": 0,
+        "gbr_sent_bytes": 50238473.2,
+        "gbr_sent_pkts": 84313.6,
+        "gbr_dropped_pkts": 269638.2,
+        "gbr_overlimits": 9.8,
+        "be_sent_bytes": 350677246,
+        "be_sent_pkts": 588687.8,
+        "be_dropped_pkts": 0,
+        "be_overlimits": 54.8,
+        "upf_sndbuf_errors": 269638.2,
+        "gbr_backlog_pkts": 0,
+        "be_backlog_pkts": 0,
+        "hidden_socket_drops_pkts": 0
+      },
+      "drop_attribution": {
+        "offered_bytes": 480899700.00000006,
+        "admitted_bytes": 400915719.2,
+        "tc_dropped_pkts": 269638.2,
+        "upf_qer_drop_bytes": 0,
+        "upf_qer_drop_bytes_RAW_dropstat": 0,
+        "air_loss_bytes": 13173756.134461403,
+        "delivered_bytes": 343195772.04331636,
+        "admitted_to_link_bytes": 356369528.17777777,
+        "shaped_pre_bottleneck_bytes": 124530171.82222232,
+        "bottleneck_air_bytes": 13173756.134461308,
+        "reconcile_residual_bytes": 0.0,
+        "qer_shaped_bytes": 0.0,
+        "tc_bottleneck_bytes": 124530171.82222229
+      },
+      "upf_qer_class": {},
+      "per_rep_extras": [
+        {
+          "per_ue": {
+            "voice": [
+              {
+                "idx": 0,
+                "thr_mbps": 0.004846760546319856,
+                "loss_frac": 0.7576791808873721
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 0.004368867810366835,
+                "loss_frac": 0.781569965870307
+              },
+              {
+                "idx": 2,
+                "thr_mbps": 0.004983148077399586,
+                "loss_frac": 0.7508532423208191
+              },
+              {
+                "idx": 3,
+                "thr_mbps": 0.005324451958323654,
+                "loss_frac": 0.733788395904437
+              },
+              {
+                "idx": 4,
+                "thr_mbps": 0.00484670626514481,
+                "loss_frac": 0.7576791808873721
+              },
+              {
+                "idx": 5,
+                "thr_mbps": 0.005119726265302353,
+                "loss_frac": 0.744027303754266
+              }
+            ],
+            "gaming": [
+              {
+                "idx": 0,
+                "thr_mbps": 0.4465070762257831,
+                "loss_frac": 0.7767500597290009
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 0.49016557873159744,
+                "loss_frac": 0.7548554459500972
+              },
+              {
+                "idx": 10,
+                "thr_mbps": 0.4359868207121151,
+                "loss_frac": 0.782006211816103
+              },
+              {
+                "idx": 11,
+                "thr_mbps": 0.774850263215659,
+                "loss_frac": 0.6125806341513362
+              },
+              {
+                "idx": 2,
+                "thr_mbps": 0.4840564973146829,
+                "loss_frac": 0.7579698272919653
+              },
+              {
+                "idx": 3,
+                "thr_mbps": 0.45762743246372517,
+                "loss_frac": 0.771186729922523
+              },
+              {
+                "idx": 4,
+                "thr_mbps": 0.47776195472555366,
+                "loss_frac": 0.761118126898529
+              },
+              {
+                "idx": 5,
+                "thr_mbps": 0.4130653871835528,
+                "loss_frac": 0.793467130862175
+              },
+              {
+                "idx": 6,
+                "thr_mbps": 0.44773687395091083,
+                "loss_frac": 0.7761357042902488
+              },
+              {
+                "idx": 7,
+                "thr_mbps": 0.40465855789252053,
+                "loss_frac": 0.7976515565264883
+              },
+              {
+                "idx": 8,
+                "thr_mbps": 0.440357507694754,
+                "loss_frac": 0.779821836922762
+              },
+              {
+                "idx": 9,
+                "thr_mbps": 0.4763266779882051,
+                "loss_frac": 0.7618348749104065
+              }
+            ],
+            "nongbr": [
+              {
+                "idx": 0,
+                "thr_mbps": 3.333307890060128,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 3.3324602920833954,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 10,
+                "thr_mbps": 3.3333272780213026,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 11,
+                "thr_mbps": 3.333314223065622,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 2,
+                "thr_mbps": 3.3333619874480647,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 3,
+                "thr_mbps": 3.3333363332208377,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 4,
+                "thr_mbps": 3.3333470436935735,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 5,
+                "thr_mbps": 3.3324560712026914,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 6,
+                "thr_mbps": 3.333338222041666,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 7,
+                "thr_mbps": 3.3332746243083493,
+                "loss_frac": 2.0479213598197826e-05
+              },
+              {
+                "idx": 8,
+                "thr_mbps": 3.3333324444788137,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 9,
+                "thr_mbps": 3.3332121929814136,
+                "loss_frac": 2.0479633004976552e-05
+              }
+            ]
+          },
+          "aggregate_ran_thr": {
+            "voice_mbps": 0.029489660922857094,
+            "gaming_mbps": 5.749100628099059,
+            "nongbr_mbps": 39.998068602605855,
+            "total_mbps": 45.77665889162777
+          },
+          "link_util": 1.000457478320544,
+          "under_utilized": false,
+          "tc": {
+            "rate_bps": 53430000.0,
+            "dur_s": 60,
+            "sent_bytes": 400908323,
+            "sent_pkts": 672947,
+            "dropped_pkts": 269589,
+            "overlimits": 0,
+            "gbr_sent_bytes": 50258831,
+            "gbr_sent_pkts": 84341,
+            "gbr_dropped_pkts": 269589,
+            "gbr_overlimits": 11,
+            "be_sent_bytes": 350649492,
+            "be_sent_pkts": 588606,
+            "be_dropped_pkts": 0,
+            "be_overlimits": 85,
+            "upf_sndbuf_errors": 269589,
+            "gbr_backlog_pkts": 0,
+            "be_backlog_pkts": 0,
+            "hidden_socket_drops_pkts": 0
+          },
+          "drop_attribution": {
+            "offered_bytes": 480899700.00000006,
+            "admitted_bytes": 400908323,
+            "tc_dropped_pkts": 269589,
+            "upf_qer_drop_bytes": 0,
+            "upf_qer_drop_bytes_RAW_dropstat": 0,
+            "air_loss_bytes": 57583381.312791765,
+            "delivered_bytes": 343324941.68720824,
+            "admitted_to_link_bytes": 356362953.77777773,
+            "shaped_pre_bottleneck_bytes": 124536746.22222233,
+            "bottleneck_air_bytes": 13038012.090569496,
+            "reconcile_residual_bytes": 0.0
+          },
+          "upf_qer": {},
+          "upf_qer_class": {}
+        },
+        {
+          "per_ue": {
+            "voice": [
+              {
+                "idx": 0,
+                "thr_mbps": 0.004368460105980951,
+                "loss_frac": 0.7823129251700681
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 0.005392313001052886,
+                "loss_frac": 0.7312925170068028
+              },
+              {
+                "idx": 2,
+                "thr_mbps": 0.006142854255300484,
+                "loss_frac": 0.693877551020408
+              },
+              {
+                "idx": 3,
+                "thr_mbps": 0.005597093148393559,
+                "loss_frac": 0.7210884353741497
+              },
+              {
+                "idx": 4,
+                "thr_mbps": 0.004436740880534422,
+                "loss_frac": 0.7781569965870306
+              },
+              {
+                "idx": 5,
+                "thr_mbps": 0.004436738958204233,
+                "loss_frac": 0.7789115646258503
+              }
+            ],
+            "gaming": [
+              {
+                "idx": 0,
+                "thr_mbps": 0.45377721148917805,
+                "loss_frac": 0.7731135456127777
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 0.48272503383934917,
+                "loss_frac": 0.7586430497252654
+              },
+              {
+                "idx": 10,
+                "thr_mbps": 0.6159628008322443,
+                "loss_frac": 0.69202416299785
+              },
+              {
+                "idx": 11,
+                "thr_mbps": 0.45242428635400433,
+                "loss_frac": 0.773788395904437
+              },
+              {
+                "idx": 2,
+                "thr_mbps": 0.4701656182286073,
+                "loss_frac": 0.764914675767918
+              },
+              {
+                "idx": 3,
+                "thr_mbps": 0.4543929089629951,
+                "loss_frac": 0.7727986348122867
+              },
+              {
+                "idx": 4,
+                "thr_mbps": 0.4567600217668298,
+                "loss_frac": 0.771611890379168
+              },
+              {
+                "idx": 5,
+                "thr_mbps": 0.4552252264833589,
+                "loss_frac": 0.7723890784982934
+              },
+              {
+                "idx": 6,
+                "thr_mbps": 0.4913869685308812,
+                "loss_frac": 0.7542835688442896
+              },
+              {
+                "idx": 7,
+                "thr_mbps": 0.43801525869057395,
+                "loss_frac": 0.78098976109215
+              },
+              {
+                "idx": 8,
+                "thr_mbps": 0.4656597321649036,
+                "loss_frac": 0.7671751817344118
+              },
+              {
+                "idx": 9,
+                "thr_mbps": 0.4930292360055324,
+                "loss_frac": 0.7534896419917411
+              }
+            ],
+            "nongbr": [
+              {
+                "idx": 0,
+                "thr_mbps": 3.3333369551237175,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 3.33331946810865,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 10,
+                "thr_mbps": 3.3333437876638157,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 11,
+                "thr_mbps": 3.332384945385369,
+                "loss_frac": 0.0002866855059999181
+              },
+              {
+                "idx": 2,
+                "thr_mbps": 3.333344232057638,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 3,
+                "thr_mbps": 3.333355909010068,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 4,
+                "thr_mbps": 3.33334600963411,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 5,
+                "thr_mbps": 3.333364452101891,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 6,
+                "thr_mbps": 3.3323939417860875,
+                "loss_frac": 0.0002866855059999181
+              },
+              {
+                "idx": 7,
+                "thr_mbps": 3.33335807549119,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 8,
+                "thr_mbps": 3.3333826725716658,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 9,
+                "thr_mbps": 3.333338454947193,
+                "loss_frac": 0.0
+              }
+            ]
+          },
+          "aggregate_ran_thr": {
+            "voice_mbps": 0.030374200349466536,
+            "gaming_mbps": 5.729524303348458,
+            "nongbr_mbps": 39.998268903881396,
+            "total_mbps": 45.75816740757932
+          },
+          "link_util": 1.0004529989394222,
+          "under_utilized": false,
+          "tc": {
+            "rate_bps": 53430000.0,
+            "dur_s": 60,
+            "sent_bytes": 400906528,
+            "sent_pkts": 673000,
+            "dropped_pkts": 269684,
+            "overlimits": 0,
+            "gbr_sent_bytes": 50227497,
+            "gbr_sent_pkts": 84306,
+            "gbr_dropped_pkts": 269684,
+            "gbr_overlimits": 13,
+            "be_sent_bytes": 350679031,
+            "be_sent_pkts": 588694,
+            "be_dropped_pkts": 0,
+            "be_overlimits": 48,
+            "upf_sndbuf_errors": 269684,
+            "gbr_backlog_pkts": 0,
+            "be_backlog_pkts": 0,
+            "hidden_socket_drops_pkts": 0
+          },
+          "drop_attribution": {
+            "offered_bytes": 480899700.00000006,
+            "admitted_bytes": 400906528,
+            "tc_dropped_pkts": 269684,
+            "upf_qer_drop_bytes": 0,
+            "upf_qer_drop_bytes_RAW_dropstat": 0,
+            "air_loss_bytes": 57720272.44315505,
+            "delivered_bytes": 343186255.55684495,
+            "admitted_to_link_bytes": 356361358.2222222,
+            "shaped_pre_bottleneck_bytes": 124538341.77777785,
+            "bottleneck_air_bytes": 13175102.66537726,
+            "reconcile_residual_bytes": 0.0
+          },
+          "upf_qer": {},
+          "upf_qer_class": {}
+        },
+        {
+          "per_ue": {
+            "voice": [
+              {
+                "idx": 0,
+                "thr_mbps": 0.006963044608054498,
+                "loss_frac": 0.651877133105802
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 0.0054611086997288175,
+                "loss_frac": 0.726962457337884
+              },
+              {
+                "idx": 2,
+                "thr_mbps": 0.006416899827271161,
+                "loss_frac": 0.6791808873720135
+              },
+              {
+                "idx": 3,
+                "thr_mbps": 0.006280337491475889,
+                "loss_frac": 0.6860068259385667
+              },
+              {
+                "idx": 4,
+                "thr_mbps": 0.005939056670765674,
+                "loss_frac": 0.703071672354949
+              },
+              {
+                "idx": 5,
+                "thr_mbps": 0.005119837103849485,
+                "loss_frac": 0.744027303754266
+              }
+            ],
+            "gaming": [
+              {
+                "idx": 0,
+                "thr_mbps": 0.57027740697285,
+                "loss_frac": 0.714861082667759
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 0.42584078096640576,
+                "loss_frac": 0.787077175137386
+              },
+              {
+                "idx": 10,
+                "thr_mbps": 0.3807101099173877,
+                "loss_frac": 0.809645709604751
+              },
+              {
+                "idx": 11,
+                "thr_mbps": 0.6629918554387882,
+                "loss_frac": 0.6685097958905045
+              },
+              {
+                "idx": 2,
+                "thr_mbps": 0.40617802184443474,
+                "loss_frac": 0.796914465151205
+              },
+              {
+                "idx": 3,
+                "thr_mbps": 0.4992890939456463,
+                "loss_frac": 0.7503583862379685
+              },
+              {
+                "idx": 4,
+                "thr_mbps": 0.4241266907187555,
+                "loss_frac": 0.7879377431906615
+              },
+              {
+                "idx": 5,
+                "thr_mbps": 0.4272724428845277,
+                "loss_frac": 0.786367670148133
+              },
+              {
+                "idx": 6,
+                "thr_mbps": 0.42085046965740047,
+                "loss_frac": 0.7895760802785173
+              },
+              {
+                "idx": 7,
+                "thr_mbps": 0.594933539085271,
+                "loss_frac": 0.7025292692084514
+              },
+              {
+                "idx": 8,
+                "thr_mbps": 0.4252906372738059,
+                "loss_frac": 0.7873574988053792
+              },
+              {
+                "idx": 9,
+                "thr_mbps": 0.4906835197620454,
+                "loss_frac": 0.754650646823907
+              }
+            ],
+            "nongbr": [
+              {
+                "idx": 0,
+                "thr_mbps": 3.333320823005786,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 3.3333191564505893,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 10,
+                "thr_mbps": 3.3333469325880944,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 11,
+                "thr_mbps": 3.333292835380505,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 2,
+                "thr_mbps": 3.333340710693061,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 3,
+                "thr_mbps": 3.333318389529729,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 4,
+                "thr_mbps": 3.333296335164743,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 5,
+                "thr_mbps": 3.33332227823896,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 6,
+                "thr_mbps": 3.33334271058536,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 7,
+                "thr_mbps": 3.3333368220204598,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 8,
+                "thr_mbps": 3.333318045414718,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 9,
+                "thr_mbps": 3.3332954463299544,
+                "loss_frac": 0.0
+              }
+            ]
+          },
+          "aggregate_ran_thr": {
+            "voice_mbps": 0.03618028440114553,
+            "gaming_mbps": 5.728444568467319,
+            "nongbr_mbps": 39.99985048540196,
+            "total_mbps": 45.76447533827042
+          },
+          "link_util": 1.0004815571776156,
+          "under_utilized": false,
+          "tc": {
+            "rate_bps": 53430000.0,
+            "dur_s": 60,
+            "sent_bytes": 400917972,
+            "sent_pkts": 673007,
+            "dropped_pkts": 269618,
+            "overlimits": 0,
+            "gbr_sent_bytes": 50244487,
+            "gbr_sent_pkts": 84319,
+            "gbr_dropped_pkts": 269618,
+            "gbr_overlimits": 13,
+            "be_sent_bytes": 350673485,
+            "be_sent_pkts": 588688,
+            "be_dropped_pkts": 0,
+            "be_overlimits": 47,
+            "upf_sndbuf_errors": 269618,
+            "gbr_backlog_pkts": 0,
+            "be_backlog_pkts": 0,
+            "hidden_socket_drops_pkts": 0
+          },
+          "drop_attribution": {
+            "offered_bytes": 480899700.00000006,
+            "admitted_bytes": 400917972,
+            "tc_dropped_pkts": 269618,
+            "upf_qer_drop_bytes": 0,
+            "upf_qer_drop_bytes_RAW_dropstat": 0,
+            "air_loss_bytes": 57684406.96297181,
+            "delivered_bytes": 343233565.0370282,
+            "admitted_to_link_bytes": 356371530.6666666,
+            "shaped_pre_bottleneck_bytes": 124528169.33333343,
+            "bottleneck_air_bytes": 13137965.629638433,
+            "reconcile_residual_bytes": 0.0
+          },
+          "upf_qer": {},
+          "upf_qer_class": {}
+        },
+        {
+          "per_ue": {
+            "voice": [
+              {
+                "idx": 0,
+                "thr_mbps": 0.005187686164584848,
+                "loss_frac": 0.7406143344709898
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 0.005187672678145018,
+                "loss_frac": 0.7406143344709898
+              },
+              {
+                "idx": 2,
+                "thr_mbps": 0.005733808175432828,
+                "loss_frac": 0.713310580204778
+              },
+              {
+                "idx": 3,
+                "thr_mbps": 0.005870246612317135,
+                "loss_frac": 0.7064846416382252
+              },
+              {
+                "idx": 4,
+                "thr_mbps": 0.00587024142754374,
+                "loss_frac": 0.7064846416382252
+              },
+              {
+                "idx": 5,
+                "thr_mbps": 0.0051876923891191916,
+                "loss_frac": 0.7406143344709898
+              }
+            ],
+            "gaming": [
+              {
+                "idx": 0,
+                "thr_mbps": 0.4587615146086958,
+                "loss_frac": 0.770622163066107
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 0.42170030739104186,
+                "loss_frac": 0.789153953789973
+              },
+              {
+                "idx": 10,
+                "thr_mbps": 0.462720250645113,
+                "loss_frac": 0.768642708439985
+              },
+              {
+                "idx": 11,
+                "thr_mbps": 0.5934941234287842,
+                "loss_frac": 0.7032524487218866
+              },
+              {
+                "idx": 2,
+                "thr_mbps": 0.46914071422761394,
+                "loss_frac": 0.7654266211604096
+              },
+              {
+                "idx": 3,
+                "thr_mbps": 0.4293431287633268,
+                "loss_frac": 0.7853315586498755
+              },
+              {
+                "idx": 4,
+                "thr_mbps": 0.4360238071908169,
+                "loss_frac": 0.78198696290229
+              },
+              {
+                "idx": 5,
+                "thr_mbps": 0.5715928459105858,
+                "loss_frac": 0.7142077062216307
+              },
+              {
+                "idx": 6,
+                "thr_mbps": 0.5070213378292147,
+                "loss_frac": 0.746493293744241
+              },
+              {
+                "idx": 7,
+                "thr_mbps": 0.4678368404674133,
+                "loss_frac": 0.766083068837241
+              },
+              {
+                "idx": 8,
+                "thr_mbps": 0.46675122314427786,
+                "loss_frac": 0.7666291252858264
+              },
+              {
+                "idx": 9,
+                "thr_mbps": 0.4364306855593933,
+                "loss_frac": 0.781789638932496
+              }
+            ],
+            "nongbr": [
+              {
+                "idx": 0,
+                "thr_mbps": 3.3333133362689025,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 3.3326802551064465,
+                "loss_frac": 0.00018429405139756323
+              },
+              {
+                "idx": 10,
+                "thr_mbps": 3.333337232868704,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 11,
+                "thr_mbps": 3.3323565215319144,
+                "loss_frac": 0.00028667963550732057
+              },
+              {
+                "idx": 2,
+                "thr_mbps": 3.3333454427834317,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 3,
+                "thr_mbps": 3.3332718072785323,
+                "loss_frac": 2.047753614285129e-05
+              },
+              {
+                "idx": 4,
+                "thr_mbps": 3.3331296175075673,
+                "loss_frac": 6.143135046585439e-05
+              },
+              {
+                "idx": 5,
+                "thr_mbps": 3.333352275218413,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 6,
+                "thr_mbps": 3.333287739442915,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 7,
+                "thr_mbps": 3.333350064737536,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 8,
+                "thr_mbps": 3.3333140690958873,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 9,
+                "thr_mbps": 3.3330594719614797,
+                "loss_frac": 8.190846728780589e-05
+              }
+            ]
+          },
+          "aggregate_ran_thr": {
+            "voice_mbps": 0.03303734744714276,
+            "gaming_mbps": 5.720816779166277,
+            "nongbr_mbps": 39.99779783380173,
+            "total_mbps": 45.751651960415145
+          },
+          "link_util": 1.000479333707655,
+          "under_utilized": false,
+          "tc": {
+            "rate_bps": 53430000.0,
+            "dur_s": 60,
+            "sent_bytes": 400917081,
+            "sent_pkts": 673017,
+            "dropped_pkts": 269656,
+            "overlimits": 0,
+            "gbr_sent_bytes": 50233921,
+            "gbr_sent_pkts": 84317,
+            "gbr_dropped_pkts": 269656,
+            "gbr_overlimits": 5,
+            "be_sent_bytes": 350683160,
+            "be_sent_pkts": 588700,
+            "be_dropped_pkts": 0,
+            "be_overlimits": 54,
+            "upf_sndbuf_errors": 269656,
+            "gbr_backlog_pkts": 0,
+            "be_backlog_pkts": 0,
+            "hidden_socket_drops_pkts": 0
+          },
+          "drop_attribution": {
+            "offered_bytes": 480899700.00000006,
+            "admitted_bytes": 400917081,
+            "tc_dropped_pkts": 269656,
+            "upf_qer_drop_bytes": 0,
+            "upf_qer_drop_bytes_RAW_dropstat": 0,
+            "air_loss_bytes": 57779691.296886384,
+            "delivered_bytes": 343137389.7031136,
+            "admitted_to_link_bytes": 356370738.6666666,
+            "shaped_pre_bottleneck_bytes": 124528961.33333343,
+            "bottleneck_air_bytes": 13233348.963553011,
+            "reconcile_residual_bytes": 0.0
+          },
+          "upf_qer": {},
+          "upf_qer_class": {}
+        },
+        {
+          "per_ue": {
+            "voice": [
+              {
+                "idx": 0,
+                "thr_mbps": 0.005801716732247043,
+                "loss_frac": 0.7108843537414965
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 0.00436838534416582,
+                "loss_frac": 0.7823129251700681
+              },
+              {
+                "idx": 2,
+                "thr_mbps": 0.004095317924799627,
+                "loss_frac": 0.7959183673469387
+              },
+              {
+                "idx": 3,
+                "thr_mbps": 0.004300173249748849,
+                "loss_frac": 0.7857142857142857
+              },
+              {
+                "idx": 4,
+                "thr_mbps": 0.005324450893503079,
+                "loss_frac": 0.733788395904437
+              },
+              {
+                "idx": 5,
+                "thr_mbps": 0.005801785568831614,
+                "loss_frac": 0.7108843537414965
+              }
+            ],
+            "gaming": [
+              {
+                "idx": 0,
+                "thr_mbps": 0.49725010958817584,
+                "loss_frac": 0.7513736732534726
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 0.40244291855077324,
+                "loss_frac": 0.7987713310580205
+              },
+              {
+                "idx": 10,
+                "thr_mbps": 0.5176002428224218,
+                "loss_frac": 0.7411945392491469
+              },
+              {
+                "idx": 11,
+                "thr_mbps": 0.5388127783877011,
+                "loss_frac": 0.730598593952631
+              },
+              {
+                "idx": 2,
+                "thr_mbps": 0.44182009012171264,
+                "loss_frac": 0.7790935772302232
+              },
+              {
+                "idx": 3,
+                "thr_mbps": 0.4408099300672499,
+                "loss_frac": 0.779597965939729
+              },
+              {
+                "idx": 4,
+                "thr_mbps": 0.4857136577120651,
+                "loss_frac": 0.7571413944916556
+              },
+              {
+                "idx": 5,
+                "thr_mbps": 0.5627573609624037,
+                "loss_frac": 0.718619889427343
+              },
+              {
+                "idx": 6,
+                "thr_mbps": 0.4546629023302823,
+                "loss_frac": 0.7726698747483021
+              },
+              {
+                "idx": 7,
+                "thr_mbps": 0.42100498967706435,
+                "loss_frac": 0.789495239070339
+              },
+              {
+                "idx": 8,
+                "thr_mbps": 0.44783368666901746,
+                "loss_frac": 0.7760827275519607
+              },
+              {
+                "idx": 9,
+                "thr_mbps": 0.5067394638401322,
+                "loss_frac": 0.746629807856387
+              }
+            ],
+            "nongbr": [
+              {
+                "idx": 0,
+                "thr_mbps": 3.333347708854634,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 1,
+                "thr_mbps": 3.333353263571501,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 10,
+                "thr_mbps": 3.3331012901261263,
+                "loss_frac": 6.143135046585439e-05
+              },
+              {
+                "idx": 11,
+                "thr_mbps": 3.333304559855272,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 2,
+                "thr_mbps": 3.3333026157192647,
+                "loss_frac": 2.0476697518224263e-05
+              },
+              {
+                "idx": 3,
+                "thr_mbps": 3.3329859384389806,
+                "loss_frac": 0.00010238558410975734
+              },
+              {
+                "idx": 4,
+                "thr_mbps": 3.3333106700117727,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 5,
+                "thr_mbps": 3.333306948368328,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 6,
+                "thr_mbps": 3.333361008011086,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 7,
+                "thr_mbps": 3.3333422765425715,
+                "loss_frac": 0.0
+              },
+              {
+                "idx": 8,
+                "thr_mbps": 3.3330685753768967,
+                "loss_frac": 8.190679007289705e-05
+              },
+              {
+                "idx": 9,
+                "thr_mbps": 3.3333029489995627,
+                "loss_frac": 0.0
+              }
+            ]
+          },
+          "aggregate_ran_thr": {
+            "voice_mbps": 0.029691829713296033,
+            "gaming_mbps": 5.717448130728999,
+            "nongbr_mbps": 39.999087803875994,
+            "total_mbps": 45.74622776431829
+          },
+          "link_util": 1.0005083086904984,
+          "under_utilized": false,
+          "tc": {
+            "rate_bps": 53430000.0,
+            "dur_s": 60,
+            "sent_bytes": 400928692,
+            "sent_pkts": 673036,
+            "dropped_pkts": 269644,
+            "overlimits": 0,
+            "gbr_sent_bytes": 50227630,
+            "gbr_sent_pkts": 84285,
+            "gbr_dropped_pkts": 269644,
+            "gbr_overlimits": 7,
+            "be_sent_bytes": 350701062,
+            "be_sent_pkts": 588751,
+            "be_dropped_pkts": 0,
+            "be_overlimits": 40,
+            "upf_sndbuf_errors": 269644,
+            "gbr_backlog_pkts": 0,
+            "be_backlog_pkts": 0,
+            "hidden_socket_drops_pkts": 0
+          },
+          "drop_attribution": {
+            "offered_bytes": 480899700.00000006,
+            "admitted_bytes": 400928692,
+            "tc_dropped_pkts": 269644,
+            "upf_qer_drop_bytes": 0,
+            "upf_qer_drop_bytes_RAW_dropstat": 0,
+            "air_loss_bytes": 57831983.767612815,
+            "delivered_bytes": 343096708.2323872,
+            "admitted_to_link_bytes": 356381059.5555555,
+            "shaped_pre_bottleneck_bytes": 124518640.44444454,
+            "bottleneck_air_bytes": 13284351.323168337,
+            "reconcile_residual_bytes": 0.0
+          },
+          "upf_qer": {},
+          "upf_qer_class": {}
+        }
+      ]
+    }
+  }
+}

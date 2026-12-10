@@ -1,0 +1,16 @@
+{
+ "g0.90": {
+  "exhaustive optimum": "1pc|-|WFQ-gbr|FIFO|late|none",
+  "best shield-safe": "1pc|-|WFQ-gbr|FIFO|late|none",
+  "baseline": "1pc|-|SP|FIFO|tail|none",
+  "v3 recommendation": "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|tail|none",
+  "agent+shield s0": "1pc|-|WFQ-gbr|FIFO|late|none"
+ },
+ "g1.10": {
+  "exhaustive optimum": "4pc.RR-flow|RR|WFQ-gbr|FIFO|late|none",
+  "best shield-safe": "4pc.RR-flow|RR|WFQ-gbr|FIFO|late|none",
+  "baseline": "1pc|-|SP|FIFO|tail|none",
+  "v3 recommendation": "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|tail|none",
+  "agent+shield s0": "4pc.JSQP-pkt|OHOL|WFQ-gbr|FIFO|late|none"
+ }
+}

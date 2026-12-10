@@ -1,0 +1,65 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: nwdaf-nbi-events
+  namespace: open5gs
+  labels:
+    app: nwdaf-nbi-events
+spec:
+  selector:
+    matchLabels:
+      app: nwdaf-nbi-events
+  template:
+    metadata:
+      labels:
+        app: nwdaf-nbi-events
+    spec:
+      initContainers:
+        - name: wait-for-mlflow
+          image: busybox:1.32.0
+          command:
+            - sh
+            - -c
+            - |
+              until nc -z mlflow-svc 5000; do
+                echo "waiting for mlflow tracking at mlflow-svc:5000";
+                sleep 5;
+              done;
+              # modelprov-svc:8000 check removed (2026-09-15): nothing has served that
+              # port since these manifests were created (90+ days); modelprov-svc selects
+              # the mlflow pod, which never listens on 8000, so this loop never exits.
+      containers:
+        - name: nwdaf-nbi-events
+          image: fatemehshafieiardestani/oai-nwdaf-nbi-events:latest
+          imagePullPolicy: Always
+          ports:
+            - containerPort: 8080
+          env:
+            - name: ENGINE_NUM_OF_UE_ROUTE
+              value: /network_performance/num_of_ue
+            - name: ENGINE_SESS_SUCC_RATIO_ROUTE
+              value: /network_performance/sess_succ_ratio
+            - name: ENGINE_UE_COMMUNICATION_ROUTE
+              value: /ue_communication
+            - name: ENGINE_UE_MOBILITY_ROUTE
+              value: /ue_mobility
+            - name: ENGINE_UNEXPECTED_LARGE_RATE_FLOW_ROUTE
+              value: /abnormal_behaviour/unexpected_large_rate_flow
+            - name: ENGINE_DDOS_DETECTION
+              value: /abnormal_behaviour/suspicion_of_ddos_attack
+            - name: ENGINE_BOT_DETECTION
+              value: /abnormal_behaviour/suspicion_of_ddos_attack
+            - name: ENGINE_CONGESTION
+              value: /user_congestion
+            - name: ENGINE_URI
+              value: http://oai-nwdaf-engine:8080
+            - name: ENGINE_ADS_URI
+              value: http://oai-nwdaf-engine-ads:8080
+            - name: ENGINE_DDOS_URI
+              value: http://nwdaf-engine-ddos:8080
+            - name: ENGINE_BOT_DETECTION_URI
+              value: http://nwdaf-engine-bot-detection:8080
+            - name: ENGINE_CONGESTION_URI
+              value: http://nwdaf-engine-congestion:8080
+            - name: SERVER_ADDR
+              value: 0.0.0.0:8080 

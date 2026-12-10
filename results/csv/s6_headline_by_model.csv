@@ -1,0 +1,49 @@
+set,traffic_model,n,best_fixed,controller,metric,diff,ci_lo,ci_hi,rel_pct,config_hash
+seen,ALL,39,ADM-0|Q2/split|O-SP,"RL, model-selected (ppo_chooser_s2)",sla_worst_flow,0.5482815057283144,-0.21367521367521364,1.4529914529914534,1.1664265769117859,db41b007413c
+seen,ALL,39,ADM-0|Q2/split|O-SP,"RL, model-selected (ppo_chooser_s2)",be_delivered,9.857088800662835,5.863872432985835,14.435899101044939,90.78935280310243,db41b007413c
+seen,ALL,39,ADM-0|Q2/split|O-SP,"RL, model-selected (ppo_chooser_s2)",starvation_rate,-32.252330163909896,-47.023892546321335,-19.209294199860242,-42.19971498144175,db41b007413c
+seen,ALL,39,ADM-0|Q2/split|O-SP,"RL, model-selected (ppo_chooser_s2)",gaming_delay_p95,38.19956704845236,33.341514684929166,42.88023129159724,438.0020700358791,db41b007413c
+seen,"balanced, bursty",2,ADM-0|Q2/split|O-SP,"RL, model-selected (ppo_chooser_s2)",sla_worst_flow,0.0,0.0,0.0,0.0,db41b007413c
+seen,"balanced, bursty",2,ADM-0|Q2/split|O-SP,"RL, model-selected (ppo_chooser_s2)",be_delivered,-0.5020397661546188,-0.5136483691885694,-0.49043116312066815,-2.4866631251745934,db41b007413c
+seen,"balanced, bursty",2,ADM-0|Q2/split|O-SP,"RL, model-selected (ppo_chooser_s2)",starvation_rate,0.9433962264150999,0.0,1.8867924528301998,1.8211920529801435,db41b007413c
+seen,"balanced, bursty",2,ADM-0|Q2/split|O-SP,"RL, model-selected (ppo_chooser_s2)",gaming_delay_p95,30.187259427848616,26.882186285853578,33.492332569843654,261.28460134714726,db41b007413c
+seen,"balanced, smooth",1,ADM-0|Q2/split|O-SP,"RL, model-selected (ppo_chooser_s2)",sla_worst_flow,0.0,0.0,0.0,0.0,db41b007413c
+seen,"balanced, smooth",1,ADM-0|Q2/split|O-SP,"RL, model-selected (ppo_chooser_s2)",be_delivered,0.0,0.0,0.0,,db41b007413c
+seen,"balanced, smooth",1,ADM-0|Q2/split|O-SP,"RL, model-selected (ppo_chooser_s2)",starvation_rate,0.0,0.0,0.0,0.0,db41b007413c
+seen,"balanced, smooth",1,ADM-0|Q2/split|O-SP,"RL, model-selected (ppo_chooser_s2)",gaming_delay_p95,35.57023725365822,35.57023725365822,35.57023725365822,266.30915880397606,db41b007413c
+seen,gaming heavy hitter,5,ADM-0|Q2/split|O-SP,"RL, model-selected (ppo_chooser_s2)",sla_worst_flow,1.0,-3.0,6.0,1.2345679012345678,db41b007413c
+seen,gaming heavy hitter,5,ADM-0|Q2/split|O-SP,"RL, model-selected (ppo_chooser_s2)",be_delivered,-0.4362119556337142,-0.7512539552300833,-0.12116995603734501,-0.9737038731888125,db41b007413c
+seen,gaming heavy hitter,5,ADM-0|Q2/split|O-SP,"RL, model-selected (ppo_chooser_s2)",starvation_rate,0.6666666666666672,0.0,2.0000000000000013,2.500000000000002,db41b007413c
+seen,gaming heavy hitter,5,ADM-0|Q2/split|O-SP,"RL, model-selected (ppo_chooser_s2)",gaming_delay_p95,10.18398867807215,0.1770887631212485,20.55807371663993,258.04912450998745,db41b007413c
+seen,"gaming-heavy, bursty",13,ADM-0|Q2/split|O-SP,"RL, model-selected (ppo_chooser_s2)",sla_worst_flow,1.2602291325695583,-0.38461538461538414,3.4631069285324534,3.3105576186241006,db41b007413c
+seen,"gaming-heavy, bursty",13,ADM-0|Q2/split|O-SP,"RL, model-selected (ppo_chooser_s2)",be_delivered,3.961898620410225,0.6522253818326903,8.049220108875648,32.38228901235629,db41b007413c
+seen,"gaming-heavy, bursty",13,ADM-0|Q2/split|O-SP,"RL, model-selected (ppo_chooser_s2)",starvation_rate,-12.54315401374225,-26.54901960784314,-0.562594268476625,-19.325740990992617,db41b007413c
+seen,"gaming-heavy, bursty",13,ADM-0|Q2/split|O-SP,"RL, model-selected (ppo_chooser_s2)",gaming_delay_p95,40.14714213297522,31.476915616708485,48.109835039112504,437.01171372418764,db41b007413c
+seen,"gaming-heavy, smooth",18,ADM-0|Q2/split|O-SP,"RL, model-selected (ppo_chooser_s2)",sla_worst_flow,0.0,0.0,0.0,0.0,db41b007413c
+seen,"gaming-heavy, smooth",18,ADM-0|Q2/split|O-SP,"RL, model-selected (ppo_chooser_s2)",be_delivered,18.67260669283308,11.502798497635547,25.697736941222214,,db41b007413c
+seen,"gaming-heavy, smooth",18,ADM-0|Q2/split|O-SP,"RL, model-selected (ppo_chooser_s2)",starvation_rate,-61.111111111111114,-83.33333333333333,-38.888888888888886,-61.111111111111114,db41b007413c
+seen,"gaming-heavy, smooth",18,ADM-0|Q2/split|O-SP,"RL, model-selected (ppo_chooser_s2)",gaming_delay_p95,45.6114204256249,42.98946713966158,48.33366673905071,499.0682809378912,db41b007413c
+unseen,ALL,39,ADM-0|Q2/split|O-SP,"RL, model-selected (ppo_chooser_s2)",sla_worst_flow,0.5482815057283144,-0.21367521367521364,1.4529914529914534,1.1664265769117859,db41b007413c
+unseen,ALL,39,ADM-0|Q2/split|O-SP,"RL, model-selected (ppo_chooser_s2)",be_delivered,8.443984966743743,5.216150719044624,12.068971006429475,67.58760376931312,db41b007413c
+unseen,ALL,39,ADM-0|Q2/split|O-SP,"RL, model-selected (ppo_chooser_s2)",starvation_rate,-28.406164128116554,-41.59804606503184,-16.426015311760814,-37.769330244316386,db41b007413c
+unseen,ALL,39,ADM-0|Q2/split|O-SP,"RL, model-selected (ppo_chooser_s2)",gaming_delay_p95,38.3195342895211,33.39106595098851,43.0462427006699,439.37763274469086,db41b007413c
+unseen,"balanced, bursty",2,ADM-0|Q2/split|O-SP,"RL, model-selected (ppo_chooser_s2)",sla_worst_flow,0.0,0.0,0.0,0.0,db41b007413c
+unseen,"balanced, bursty",2,ADM-0|Q2/split|O-SP,"RL, model-selected (ppo_chooser_s2)",be_delivered,10.820166667499354,-0.5649576333121828,22.20529096831089,21.98111177832277,db41b007413c
+unseen,"balanced, bursty",2,ADM-0|Q2/split|O-SP,"RL, model-selected (ppo_chooser_s2)",starvation_rate,-1.293995859213254,-4.761904761904766,2.173913043478258,-2.7114967462039123,db41b007413c
+unseen,"balanced, bursty",2,ADM-0|Q2/split|O-SP,"RL, model-selected (ppo_chooser_s2)",gaming_delay_p95,30.187259427848616,26.882186285853578,33.492332569843654,261.28460134714726,db41b007413c
+unseen,"balanced, smooth",1,ADM-0|Q2/split|O-SP,"RL, model-selected (ppo_chooser_s2)",sla_worst_flow,0.0,0.0,0.0,0.0,db41b007413c
+unseen,"balanced, smooth",1,ADM-0|Q2/split|O-SP,"RL, model-selected (ppo_chooser_s2)",be_delivered,0.0,0.0,0.0,,db41b007413c
+unseen,"balanced, smooth",1,ADM-0|Q2/split|O-SP,"RL, model-selected (ppo_chooser_s2)",starvation_rate,0.0,0.0,0.0,0.0,db41b007413c
+unseen,"balanced, smooth",1,ADM-0|Q2/split|O-SP,"RL, model-selected (ppo_chooser_s2)",gaming_delay_p95,35.57023725365822,35.57023725365822,35.57023725365822,266.30915880397606,db41b007413c
+unseen,gaming heavy hitter,5,ADM-0|Q2/split|O-SP,"RL, model-selected (ppo_chooser_s2)",sla_worst_flow,1.0,-3.0,6.0,1.2345679012345678,db41b007413c
+unseen,gaming heavy hitter,5,ADM-0|Q2/split|O-SP,"RL, model-selected (ppo_chooser_s2)",be_delivered,0.11056959729403922,-0.4132830338090955,0.7743262077163446,0.3049546316338859,db41b007413c
+unseen,gaming heavy hitter,5,ADM-0|Q2/split|O-SP,"RL, model-selected (ppo_chooser_s2)",starvation_rate,1.0526315789473688,0.0,3.1578947368421066,3.9749555343957184,db41b007413c
+unseen,gaming heavy hitter,5,ADM-0|Q2/split|O-SP,"RL, model-selected (ppo_chooser_s2)",gaming_delay_p95,10.18398867807215,0.1770887631212485,20.55807371663993,258.04912450998745,db41b007413c
+unseen,"gaming-heavy, bursty",13,ADM-0|Q2/split|O-SP,"RL, model-selected (ppo_chooser_s2)",sla_worst_flow,1.2602291325695583,-0.38461538461538414,3.4631069285324534,3.3105576186241006,db41b007413c
+unseen,"gaming-heavy, bursty",13,ADM-0|Q2/split|O-SP,"RL, model-selected (ppo_chooser_s2)",be_delivered,4.214831940767444,0.5766019537776021,7.743310504601219,26.405660614401686,db41b007413c
+unseen,"gaming-heavy, bursty",13,ADM-0|Q2/split|O-SP,"RL, model-selected (ppo_chooser_s2)",starvation_rate,-15.50228960304585,-29.306331710438364,-1.6832619135031486,-25.024759175699312,db41b007413c
+unseen,"gaming-heavy, bursty",13,ADM-0|Q2/split|O-SP,"RL, model-selected (ppo_chooser_s2)",gaming_delay_p95,40.953466609286245,32.33144612770645,48.999467031472,445.78875792930967,db41b007413c
+unseen,"gaming-heavy, smooth",18,ADM-0|Q2/split|O-SP,"RL, model-selected (ppo_chooser_s2)",sla_worst_flow,0.0,0.0,0.0,0.0,db41b007413c
+unseen,"gaming-heavy, smooth",18,ADM-0|Q2/split|O-SP,"RL, model-selected (ppo_chooser_s2)",be_delivered,14.018300952864463,8.54204813611028,19.444038432197733,,db41b007413c
+unseen,"gaming-heavy, smooth",18,ADM-0|Q2/split|O-SP,"RL, model-selected (ppo_chooser_s2)",starvation_rate,-50.49921124073667,-70.93834837478904,-29.84869120992003,-50.49921124073667,db41b007413c
+unseen,"gaming-heavy, smooth",18,ADM-0|Q2/split|O-SP,"RL, model-selected (ppo_chooser_s2)",gaming_delay_p95,45.289003992827,42.71662821184268,47.96996688730718,495.5404843167587,db41b007413c

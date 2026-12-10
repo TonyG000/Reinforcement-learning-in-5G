@@ -1,0 +1,25 @@
+{
+ "agent": "upf",
+ "seed": 1,
+ "gamma": 0.9,
+ "warm_start": "bandit_rl (partial feedback)",
+ "bc_episodes": 40,
+ "curve": [
+  {
+   "steps": 0,
+   "hours_of_traffic": 0.0,
+   "reward": 0.8862411569539281,
+   "penalty": 35.83403555951264,
+   "switches": 0.0,
+   "wall_s": 4065.173078775406
+  },
+  {
+   "steps": 8192,
+   "hours_of_traffic": 22.755555555555556,
+   "reward": 0.8862411569539281,
+   "penalty": 35.83403555951264,
+   "switches": 0.0,
+   "wall_s": 6651.085074424744
+  }
+ ]
+}

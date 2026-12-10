@@ -1,0 +1,238 @@
+{
+ "be_rate": "60M",
+ "pps_bucket": 6000.0,
+ "dur": 30,
+ "reps": 3,
+ "results": {
+  "P128_pkts": {
+   "P": 128,
+   "stage": "pkts",
+   "reps": [
+    {
+     "rep": 0,
+     "P": 128,
+     "stage": "pkts",
+     "ogstun": {
+      "10.42.0.14": {
+       "sent_pkts": 292912,
+       "dropped_pkts": 172613,
+       "dropped_bytes_bucket": 0,
+       "dropped_pkts_bucket": 172613
+      },
+      "10.42.0.15": {
+       "sent_pkts": 292956,
+       "dropped_pkts": 172656,
+       "dropped_bytes_bucket": 0,
+       "dropped_pkts_bucket": 172656
+      },
+      "10.42.0.18": {
+       "sent_pkts": 294443,
+       "dropped_pkts": 173618,
+       "dropped_bytes_bucket": 0,
+       "dropped_pkts_bucket": 173618
+      },
+      "10.42.0.7": {
+       "sent_pkts": 292930,
+       "dropped_pkts": 172628,
+       "dropped_bytes_bucket": 0,
+       "dropped_pkts_bucket": 172628
+      }
+     },
+     "gaming_thr": 11.999766813485953,
+     "gaming_loss": 0.0,
+     "gaming_rtt": 277.409,
+     "be_goodput": 24.6062592,
+     "be_loss": 0.5898438800164202,
+     "be_pps_offered": 58593.75,
+     "be_sent_bytes": 149981056,
+     "be_recv_bytes": 61515648,
+     "senders": [
+      {
+       "sent": 37496192,
+       "recv": 15321600,
+       "err": ""
+      },
+      {
+       "sent": 37498112,
+       "recv": 15398144,
+       "err": ""
+      },
+      {
+       "sent": 37494272,
+       "recv": 15397888,
+       "err": ""
+      },
+      {
+       "sent": 37492480,
+       "recv": 15398016,
+       "err": ""
+      }
+     ],
+     "upf_packets": {
+      "arrived_n6": 1353012,
+      "forwarded_n3": 661443,
+      "dropped_tun": 0,
+      "n6_rx_dropped": 0
+     },
+     "upf_cores": 4.194366666666666,
+     "gnb_cores": 0.9997158,
+     "tc_dropped_pkts": 0,
+     "hidden": null
+    },
+    {
+     "rep": 1,
+     "P": 128,
+     "stage": "pkts",
+     "ogstun": {
+      "10.42.0.14": {
+       "sent_pkts": 292941,
+       "dropped_pkts": 172640,
+       "dropped_bytes_bucket": 0,
+       "dropped_pkts_bucket": 172640
+      },
+      "10.42.0.15": {
+       "sent_pkts": 292941,
+       "dropped_pkts": 172647,
+       "dropped_bytes_bucket": 0,
+       "dropped_pkts_bucket": 172647
+      },
+      "10.42.0.18": {
+       "sent_pkts": 294443,
+       "dropped_pkts": 173580,
+       "dropped_bytes_bucket": 0,
+       "dropped_pkts_bucket": 173580
+      },
+      "10.42.0.7": {
+       "sent_pkts": 292945,
+       "dropped_pkts": 172643,
+       "dropped_bytes_bucket": 0,
+       "dropped_pkts_bucket": 172643
+      }
+     },
+     "gaming_thr": 11.99977501285898,
+     "gaming_loss": 0.0,
+     "gaming_rtt": 852.913,
+     "be_goodput": 24.615219200000002,
+     "be_loss": 0.5897046825448302,
+     "be_pps_offered": 58593.75,
+     "be_sent_bytes": 149984768,
+     "be_recv_bytes": 61538048,
+     "senders": [
+      {
+       "sent": 37496192,
+       "recv": 15344512,
+       "err": ""
+      },
+      {
+       "sent": 37496192,
+       "recv": 15397376,
+       "err": ""
+      },
+      {
+       "sent": 37496192,
+       "recv": 15397888,
+       "err": ""
+      },
+      {
+       "sent": 37496192,
+       "recv": 15398272,
+       "err": ""
+      }
+     ],
+     "upf_packets": {
+      "arrived_n6": 1353038,
+      "forwarded_n3": 661477,
+      "dropped_tun": 0,
+      "n6_rx_dropped": 0
+     },
+     "upf_cores": 4.2412,
+     "gnb_cores": 1.0254474,
+     "tc_dropped_pkts": 0,
+     "hidden": null
+    },
+    {
+     "rep": 2,
+     "P": 128,
+     "stage": "pkts",
+     "ogstun": {
+      "10.42.0.14": {
+       "sent_pkts": 292944,
+       "dropped_pkts": 172641,
+       "dropped_bytes_bucket": 0,
+       "dropped_pkts_bucket": 172641
+      },
+      "10.42.0.15": {
+       "sent_pkts": 292941,
+       "dropped_pkts": 172638,
+       "dropped_bytes_bucket": 0,
+       "dropped_pkts_bucket": 172638
+      },
+      "10.42.0.18": {
+       "sent_pkts": 294444,
+       "dropped_pkts": 173584,
+       "dropped_bytes_bucket": 0,
+       "dropped_pkts_bucket": 173584
+      },
+      "10.42.0.7": {
+       "sent_pkts": 292941,
+       "dropped_pkts": 172639,
+       "dropped_bytes_bucket": 0,
+       "dropped_pkts_bucket": 172639
+      }
+     },
+     "gaming_thr": 11.999850807593667,
+     "gaming_loss": 0.0,
+     "gaming_rtt": 801.591,
+     "be_goodput": 24.6216192,
+     "be_loss": 0.589598005045419,
+     "be_pps_offered": 58593.75,
+     "be_sent_bytes": 149984768,
+     "be_recv_bytes": 61554048,
+     "senders": [
+      {
+       "sent": 37496192,
+       "recv": 15358976,
+       "err": ""
+      },
+      {
+       "sent": 37496192,
+       "recv": 15398528,
+       "err": ""
+      },
+      {
+       "sent": 37496192,
+       "recv": 15398400,
+       "err": ""
+      },
+      {
+       "sent": 37496192,
+       "recv": 15398144,
+       "err": ""
+      }
+     ],
+     "upf_packets": {
+      "arrived_n6": 1353035,
+      "forwarded_n3": 661484,
+      "dropped_tun": 0,
+      "n6_rx_dropped": 0
+     },
+     "upf_cores": 4.2077,
+     "gnb_cores": 1.0195021333333334,
+     "tc_dropped_pkts": 0,
+     "hidden": null
+    }
+   ],
+   "mean": {
+    "gaming_thr": 11.9997975446462,
+    "gaming_loss": 0.0,
+    "gaming_rtt": 643.971,
+    "be_goodput": 24.61436586666667,
+    "be_loss": 0.5897155225355565,
+    "tun_drop": 0.0,
+    "upf_cores": 4.214422222222222,
+    "be_pps_offered": 58593.75
+   }
+  }
+ },
+ "timestamp_utc": "2026-09-22T04:59:22Z"
+}

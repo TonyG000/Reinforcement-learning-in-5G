@@ -1,0 +1,1121 @@
+{
+ "fig1_across": {
+  "strict2": {
+   "gaming_thr_mbps": {
+    "1.0": {
+     "measured": 7.40108782265916,
+     "ci95": 0.005016431103375571,
+     "n": 5,
+     "model": 8.455500276395796
+    },
+    "1.2": {
+     "measured": 2.8589376536763274,
+     "ci95": 0.016412200564974215,
+     "n": 5,
+     "model": 3.7280265339966796
+    },
+    "1.4": {
+     "measured": 1.7361666165417227,
+     "ci95": 0.004659416096908377,
+     "n": 5,
+     "model": 1.7689331122166951
+    }
+   },
+   "gaming_loss_frac": {
+    "1.0": {
+     "measured": 38.323975310748935,
+     "ci95": 0.041968310930149286,
+     "n": 5,
+     "model": 29.537497696701593
+    },
+    "1.2": {
+     "measured": 76.17541504702339,
+     "ci95": 0.1367907688078048,
+     "n": 5,
+     "model": 68.93311221669418
+    },
+    "1.4": {
+     "measured": 85.5319131198406,
+     "ci95": 0.03884046315621564,
+     "n": 5,
+     "model": 85.25889073152754
+    }
+   },
+   "gaming_delay_ms": {
+    "1.0": {
+     "measured": 35.3634,
+     "ci95": 0.34240651868000477,
+     "n": 5,
+     "model": 32.34853556485354
+    },
+    "1.2": {
+     "measured": 88.7452,
+     "ci95": 1.5573796434526344,
+     "n": 5,
+     "model": 71.46725978647687
+    },
+    "1.4": {
+     "measured": 146.6802,
+     "ci95": 3.538245583595663,
+     "n": 5,
+     "model": 148.95600000000005
+    }
+   },
+   "nongbr_thr_mbps": {
+    "1.0": {
+     "measured": 19.999833244387226,
+     "ci95": 9.486211297363931e-05,
+     "n": 5,
+     "model": 20.000000000000018
+    },
+    "1.2": {
+     "measured": 19.99984647089704,
+     "ci95": 5.684805337360001e-05,
+     "n": 5,
+     "model": 20.000000000000018
+    },
+    "1.4": {
+     "measured": 17.94930775064851,
+     "ci95": 0.00040469143493186834,
+     "n": 5,
+     "model": 18.577777777777754
+    }
+   }
+  },
+  "rr3": {
+   "gaming_thr_mbps": {
+    "1.0": {
+     "measured": 11.997231908706132,
+     "ci95": 0.007504811953929481,
+     "n": 5,
+     "model": 11.999999999999984
+    },
+    "1.2": {
+     "measured": 11.401820959019613,
+     "ci95": 0.0007708513510105967,
+     "n": 5,
+     "model": 11.843333333333325
+    },
+    "1.4": {
+     "measured": 9.770432624515667,
+     "ci95": 0.00030562506453854553,
+     "n": 5,
+     "model": 10.147777777777796
+    }
+   },
+   "gaming_loss_frac": {
+    "1.0": {
+     "measured": 0.02247063173763404,
+     "ci95": 0.0623784737036721,
+     "n": 5,
+     "model": 0.0
+    },
+    "1.2": {
+     "measured": 4.984617750656,
+     "ci95": 0.006059238509222134,
+     "n": 5,
+     "model": 1.3055555555555556
+    },
+    "1.4": {
+     "measured": 18.579583738367734,
+     "ci95": 0.0027274182201099326,
+     "n": 5,
+     "model": 15.435185185185215
+    }
+   },
+   "gaming_delay_ms": {
+    "1.0": {
+     "measured": 2.0532,
+     "ci95": 0.20011552275783093,
+     "n": 5,
+     "model": 1.500000000000004
+    },
+    "1.2": {
+     "measured": 23.1324,
+     "ci95": 0.23398666709913282,
+     "n": 5,
+     "model": 23.634309034618635
+    },
+    "1.4": {
+     "measured": 26.9152,
+     "ci95": 0.2161636103118184,
+     "n": 5,
+     "model": 27.332650826672474
+    }
+   },
+   "nongbr_thr_mbps": {
+    "1.0": {
+     "measured": 15.427866156796934,
+     "ci95": 0.007658812646352386,
+     "n": 5,
+     "model": 16.437777777777764
+    },
+    "1.2": {
+     "measured": 11.488763999940483,
+     "ci95": 0.0002266260934811518,
+     "n": 5,
+     "model": 11.843333333333325
+    },
+    "1.4": {
+     "measured": 9.870758266519626,
+     "ci95": 0.0002799375081569866,
+     "n": 5,
+     "model": 10.147777777777796
+    }
+   }
+  }
+ },
+ "fig2_weights": {
+  "rr3": {
+   "thr_mbps": {
+    "Voice": {
+     "measured": 0.12000860650137099,
+     "ci95": 6.985823972378304e-07,
+     "model": 0.12000000000000002
+    },
+    "Gaming": {
+     "measured": 9.770432624515667,
+     "ci95": 0.00030562506453854553,
+     "model": 10.147777777777796
+    },
+    "Best-effort": {
+     "measured": 9.870758266519626,
+     "ci95": 0.0002799375081569866,
+     "model": 10.147777777777796
+    }
+   },
+   "loss_frac": {
+    "Voice": {
+     "measured": 0.0,
+     "ci95": 0.0,
+     "model": 0.0
+    },
+    "Gaming": {
+     "measured": 18.579583738367734,
+     "ci95": 0.0027274182201099326,
+     "model": 15.435185185185215
+    },
+    "Best-effort": {
+     "measured": 50.645868713772266,
+     "ci95": 0.0012314832212335593,
+     "model": 49.2611111111113
+    }
+   }
+  },
+  "rr3_w2": {
+   "thr_mbps": {
+    "Voice": {
+     "measured": 0.12001012510986342,
+     "ci95": 1.5660812623139148e-06,
+     "model": 0.12000000000000002
+    },
+    "Gaming": {
+     "measured": 11.999947001012112,
+     "ci95": 2.244796360907151e-05,
+     "model": 11.999999999999984
+    },
+    "Best-effort": {
+     "measured": 7.653599298825081,
+     "ci95": 0.0009184204357768367,
+     "model": 8.295555555555563
+    }
+   },
+   "loss_frac": {
+    "Voice": {
+     "measured": 0.0,
+     "ci95": 0.0,
+     "model": 0.0
+    },
+    "Gaming": {
+     "measured": 0.0,
+     "ci95": 0.0,
+     "model": 0.0
+    },
+    "Best-effort": {
+     "measured": 61.73167068265432,
+     "ci95": 0.00479967991908654,
+     "model": 58.522222222222084
+    }
+   }
+  }
+ },
+ "fig3_within": {
+  "rr3fifo": {
+   "thr_mbps": {
+    "Light flow, 4 Mbps": {
+     "measured": 2.060512297915166,
+     "ci95": 3.852727836048574,
+     "n": 3,
+     "model": 2.2122222222222176
+    },
+    "Heavy flow, 20 Mbps": {
+     "measured": 10.89963438165139,
+     "ci95": 3.8531378674042585,
+     "n": 3,
+     "model": 11.06111111111109
+    }
+   },
+   "loss_frac": {
+    "Light flow, 4 Mbps": {
+     "measured": 48.48687419414103,
+     "ci95": 96.31945581211593,
+     "n": 3,
+     "model": 44.69444444444456
+    },
+    "Heavy flow, 20 Mbps": {
+     "measured": 45.50138773660842,
+     "ci95": 19.265487650503612,
+     "n": 3,
+     "model": 44.69444444444456
+    }
+   },
+   "light_flow_delay_ms": {
+    "measured": 446.34233333333333,
+    "ci95": 12.674377319598939,
+    "n": 3,
+    "model": 464.3829733802126
+   }
+  },
+  "rr3": {
+   "thr_mbps": {
+    "Light flow, 4 Mbps": {
+     "measured": 3.999990222462417,
+     "ci95": 1.6893343894554986e-05,
+     "n": 3,
+     "model": 3.999999999999996
+    },
+    "Heavy flow, 20 Mbps": {
+     "measured": 8.856499583837046,
+     "ci95": 0.00046629421437021956,
+     "n": 3,
+     "model": 9.27333333333333
+    }
+   },
+   "loss_frac": {
+    "Light flow, 4 Mbps": {
+     "measured": 0.0,
+     "ci95": 0.0,
+     "n": 3,
+     "model": 0.0
+    },
+    "Heavy flow, 20 Mbps": {
+     "measured": 55.71723088055595,
+     "ci95": 0.002243523681905574,
+     "n": 3,
+     "model": 53.6333333333334
+    }
+   },
+   "light_flow_delay_ms": {
+    "measured": 2.259,
+    "ci95": 0.2546537552331272,
+    "n": 3,
+    "model": 1.4999999999999996
+   }
+  }
+ },
+ "fig4_model": {
+  "thr_mbps": {
+   "rmse": {
+    "voice": 0.002810646947245399,
+    "gaming": 0.5082887739451337,
+    "nongbr": 0.4827495632610096
+   },
+   "n_points": 27
+  },
+  "loss_frac": {
+   "rmse": {
+    "voice": 2.343971554840058,
+    "gaming": 4.235598277096352,
+    "nongbr": 6.141436578442613
+   },
+   "n_points": 27
+  },
+  "delay_ms": {
+   "rmse": {
+    "voice": 6.097873974340944,
+    "gaming": 5.910882855424191,
+    "nongbr": 8.678905133263747
+   },
+   "n_points": 27
+  },
+  "points": [
+   {
+    "exp": "across_strict2",
+    "key": "strict2",
+    "scenario": "A_1",
+    "cls": "voice",
+    "measured_thr_mbps": 0.07618364238203534,
+    "modelled_thr_mbps": 0.08455500276395796,
+    "measured_loss_frac": 0.3651877133105802,
+    "modelled_loss_frac": 0.2953749769670159,
+    "measured_delay_ms": 35.4298,
+    "modelled_delay_ms": 32.34853556485354
+   },
+   {
+    "exp": "across_strict2",
+    "key": "strict2",
+    "scenario": "A_1",
+    "cls": "gaming",
+    "measured_thr_mbps": 7.40108782265916,
+    "modelled_thr_mbps": 8.455500276395796,
+    "measured_loss_frac": 0.3832397531074893,
+    "modelled_loss_frac": 0.2953749769670159,
+    "measured_delay_ms": 35.3634,
+    "modelled_delay_ms": 32.34853556485354
+   },
+   {
+    "exp": "across_strict2",
+    "key": "strict2",
+    "scenario": "A_1",
+    "cls": "nongbr",
+    "measured_thr_mbps": 19.999833244387222,
+    "modelled_thr_mbps": 20.000000000000018,
+    "measured_loss_frac": 1.0239816502488276e-06,
+    "modelled_loss_frac": 0.0,
+    "measured_delay_ms": 2.0404,
+    "modelled_delay_ms": 1.5
+   },
+   {
+    "exp": "across_strict2",
+    "key": "strict2",
+    "scenario": "A_1.2",
+    "cls": "voice",
+    "measured_thr_mbps": 0.03698576518560341,
+    "modelled_thr_mbps": 0.0372802653399668,
+    "measured_loss_frac": 0.6918088737201366,
+    "modelled_loss_frac": 0.6893311221669418,
+    "measured_delay_ms": 89.0434,
+    "modelled_delay_ms": 71.46725978647687
+   },
+   {
+    "exp": "across_strict2",
+    "key": "strict2",
+    "scenario": "A_1.2",
+    "cls": "gaming",
+    "measured_thr_mbps": 2.8589376536763274,
+    "modelled_thr_mbps": 3.7280265339966796,
+    "measured_loss_frac": 0.761754150470234,
+    "modelled_loss_frac": 0.6893311221669418,
+    "measured_delay_ms": 88.7452,
+    "modelled_delay_ms": 71.46725978647687
+   },
+   {
+    "exp": "across_strict2",
+    "key": "strict2",
+    "scenario": "A_1.2",
+    "cls": "nongbr",
+    "measured_thr_mbps": 19.999846470897044,
+    "modelled_thr_mbps": 20.000000000000018,
+    "measured_loss_frac": 0.0,
+    "modelled_loss_frac": 0.0,
+    "measured_delay_ms": 2.4632,
+    "modelled_delay_ms": 1.5
+   },
+   {
+    "exp": "across_strict2",
+    "key": "strict2",
+    "scenario": "A_1.4",
+    "cls": "voice",
+    "measured_thr_mbps": 0.016724735806217837,
+    "modelled_thr_mbps": 0.017689331122166953,
+    "measured_loss_frac": 0.8606370875995448,
+    "modelled_loss_frac": 0.8525889073152754,
+    "measured_delay_ms": 145.183,
+    "modelled_delay_ms": 148.95600000000005
+   },
+   {
+    "exp": "across_strict2",
+    "key": "strict2",
+    "scenario": "A_1.4",
+    "cls": "gaming",
+    "measured_thr_mbps": 1.7361666165417224,
+    "modelled_thr_mbps": 1.7689331122166951,
+    "measured_loss_frac": 0.855319131198406,
+    "modelled_loss_frac": 0.8525889073152754,
+    "measured_delay_ms": 146.68019999999999,
+    "modelled_delay_ms": 148.95600000000005
+   },
+   {
+    "exp": "across_strict2",
+    "key": "strict2",
+    "scenario": "A_1.4",
+    "cls": "nongbr",
+    "measured_thr_mbps": 17.94930775064851,
+    "modelled_thr_mbps": 18.577777777777754,
+    "measured_loss_frac": 0.1025302444688761,
+    "modelled_loss_frac": 0.07111111111111118,
+    "measured_delay_ms": 161.89,
+    "modelled_delay_ms": 166.85885167464113
+   },
+   {
+    "exp": "across_rr3",
+    "key": "rr3",
+    "scenario": "A_1",
+    "cls": "voice",
+    "measured_thr_mbps": 0.11998147065108632,
+    "modelled_thr_mbps": 0.12000000000000002,
+    "measured_loss_frac": 0.00022753128555176336,
+    "modelled_loss_frac": 0.0,
+    "measured_delay_ms": 1.8156,
+    "modelled_delay_ms": 1.4999999999999991
+   },
+   {
+    "exp": "across_rr3",
+    "key": "rr3",
+    "scenario": "A_1",
+    "cls": "gaming",
+    "measured_thr_mbps": 11.997231908706132,
+    "modelled_thr_mbps": 11.999999999999984,
+    "measured_loss_frac": 0.0002247063173763404,
+    "modelled_loss_frac": 0.0,
+    "measured_delay_ms": 2.0532,
+    "modelled_delay_ms": 1.500000000000004
+   },
+   {
+    "exp": "across_rr3",
+    "key": "rr3",
+    "scenario": "A_1",
+    "cls": "nongbr",
+    "measured_thr_mbps": 15.427866156796936,
+    "modelled_thr_mbps": 16.437777777777764,
+    "measured_loss_frac": 0.2285989689140602,
+    "modelled_loss_frac": 0.1781111111111105,
+    "measured_delay_ms": 187.8348,
+    "modelled_delay_ms": 188.38657563877302
+   },
+   {
+    "exp": "across_rr3",
+    "key": "rr3",
+    "scenario": "A_1.2",
+    "cls": "voice",
+    "measured_thr_mbps": 0.12000875650922455,
+    "modelled_thr_mbps": 0.12000000000000002,
+    "measured_loss_frac": 0.0,
+    "modelled_loss_frac": 0.0,
+    "measured_delay_ms": 1.9744000000000002,
+    "modelled_delay_ms": 1.4999999999999991
+   },
+   {
+    "exp": "across_rr3",
+    "key": "rr3",
+    "scenario": "A_1.2",
+    "cls": "gaming",
+    "measured_thr_mbps": 11.401820959019613,
+    "modelled_thr_mbps": 11.843333333333325,
+    "measured_loss_frac": 0.04984617750655999,
+    "modelled_loss_frac": 0.013055555555555556,
+    "measured_delay_ms": 23.1324,
+    "modelled_delay_ms": 23.634309034618635
+   },
+   {
+    "exp": "across_rr3",
+    "key": "rr3",
+    "scenario": "A_1.2",
+    "cls": "nongbr",
+    "measured_thr_mbps": 11.488763999940485,
+    "modelled_thr_mbps": 11.843333333333325,
+    "measured_loss_frac": 0.4255576741041237,
+    "modelled_loss_frac": 0.4078333333333331,
+    "measured_delay_ms": 251.713,
+    "modelled_delay_ms": 260.8864339994379
+   },
+   {
+    "exp": "across_rr3",
+    "key": "rr3",
+    "scenario": "A_1.4",
+    "cls": "voice",
+    "measured_thr_mbps": 0.120008606501371,
+    "modelled_thr_mbps": 0.12000000000000002,
+    "measured_loss_frac": 0.0,
+    "modelled_loss_frac": 0.0,
+    "measured_delay_ms": 2.0518,
+    "modelled_delay_ms": 1.4999999999999991
+   },
+   {
+    "exp": "across_rr3",
+    "key": "rr3",
+    "scenario": "A_1.4",
+    "cls": "gaming",
+    "measured_thr_mbps": 9.770432624515665,
+    "modelled_thr_mbps": 10.147777777777796,
+    "measured_loss_frac": 0.18579583738367736,
+    "modelled_loss_frac": 0.15435185185185216,
+    "measured_delay_ms": 26.9152,
+    "modelled_delay_ms": 27.332650826672474
+   },
+   {
+    "exp": "across_rr3",
+    "key": "rr3",
+    "scenario": "A_1.4",
+    "cls": "nongbr",
+    "measured_thr_mbps": 9.870758266519625,
+    "modelled_thr_mbps": 10.147777777777796,
+    "measured_loss_frac": 0.5064586871377227,
+    "modelled_loss_frac": 0.492611111111113,
+    "measured_delay_ms": 290.7246,
+    "modelled_delay_ms": 304.22637687506773
+   },
+   {
+    "exp": "weights_g2",
+    "key": "rr3_w2",
+    "scenario": "A_1.4",
+    "cls": "voice",
+    "measured_thr_mbps": 0.12001012510986342,
+    "modelled_thr_mbps": 0.12000000000000002,
+    "measured_loss_frac": 0.0,
+    "modelled_loss_frac": 0.0,
+    "measured_delay_ms": 2.083666666666667,
+    "modelled_delay_ms": 1.4999999999999991
+   },
+   {
+    "exp": "weights_g2",
+    "key": "rr3_w2",
+    "scenario": "A_1.4",
+    "cls": "gaming",
+    "measured_thr_mbps": 11.999947001012114,
+    "modelled_thr_mbps": 11.999999999999984,
+    "measured_loss_frac": 0.0,
+    "modelled_loss_frac": 0.0,
+    "measured_delay_ms": 2.3246666666666664,
+    "modelled_delay_ms": 1.500000000000004
+   },
+   {
+    "exp": "weights_g2",
+    "key": "rr3_w2",
+    "scenario": "A_1.4",
+    "cls": "nongbr",
+    "measured_thr_mbps": 7.65359929882508,
+    "modelled_thr_mbps": 8.295555555555563,
+    "measured_loss_frac": 0.6173167068265433,
+    "modelled_loss_frac": 0.5852222222222209,
+    "measured_delay_ms": 379.5133333333333,
+    "modelled_delay_ms": 371.8187784623627
+   },
+   {
+    "exp": "within_rr3",
+    "key": "rr3",
+    "scenario": "A_1.4",
+    "cls": "voice",
+    "measured_thr_mbps": 0.1200096690828099,
+    "modelled_thr_mbps": 0.12000000000000002,
+    "measured_loss_frac": 0.0,
+    "modelled_loss_frac": 0.0,
+    "measured_delay_ms": 2.153,
+    "modelled_delay_ms": 1.4999999999999991
+   },
+   {
+    "exp": "within_rr3",
+    "key": "rr3",
+    "scenario": "A_1.4",
+    "cls": "gaming",
+    "measured_thr_mbps": 6.39206971573471,
+    "modelled_thr_mbps": 6.636666666666653,
+    "measured_loss_frac": 0.46732448161791984,
+    "modelled_loss_frac": 0.4469444444444451,
+    "measured_delay_ms": 40.513,
+    "modelled_delay_ms": 40.99934706177813
+   },
+   {
+    "exp": "within_rr3",
+    "key": "rr3",
+    "scenario": "A_1.4",
+    "cls": "nongbr",
+    "measured_thr_mbps": 6.428244903149731,
+    "modelled_thr_mbps": 6.636666666666663,
+    "measured_loss_frac": 0.2785861544027798,
+    "modelled_loss_frac": 0.446944444444445,
+    "measured_delay_ms": 2.259,
+    "modelled_delay_ms": 1.4999999999999996
+   },
+   {
+    "exp": "within_rr3fifo",
+    "key": "rr3fifo",
+    "scenario": "A_1.4",
+    "cls": "voice",
+    "measured_thr_mbps": 0.12000933573464848,
+    "modelled_thr_mbps": 0.12000000000000002,
+    "measured_loss_frac": 0.0,
+    "modelled_loss_frac": 0.0,
+    "measured_delay_ms": 2.281,
+    "modelled_delay_ms": 1.4999999999999991
+   },
+   {
+    "exp": "within_rr3fifo",
+    "key": "rr3fifo",
+    "scenario": "A_1.4",
+    "cls": "gaming",
+    "measured_thr_mbps": 6.391953208043,
+    "modelled_thr_mbps": 6.636666666666653,
+    "measured_loss_frac": 0.46733623086378073,
+    "modelled_loss_frac": 0.4469444444444451,
+    "measured_delay_ms": 40.95333333333333,
+    "modelled_delay_ms": 40.99934706177813
+   },
+   {
+    "exp": "within_rr3fifo",
+    "key": "rr3fifo",
+    "scenario": "A_1.4",
+    "cls": "nongbr",
+    "measured_thr_mbps": 6.480073339783278,
+    "modelled_thr_mbps": 6.636666666666654,
+    "measured_loss_frac": 0.46994130965374725,
+    "modelled_loss_frac": 0.4469444444444456,
+    "measured_delay_ms": 446.34233333333333,
+    "modelled_delay_ms": 464.3829733802126
+   }
+  ]
+ },
+ "fig5_socket": {
+  "before": {
+   "offered": 234960.9375,
+   "sent_by_queue": 130423.04513888889,
+   "dropped_by_queue": 0,
+   "dropped_before_queue": 109517,
+   "light_flow": {
+    "idx": 0,
+    "thr_mbps": 2.365758798438135,
+    "loss_frac": 0.40856967338998673
+   }
+  },
+  "after": {
+   "offered": 234960.9375,
+   "sent_by_queue": 131144.79513888888,
+   "dropped_by_queue": 108998,
+   "dropped_before_queue": 0.0,
+   "light_flow": {
+    "idx": 0,
+    "thr_mbps": 4.000009599162953,
+    "loss_frac": 0.0
+   }
+  }
+ },
+ "fig6_live": {
+  "link_mbps": 30.0,
+  "before_weights": {
+   "voice": 1,
+   "gaming": 1,
+   "be": 1
+  },
+  "after_weights": {
+   "voice": 1,
+   "gaming": 3,
+   "be": 1
+  },
+  "t_change_s": 23.07678985595703,
+  "quanta_after": {
+   "voice": 1514,
+   "gaming": 4542,
+   "be": 1514
+  },
+  "measured": {
+   "voice": {
+    "before": 0.11990105587230458,
+    "after": 0.11995430637753357
+   },
+   "gaming": {
+    "before": 6.383801093571689,
+    "after": 9.57600990567639
+   },
+   "nongbr": {
+    "before": 6.38360719413392,
+    "after": 3.1921016113918235
+   }
+  },
+  "model": {
+   "before": {
+    "voice": 0.12000000000000002,
+    "gaming": 6.636666666666653,
+    "nongbr": 6.636666666666653
+   },
+   "after": {
+    "voice": 0.12000000000000002,
+    "gaming": 9.954999999999991,
+    "nongbr": 3.3183333333333267
+   }
+  },
+  "checks": [
+   {
+    "check": "gaming before: measured 6.38 vs model 6.64 Mbps per UE (gap 4%)",
+    "passed": true
+   },
+   {
+    "check": "gaming after: measured 9.58 vs model 9.95 Mbps per UE (gap 4%)",
+    "passed": true
+   },
+   {
+    "check": "nongbr before: measured 6.38 vs model 6.64 Mbps per UE (gap 4%)",
+    "passed": true
+   },
+   {
+    "check": "nongbr after: measured 3.19 vs model 3.32 Mbps per UE (gap 4%)",
+    "passed": true
+   },
+   {
+    "check": "gaming rises after re-weighting (6.38 -> 9.58)",
+    "passed": true
+   },
+   {
+    "check": "best-effort falls after re-weighting (6.38 -> 3.19)",
+    "passed": true
+   },
+   {
+    "check": "no gaming stall around the change (lowest second 6.38 Mbps)",
+    "passed": true
+   }
+  ],
+  "passed": true,
+  "timestamp_utc": "2026-09-16T14:17:17Z"
+ },
+ "fig7_ceiling": {
+  "rate_per_ue": "22M",
+  "tc": "2000mbit",
+  "dur_s": 30,
+  "reps": 2,
+  "points": {
+   "5": {
+    "reps": 2,
+    "offered_mbps": 110.0,
+    "delivered_mbps": 109.97915199733687,
+    "delivered_ci95": NaN,
+    "loss_pct": 0.017686044779824255,
+    "jain": 0.9999999994207067,
+    "upf_sent_mbps_payload": 114.28105813333333,
+    "upf_tc_dropped_pkts": 0.0,
+    "upf_packets": {
+     "arrived_n6": 809833.5,
+     "forwarded_n3": 809631.0,
+     "dropped_tun": 136.5,
+     "n6_rx_dropped": 0.0
+    },
+    "forwarded_pps": 26987.699999999997,
+    "cores": {
+     "gnb": 0.78666155,
+     "ue": 0.8564399,
+     "upf": 4.5065
+    },
+    "rcvbuf_errors": {
+     "gnb": 0.0,
+     "ue": 0.0
+    },
+    "sndbuf_errors": {
+     "gnb": 0.0,
+     "ue": 0.0,
+     "upf": 0.0
+    },
+    "in_errors": {
+     "gnb": 0.0,
+     "ue": 0.0,
+     "upf": 0.0
+    }
+   },
+   "10": {
+    "reps": 2,
+    "offered_mbps": 220.0,
+    "delivered_mbps": 210.8304284734726,
+    "delivered_ci95": NaN,
+    "loss_pct": 4.167173871713823,
+    "jain": 0.9996347762633706,
+    "upf_sent_mbps_payload": 218.94746204444442,
+    "upf_tc_dropped_pkts": 0.0,
+    "upf_packets": {
+     "arrived_n6": 1613283.5,
+     "forwarded_n3": 1546004.0,
+     "dropped_tun": 67119.5,
+     "n6_rx_dropped": 0.0
+    },
+    "forwarded_pps": 51533.46666666667,
+    "cores": {
+     "gnb": 1.3039001666666667,
+     "ue": 1.4961253499999998,
+     "upf": 5.863300000000001
+    },
+    "rcvbuf_errors": {
+     "gnb": 0.0,
+     "ue": 0.0
+    },
+    "sndbuf_errors": {
+     "gnb": 0.0,
+     "ue": 0.0,
+     "upf": 0.0
+    },
+    "in_errors": {
+     "gnb": 0.0,
+     "ue": 0.0,
+     "upf": 0.0
+    }
+   },
+   "20": {
+    "reps": 2,
+    "offered_mbps": 440.0,
+    "delivered_mbps": 207.18650246233517,
+    "delivered_ci95": NaN,
+    "loss_pct": 52.91128282289301,
+    "jain": 0.9618583897083408,
+    "upf_sent_mbps_payload": 215.0393741037037,
+    "upf_tc_dropped_pkts": 0.0,
+    "upf_packets": {
+     "arrived_n6": 3074119.5,
+     "forwarded_n3": 1517417.0,
+     "dropped_tun": 1556536.0,
+     "n6_rx_dropped": 0.0
+    },
+    "forwarded_pps": 50580.566666666666,
+    "cores": {
+     "gnb": 1.3685367999999998,
+     "ue": 1.5525549499999998,
+     "upf": 7.028833333333333
+    },
+    "rcvbuf_errors": {
+     "gnb": 0.0,
+     "ue": 0.0
+    },
+    "sndbuf_errors": {
+     "gnb": 0.0,
+     "ue": 0.0,
+     "upf": 0.0
+    },
+    "in_errors": {
+     "gnb": 0.0,
+     "ue": 0.0,
+     "upf": 0.0
+    }
+   },
+   "30": {
+    "reps": 2,
+    "offered_mbps": 660.0,
+    "delivered_mbps": 210.88871112438477,
+    "delivered_ci95": NaN,
+    "loss_pct": 67.85739241078483,
+    "jain": 0.9728743651562395,
+    "upf_sent_mbps_payload": 218.99887087407404,
+    "upf_tc_dropped_pkts": 0.0,
+    "upf_packets": {
+     "arrived_n6": 4546796.0,
+     "forwarded_n3": 1545444.5,
+     "dropped_tun": 3000367.5,
+     "n6_rx_dropped": 0.0
+    },
+    "forwarded_pps": 51514.816666666666,
+    "cores": {
+     "gnb": 1.3811757833333334,
+     "ue": 1.5975736833333334,
+     "upf": 6.760350000000001
+    },
+    "rcvbuf_errors": {
+     "gnb": 0.0,
+     "ue": 583.0
+    },
+    "sndbuf_errors": {
+     "gnb": 0.0,
+     "ue": 0.0,
+     "upf": 0.0
+    },
+    "in_errors": {
+     "gnb": 0.0,
+     "ue": 583.0,
+     "upf": 0.0
+    }
+   }
+  }
+ },
+ "fig8_scale": {
+  "rr3": {
+   "5": {
+    "offered_per_ue": 12.0,
+    "gaming_thr": 11.399986947455307,
+    "gaming_thr_ci": 0.0016474588943348196,
+    "gaming_thr_model": 11.843333333333325,
+    "delivered_pct": 94.99989122879423,
+    "gaming_loss": 4.999897448908522,
+    "gaming_loss_ci": 0.013419616835838828,
+    "gaming_loss_model": 1.3055555555555556,
+    "jain_be": 0.999999997958587,
+    "jain_be_ci": 1.9914946864014725e-09,
+    "jain_gaming": 0.9999999320819757,
+    "nongbr_thr": 11.488357753730904,
+    "gaming_delay_rtt": 24.040399999999998,
+    "hidden_drops": 0
+   },
+   "10": {
+    "offered_per_ue": 6.0,
+    "gaming_thr": 5.700160068522987,
+    "gaming_thr_ci": 0.00011228375897946697,
+    "gaming_thr_model": 5.921666666666662,
+    "delivered_pct": 95.00266780871645,
+    "gaming_loss": 4.996973665511943,
+    "gaming_loss_ci": 0.001641623297014435,
+    "gaming_loss_model": 1.3055555555555556,
+    "jain_be": 0.9999999959687497,
+    "jain_be_ci": 2.6480778887178603e-09,
+    "jain_gaming": 0.9999998646213413,
+    "nongbr_thr": 5.744390740586162,
+    "gaming_delay_rtt": 23.262400000000003,
+    "hidden_drops": 0
+   },
+   "20": {
+    "offered_per_ue": 3.0,
+    "gaming_thr": 2.850053134894216,
+    "gaming_thr_ci": 0.00012394111810005567,
+    "gaming_thr_model": 2.960833333333331,
+    "delivered_pct": 95.00177116314053,
+    "gaming_loss": 4.998287300587662,
+    "gaming_loss_ci": 0.0037537277938652146,
+    "gaming_loss_model": 1.3055555555555556,
+    "jain_be": 0.9999999794747726,
+    "jain_be_ci": 1.5013441000083815e-08,
+    "jain_gaming": 0.9999994962555607,
+    "nongbr_thr": 2.872218441756824,
+    "gaming_delay_rtt": 21.7074,
+    "hidden_drops": 0
+   },
+   "30": {
+    "offered_per_ue": 2.0,
+    "gaming_thr": 1.8998509598759923,
+    "gaming_thr_ci": 8.956284162096358e-05,
+    "gaming_thr_model": 1.9738888888888877,
+    "delivered_pct": 94.99254799379962,
+    "gaming_loss": 5.007288972670909,
+    "gaming_loss_ci": 0.004944032977496062,
+    "gaming_loss_model": 1.305555555555566,
+    "jain_be": 0.9999991020005821,
+    "jain_be_ci": 2.4106073481501995e-06,
+    "jain_gaming": 0.999998711178525,
+    "nongbr_thr": 1.9147546187290743,
+    "gaming_delay_rtt": 20.955199999999998,
+    "hidden_drops": 0
+   }
+  },
+  "strict2": {
+   "5": {
+    "offered_per_ue": 12.0,
+    "gaming_thr": 2.8566438213056684,
+    "gaming_thr_ci": 0.010685169723425267,
+    "gaming_thr_model": 3.7280265339966796,
+    "delivered_pct": 23.805365177547234,
+    "gaming_loss": 76.19455593129847,
+    "gaming_loss_ci": 0.08903385259131277,
+    "gaming_loss_model": 68.93311221669418,
+    "jain_be": 0.9999999999991498,
+    "jain_be_ci": 1.434037214303763e-12,
+    "jain_gaming": 0.9360512960757885,
+    "nongbr_thr": 19.999859806673747,
+    "gaming_delay_rtt": 88.97099999999999,
+    "hidden_drops": 0
+   },
+   "10": {
+    "offered_per_ue": 6.0,
+    "gaming_thr": 1.4305631584474985,
+    "gaming_thr_ci": 0.004579487769888525,
+    "gaming_thr_model": 1.8640132669983398,
+    "delivered_pct": 23.84271930745831,
+    "gaming_loss": 76.15721890058435,
+    "gaming_loss_ci": 0.07638113475884123,
+    "gaming_loss_model": 68.93311221669418,
+    "jain_be": 0.9999999999897634,
+    "jain_be_ci": 1.2277281757429823e-11,
+    "jain_gaming": 0.715570624680931,
+    "nongbr_thr": 9.999926490959739,
+    "gaming_delay_rtt": 90.313,
+    "hidden_drops": 0
+   },
+   "20": {
+    "offered_per_ue": 3.0,
+    "gaming_thr": 0.7173828029080311,
+    "gaming_thr_ci": 0.0008811944638406453,
+    "gaming_thr_model": 0.9320066334991699,
+    "delivered_pct": 23.912760096934374,
+    "gaming_loss": 76.08731186154527,
+    "gaming_loss_ci": 0.029227382129222115,
+    "gaming_loss_model": 68.93311221669418,
+    "jain_be": 0.9999999870827943,
+    "jain_be_ci": 9.198676230336465e-09,
+    "jain_gaming": 0.9717159018592445,
+    "nongbr_thr": 4.999449355401068,
+    "gaming_delay_rtt": 87.3118,
+    "hidden_drops": 0
+   },
+   "30": {
+    "offered_per_ue": 2.0,
+    "gaming_thr": 0.4774222401635019,
+    "gaming_thr_ci": 0.001272340766523701,
+    "gaming_thr_model": 0.6213410724156981,
+    "delivered_pct": 23.871112008175093,
+    "gaming_loss": 76.12878852226336,
+    "gaming_loss_ci": 0.06395141490579186,
+    "gaming_loss_model": 68.93294637921502,
+    "jain_be": 0.9999999939042711,
+    "jain_be_ci": 6.324514020383423e-09,
+    "jain_gaming": 0.9806036291187945,
+    "nongbr_thr": 3.3332178938261157,
+    "gaming_delay_rtt": 89.31320000000001,
+    "hidden_drops": 0
+   }
+  }
+ },
+ "tests": {
+  "test_rr_queue.py": {
+   "exit_code": 0,
+   "lines": [
+    "PASS test_burst_delay_peaks_at_buffer_over_service",
+    "PASS test_burst_fills_then_drains_at_predicted_rates",
+    "PASS test_commit_false_leaves_state_untouched",
+    "PASS test_conservation_per_flow",
+    "PASS test_deterministic",
+    "PASS test_equal_weights_equal_share_when_all_saturated",
+    "PASS test_identical_flows_equal_one_aggregate_flow",
+    "PASS test_light_class_fully_served_leftover_shared",
+    "PASS test_link_never_exceeded_and_fully_used_under_overload",
+    "PASS test_no_contention_everything_passes",
+    "PASS test_rejects_zero_weight",
+    "PASS test_rejects_zero_weight_on_live_change",
+    "PASS test_round_robin_protects_gaming_where_strict_priority_does_not",
+    "PASS test_saturated_class_delay_is_buffer_over_service",
+    "PASS test_simulator_default_is_still_legacy",
+    "PASS test_simulator_live_weight_change",
+    "PASS test_simulator_rr3_mode_runs_and_protects_gaming",
+    "PASS test_voice_and_gaming_no_longer_share_a_buffer",
+    "PASS test_waterfill_equal_split_when_all_saturated",
+    "PASS test_waterfill_light_key_fully_served_rest_redistributed",
+    "PASS test_waterfill_weights_are_proportional",
+    "PASS test_waterfill_work_conserving",
+    "PASS test_weight_change_keeps_queued_traffic",
+    "PASS test_weights_change_live_shares_follow_immediately",
+    "PASS test_weights_give_proportional_shares",
+    "PASS test_within_class_only_the_heavy_flow_overflows",
+    "PASS test_within_class_round_robin_is_max_min_fair"
+   ],
+   "passed": 27,
+   "failed": 0
+  },
+  "test_queue_model.py": {
+   "exit_code": 0,
+   "lines": [
+    "PASS test_borrow_order",
+    "PASS test_buffer_cap_loss",
+    "PASS test_commit_false_restores_state",
+    "PASS test_conservation",
+    "PASS test_determinism",
+    "PASS test_gbr_recovers_when_be_throttled",
+    "PASS test_htb_metrics_keys",
+    "PASS test_legacy_unchanged",
+    "PASS test_no_contention",
+    "PASS test_starved_class_delay"
+   ],
+   "passed": 10,
+   "failed": 0
+  },
+  "test_sla_margin.py": {
+   "exit_code": 0,
+   "lines": [
+    "ok   test_demand_target",
+    "ok   test_flow_submetrics_threads_tx",
+    "ok   test_old_margin_is_special_case",
+    "ok   test_profiles_match_plan_table2",
+    "ok   test_table5",
+    "ok   test_windowed_margin_2000ms"
+   ],
+   "passed": 6,
+   "failed": 0
+  }
+ }
+}

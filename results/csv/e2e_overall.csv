@@ -1,0 +1,26 @@
+unit,configuration,worst_case_sla_shortfall,mean_be,max_reorder,disq,overall_rank
+rfc-shared|Q1|O-SP,three-colour · FIFO per class · strict priority,0.5555555555555571,20.066608281380507,0.0,False,1
+two|Q1|O-SP,two-colour · FIFO per class · strict priority,1.1111111111111143,20.073554670245183,0.0,False,2
+two|Q2|O-SP,two-colour · FIFO per flow · strict priority,3.3333333333333286,19.850905118611404,0.0,False,3
+none|Q2|O-SP,no bucket · FIFO per flow · strict priority,3.8888888888889,24.414963052877873,0.0037947783849423197,False,4
+rfc-shared|Q2|O-SP,three-colour · FIFO per flow · strict priority,3.8888888888889,19.84460984434646,0.0,False,5
+none|Q1|O-SP,no bucket · FIFO per class · strict priority,7.777777777777779,24.571181181824233,0.12448217456074119,False,6
+rfc-shared|Q1|O-SPF,three-colour · FIFO per class · SP + 10 % BE floor,18.333333333333336,22.772410140763643,0.0,False,7
+rfc-shared|Q2|O-SPF,three-colour · FIFO per flow · SP + 10 % BE floor,18.888888888888886,22.64840694799607,0.0,False,8
+two|Q2|O-SPF,two-colour · FIFO per flow · SP + 10 % BE floor,19.44444444444445,22.638686755802098,0.0,False,9
+none|Q2|O-SPF,no bucket · FIFO per flow · SP + 10 % BE floor,20.55555555555555,27.565434348141057,0.0,False,10
+two|Q1|O-SPF,two-colour · FIFO per class · SP + 10 % BE floor,20.555555555555564,22.775021970135892,0.0,False,11
+none|Q1|O-SPF,no bucket · FIFO per class · SP + 10 % BE floor,27.22222222222223,27.62787630838717,0.02904480476839925,False,12
+rfc-shared|Q2|O-WRR,three-colour · FIFO per flow · WRR (guarantee weights),99.44444444444444,26.834835723596495,0.004070169726077577,False,13
+rfc-shared|Q1|O-WRR,three-colour · FIFO per class · WRR (guarantee weights),99.44444444444444,26.815229580355034,0.0,False,14
+two|Q2|O-WRR,two-colour · FIFO per flow · WRR (guarantee weights),99.44444444444444,26.79180589284304,0.0,False,15
+none|Q1|O-FIFO,"FIFO for everything, no bucket",100.0,59.309840048576774,0.0,False,16
+none|Q2|O-WRR,no bucket · FIFO per flow · WRR (guarantee weights),100.0,50.76982537719086,0.0,False,17
+none|Q1|O-WRR,no bucket · FIFO per class · WRR (guarantee weights),100.0,49.425012706490726,0.0,False,18
+two|Q1|O-WRR,two-colour · FIFO per class · WRR (guarantee weights),100.0,26.818333077177634,0.0005541701302299807,False,19
+rfc-queue|Q2|O-SP,three-colour + excess queue · FIFO per flow · strict priority,3.8888888888889,21.94390314015204,47.176440325990804,True,20
+rfc-queue|Q1|O-SP,three-colour + excess queue · FIFO per class · strict priority,5.555555555555557,21.909361110286145,47.155078804160205,True,21
+rfc-queue|Q2|O-SPF,three-colour + excess queue · FIFO per flow · SP + 10 % BE floor,11.666666666666657,23.581108196450927,46.58423493044822,True,22
+rfc-queue|Q1|O-SPF,three-colour + excess queue · FIFO per class · SP + 10 % BE floor,18.888888888888893,23.5275353826296,46.499596188995696,True,23
+rfc-queue|Q2|O-WRR,three-colour + excess queue · FIFO per flow · WRR (guarantee weights),19.444444444444457,24.33322094979643,46.634872343049786,True,24
+rfc-queue|Q1|O-WRR,three-colour + excess queue · FIFO per class · WRR (guarantee weights),21.111111111111114,24.289465239543205,46.54506715636072,True,25

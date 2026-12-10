@@ -1,0 +1,310 @@
+2026-04-06 02:42:51 - Monitoring cycle 1
+open5gs-pcf-6fbc7ccbf8-mmzzx    2m           6Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb   26m          40Mi            
+open5gs-upf2-6b68c79d85-7rbnd   9m           26Mi            
+
+2026-04-06 02:42:52 - Monitoring cycle 2
+open5gs-pcf-6fbc7ccbf8-mmzzx    2m           6Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb   26m          40Mi            
+open5gs-upf2-6b68c79d85-7rbnd   9m           26Mi            
+
+2026-04-06 02:42:53 - Monitoring cycle 3
+open5gs-pcf-6fbc7ccbf8-mmzzx    2m           6Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb   26m          40Mi            
+open5gs-upf2-6b68c79d85-7rbnd   9m           26Mi            
+
+2026-04-06 02:42:54 - Monitoring cycle 4
+open5gs-pcf-6fbc7ccbf8-mmzzx    2m           6Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb   26m          40Mi            
+open5gs-upf2-6b68c79d85-7rbnd   9m           26Mi            
+
+2026-04-06 02:42:55 - Monitoring cycle 5
+open5gs-pcf-6fbc7ccbf8-mmzzx    2m           6Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb   26m          40Mi            
+open5gs-upf2-6b68c79d85-7rbnd   9m           26Mi            
+
+2026-04-06 02:42:56 - Monitoring cycle 6
+open5gs-pcf-6fbc7ccbf8-mmzzx    2m           6Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb   26m          40Mi            
+open5gs-upf2-6b68c79d85-7rbnd   9m           26Mi            
+
+2026-04-06 02:42:57 - Monitoring cycle 7
+open5gs-pcf-6fbc7ccbf8-mmzzx    2m           6Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb   26m          40Mi            
+open5gs-upf2-6b68c79d85-7rbnd   9m           26Mi            
+
+2026-04-06 02:42:58 - Monitoring cycle 8
+open5gs-pcf-6fbc7ccbf8-mmzzx    2m           6Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb   26m          40Mi            
+open5gs-upf2-6b68c79d85-7rbnd   9m           26Mi            
+
+2026-04-06 02:42:59 - Monitoring cycle 9
+open5gs-pcf-6fbc7ccbf8-mmzzx    2m           6Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb   26m          40Mi            
+open5gs-upf2-6b68c79d85-7rbnd   9m           26Mi            
+
+2026-04-06 02:43:00 - Monitoring cycle 10
+open5gs-pcf-6fbc7ccbf8-mmzzx    2m           6Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb   26m          40Mi            
+open5gs-upf2-6b68c79d85-7rbnd   9m           26Mi            
+
+2026-04-06 02:43:01 - Monitoring cycle 11
+open5gs-pcf-6fbc7ccbf8-mmzzx    2m           6Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb   26m          40Mi            
+open5gs-upf2-6b68c79d85-7rbnd   9m           26Mi            
+
+2026-04-06 02:43:03 - Monitoring cycle 12
+open5gs-pcf-6fbc7ccbf8-mmzzx    2m           6Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb   26m          40Mi            
+open5gs-upf2-6b68c79d85-7rbnd   9m           26Mi            
+
+2026-04-06 02:43:04 - Monitoring cycle 13
+open5gs-pcf-6fbc7ccbf8-mmzzx    2m           6Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb   26m          40Mi            
+open5gs-upf2-6b68c79d85-7rbnd   9m           26Mi            
+
+2026-04-06 02:43:05 - Monitoring cycle 14
+open5gs-pcf-6fbc7ccbf8-mmzzx    2m           6Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb   26m          40Mi            
+open5gs-upf2-6b68c79d85-7rbnd   9m           26Mi            
+
+2026-04-06 02:43:06 - Monitoring cycle 15
+open5gs-pcf-6fbc7ccbf8-mmzzx    2m           6Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb   26m          40Mi            
+open5gs-upf2-6b68c79d85-7rbnd   9m           26Mi            
+
+2026-04-06 02:43:07 - Monitoring cycle 16
+open5gs-pcf-6fbc7ccbf8-mmzzx    2m           6Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb   26m          40Mi            
+open5gs-upf2-6b68c79d85-7rbnd   9m           26Mi            
+
+2026-04-06 02:43:08 - Monitoring cycle 17
+open5gs-pcf-6fbc7ccbf8-mmzzx    2m           6Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb   26m          40Mi            
+open5gs-upf2-6b68c79d85-7rbnd   9m           26Mi            
+
+2026-04-06 02:43:09 - Monitoring cycle 18
+open5gs-pcf-6fbc7ccbf8-mmzzx    2m           6Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb   26m          40Mi            
+open5gs-upf2-6b68c79d85-7rbnd   9m           26Mi            
+
+2026-04-06 02:43:10 - Monitoring cycle 19
+open5gs-pcf-6fbc7ccbf8-mmzzx    2m           6Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb   26m          40Mi            
+open5gs-upf2-6b68c79d85-7rbnd   9m           26Mi            
+
+2026-04-06 02:43:11 - Monitoring cycle 20
+open5gs-pcf-6fbc7ccbf8-mmzzx    2m           6Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb   26m          40Mi            
+open5gs-upf2-6b68c79d85-7rbnd   9m           26Mi            
+
+2026-04-06 02:43:13 - Monitoring cycle 21
+open5gs-pcf-6fbc7ccbf8-mmzzx    2m           6Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb   26m          40Mi            
+open5gs-upf2-6b68c79d85-7rbnd   9m           26Mi            
+
+2026-04-06 02:43:14 - Monitoring cycle 22
+open5gs-pcf-6fbc7ccbf8-mmzzx    2m           6Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb   26m          40Mi            
+open5gs-upf2-6b68c79d85-7rbnd   9m           26Mi            
+
+2026-04-06 02:43:15 - Monitoring cycle 23
+open5gs-pcf-6fbc7ccbf8-mmzzx    2m           6Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb   26m          40Mi            
+open5gs-upf2-6b68c79d85-7rbnd   9m           26Mi            
+
+2026-04-06 02:43:16 - Monitoring cycle 24
+open5gs-pcf-6fbc7ccbf8-mmzzx    2m           6Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb   26m          40Mi            
+open5gs-upf2-6b68c79d85-7rbnd   9m           26Mi            
+
+2026-04-06 02:43:17 - Monitoring cycle 25
+open5gs-pcf-6fbc7ccbf8-mmzzx    2m           6Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb   26m          40Mi            
+open5gs-upf2-6b68c79d85-7rbnd   9m           26Mi            
+
+2026-04-06 02:43:18 - Monitoring cycle 26
+open5gs-pcf-6fbc7ccbf8-mmzzx    2m           6Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb   26m          40Mi            
+open5gs-upf2-6b68c79d85-7rbnd   9m           26Mi            
+
+2026-04-06 02:43:19 - Monitoring cycle 27
+nwdaf-engine-congestion-8677c99bd-5vb7q       130m         216Mi           
+open5gs-pcf-6fbc7ccbf8-mmzzx                  6m           8Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb                 2m           40Mi            
+open5gs-upf2-6b68c79d85-7rbnd                 130m         64Mi            
+
+2026-04-06 02:43:20 - Monitoring cycle 28
+nwdaf-engine-congestion-8677c99bd-5vb7q       130m         216Mi           
+open5gs-pcf-6fbc7ccbf8-mmzzx                  6m           8Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb                 2m           40Mi            
+open5gs-upf2-6b68c79d85-7rbnd                 130m         64Mi            
+
+2026-04-06 02:43:21 - Monitoring cycle 29
+nwdaf-engine-congestion-8677c99bd-5vb7q       130m         216Mi           
+open5gs-pcf-6fbc7ccbf8-mmzzx                  6m           8Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb                 2m           40Mi            
+open5gs-upf2-6b68c79d85-7rbnd                 130m         64Mi            
+
+2026-04-06 02:43:22 - Monitoring cycle 30
+nwdaf-engine-congestion-8677c99bd-5vb7q       130m         216Mi           
+open5gs-pcf-6fbc7ccbf8-mmzzx                  6m           8Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb                 2m           40Mi            
+open5gs-upf2-6b68c79d85-7rbnd                 130m         64Mi            
+
+2026-04-06 02:43:24 - Monitoring cycle 31
+nwdaf-engine-congestion-8677c99bd-5vb7q       130m         216Mi           
+open5gs-pcf-6fbc7ccbf8-mmzzx                  6m           8Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb                 2m           40Mi            
+open5gs-upf2-6b68c79d85-7rbnd                 130m         64Mi            
+
+2026-04-06 02:43:25 - Monitoring cycle 32
+nwdaf-engine-congestion-8677c99bd-5vb7q       130m         216Mi           
+open5gs-pcf-6fbc7ccbf8-mmzzx                  6m           8Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb                 2m           40Mi            
+open5gs-upf2-6b68c79d85-7rbnd                 130m         64Mi            
+
+2026-04-06 02:43:26 - Monitoring cycle 33
+nwdaf-engine-congestion-8677c99bd-5vb7q       130m         216Mi           
+open5gs-pcf-6fbc7ccbf8-mmzzx                  6m           8Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb                 2m           40Mi            
+open5gs-upf2-6b68c79d85-7rbnd                 130m         64Mi            
+
+2026-04-06 02:43:27 - Monitoring cycle 34
+nwdaf-engine-congestion-8677c99bd-5vb7q       130m         216Mi           
+open5gs-pcf-6fbc7ccbf8-mmzzx                  6m           8Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb                 2m           40Mi            
+open5gs-upf2-6b68c79d85-7rbnd                 130m         64Mi            
+
+2026-04-06 02:43:28 - Monitoring cycle 35
+nwdaf-engine-congestion-8677c99bd-5vb7q       130m         216Mi           
+open5gs-pcf-6fbc7ccbf8-mmzzx                  6m           8Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb                 2m           40Mi            
+open5gs-upf2-6b68c79d85-7rbnd                 130m         64Mi            
+
+2026-04-06 02:43:29 - Monitoring cycle 36
+nwdaf-engine-congestion-8677c99bd-5vb7q       130m         216Mi           
+open5gs-pcf-6fbc7ccbf8-mmzzx                  6m           8Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb                 2m           40Mi            
+open5gs-upf2-6b68c79d85-7rbnd                 130m         64Mi            
+
+2026-04-06 02:43:30 - Monitoring cycle 37
+nwdaf-engine-congestion-8677c99bd-5vb7q       130m         216Mi           
+open5gs-pcf-6fbc7ccbf8-mmzzx                  6m           8Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb                 2m           40Mi            
+open5gs-upf2-6b68c79d85-7rbnd                 130m         64Mi            
+
+2026-04-06 02:43:31 - Monitoring cycle 38
+nwdaf-engine-congestion-8677c99bd-5vb7q       130m         216Mi           
+open5gs-pcf-6fbc7ccbf8-mmzzx                  6m           8Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb                 2m           40Mi            
+open5gs-upf2-6b68c79d85-7rbnd                 130m         64Mi            
+
+2026-04-06 02:43:32 - Monitoring cycle 39
+nwdaf-engine-congestion-8677c99bd-5vb7q       130m         216Mi           
+open5gs-pcf-6fbc7ccbf8-mmzzx                  6m           8Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb                 2m           40Mi            
+open5gs-upf2-6b68c79d85-7rbnd                 130m         64Mi            
+
+2026-04-06 02:43:33 - Monitoring cycle 40
+nwdaf-engine-congestion-8677c99bd-5vb7q       130m         216Mi           
+open5gs-pcf-6fbc7ccbf8-mmzzx                  6m           8Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb                 2m           40Mi            
+open5gs-upf2-6b68c79d85-7rbnd                 130m         64Mi            
+
+2026-04-06 02:43:34 - Monitoring cycle 41
+nwdaf-engine-congestion-8677c99bd-5vb7q       130m         216Mi           
+open5gs-pcf-6fbc7ccbf8-mmzzx                  6m           8Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb                 2m           40Mi            
+open5gs-upf2-6b68c79d85-7rbnd                 130m         64Mi            
+
+2026-04-06 02:43:36 - Monitoring cycle 42
+nwdaf-engine-congestion-8677c99bd-5vb7q       130m         216Mi           
+open5gs-pcf-6fbc7ccbf8-mmzzx                  6m           8Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb                 2m           40Mi            
+open5gs-upf2-6b68c79d85-7rbnd                 130m         64Mi            
+
+2026-04-06 02:43:37 - Monitoring cycle 43
+nwdaf-engine-congestion-8677c99bd-5vb7q       130m         216Mi           
+open5gs-pcf-6fbc7ccbf8-mmzzx                  6m           8Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb                 2m           40Mi            
+open5gs-upf2-6b68c79d85-7rbnd                 130m         64Mi            
+
+2026-04-06 02:43:38 - Monitoring cycle 44
+nwdaf-engine-congestion-8677c99bd-5vb7q       130m         216Mi           
+open5gs-pcf-6fbc7ccbf8-mmzzx                  6m           8Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb                 2m           40Mi            
+open5gs-upf2-6b68c79d85-7rbnd                 130m         64Mi            
+
+2026-04-06 02:43:39 - Monitoring cycle 45
+nwdaf-engine-congestion-8677c99bd-5vb7q       130m         216Mi           
+open5gs-pcf-6fbc7ccbf8-mmzzx                  6m           8Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb                 2m           40Mi            
+open5gs-upf2-6b68c79d85-7rbnd                 130m         64Mi            
+
+2026-04-06 02:43:40 - Monitoring cycle 46
+nwdaf-engine-congestion-8677c99bd-5vb7q       130m         216Mi           
+open5gs-pcf-6fbc7ccbf8-mmzzx                  6m           8Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb                 2m           40Mi            
+open5gs-upf2-6b68c79d85-7rbnd                 130m         64Mi            
+
+2026-04-06 02:43:41 - Monitoring cycle 47
+nwdaf-engine-congestion-8677c99bd-5vb7q       130m         216Mi           
+open5gs-pcf-6fbc7ccbf8-mmzzx                  6m           8Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb                 2m           40Mi            
+open5gs-upf2-6b68c79d85-7rbnd                 130m         64Mi            
+
+2026-04-06 02:43:42 - Monitoring cycle 48
+nwdaf-engine-congestion-8677c99bd-5vb7q       130m         216Mi           
+open5gs-pcf-6fbc7ccbf8-mmzzx                  6m           8Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb                 2m           40Mi            
+open5gs-upf2-6b68c79d85-7rbnd                 130m         64Mi            
+
+2026-04-06 02:43:43 - Monitoring cycle 49
+nwdaf-engine-congestion-8677c99bd-5vb7q       130m         216Mi           
+open5gs-pcf-6fbc7ccbf8-mmzzx                  6m           8Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb                 2m           40Mi            
+open5gs-upf2-6b68c79d85-7rbnd                 130m         64Mi            
+
+2026-04-06 02:43:44 - Monitoring cycle 50
+nwdaf-engine-congestion-8677c99bd-5vb7q       130m         216Mi           
+open5gs-pcf-6fbc7ccbf8-mmzzx                  6m           8Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb                 2m           40Mi            
+open5gs-upf2-6b68c79d85-7rbnd                 130m         64Mi            
+
+2026-04-06 02:43:45 - Monitoring cycle 51
+nwdaf-engine-congestion-8677c99bd-5vb7q       130m         216Mi           
+open5gs-pcf-6fbc7ccbf8-mmzzx                  6m           8Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb                 2m           40Mi            
+open5gs-upf2-6b68c79d85-7rbnd                 130m         64Mi            
+
+2026-04-06 02:43:47 - Monitoring cycle 52
+nwdaf-engine-congestion-8677c99bd-5vb7q       130m         216Mi           
+open5gs-pcf-6fbc7ccbf8-mmzzx                  6m           8Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb                 2m           40Mi            
+open5gs-upf2-6b68c79d85-7rbnd                 130m         64Mi            
+
+2026-04-06 02:43:48 - Monitoring cycle 53
+nwdaf-engine-congestion-8677c99bd-5vb7q       130m         216Mi           
+open5gs-pcf-6fbc7ccbf8-mmzzx                  6m           8Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb                 2m           40Mi            
+open5gs-upf2-6b68c79d85-7rbnd                 130m         64Mi            
+
+2026-04-06 02:43:49 - Monitoring cycle 54
+nwdaf-engine-congestion-8677c99bd-5vb7q       130m         216Mi           
+open5gs-pcf-6fbc7ccbf8-mmzzx                  6m           8Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb                 2m           40Mi            
+open5gs-upf2-6b68c79d85-7rbnd                 130m         64Mi            
+
+2026-04-06 02:43:50 - Monitoring cycle 55
+nwdaf-engine-congestion-8677c99bd-5vb7q       130m         216Mi           
+open5gs-pcf-6fbc7ccbf8-mmzzx                  6m           8Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb                 2m           40Mi            
+open5gs-upf2-6b68c79d85-7rbnd                 130m         64Mi            
+
+2026-04-06 02:43:51 - Monitoring cycle 56
+nwdaf-engine-congestion-8677c99bd-5vb7q       130m         216Mi           
+open5gs-pcf-6fbc7ccbf8-mmzzx                  6m           8Mi             
+open5gs-smf2-7c6dd7c4d7-mmcqb                 2m           40Mi            
+open5gs-upf2-6b68c79d85-7rbnd                 130m         64Mi            
+

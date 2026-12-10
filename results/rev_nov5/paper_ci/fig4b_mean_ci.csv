@@ -1,0 +1,29 @@
+class,method,n_windows,mean_lol_pct,ci_lo,ci_hi,max_window_value
+ptt,Best fixed,440,0.003,0.001,0.005,0.300
+ptt,Threshold rule,440,0.004,0.001,0.008,0.400
+ptt,RL-PCF,440,0.002,0.000,0.004,0.200
+ptt,RL-UPF,440,0.003,0.001,0.005,0.400
+voice,Best fixed,440,0.005,0.003,0.007,0.250
+voice,Threshold rule,440,0.006,0.004,0.009,0.150
+voice,RL-PCF,440,0.006,0.004,0.009,0.200
+voice,RL-UPF,440,0.005,0.003,0.007,0.200
+gaming,Best fixed,440,7.648,5.758,9.371,65.533
+gaming,Threshold rule,440,5.463,3.936,6.984,60.792
+gaming,RL-PCF,440,3.725,1.837,5.465,99.808
+gaming,RL-UPF,440,0.006,0.002,0.011,0.954
+cvideo,Best fixed,440,11.447,9.087,13.691,56.840
+cvideo,Threshold rule,440,11.380,9.058,13.725,55.588
+cvideo,RL-PCF,440,6.912,4.398,9.182,100.000
+cvideo,RL-UPF,440,1.779,0.687,2.831,75.472
+bvideo,Best fixed,440,22.731,18.936,26.333,67.246
+bvideo,Threshold rule,440,22.450,18.666,26.162,67.445
+bvideo,RL-PCF,440,31.929,25.411,37.937,100.000
+bvideo,RL-UPF,440,12.040,8.779,14.995,100.000
+tcp,Best fixed,440,2.626,1.590,3.546,35.329
+tcp,Threshold rule,440,2.381,1.533,3.175,30.320
+tcp,RL-PCF,440,39.072,32.799,46.102,100.000
+tcp,RL-UPF,440,35.431,28.965,41.429,100.000
+igame,Best fixed,440,0.004,0.001,0.008,0.627
+igame,Threshold rule,440,0.006,0.003,0.010,0.541
+igame,RL-PCF,440,51.468,45.062,58.584,100.000
+igame,RL-UPF,440,52.952,46.315,59.396,100.000

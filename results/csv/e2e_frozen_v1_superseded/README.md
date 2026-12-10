@@ -1,0 +1,3 @@
+# SUPERSEDED — e2e_frozen v1 (2026-09-30 10:24-10:29)
+
+First version of scripts/rl/pl_e2e_frozen.py. Three of its checks were wrong, not the pipeline: (1) phase-boundary snapshot taken BEFORE the PCF action (phase 3 counted ~0.1 s of still-policed packets); (2) queue-sent vs UE-received compared with the 65 scored seconds while senders run 67 s (~3 % gap on the greedy flow); (3) 'freed capacity goes to the modest flows' assumed they were squeezed before policing — they already got 100 %. Raw runs: results/raw/testbed_live/e2e_frozen_rep{0,1,2}_a0. Current results: results/csv/e2e_frozen.csv (v2, run ids e2e_frozen_v2_*).

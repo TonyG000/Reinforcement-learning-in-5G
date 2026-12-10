@@ -1,0 +1,386 @@
+[
+ {
+  "period": 1,
+  "mix": [
+   4,
+   8,
+   0.3,
+   null
+  ],
+  "gaming": {
+   "enq_p": 235521,
+   "deq_p": 235521,
+   "drop_buf": 0,
+   "drop_dl": 0,
+   "drop_tb": 0
+  },
+  "voice": {
+   "enq_p": 60016,
+   "deq_p": 60016,
+   "drop_buf": 0,
+   "drop_dl": 0,
+   "drop_tb": 0
+  },
+  "be": {
+   "enq_p": 420685,
+   "deq_p": 366356,
+   "drop_buf": 53820,
+   "drop_dl": 0,
+   "drop_tb": 0
+  },
+  "gaming_drop_buf_pct": 0.0,
+  "gaming_drop_dl_pct": 0.0
+ },
+ {
+  "period": 2,
+  "mix": [
+   4,
+   8,
+   0.6,
+   null
+  ],
+  "gaming": {
+   "enq_p": 385664,
+   "deq_p": 385664,
+   "drop_buf": 0,
+   "drop_dl": 0,
+   "drop_tb": 0
+  },
+  "voice": {
+   "enq_p": 60003,
+   "deq_p": 60003,
+   "drop_buf": 0,
+   "drop_dl": 0,
+   "drop_tb": 0
+  },
+  "be": {
+   "enq_p": 258299,
+   "deq_p": 201980,
+   "drop_buf": 56313,
+   "drop_dl": 0,
+   "drop_tb": 0
+  },
+  "gaming_drop_buf_pct": 0.0,
+  "gaming_drop_dl_pct": 0.0
+ },
+ {
+  "period": 3,
+  "mix": [
+   4,
+   8,
+   0.8,
+   null
+  ],
+  "gaming": {
+   "enq_p": 495001,
+   "deq_p": 494765,
+   "drop_buf": 226,
+   "drop_dl": 0,
+   "drop_tb": 0
+  },
+  "voice": {
+   "enq_p": 59916,
+   "deq_p": 59916,
+   "drop_buf": 0,
+   "drop_dl": 0,
+   "drop_tb": 0
+  },
+  "be": {
+   "enq_p": 149467,
+   "deq_p": 89928,
+   "drop_buf": 59531,
+   "drop_dl": 0,
+   "drop_tb": 0
+  },
+  "gaming_drop_buf_pct": 0.04563563779842375,
+  "gaming_drop_dl_pct": 0.0
+ },
+ {
+  "period": 4,
+  "mix": [
+   4,
+   8,
+   0.95,
+   null
+  ],
+  "gaming": {
+   "enq_p": 578074,
+   "deq_p": 533815,
+   "drop_buf": 44188,
+   "drop_dl": 0,
+   "drop_tb": 0
+  },
+  "voice": {
+   "enq_p": 60010,
+   "deq_p": 60010,
+   "drop_buf": 0,
+   "drop_dl": 0,
+   "drop_tb": 0
+  },
+  "be": {
+   "enq_p": 68881,
+   "deq_p": 31105,
+   "drop_buf": 37776,
+   "drop_dl": 0,
+   "drop_tb": 0
+  },
+  "gaming_drop_buf_pct": 7.101188888281785,
+  "gaming_drop_dl_pct": 0.0
+ },
+ {
+  "period": 5,
+  "mix": [
+   4,
+   8,
+   1.05,
+   null
+  ],
+  "gaming": {
+   "enq_p": 633011,
+   "deq_p": 539376,
+   "drop_buf": 93634,
+   "drop_dl": 0,
+   "drop_tb": 0
+  },
+  "voice": {
+   "enq_p": 60008,
+   "deq_p": 60008,
+   "drop_buf": 0,
+   "drop_dl": 0,
+   "drop_tb": 0
+  },
+  "be": {
+   "enq_p": 53967,
+   "deq_p": 18820,
+   "drop_buf": 35147,
+   "drop_dl": 0,
+   "drop_tb": 0
+  },
+  "gaming_drop_buf_pct": 12.885797053581873,
+  "gaming_drop_dl_pct": 0.0
+ },
+ {
+  "period": 6,
+  "mix": [
+   4,
+   8,
+   0.8,
+   2
+  ],
+  "gaming": {
+   "enq_p": 496668,
+   "deq_p": 495403,
+   "drop_buf": 1276,
+   "drop_dl": 0,
+   "drop_tb": 0
+  },
+  "voice": {
+   "enq_p": 60003,
+   "deq_p": 60003,
+   "drop_buf": 0,
+   "drop_dl": 0,
+   "drop_tb": 0
+  },
+  "be": {
+   "enq_p": 149589,
+   "deq_p": 82000,
+   "drop_buf": 67589,
+   "drop_dl": 0,
+   "drop_tb": 0
+  },
+  "gaming_drop_buf_pct": 0.2562537152772199,
+  "gaming_drop_dl_pct": 0.0
+ },
+ {
+  "period": 7,
+  "mix": [
+   12,
+   6,
+   0.6,
+   null
+  ],
+  "gaming": {
+   "enq_p": 372821,
+   "deq_p": 372891,
+   "drop_buf": 0,
+   "drop_dl": 0,
+   "drop_tb": 0
+  },
+  "voice": {
+   "enq_p": 179984,
+   "deq_p": 179984,
+   "drop_buf": 0,
+   "drop_dl": 0,
+   "drop_tb": 0
+  },
+  "be": {
+   "enq_p": 233933,
+   "deq_p": 172993,
+   "drop_buf": 60944,
+   "drop_dl": 0,
+   "drop_tb": 0
+  },
+  "gaming_drop_buf_pct": 0.0,
+  "gaming_drop_dl_pct": 0.0
+ },
+ {
+  "period": 8,
+  "mix": [
+   14,
+   4,
+   0.45,
+   null
+  ],
+  "gaming": {
+   "enq_p": 275568,
+   "deq_p": 275569,
+   "drop_buf": 0,
+   "drop_dl": 0,
+   "drop_tb": 0
+  },
+  "voice": {
+   "enq_p": 209996,
+   "deq_p": 209995,
+   "drop_buf": 0,
+   "drop_dl": 0,
+   "drop_tb": 0
+  },
+  "be": {
+   "enq_p": 307828,
+   "deq_p": 249866,
+   "drop_buf": 58485,
+   "drop_dl": 0,
+   "drop_tb": 0
+  },
+  "gaming_drop_buf_pct": 0.0,
+  "gaming_drop_dl_pct": 0.0
+ },
+ {
+  "period": 9,
+  "mix": [
+   12,
+   6,
+   0.8,
+   null
+  ],
+  "gaming": {
+   "enq_p": 480116,
+   "deq_p": 456545,
+   "drop_buf": 23488,
+   "drop_dl": 0,
+   "drop_tb": 0
+  },
+  "voice": {
+   "enq_p": 180000,
+   "deq_p": 180001,
+   "drop_buf": 0,
+   "drop_dl": 0,
+   "drop_tb": 0
+  },
+  "be": {
+   "enq_p": 124508,
+   "deq_p": 48684,
+   "drop_buf": 75297,
+   "drop_dl": 0,
+   "drop_tb": 0
+  },
+  "gaming_drop_buf_pct": 4.663982017617016,
+  "gaming_drop_dl_pct": 0.0
+ },
+ {
+  "period": 10,
+  "mix": [
+   10,
+   8,
+   0.85,
+   4
+  ],
+  "gaming": {
+   "enq_p": 522907,
+   "deq_p": 498563,
+   "drop_buf": 24427,
+   "drop_dl": 0,
+   "drop_tb": 0
+  },
+  "voice": {
+   "enq_p": 150017,
+   "deq_p": 150017,
+   "drop_buf": 0,
+   "drop_dl": 0,
+   "drop_tb": 0
+  },
+  "be": {
+   "enq_p": 103803,
+   "deq_p": 39944,
+   "drop_buf": 63867,
+   "drop_dl": 0,
+   "drop_tb": 0
+  },
+  "gaming_drop_buf_pct": 4.4629056481051785,
+  "gaming_drop_dl_pct": 0.0
+ },
+ {
+  "period": 11,
+  "mix": [
+   8,
+   2,
+   0.25,
+   null
+  ],
+  "gaming": {
+   "enq_p": 150931,
+   "deq_p": 150923,
+   "drop_buf": 0,
+   "drop_dl": 0,
+   "drop_tb": 0
+  },
+  "voice": {
+   "enq_p": 120106,
+   "deq_p": 120106,
+   "drop_buf": 0,
+   "drop_dl": 0,
+   "drop_tb": 0
+  },
+  "be": {
+   "enq_p": 436450,
+   "deq_p": 375021,
+   "drop_buf": 61421,
+   "drop_dl": 0,
+   "drop_tb": 0
+  },
+  "gaming_drop_buf_pct": 0.0,
+  "gaming_drop_dl_pct": 0.0
+ },
+ {
+  "period": 12,
+  "mix": [
+   4,
+   8,
+   0.9,
+   null
+  ],
+  "gaming": {
+   "enq_p": 550931,
+   "deq_p": 536343,
+   "drop_buf": 14596,
+   "drop_dl": 0,
+   "drop_tb": 0
+  },
+  "voice": {
+   "enq_p": 60277,
+   "deq_p": 60277,
+   "drop_buf": 0,
+   "drop_dl": 0,
+   "drop_tb": 0
+  },
+  "be": {
+   "enq_p": 95950,
+   "deq_p": 46745,
+   "drop_buf": 49426,
+   "drop_dl": 0,
+   "drop_tb": 0
+  },
+  "gaming_drop_buf_pct": 2.5809554627807336,
+  "gaming_drop_dl_pct": 0.0
+ }
+]

@@ -1,0 +1,21 @@
+distribution,arm,rho_0.6,rho_0.8,rho_1.0,rho_1.2,rho_1.4,mean
+balanced,fixed,0.00,34.61,88.93,111.53,136.78,74.37
+balanced,rule,0.01,22.93,59.75,99.25,127.22,61.83
+balanced,DQN RL-PCF,0.09,17.07,52.78,82.95,102.97,51.17
+balanced,DQN RL-UPF,0.10,14.22,32.11,60.94,83.55,38.18
+gaming-heavy,fixed,-0.00,0.00,52.02,103.39,119.06,54.89
+gaming-heavy,rule,-0.00,0.01,52.86,109.56,118.06,56.10
+gaming-heavy,DQN RL-PCF,0.00,9.77,49.19,110.18,146.22,63.07
+gaming-heavy,DQN RL-UPF,0.01,7.91,30.72,77.79,114.35,46.16
+video-heavy,fixed,0.01,0.15,42.69,63.54,70.62,35.40
+video-heavy,rule,0.01,0.14,42.65,63.40,70.41,35.32
+video-heavy,DQN RL-PCF,0.01,18.99,54.12,103.55,120.99,59.53
+video-heavy,DQN RL-UPF,0.30,14.30,34.14,74.85,84.62,41.64
+voice-video,fixed,-0.00,0.00,43.12,65.06,75.65,36.77
+voice-video,rule,-0.00,0.00,45.86,64.86,74.96,37.14
+voice-video,DQN RL-PCF,-0.00,1.56,28.56,65.90,93.88,37.98
+voice-video,DQN RL-UPF,0.03,10.66,20.44,44.61,77.74,30.69
+mean of four,fixed,0.00,8.69,56.69,85.88,100.53,50.36
+mean of four,rule,0.00,5.77,50.28,84.27,97.66,47.60
+mean of four,DQN RL-PCF,0.02,11.85,46.16,90.64,116.02,52.94
+mean of four,DQN RL-UPF,0.11,11.77,29.35,64.55,90.07,39.17

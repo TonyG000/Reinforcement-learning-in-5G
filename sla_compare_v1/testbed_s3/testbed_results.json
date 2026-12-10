@@ -1,0 +1,136 @@
+{
+  "3": {
+    "static": {
+      "agg": {
+        "voice": {
+          "thr_mbps": 0.03809081229277406,
+          "loss_frac": 0.6825938566552902,
+          "delay_ms": 13.980666666666666,
+          "n": 1
+        },
+        "gaming": {
+          "thr_mbps": 7.26060750968033,
+          "loss_frac": 0.3949495353598378,
+          "delay_ms": 14.2545,
+          "n": 1
+        },
+        "nongbr": {
+          "thr_mbps": 3.0610282528644173,
+          "loss_frac": 0.8469478473491349,
+          "delay_ms": 13.8815,
+          "n": 1
+        }
+      },
+      "reward_concave": -0.3333333333333333,
+      "reward_convex": -0.33333333299111917,
+      "sla_rate": 0.3333333333333333,
+      "per_flow_ok": {
+        "voice": false,
+        "gaming": false,
+        "nongbr": true
+      },
+      "reps": 3,
+      "applied_reduction": 1.0,
+      "agent_frac": 1.0
+    },
+    "heuristic": {
+      "agg": {
+        "voice": {
+          "thr_mbps": 0.04164085476076607,
+          "loss_frac": 0.653014789533561,
+          "delay_ms": 14.497333333333334,
+          "n": 1
+        },
+        "gaming": {
+          "thr_mbps": 7.797432531691274,
+          "loss_frac": 0.35021115191181657,
+          "delay_ms": 13.449166666666667,
+          "n": 1
+        },
+        "nongbr": {
+          "thr_mbps": 2.5833809628141227,
+          "loss_frac": 0.8708300163719713,
+          "delay_ms": 14.008,
+          "n": 1
+        }
+      },
+      "reward_concave": -0.3333333333333333,
+      "reward_convex": -0.3333333283205845,
+      "sla_rate": 0.3333333333333333,
+      "per_flow_ok": {
+        "voice": false,
+        "gaming": false,
+        "nongbr": true
+      },
+      "reps": 3,
+      "applied_reduction": 0.7043478260869565,
+      "agent_frac": 1.0
+    },
+    "rl_concave": {
+      "agg": {
+        "voice": {
+          "thr_mbps": 0.03350330163717204,
+          "loss_frac": 0.7208191126279864,
+          "delay_ms": 14.435666666666666,
+          "n": 1
+        },
+        "gaming": {
+          "thr_mbps": 7.182237629692845,
+          "loss_frac": 0.4014778175707413,
+          "delay_ms": 14.228,
+          "n": 1
+        },
+        "nongbr": {
+          "thr_mbps": 3.205151799285829,
+          "loss_frac": 0.8397406127051331,
+          "delay_ms": 13.123833333333334,
+          "n": 1
+        }
+      },
+      "reward_concave": -0.3333333333333333,
+      "reward_convex": -0.33333333310202773,
+      "sla_rate": 0.3333333333333333,
+      "per_flow_ok": {
+        "voice": false,
+        "gaming": false,
+        "nongbr": true
+      },
+      "reps": 3,
+      "applied_reduction": 0.4090909090909091,
+      "agent_frac": 1.0
+    },
+    "rl_convex": {
+      "agg": {
+        "voice": {
+          "thr_mbps": 0.038691808481220884,
+          "loss_frac": 0.6775881683731513,
+          "delay_ms": 14.569833333333333,
+          "n": 1
+        },
+        "gaming": {
+          "thr_mbps": 7.058239736843411,
+          "loss_frac": 0.41180920375175656,
+          "delay_ms": 13.161833333333334,
+          "n": 1
+        },
+        "nongbr": {
+          "thr_mbps": 3.3023505569908713,
+          "loss_frac": 0.83488105868133,
+          "delay_ms": 13.744666666666667,
+          "n": 1
+        }
+      },
+      "reward_concave": -0.3333333333333333,
+      "reward_convex": -0.33333333320888925,
+      "sla_rate": 0.3333333333333333,
+      "per_flow_ok": {
+        "voice": false,
+        "gaming": false,
+        "nongbr": true
+      },
+      "reps": 3,
+      "applied_reduction": 0.4,
+      "agent_frac": 1.0
+    }
+  }
+}

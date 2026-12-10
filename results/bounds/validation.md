@@ -1,0 +1,105 @@
+# Bound validation (B2): corrected Eqs. 4 to 6 against observed voice and gaming delays (core20, 1 queue per class, no bucket, 12 cells x 3 seeds)
+
+Observed = max over seeds of the per-run maximum queueing delay and of the 99th percentile (ms). A bound is valid if it is at least the observed maximum; tightness = observed p99 / bound. inf = the bound does not apply (load above the class's share).
+
+| cell | setup | voice bound | voice max | voice p99 | valid | tight | gaming bound | gaming max | gaming p99 | valid | tight |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| grid-r0.6-g55 | 1pc|-|SP|FIFO|tail|none | 0.7 | 0.6 | 0.5 | yes | 0.72 | 8.2 | 4.8 | 2.9 | yes | 0.35 |
+| grid-r0.6-g55 | 1pc|-|SP|FIFO|late|none | 0.7 | 0.6 | 0.5 | yes | 0.72 | 8.2 | 4.8 | 2.9 | yes | 0.35 |
+| grid-r0.6-g55 | 1pc|-|WFQ-gbr|FIFO|tail|none | 17.6 | 6.2 | 2.7 | yes | 0.15 | inf | 8.9 | 4.5 | n/a | n/a |
+| grid-r0.6-g55 | 1pc|-|WFQ-gbr|FIFO|late|none | 17.6 | 6.2 | 2.7 | yes | 0.15 | inf | 8.9 | 4.5 | n/a | n/a |
+| grid-r0.6-g55 | 1pc|-|WFQ-prio|FIFO|tail|none | 1.8 | 1.1 | 0.6 | yes | 0.31 | 2018.5 | 5.9 | 3.7 | yes | 0.00 |
+| grid-r0.6-g55 | 1pc|-|WFQ-prio|FIFO|late|none | 1.8 | 1.1 | 0.6 | yes | 0.31 | 2018.5 | 5.9 | 3.7 | yes | 0.00 |
+| grid-r0.6-g55 | 1pc|-|WFQ-pdb|FIFO|tail|none | 2.3 | 1.1 | 0.6 | yes | 0.24 | 15.0 | 5.4 | 3.3 | yes | 0.22 |
+| grid-r0.6-g55 | 1pc|-|WFQ-pdb|FIFO|late|none | 2.3 | 1.1 | 0.6 | yes | 0.24 | 15.0 | 5.4 | 3.3 | yes | 0.22 |
+| grid-r0.6-g75 | 1pc|-|SP|FIFO|tail|none | 0.7 | 0.6 | 0.5 | yes | 0.72 | 8.2 | 5.0 | 3.5 | yes | 0.43 |
+| grid-r0.6-g75 | 1pc|-|SP|FIFO|late|none | 0.7 | 0.6 | 0.5 | yes | 0.72 | 8.2 | 5.0 | 3.5 | yes | 0.43 |
+| grid-r0.6-g75 | 1pc|-|WFQ-gbr|FIFO|tail|none | 17.6 | 5.2 | 3.3 | yes | 0.18 | inf | 7.8 | 4.6 | n/a | n/a |
+| grid-r0.6-g75 | 1pc|-|WFQ-gbr|FIFO|late|none | 17.6 | 5.2 | 3.3 | yes | 0.18 | inf | 7.8 | 4.6 | n/a | n/a |
+| grid-r0.6-g75 | 1pc|-|WFQ-prio|FIFO|tail|none | 1.8 | 1.1 | 0.5 | yes | 0.31 | inf | 6.7 | 4.4 | n/a | n/a |
+| grid-r0.6-g75 | 1pc|-|WFQ-prio|FIFO|late|none | 1.8 | 1.1 | 0.5 | yes | 0.31 | inf | 6.7 | 4.4 | n/a | n/a |
+| grid-r0.6-g75 | 1pc|-|WFQ-pdb|FIFO|tail|none | 2.3 | 1.1 | 0.5 | yes | 0.24 | 37.5 | 6.1 | 4.2 | yes | 0.11 |
+| grid-r0.6-g75 | 1pc|-|WFQ-pdb|FIFO|late|none | 2.3 | 1.1 | 0.5 | yes | 0.24 | 37.5 | 6.1 | 4.2 | yes | 0.11 |
+| grid-r0.6-g85 | 1pc|-|SP|FIFO|tail|none | 0.7 | 0.6 | 0.5 | yes | 0.72 | 10.9 | 6.7 | 4.2 | yes | 0.38 |
+| grid-r0.6-g85 | 1pc|-|SP|FIFO|late|none | 0.7 | 0.6 | 0.5 | yes | 0.72 | 10.9 | 6.7 | 4.2 | yes | 0.38 |
+| grid-r0.6-g85 | 1pc|-|WFQ-gbr|FIFO|tail|none | 17.6 | 4.8 | 3.4 | yes | 0.19 | inf | 6.9 | 4.3 | n/a | n/a |
+| grid-r0.6-g85 | 1pc|-|WFQ-gbr|FIFO|late|none | 17.6 | 4.8 | 3.4 | yes | 0.19 | inf | 6.9 | 4.3 | n/a | n/a |
+| grid-r0.6-g85 | 1pc|-|WFQ-prio|FIFO|tail|none | 1.8 | 1.1 | 0.5 | yes | 0.30 | inf | 6.9 | 4.3 | n/a | n/a |
+| grid-r0.6-g85 | 1pc|-|WFQ-prio|FIFO|late|none | 1.8 | 1.1 | 0.5 | yes | 0.30 | inf | 6.9 | 4.3 | n/a | n/a |
+| grid-r0.6-g85 | 1pc|-|WFQ-pdb|FIFO|tail|none | 2.3 | 1.1 | 0.5 | yes | 0.24 | 893.2 | 6.9 | 4.3 | yes | 0.00 |
+| grid-r0.6-g85 | 1pc|-|WFQ-pdb|FIFO|late|none | 2.3 | 1.1 | 0.5 | yes | 0.24 | 893.2 | 6.9 | 4.3 | yes | 0.00 |
+| grid-r0.8-g55 | 1pc|-|SP|FIFO|tail|none | 0.8 | 0.6 | 0.6 | yes | 0.71 | 8.3 | 5.9 | 4.2 | yes | 0.51 |
+| grid-r0.8-g55 | 1pc|-|SP|FIFO|late|none | 0.8 | 0.6 | 0.6 | yes | 0.71 | 8.3 | 5.9 | 4.2 | yes | 0.51 |
+| grid-r0.8-g55 | 1pc|-|WFQ-gbr|FIFO|tail|none | 16.0 | 9.3 | 5.7 | yes | 0.36 | inf | 23.3 | 10.1 | n/a | n/a |
+| grid-r0.8-g55 | 1pc|-|WFQ-gbr|FIFO|late|none | 16.0 | 9.3 | 5.7 | yes | 0.36 | inf | 19.8 | 9.2 | n/a | n/a |
+| grid-r0.8-g55 | 1pc|-|WFQ-prio|FIFO|tail|none | 1.9 | 1.2 | 0.8 | yes | 0.44 | inf | 8.1 | 5.9 | n/a | n/a |
+| grid-r0.8-g55 | 1pc|-|WFQ-prio|FIFO|late|none | 1.9 | 1.2 | 0.8 | yes | 0.44 | inf | 8.1 | 5.9 | n/a | n/a |
+| grid-r0.8-g55 | 1pc|-|WFQ-pdb|FIFO|tail|none | 2.5 | 1.3 | 0.8 | yes | 0.33 | 37.5 | 7.0 | 5.0 | yes | 0.13 |
+| grid-r0.8-g55 | 1pc|-|WFQ-pdb|FIFO|late|none | 2.5 | 1.3 | 0.8 | yes | 0.33 | 37.5 | 7.0 | 5.0 | yes | 0.13 |
+| grid-r0.8-g75 | 1pc|-|SP|FIFO|tail|none | 0.8 | 0.6 | 0.6 | yes | 0.73 | 11.0 | 6.8 | 4.9 | yes | 0.45 |
+| grid-r0.8-g75 | 1pc|-|SP|FIFO|late|none | 0.8 | 0.6 | 0.6 | yes | 0.73 | 11.0 | 6.8 | 4.9 | yes | 0.45 |
+| grid-r0.8-g75 | 1pc|-|WFQ-gbr|FIFO|tail|none | 16.0 | 9.1 | 4.8 | yes | 0.30 | inf | 35.3 | 20.7 | n/a | n/a |
+| grid-r0.8-g75 | 1pc|-|WFQ-gbr|FIFO|late|none | 16.0 | 9.1 | 4.8 | yes | 0.30 | inf | 20.0 | 14.9 | n/a | n/a |
+| grid-r0.8-g75 | 1pc|-|WFQ-prio|FIFO|tail|none | 1.9 | 1.2 | 0.9 | yes | 0.48 | inf | 32.3 | 19.8 | n/a | n/a |
+| grid-r0.8-g75 | 1pc|-|WFQ-prio|FIFO|late|none | 1.9 | 1.2 | 0.9 | yes | 0.48 | inf | 20.0 | 14.9 | n/a | n/a |
+| grid-r0.8-g75 | 1pc|-|WFQ-pdb|FIFO|tail|none | 2.5 | 1.3 | 0.9 | yes | 0.36 | 893.2 | 8.5 | 5.8 | yes | 0.01 |
+| grid-r0.8-g75 | 1pc|-|WFQ-pdb|FIFO|late|none | 2.5 | 1.3 | 0.9 | yes | 0.36 | 893.2 | 8.5 | 5.8 | yes | 0.01 |
+| grid-r0.8-g85 | 1pc|-|SP|FIFO|tail|none | 0.8 | 0.6 | 0.6 | yes | 0.73 | 13.2 | 8.6 | 6.1 | yes | 0.46 |
+| grid-r0.8-g85 | 1pc|-|SP|FIFO|late|none | 0.8 | 0.6 | 0.6 | yes | 0.73 | 13.2 | 8.6 | 6.1 | yes | 0.46 |
+| grid-r0.8-g85 | 1pc|-|WFQ-gbr|FIFO|tail|none | 16.0 | 7.4 | 4.0 | yes | 0.25 | inf | 44.3 | 34.4 | n/a | n/a |
+| grid-r0.8-g85 | 1pc|-|WFQ-gbr|FIFO|late|none | 16.0 | 7.4 | 4.0 | yes | 0.25 | inf | 19.9 | 15.0 | n/a | n/a |
+| grid-r0.8-g85 | 1pc|-|WFQ-prio|FIFO|tail|none | 1.9 | 1.2 | 0.8 | yes | 0.44 | inf | 44.3 | 34.4 | n/a | n/a |
+| grid-r0.8-g85 | 1pc|-|WFQ-prio|FIFO|late|none | 1.9 | 1.2 | 0.8 | yes | 0.45 | inf | 20.0 | 15.1 | n/a | n/a |
+| grid-r0.8-g85 | 1pc|-|WFQ-pdb|FIFO|tail|none | 2.5 | 1.3 | 0.9 | yes | 0.34 | inf | 44.3 | 34.3 | n/a | n/a |
+| grid-r0.8-g85 | 1pc|-|WFQ-pdb|FIFO|late|none | 2.5 | 1.3 | 0.9 | yes | 0.34 | inf | 20.0 | 14.8 | n/a | n/a |
+| grid-r1.0-g55 | 1pc|-|SP|FIFO|tail|none | 0.8 | 0.6 | 0.6 | yes | 0.73 | 11.1 | 8.2 | 5.8 | yes | 0.52 |
+| grid-r1.0-g55 | 1pc|-|SP|FIFO|late|none | 0.8 | 0.6 | 0.6 | yes | 0.73 | 11.1 | 8.2 | 5.8 | yes | 0.52 |
+| grid-r1.0-g55 | 1pc|-|WFQ-gbr|FIFO|tail|none | 12.1 | 6.8 | 6.4 | yes | 0.53 | inf | 82.1 | 79.0 | n/a | n/a |
+| grid-r1.0-g55 | 1pc|-|WFQ-gbr|FIFO|late|none | 12.1 | 6.7 | 6.4 | yes | 0.53 | inf | 20.0 | 19.8 | n/a | n/a |
+| grid-r1.0-g55 | 1pc|-|WFQ-prio|FIFO|tail|none | 1.9 | 1.2 | 0.9 | yes | 0.47 | inf | 62.6 | 57.6 | n/a | n/a |
+| grid-r1.0-g55 | 1pc|-|WFQ-prio|FIFO|late|none | 1.9 | 1.2 | 0.9 | yes | 0.47 | inf | 20.0 | 17.8 | n/a | n/a |
+| grid-r1.0-g55 | 1pc|-|WFQ-pdb|FIFO|tail|none | 2.5 | 1.4 | 1.0 | yes | 0.42 | 893.2 | 9.5 | 7.0 | yes | 0.01 |
+| grid-r1.0-g55 | 1pc|-|WFQ-pdb|FIFO|late|none | 2.5 | 1.4 | 1.0 | yes | 0.42 | 893.2 | 9.5 | 7.0 | yes | 0.01 |
+| grid-r1.0-g75 | 1pc|-|SP|FIFO|tail|none | 0.8 | 0.6 | 0.6 | yes | 0.73 | 112.3 | 47.3 | 43.6 | yes | 0.39 |
+| grid-r1.0-g75 | 1pc|-|SP|FIFO|late|none | 0.8 | 0.6 | 0.6 | yes | 0.73 | 112.3 | 20.0 | 18.2 | yes | 0.16 |
+| grid-r1.0-g75 | 1pc|-|WFQ-gbr|FIFO|tail|none | 12.1 | 6.9 | 6.5 | yes | 0.54 | inf | 59.0 | 56.4 | n/a | n/a |
+| grid-r1.0-g75 | 1pc|-|WFQ-gbr|FIFO|late|none | 12.1 | 6.9 | 6.5 | yes | 0.54 | inf | 20.0 | 19.8 | n/a | n/a |
+| grid-r1.0-g75 | 1pc|-|WFQ-prio|FIFO|tail|none | 1.9 | 1.2 | 0.9 | yes | 0.48 | inf | 64.4 | 59.4 | n/a | n/a |
+| grid-r1.0-g75 | 1pc|-|WFQ-prio|FIFO|late|none | 1.9 | 1.2 | 0.9 | yes | 0.49 | inf | 20.0 | 19.8 | n/a | n/a |
+| grid-r1.0-g75 | 1pc|-|WFQ-pdb|FIFO|tail|none | 2.5 | 1.3 | 1.0 | yes | 0.38 | inf | 56.4 | 53.4 | n/a | n/a |
+| grid-r1.0-g75 | 1pc|-|WFQ-pdb|FIFO|late|none | 2.5 | 1.3 | 1.0 | yes | 0.39 | inf | 20.0 | 19.7 | n/a | n/a |
+| grid-r1.0-g85 | 1pc|-|SP|FIFO|tail|none | 0.8 | 0.6 | 0.6 | yes | 0.73 | 799.7 | 47.9 | 46.2 | yes | 0.06 |
+| grid-r1.0-g85 | 1pc|-|SP|FIFO|late|none | 0.8 | 0.6 | 0.6 | yes | 0.73 | 799.7 | 20.0 | 19.8 | yes | 0.02 |
+| grid-r1.0-g85 | 1pc|-|WFQ-gbr|FIFO|tail|none | 12.1 | 6.8 | 6.4 | yes | 0.53 | inf | 51.7 | 49.9 | n/a | n/a |
+| grid-r1.0-g85 | 1pc|-|WFQ-gbr|FIFO|late|none | 12.1 | 6.7 | 6.4 | yes | 0.53 | inf | 20.0 | 19.9 | n/a | n/a |
+| grid-r1.0-g85 | 1pc|-|WFQ-prio|FIFO|tail|none | 1.9 | 1.2 | 0.9 | yes | 0.46 | inf | 55.3 | 51.8 | n/a | n/a |
+| grid-r1.0-g85 | 1pc|-|WFQ-prio|FIFO|late|none | 1.9 | 1.2 | 0.9 | yes | 0.46 | inf | 20.0 | 19.9 | n/a | n/a |
+| grid-r1.0-g85 | 1pc|-|WFQ-pdb|FIFO|tail|none | 2.5 | 1.4 | 0.9 | yes | 0.35 | inf | 54.3 | 51.6 | n/a | n/a |
+| grid-r1.0-g85 | 1pc|-|WFQ-pdb|FIFO|late|none | 2.5 | 1.4 | 0.9 | yes | 0.35 | inf | 20.0 | 19.9 | n/a | n/a |
+| grid-r1.2-g55 | 1pc|-|SP|FIFO|tail|none | 0.8 | 0.6 | 0.6 | yes | 0.73 | 13.5 | 8.9 | 7.2 | yes | 0.54 |
+| grid-r1.2-g55 | 1pc|-|SP|FIFO|late|none | 0.8 | 0.6 | 0.6 | yes | 0.73 | 13.5 | 8.9 | 7.2 | yes | 0.54 |
+| grid-r1.2-g55 | 1pc|-|WFQ-gbr|FIFO|tail|none | 11.5 | 6.9 | 6.3 | yes | 0.55 | inf | 69.2 | 66.0 | n/a | n/a |
+| grid-r1.2-g55 | 1pc|-|WFQ-gbr|FIFO|late|none | 11.5 | 6.8 | 6.3 | yes | 0.55 | inf | 20.0 | 19.8 | n/a | n/a |
+| grid-r1.2-g55 | 1pc|-|WFQ-prio|FIFO|tail|none | 1.9 | 1.2 | 0.9 | yes | 0.49 | inf | 64.6 | 61.4 | n/a | n/a |
+| grid-r1.2-g55 | 1pc|-|WFQ-prio|FIFO|late|none | 1.9 | 1.2 | 0.9 | yes | 0.48 | inf | 20.0 | 19.6 | n/a | n/a |
+| grid-r1.2-g55 | 1pc|-|WFQ-pdb|FIFO|tail|none | 2.5 | 1.5 | 1.2 | yes | 0.48 | inf | 55.5 | 51.6 | n/a | n/a |
+| grid-r1.2-g55 | 1pc|-|WFQ-pdb|FIFO|late|none | 2.5 | 1.5 | 1.2 | yes | 0.48 | inf | 20.0 | 18.4 | n/a | n/a |
+| grid-r1.2-g75 | 1pc|-|SP|FIFO|tail|none | 0.8 | 0.6 | 0.6 | yes | 0.73 | 873.9 | 48.2 | 46.5 | yes | 0.05 |
+| grid-r1.2-g75 | 1pc|-|SP|FIFO|late|none | 0.8 | 0.6 | 0.6 | yes | 0.73 | 873.9 | 20.0 | 19.8 | yes | 0.02 |
+| grid-r1.2-g75 | 1pc|-|WFQ-gbr|FIFO|tail|none | 11.5 | 6.7 | 6.3 | yes | 0.55 | inf | 51.5 | 49.9 | n/a | n/a |
+| grid-r1.2-g75 | 1pc|-|WFQ-gbr|FIFO|late|none | 11.5 | 6.7 | 6.3 | yes | 0.55 | inf | 20.0 | 19.9 | n/a | n/a |
+| grid-r1.2-g75 | 1pc|-|WFQ-prio|FIFO|tail|none | 1.9 | 1.1 | 0.9 | yes | 0.47 | inf | 63.4 | 61.2 | n/a | n/a |
+| grid-r1.2-g75 | 1pc|-|WFQ-prio|FIFO|late|none | 1.9 | 1.2 | 0.9 | yes | 0.46 | inf | 20.0 | 20.0 | n/a | n/a |
+| grid-r1.2-g75 | 1pc|-|WFQ-pdb|FIFO|tail|none | 2.5 | 1.4 | 1.1 | yes | 0.45 | inf | 55.9 | 54.0 | n/a | n/a |
+| grid-r1.2-g75 | 1pc|-|WFQ-pdb|FIFO|late|none | 2.5 | 1.5 | 1.1 | yes | 0.45 | inf | 20.0 | 19.9 | n/a | n/a |
+| grid-r1.2-g85 | 1pc|-|SP|FIFO|tail|none | 0.8 | 0.6 | 0.6 | yes | 0.73 | inf | 48.2 | 46.5 | n/a | n/a |
+| grid-r1.2-g85 | 1pc|-|SP|FIFO|late|none | 0.8 | 0.6 | 0.6 | yes | 0.73 | inf | 20.0 | 19.9 | n/a | n/a |
+| grid-r1.2-g85 | 1pc|-|WFQ-gbr|FIFO|tail|none | 13.0 | 8.2 | 7.7 | yes | 0.60 | inf | 50.3 | 48.8 | n/a | n/a |
+| grid-r1.2-g85 | 1pc|-|WFQ-gbr|FIFO|late|none | 13.0 | 8.2 | 7.7 | yes | 0.59 | inf | 20.0 | 19.9 | n/a | n/a |
+| grid-r1.2-g85 | 1pc|-|WFQ-prio|FIFO|tail|none | 1.9 | 1.2 | 0.9 | yes | 0.49 | inf | 62.6 | 58.4 | n/a | n/a |
+| grid-r1.2-g85 | 1pc|-|WFQ-prio|FIFO|late|none | 1.9 | 1.2 | 0.9 | yes | 0.48 | inf | 20.0 | 20.0 | n/a | n/a |
+| grid-r1.2-g85 | 1pc|-|WFQ-pdb|FIFO|tail|none | 2.5 | 1.5 | 1.1 | yes | 0.45 | inf | 55.8 | 53.8 | n/a | n/a |
+| grid-r1.2-g85 | 1pc|-|WFQ-pdb|FIFO|late|none | 2.5 | 1.5 | 1.1 | yes | 0.44 | inf | 20.0 | 20.0 | n/a | n/a |
+
+Voice: bound finite in 96 of 96 (cell, setup) pairs, valid in 96 of them; median tightness (p99 / bound) 0.471.
+Gaming: bound finite in 36 pairs, valid in 36; median tightness 0.224.

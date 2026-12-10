@@ -1,0 +1,14 @@
+{
+ "test1_best_effort_gain": false,
+ "test2_contention_gain_without_sla_loss": true,
+ "test2_detail": {
+  "sla_loss": false,
+  "sla_or_fairness_gain": true,
+  "fairness_loss_somewhere": true
+ },
+ "test3_reordering_ok": false,
+ "reordering_max_pct_ext3": 50.003169256401904,
+ "reordering_source": "hardware (exact, sequence numbers)",
+ "threshold_pct": 1.0,
+ "excess_queue_in_frozen_design": false
+}

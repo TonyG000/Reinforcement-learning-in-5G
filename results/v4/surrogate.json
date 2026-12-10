@@ -1,0 +1,9 @@
+{
+ "rstar": "R2 (strict priority + class policer)",
+ "n_mixes": 242,
+ "spearman_heldout": 0.8889202375270562,
+ "gap_mean": 9.538367332922276,
+ "gap_p90": 13.41522,
+ "gap_max": 25.240019999999998,
+ "mixes_with_gap_ge_1": 228
+}

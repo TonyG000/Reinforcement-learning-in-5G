@@ -1,0 +1,6 @@
+condition,cid,penalty,n_seeds
+balanced|0.8,4pc.JSQB-flow|RR|WFQ-pdb|FIFO|late|none,9.497177763703288,5
+balanced|1.2,1pf|OHOL|SP|FIFO|late|none,61.76659442142834,5
+gaming-heavy|1.2,4pc.RR-pkt|RR|SP|FIFO|late|none,84.50706721096758,5
+video-heavy|1.2,4pc.JSQB-pkt|RR|WFQ-pdb|FIFO|late|none,63.484907551929304,5
+voice-video|0.8,1pc|-|WFQ-pdb|FIFO|late|none,0.03721008098111014,5

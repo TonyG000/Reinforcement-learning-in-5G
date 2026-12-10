@@ -1,0 +1,126 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: prometheus-config
+  namespace: monitoring
+data:
+  prometheus.yml: |
+    global:
+      scrape_interval: 5s
+      evaluation_interval: 5s
+
+    scrape_configs:
+
+      # ---------------------------------------------------------------
+      # Open5GS PCF metrics
+      # Service: pcf-npcf.open5gs.svc.cluster.local:9090
+      # ---------------------------------------------------------------
+      - job_name: 'open5gs-pcf'
+        static_configs:
+          - targets: ['pcf-npcf.open5gs.svc.cluster.local:9090']
+            labels:
+              nf: 'pcf'
+              namespace: 'open5gs'
+
+      # ---------------------------------------------------------------
+      # Open5GS AMF metrics (pod-level discovery via labels)
+      # AMF exposes metrics on containerPort 9000; the SBI service
+      # only exposes port 80, so we use Kubernetes pod SD instead.
+      # ---------------------------------------------------------------
+      - job_name: 'open5gs-amf'
+        kubernetes_sd_configs:
+          - role: pod
+            namespaces:
+              names: ['open5gs']
+        relabel_configs:
+          - source_labels: [__meta_kubernetes_pod_label_nf]
+            regex: amf
+            action: keep
+          - source_labels: [__meta_kubernetes_pod_ip]
+            target_label: __address__
+            replacement: '${1}:9090'
+          - source_labels: [__meta_kubernetes_pod_name]
+            target_label: pod
+          - target_label: nf
+            replacement: amf
+          - target_label: namespace
+            replacement: open5gs
+
+      # ---------------------------------------------------------------
+      # Open5GS UPF metrics (pod-level discovery via labels)
+      # Uses the custom upf-metrics image on port 9090.
+      # ---------------------------------------------------------------
+      - job_name: 'open5gs-upf'
+        kubernetes_sd_configs:
+          - role: pod
+            namespaces:
+              names: ['open5gs']
+        relabel_configs:
+          - source_labels: [__meta_kubernetes_pod_label_nf]
+            regex: upf
+            action: keep
+          - source_labels: [__meta_kubernetes_pod_ip]
+            target_label: __address__
+            replacement: '${1}:9090'
+          - source_labels: [__meta_kubernetes_pod_name]
+            target_label: pod
+          - target_label: nf
+            replacement: upf
+          - target_label: namespace
+            replacement: open5gs
+
+      # ---------------------------------------------------------------
+      # All open5gs pods with a "metrics" port annotation
+      # Catches any future NF that annotates prometheus.io/scrape: "true"
+      # ---------------------------------------------------------------
+      - job_name: 'open5gs-annotated'
+        kubernetes_sd_configs:
+          - role: pod
+            namespaces:
+              names: ['open5gs']
+        relabel_configs:
+          - source_labels: [__meta_kubernetes_pod_annotation_prometheus_io_scrape]
+            regex: "true"
+            action: keep
+          - source_labels: [__meta_kubernetes_pod_annotation_prometheus_io_port]
+            target_label: __address__
+            regex: (.+)
+            replacement: '${__meta_kubernetes_pod_ip}:${1}'
+          - source_labels: [__meta_kubernetes_pod_label_nf]
+            target_label: nf
+          - source_labels: [__meta_kubernetes_pod_name]
+            target_label: pod
+          - target_label: namespace
+            replacement: open5gs
+
+      # ---------------------------------------------------------------
+      # UE metrics exporter (live per-UE RTT, UPF throughput, loss)
+      # Service: ue-metrics-exporter.open5gs.svc.cluster.local:8000
+      # ---------------------------------------------------------------
+      - job_name: 'ue-metrics-exporter'
+        static_configs:
+          - targets: ['ue-metrics-exporter.open5gs.svc.cluster.local:8000']
+            labels:
+              namespace: 'open5gs'
+        metric_relabel_configs:
+          # The exporter has RX/TX labels swapped on ogstun.
+          # Swap using a temporary value to avoid a double-rewrite.
+          - source_labels: [__name__, direction]
+            regex: 'upf_throughput_bps;downlink'
+            target_label: direction
+            replacement: _swap_uplink
+          - source_labels: [__name__, direction]
+            regex: 'upf_throughput_bps;uplink'
+            target_label: direction
+            replacement: downlink
+          - source_labels: [__name__, direction]
+            regex: 'upf_throughput_bps;_swap_uplink'
+            target_label: direction
+            replacement: uplink
+
+      # ---------------------------------------------------------------
+      # Prometheus self-monitoring
+      # ---------------------------------------------------------------
+      - job_name: 'prometheus'
+        static_configs:
+          - targets: ['localhost:9090']

@@ -1,0 +1,4 @@
+s1: update 25, reward -8.95, fail 0.09, entropy 4.30, 428 s
+s1: update 50, reward -5.15, fail 0.00, entropy 1.57, 860 s
+s1: update 75, reward -8.86, fail 0.00, entropy 2.06, 1300 s
+s1: update 100, reward -6.33, fail 0.03, entropy 1.15, 1745 s

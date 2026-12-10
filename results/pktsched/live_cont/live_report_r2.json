@@ -1,0 +1,3212 @@
+{
+ "policies": [
+  "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2c/ppo_s0_shield.zip",
+  "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2c_off065/ppo_s0_shield.zip",
+  "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2d/ppo_s0_shield.zip",
+  "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2d/ppo_s0_shield_reset.zip",
+  "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2d/ppo_s0_shield_nominal.zip",
+  "fixed:1pc|-|SP|FIFO|tail|none",
+  "fixed:1pf|OHOL|WFQ-pdb|FIFO|late|none",
+  "fixed:1q|-|-|FIFO|tail|none"
+ ],
+ "per_period": [
+  {
+   "period": 0,
+   "mix": [
+    4,
+    8,
+    0.3,
+    null
+   ],
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2c/ppo_s0_shield.zip": {
+    "whole": {
+     "voice": 0.003333555570371358,
+     "gaming": 0.0004167986529067538,
+     "gaming_heavy": NaN,
+     "be_mbps": 12.713133333333333,
+     "be_share_median": 0.6748240105336086,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.8693997828426747,
+     "score": 0.34400955891379176
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 0.0,
+     "gaming_heavy": NaN,
+     "be_mbps": 12.523723333333335,
+     "be_share_median": 0.6634401285892637,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.8554358443096048,
+     "score": 0.342174337723842
+    },
+    "configs": [
+     "1pc|-|SP|FIFO|tail|none",
+     "4pc.JSQB-pkt|LQF|WFQ-gbr|FIFO|tail|class",
+     "4pc.RR-flow|LQF|WFQ-prio|FIFO|tail|flow"
+    ],
+    "switches": 2,
+    "lost_at_switch": 1037
+   },
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2c_off065/ppo_s0_shield.zip": {
+    "whole": {
+     "voice": 0.0,
+     "gaming": 0.002500791917440523,
+     "gaming_heavy": NaN,
+     "be_mbps": 12.713687999999998,
+     "be_share_median": 0.6740178910629211,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.8694377142532016,
+     "score": 0.34527429378384017
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 0.0010210906268985904,
+     "gaming_heavy": NaN,
+     "be_mbps": 12.524676666666664,
+     "be_share_median": 0.6641087677894547,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.8555009619653693,
+     "score": 0.34117929415924914
+    },
+    "configs": [
+     "1pc|-|SP|FIFO|tail|none",
+     "1pc|-|WFQ-gbr|FIFO|late|flow",
+     "1pc|-|WFQ-gbr|FIFO|tail|flow"
+    ],
+    "switches": 4,
+    "lost_at_switch": 2078
+   },
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2d/ppo_s0_shield.zip": {
+    "whole": {
+     "voice": 0.0,
+     "gaming": 0.0,
+     "gaming_heavy": NaN,
+     "be_mbps": 12.712093333333334,
+     "be_share_median": 0.6740193990062054,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.8693286614479367,
+     "score": 0.3477314645791747
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 0.0,
+     "gaming_heavy": NaN,
+     "be_mbps": 12.523766666666665,
+     "be_share_median": 0.6628611596432555,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.8554388042030487,
+     "score": 0.3421755216812195
+    },
+    "configs": [
+     "1pc|-|SP|FIFO|tail|none",
+     "4pc.RR-flow|LQF|WFQ-pdb|FIFO|tail|class",
+     "4pc.RR-pkt|RR|WFQ-pdb|FIFO|late|flow"
+    ],
+    "switches": 2,
+    "lost_at_switch": 1037
+   },
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2d/ppo_s0_shield_reset.zip": {
+    "whole": {
+     "voice": 0.001666777785185679,
+     "gaming": 0.002083993264533769,
+     "gaming_heavy": NaN,
+     "be_mbps": 12.697290666666667,
+     "be_share_median": 0.6747678415541225,
+     "fail": false,
+     "sender_late_frac": 1.5010912933702802e-06,
+     "be_frac": 0.8683163669294998,
+     "score": 0.3435757757220805
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 0.0,
+     "gaming_heavy": NaN,
+     "be_mbps": 12.504656666666667,
+     "be_share_median": 0.6644269824249303,
+     "fail": false,
+     "sender_late_frac": 1.878167059203582e-06,
+     "be_frac": 0.854133491194317,
+     "score": 0.34165339647772686
+    },
+    "configs": [
+     "1pc|-|SP|FIFO|tail|none",
+     "4pc.RR-flow|LQF|WFQ-pdb|FIFO|tail|class",
+     "4pc.RR-pkt|RR|WFQ-pdb|FIFO|late|flow"
+    ],
+    "switches": 2,
+    "lost_at_switch": 1038
+   },
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2d/ppo_s0_shield_nominal.zip": {
+    "whole": {
+     "voice": 0.0,
+     "gaming": 0.0012503959587202614,
+     "gaming_heavy": NaN,
+     "be_mbps": 12.697637333333333,
+     "be_share_median": 0.674507305128018,
+     "fail": false,
+     "sender_late_frac": 3.0021240027319327e-06,
+     "be_frac": 0.868340074061079,
+     "score": 0.3460856336657114
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 0.0,
+     "gaming_heavy": NaN,
+     "be_mbps": 12.50483,
+     "be_share_median": 0.6644165875825989,
+     "fail": false,
+     "sender_late_frac": 3.7563058985271526e-06,
+     "be_frac": 0.8541453307680924,
+     "score": 0.34165813230723696
+    },
+    "configs": [
+     "1pc|-|SP|FIFO|tail|none",
+     "1pf|OHOL|WFQ-pdb|FIFO|late|flow",
+     "4pc.RR-flow|LQF|WFQ-pdb|FIFO|tail|class"
+    ],
+    "switches": 2,
+    "lost_at_switch": 831
+   },
+   "fixed:1pc|-|SP|FIFO|tail|none": {
+    "whole": {
+     "voice": 0.0,
+     "gaming": 0.0,
+     "gaming_heavy": NaN,
+     "be_mbps": 12.712890666666667,
+     "be_share_median": 0.6746942174361725,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.8693831878505692,
+     "score": 0.3477532751402277
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 0.0,
+     "gaming_heavy": NaN,
+     "be_mbps": 12.524026666666664,
+     "be_share_median": 0.6635392919241182,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.8554565635637117,
+     "score": 0.3421826254254847
+    },
+    "configs": [
+     "1pc|-|SP|FIFO|tail|none"
+    ],
+    "switches": 0,
+    "lost_at_switch": 0
+   },
+   "fixed:1pf|OHOL|WFQ-pdb|FIFO|late|none": {
+    "whole": {
+     "voice": 0.0,
+     "gaming": 0.0,
+     "gaming_heavy": NaN,
+     "be_mbps": 12.705922666666666,
+     "be_share_median": 0.6750698351571884,
+     "fail": false,
+     "sender_late_frac": 1.5005169280817241e-06,
+     "be_frac": 0.8689066745058248,
+     "score": 0.34756266980232997
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 0.0,
+     "gaming_heavy": NaN,
+     "be_mbps": 12.526756666666667,
+     "be_share_median": 0.6628822110458965,
+     "fail": false,
+     "sender_late_frac": 1.8763697499174398e-06,
+     "be_frac": 0.8556430368506733,
+     "score": 0.3422572147402694
+    },
+    "configs": [
+     "1pf|OHOL|WFQ-pdb|FIFO|late|none"
+    ],
+    "switches": 0,
+    "lost_at_switch": 0
+   },
+   "fixed:1q|-|-|FIFO|tail|none": {
+    "whole": {
+     "voice": 9.522301486765784,
+     "gaming": 13.231273236524899,
+     "gaming_heavy": NaN,
+     "be_mbps": 13.353045333333334,
+     "be_share_median": NaN,
+     "fail": true,
+     "sender_late_frac": 4.540515015483156e-06,
+     "be_frac": 0.9131607770249447,
+     "score": -42.388310412480706
+    },
+    "settled": {
+     "voice": 6.115092924410368,
+     "gaming": 9.760094757210176,
+     "gaming_heavy": NaN,
+     "be_mbps": 13.226286666666667,
+     "be_share_median": NaN,
+     "fail": true,
+     "sender_late_frac": 5.692221579212007e-06,
+     "be_frac": 0.9034245967145182,
+     "score": -35.513817842934735
+    },
+    "configs": [
+     "1q|-|-|FIFO|tail|none"
+    ],
+    "switches": 0,
+    "lost_at_switch": 0
+   }
+  },
+  {
+   "period": 1,
+   "mix": [
+    4,
+    8,
+    0.6,
+    null
+   ],
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2c/ppo_s0_shield.zip": {
+    "whole": {
+     "voice": 0.0,
+     "gaming": 0.0,
+     "gaming_heavy": NaN,
+     "be_mbps": 7.0418053333333335,
+     "be_share_median": 0.3740421032379569,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.7856407995296885,
+     "score": 0.3142563198118754
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 0.0,
+     "gaming_heavy": NaN,
+     "be_mbps": 6.775166666666666,
+     "be_share_median": 0.36330453732947426,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.7561249262494075,
+     "score": 0.302449970499763
+    },
+    "configs": [
+     "1pc|-|WFQ-gbr|FIFO|late|none",
+     "4pc.JSQB-pkt|LQF|WFQ-gbr|FIFO|tail|class"
+    ],
+    "switches": 1,
+    "lost_at_switch": 302
+   },
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2c_off065/ppo_s0_shield.zip": {
+    "whole": {
+     "voice": 0.001666777785185679,
+     "gaming": 0.0,
+     "gaming_heavy": NaN,
+     "be_mbps": 7.041909333333334,
+     "be_share_median": 0.3717521254493872,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.785652402611467,
+     "score": 0.3125941832594011
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 0.0,
+     "gaming_heavy": NaN,
+     "be_mbps": 6.7752099999999995,
+     "be_share_median": 0.3643133508708049,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.7561297623538288,
+     "score": 0.3024519049415315
+    },
+    "configs": [
+     "1pc|-|WFQ-gbr|FIFO|tail|flow",
+     "4pc.JSQB-pkt|OHOL|WFQ-gbr|FIFO|late|flow"
+    ],
+    "switches": 1,
+    "lost_at_switch": 525
+   },
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2d/ppo_s0_shield.zip": {
+    "whole": {
+     "voice": 0.001666777785185679,
+     "gaming": 0.002323936024623393,
+     "gaming_heavy": NaN,
+     "be_mbps": 7.041632,
+     "be_share_median": 0.3721477278902855,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.7856214610600576,
+     "score": 0.31025787061421395
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 0.0,
+     "gaming_heavy": NaN,
+     "be_mbps": 6.77508,
+     "be_share_median": 0.3608503176711423,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.7561152540405652,
+     "score": 0.3024461016162261
+    },
+    "configs": [
+     "1pc|-|WFQ-gbr|FIFO|tail|none",
+     "4pc.RR-flow|LQF|WFQ-pdb|FIFO|tail|class"
+    ],
+    "switches": 1,
+    "lost_at_switch": 521
+   },
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2d/ppo_s0_shield_reset.zip": {
+    "whole": {
+     "voice": 0.0,
+     "gaming": 0.0010328604553881747,
+     "gaming_heavy": NaN,
+     "be_mbps": 7.067285333333334,
+     "be_share_median": 0.37296327864085344,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.788483554565426,
+     "score": 0.3143605613707822
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 0.0,
+     "gaming_heavy": NaN,
+     "be_mbps": 6.7749500000000005,
+     "be_share_median": 0.3637906764344755,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.7561007457273018,
+     "score": 0.30244029829092073
+    },
+    "configs": [
+     "1pc|-|WFQ-gbr|FIFO|tail|none",
+     "4pc.RR-flow|LQF|WFQ-pdb|FIFO|tail|class"
+    ],
+    "switches": 1,
+    "lost_at_switch": 510
+   },
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2d/ppo_s0_shield_nominal.zip": {
+    "whole": {
+     "voice": 0.0,
+     "gaming": 0.0,
+     "gaming_heavy": NaN,
+     "be_mbps": 7.052725333333333,
+     "be_share_median": 0.37275936942623716,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.786859123116433,
+     "score": 0.3147436492465732
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 0.0,
+     "gaming_heavy": NaN,
+     "be_mbps": 6.755796666666667,
+     "be_share_median": 0.3634597127148957,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.7539631875731461,
+     "score": 0.30158527502925847
+    },
+    "configs": [
+     "1pc|-|WFQ-gbr|FIFO|tail|none",
+     "4pc.RR-flow|LQF|WFQ-pdb|FIFO|tail|class"
+    ],
+    "switches": 1,
+    "lost_at_switch": 514
+   },
+   "fixed:1pc|-|SP|FIFO|tail|none": {
+    "whole": {
+     "voice": 0.0,
+     "gaming": 0.0,
+     "gaming_heavy": NaN,
+     "be_mbps": 7.052725333333333,
+     "be_share_median": 0.3746018136380166,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.786859123116433,
+     "score": 0.3147436492465732
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 0.0,
+     "gaming_heavy": NaN,
+     "be_mbps": 6.775599999999999,
+     "be_share_median": 0.3609492703553596,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.7561732872936192,
+     "score": 0.3024693149174477
+    },
+    "configs": [
+     "1pc|-|SP|FIFO|tail|none"
+    ],
+    "switches": 0,
+    "lost_at_switch": 0
+   },
+   "fixed:1pf|OHOL|WFQ-pdb|FIFO|late|none": {
+    "whole": {
+     "voice": 0.0,
+     "gaming": 0.0,
+     "gaming_heavy": NaN,
+     "be_mbps": 7.048496,
+     "be_share_median": 0.37177770243967045,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.7863872644574399,
+     "score": 0.31455490578297596
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 0.0,
+     "gaming_heavy": NaN,
+     "be_mbps": 6.782706666666667,
+     "be_share_median": 0.3618493174502537,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.7569664084186906,
+     "score": 0.3027865633674762
+    },
+    "configs": [
+     "1pf|OHOL|WFQ-pdb|FIFO|late|none"
+    ],
+    "switches": 0,
+    "lost_at_switch": 0
+   },
+   "fixed:1q|-|-|FIFO|tail|none": {
+    "whole": {
+     "voice": 16.42442829521968,
+     "gaming": 22.736873634687587,
+     "gaming_heavy": NaN,
+     "be_mbps": 8.317330666666665,
+     "be_share_median": NaN,
+     "fail": true,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.9279487298493146,
+     "score": -58.79012243796754
+    },
+    "settled": {
+     "voice": 10.375864655387948,
+     "gaming": 14.734636650493886,
+     "gaming_heavy": NaN,
+     "be_mbps": 8.213573333333335,
+     "be_share_median": NaN,
+     "fail": true,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.9166545764056138,
+     "score": -44.74383947531959
+    },
+    "configs": [
+     "1q|-|-|FIFO|tail|none"
+    ],
+    "switches": 0,
+    "lost_at_switch": 0
+   }
+  },
+  {
+   "period": 2,
+   "mix": [
+    4,
+    8,
+    0.8,
+    null
+   ],
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2c/ppo_s0_shield.zip": {
+    "whole": {
+     "voice": 0.001666777785185679,
+     "gaming": 4.087809070899539,
+     "gaming_heavy": NaN,
+     "be_mbps": 3.198,
+     "be_share_median": 0.09553071019502114,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.6151640437449987,
+     "score": -3.843410231186725
+    },
+    "settled": {
+     "voice": 0.002083506958913243,
+     "gaming": 4.495217903863706,
+     "gaming_heavy": NaN,
+     "be_mbps": 2.74872,
+     "be_share_median": 0.0952749089632898,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.5285823805873138,
+     "score": -4.285868458587693
+    },
+    "configs": [
+     "1pc|-|WFQ-gbr|FIFO|late|none",
+     "4pc.RR-flow|OHOL|WFQ-gbr|FIFO|late|class"
+    ],
+    "switches": 2,
+    "lost_at_switch": 548
+   },
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2c_off065/ppo_s0_shield.zip": {
+    "whole": {
+     "voice": 0.003333555570371358,
+     "gaming": 9.471547001269219,
+     "gaming_heavy": NaN,
+     "be_mbps": 3.5903226666666663,
+     "be_share_median": 0.1317181319139466,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.6906308348893038,
+     "score": -9.198628222883869
+    },
+    "settled": {
+     "voice": 0.002083506958913243,
+     "gaming": 10.861205126254944,
+     "gaming_heavy": NaN,
+     "be_mbps": 3.239036666666667,
+     "be_share_median": 0.1228030676762409,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.6228709043031899,
+     "score": -10.61414027149258
+    },
+    "configs": [
+     "1pc|-|WFQ-gbr|FIFO|late|flow",
+     "1pc|-|WFQ-prio|FIFO|late|flow",
+     "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|late|none",
+     "4pc.JSQB-pkt|OHOL|WFQ-gbr|FIFO|late|flow",
+     "4pc.JSQB-pkt|OHOL|WFQ-gbr|FIFO|late|none"
+    ],
+    "switches": 5,
+    "lost_at_switch": 1609
+   },
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2d/ppo_s0_shield.zip": {
+    "whole": {
+     "voice": 0.0,
+     "gaming": 4.341452050833025,
+     "gaming_heavy": NaN,
+     "be_mbps": 3.1762986666666664,
+     "be_share_median": 0.09526147237568389,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.6109895972259269,
+     "score": -4.097056211942655
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 4.777817919075145,
+     "gaming_heavy": NaN,
+     "be_mbps": 2.7337266666666666,
+     "be_share_median": 0.09522517426520496,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.5256991433618879,
+     "score": -4.567538261730389
+    },
+    "configs": [
+     "1pc|-|WFQ-gbr|FIFO|late|none",
+     "1pc|-|WFQ-gbr|FIFO|tail|none",
+     "1pf|OHOL|WFQ-gbr|FIFO|late|none"
+    ],
+    "switches": 2,
+    "lost_at_switch": 501
+   },
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2d/ppo_s0_shield_reset.zip": {
+    "whole": {
+     "voice": 0.0,
+     "gaming": 6.2035088283019775,
+     "gaming_heavy": NaN,
+     "be_mbps": 3.1781706666666665,
+     "be_share_median": 0.095350372651862,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.6113496932515338,
+     "score": -5.958968951001364
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 6.995835868573167,
+     "gaming_heavy": NaN,
+     "be_mbps": 2.73611,
+     "be_share_median": 0.09522633967814638,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.5261574614179527,
+     "score": -6.7853728840059855
+    },
+    "configs": [
+     "1pc|-|WFQ-gbr|FIFO|late|none",
+     "1pc|-|WFQ-gbr|FIFO|tail|none",
+     "1pf|OHOL|WFQ-gbr|FIFO|late|none"
+    ],
+    "switches": 2,
+    "lost_at_switch": 499
+   },
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2d/ppo_s0_shield_nominal.zip": {
+    "whole": {
+     "voice": 0.003333555570371358,
+     "gaming": 4.416159246822936,
+     "gaming_heavy": NaN,
+     "be_mbps": 3.1751199999999997,
+     "be_share_median": 0.09519165844430039,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.610762870098693,
+     "score": -4.17518765435383
+    },
+    "settled": {
+     "voice": 0.004167013917826486,
+     "gaming": 4.840089747490112,
+     "gaming_heavy": NaN,
+     "be_mbps": 2.7335100000000003,
+     "be_share_median": 0.09517119313686241,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.5256574780840638,
+     "score": -4.633993770174314
+    },
+    "configs": [
+     "1pc|-|WFQ-gbr|FIFO|late|none",
+     "1pf|OHOL|WFQ-gbr|FIFO|late|none"
+    ],
+    "switches": 2,
+    "lost_at_switch": 493
+   },
+   "fixed:1pc|-|SP|FIFO|tail|none": {
+    "whole": {
+     "voice": 0.0,
+     "gaming": 0.6348103401185675,
+     "gaming_heavy": NaN,
+     "be_mbps": 2.53864,
+     "be_share_median": 0.09152775396271297,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.4883302213923713,
+     "score": -0.439478251561619
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 0.6716801034377852,
+     "gaming_heavy": NaN,
+     "be_mbps": 1.9612666666666665,
+     "be_share_median": 0.08416108947844947,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.37715409486350454,
+     "score": -0.5208184654923833
+    },
+    "configs": [
+     "1pc|-|SP|FIFO|tail|none"
+    ],
+    "switches": 0,
+    "lost_at_switch": 0
+   },
+   "fixed:1pf|OHOL|WFQ-pdb|FIFO|late|none": {
+    "whole": {
+     "voice": 0.0,
+     "gaming": 8.921083495332809,
+     "gaming_heavy": NaN,
+     "be_mbps": 3.577392,
+     "be_share_median": 0.13992351048826562,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.6881435049346493,
+     "score": -8.645826093358949
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 9.949707179799208,
+     "gaming_heavy": NaN,
+     "be_mbps": 3.2161999999999997,
+     "be_share_median": 0.1399098626034052,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.6184793840205326,
+     "score": -9.702315426190996
+    },
+    "configs": [
+     "1pf|OHOL|WFQ-pdb|FIFO|late|none"
+    ],
+    "switches": 0,
+    "lost_at_switch": 0
+   },
+   "fixed:1q|-|-|FIFO|tail|none": {
+    "whole": {
+     "voice": 29.74031602106807,
+     "gaming": 41.39039731375416,
+     "gaming_heavy": NaN,
+     "be_mbps": 4.815858666666667,
+     "be_share_median": NaN,
+     "fail": true,
+     "sender_late_frac": 1.5935569306181247e-06,
+     "be_frac": 0.9263736996532409,
+     "score": -90.76016385496094
+    },
+    "settled": {
+     "voice": 30.167097258104842,
+     "gaming": 42.16325676909035,
+     "gaming_heavy": NaN,
+     "be_mbps": 4.72979,
+     "be_share_median": NaN,
+     "fail": true,
+     "sender_late_frac": 1.961776741959658e-06,
+     "be_frac": 0.9095446818439386,
+     "score": -91.96653615445763
+    },
+    "configs": [
+     "1q|-|-|FIFO|tail|none"
+    ],
+    "switches": 0,
+    "lost_at_switch": 0
+   }
+  },
+  {
+   "period": 3,
+   "mix": [
+    4,
+    8,
+    0.95,
+    null
+   ],
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2c/ppo_s0_shield.zip": {
+    "whole": {
+     "voice": 0.003333555570371358,
+     "gaming": 16.21502863877918,
+     "gaming_heavy": NaN,
+     "be_mbps": 2.0871066666666667,
+     "be_share_median": 0.09465322600561937,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.870354039871048,
+     "score": -15.870220578401133
+    },
+    "settled": {
+     "voice": 0.004167013917826486,
+     "gaming": 18.16360080156473,
+     "gaming_heavy": NaN,
+     "be_mbps": 2.015563333333333,
+     "be_share_median": 0.0946446472720231,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.8384044125599337,
+     "score": -17.832406050458584
+    },
+    "configs": [
+     "1pc|-|WFQ-gbr|FIFO|late|none",
+     "4pc.JSQP-pkt|OHOL|WFQ-gbr|FIFO|late|none",
+     "4pc.RR-flow|OHOL|WFQ-gbr|FIFO|late|flow"
+    ],
+    "switches": 4,
+    "lost_at_switch": 754
+   },
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2c_off065/ppo_s0_shield.zip": {
+    "whole": {
+     "voice": 0.001666777785185679,
+     "gaming": 16.589297160935466,
+     "gaming_heavy": NaN,
+     "be_mbps": 2.064504,
+     "be_share_median": 0.09462718120267521,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.8609283969178726,
+     "score": -16.246592579953504
+    },
+    "settled": {
+     "voice": 0.002083506958913243,
+     "gaming": 18.46338761094512,
+     "gaming_heavy": NaN,
+     "be_mbps": 1.9872666666666667,
+     "be_share_median": 0.09462664388762022,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.8266339810375284,
+     "score": -18.134817525489023
+    },
+    "configs": [
+     "1pc|-|WFQ-prio|FIFO|late|flow",
+     "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|late|none",
+     "4pc.JSQB-pkt|OHOL|WFQ-gbr|FIFO|late|none",
+     "4pc.JSQP-flow|OHOL|WFQ-gbr|FIFO|late|flow"
+    ],
+    "switches": 5,
+    "lost_at_switch": 1106
+   },
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2d/ppo_s0_shield.zip": {
+    "whole": {
+     "voice": 0.001666777785185679,
+     "gaming": 15.933121041059255,
+     "gaming_heavy": NaN,
+     "be_mbps": 2.0329226666666664,
+     "be_share_median": 0.094611422497136,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.8477585184971015,
+     "score": -15.5956844114456
+    },
+    "settled": {
+     "voice": 0.002083506958913243,
+     "gaming": 17.817416033694517,
+     "gaming_heavy": NaN,
+     "be_mbps": 1.9477900000000001,
+     "be_share_median": 0.09459804067204264,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.8102130574281697,
+     "score": -17.495414317682165
+    },
+    "configs": [
+     "1pc|-|WFQ-gbr|FIFO|late|none",
+     "1pf|OHOL|WFQ-gbr|FIFO|late|none"
+    ],
+    "switches": 2,
+    "lost_at_switch": 548
+   },
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2d/ppo_s0_shield_reset.zip": {
+    "whole": {
+     "voice": 0.0,
+     "gaming": 17.784647408724663,
+     "gaming_heavy": NaN,
+     "be_mbps": 2.0330266666666668,
+     "be_share_median": 0.09482889200877628,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.8478018880198922,
+     "score": -17.445526653516705
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 19.77572986788581,
+     "gaming_heavy": NaN,
+     "be_mbps": 1.9479199999999999,
+     "be_share_median": 0.09481462493535783,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.8102671329175529,
+     "score": -19.45162301471879
+    },
+    "configs": [
+     "1pc|-|WFQ-gbr|FIFO|late|none",
+     "1pf|OHOL|WFQ-gbr|FIFO|late|none"
+    ],
+    "switches": 2,
+    "lost_at_switch": 554
+   },
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2d/ppo_s0_shield_nominal.zip": {
+    "whole": {
+     "voice": 0.0,
+     "gaming": 15.8407601166229,
+     "gaming_heavy": NaN,
+     "be_mbps": 2.032888,
+     "be_share_median": 0.09460721510773942,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.8477440619895046,
+     "score": -15.501662491827098
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 17.718820371903636,
+     "gaming_heavy": NaN,
+     "be_mbps": 1.9477466666666667,
+     "be_share_median": 0.09459199995514023,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.810195032265042,
+     "score": -17.39474235899762
+    },
+    "configs": [
+     "1pc|-|WFQ-gbr|FIFO|late|none",
+     "1pf|OHOL|WFQ-gbr|FIFO|late|none"
+    ],
+    "switches": 2,
+    "lost_at_switch": 557
+   },
+   "fixed:1pc|-|SP|FIFO|tail|none": {
+    "whole": {
+     "voice": 0.0,
+     "gaming": 9.066706643783213,
+     "gaming_heavy": NaN,
+     "be_mbps": 0.7535493333333334,
+     "be_share_median": 0.0,
+     "fail": true,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.314241105633701,
+     "score": -28.941010201529732
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 10.184951862118067,
+     "gaming_heavy": NaN,
+     "be_mbps": 0.36088,
+     "be_share_median": 0.0,
+     "fail": true,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.15011355852770467,
+     "score": -30.124906438706986
+    },
+    "configs": [
+     "1pc|-|SP|FIFO|tail|none"
+    ],
+    "switches": 0,
+    "lost_at_switch": 0
+   },
+   "fixed:1pf|OHOL|WFQ-pdb|FIFO|late|none": {
+    "whole": {
+     "voice": 0.0,
+     "gaming": 19.599298332678536,
+     "gaming_heavy": NaN,
+     "be_mbps": 2.3977546666666663,
+     "be_share_median": 0.13321875842229802,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.9998988044468218,
+     "score": -19.199338810899807
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 21.86323801752723,
+     "gaming_heavy": NaN,
+     "be_mbps": 2.404046666666667,
+     "be_share_median": 0.13329986269676253,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 1.0,
+     "score": -21.46323801752723
+    },
+    "configs": [
+     "1pf|OHOL|WFQ-pdb|FIFO|late|none"
+    ],
+    "switches": 0,
+    "lost_at_switch": 0
+   },
+   "fixed:1q|-|-|FIFO|tail|none": {
+    "whole": {
+     "voice": 25.48336555770385,
+     "gaming": 41.36511514098826,
+     "gaming_heavy": NaN,
+     "be_mbps": 2.2757973333333337,
+     "be_share_median": NaN,
+     "fail": true,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.949040810720946,
+     "score": -86.46886437440372
+    },
+    "settled": {
+     "voice": 26.66472206017168,
+     "gaming": 42.74711912675842,
+     "gaming_heavy": NaN,
+     "be_mbps": 2.2536366666666665,
+     "be_share_median": NaN,
+     "fail": true,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.937434658783662,
+     "score": -89.03686732341664
+    },
+    "configs": [
+     "1q|-|-|FIFO|tail|none"
+    ],
+    "switches": 0,
+    "lost_at_switch": 0
+   }
+  },
+  {
+   "period": 4,
+   "mix": [
+    4,
+    8,
+    1.05,
+    null
+   ],
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2c/ppo_s0_shield.zip": {
+    "whole": {
+     "voice": 0.006667111140742716,
+     "gaming": 22.98996685166834,
+     "gaming_heavy": NaN,
+     "be_mbps": 1.8559839999999999,
+     "be_share_median": 0.09465822150202426,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.9835577682655742,
+     "score": -22.60321085550285
+    },
+    "settled": {
+     "voice": 0.006250520876739728,
+     "gaming": 26.162233102821666,
+     "gaming_heavy": NaN,
+     "be_mbps": 1.8549266666666666,
+     "be_share_median": 0.09465777344525024,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.9795871664607075,
+     "score": -25.776648757114124
+    },
+    "configs": [
+     "1pc|-|WFQ-gbr|FIFO|late|none",
+     "4pc.JSQP-pkt|OHOL|WFQ-gbr|FIFO|late|none",
+     "4pc.JSQP-pkt|OHOL|WFQ-pdb|FIFO|late|none"
+    ],
+    "switches": 6,
+    "lost_at_switch": 1299
+   },
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2c_off065/ppo_s0_shield.zip": {
+    "whole": {
+     "voice": 0.003333555570371358,
+     "gaming": 22.554796060192558,
+     "gaming_heavy": NaN,
+     "be_mbps": 1.827488,
+     "be_share_median": 0.09459235789868028,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.968456634762001,
+     "score": -22.17074696185813
+    },
+    "settled": {
+     "voice": 0.004167013917826486,
+     "gaming": 25.66485430172271,
+     "gaming_heavy": NaN,
+     "be_mbps": 1.81961,
+     "be_share_median": 0.09459537828177941,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.9609364272964438,
+     "score": -25.284646744721957
+    },
+    "configs": [
+     "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|late|none",
+     "4pc.JSQB-pkt|OHOL|WFQ-gbr|FIFO|late|none",
+     "4pc.JSQP-flow|OHOL|WFQ-gbr|FIFO|late|flow"
+    ],
+    "switches": 3,
+    "lost_at_switch": 316
+   },
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2d/ppo_s0_shield.zip": {
+    "whole": {
+     "voice": 0.001666777785185679,
+     "gaming": 22.26130510079056,
+     "gaming_heavy": NaN,
+     "be_mbps": 1.8244026666666666,
+     "be_share_median": 0.09458551263168302,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.9668215971928793,
+     "score": -21.876243239698592
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 25.331525775723442,
+     "gaming_heavy": NaN,
+     "be_mbps": 1.8154066666666666,
+     "be_share_median": 0.09458461789636437,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.9587166460707583,
+     "score": -24.94803911729514
+    },
+    "configs": [
+     "1pc|-|WFQ-gbr|FIFO|late|none",
+     "1pf|OHOL|WFQ-gbr|FIFO|late|none"
+    ],
+    "switches": 2,
+    "lost_at_switch": 265
+   },
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2d/ppo_s0_shield_reset.zip": {
+    "whole": {
+     "voice": 0.0,
+     "gaming": 23.169797342434613,
+     "gaming_heavy": NaN,
+     "be_mbps": 1.8245413333333333,
+     "be_share_median": 0.09460126271834395,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.9668950820274466,
+     "score": -22.783039309623636
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 26.362698933492936,
+     "gaming_heavy": NaN,
+     "be_mbps": 1.8156233333333331,
+     "be_share_median": 0.09458701141315576,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.9588310677834225,
+     "score": -25.979166506379567
+    },
+    "configs": [
+     "1pc|-|WFQ-gbr|FIFO|late|none",
+     "1pf|OHOL|WFQ-gbr|FIFO|late|none"
+    ],
+    "switches": 2,
+    "lost_at_switch": 268
+   },
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2d/ppo_s0_shield_nominal.zip": {
+    "whole": {
+     "voice": 0.006667111140742716,
+     "gaming": 22.108385863043885,
+     "gaming_heavy": NaN,
+     "be_mbps": 1.8244026666666666,
+     "be_share_median": 0.09459607175987705,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.9668215971928793,
+     "score": -21.728324335307477
+    },
+    "settled": {
+     "voice": 0.004167013917826486,
+     "gaming": 25.157380099079155,
+     "gaming_heavy": NaN,
+     "be_mbps": 1.815493333333333,
+     "be_share_median": 0.09458341003339166,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.958762414755824,
+     "score": -24.778042147094652
+    },
+    "configs": [
+     "1pc|-|WFQ-gbr|FIFO|late|none",
+     "1pf|OHOL|WFQ-gbr|FIFO|late|none"
+    ],
+    "switches": 2,
+    "lost_at_switch": 278
+   },
+   "fixed:1pc|-|SP|FIFO|tail|none": {
+    "whole": {
+     "voice": 0.0,
+     "gaming": 14.523053445748497,
+     "gaming_heavy": NaN,
+     "be_mbps": 0.5025280000000001,
+     "be_share_median": 0.0,
+     "fail": true,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.2663090404717726,
+     "score": -34.416529829559785
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 16.538971855462695,
+     "gaming_heavy": NaN,
+     "be_mbps": 0.16397333333333333,
+     "be_share_median": 0.0,
+     "fail": true,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.08659435214426289,
+     "score": -36.50433411460499
+    },
+    "configs": [
+     "1pc|-|SP|FIFO|tail|none"
+    ],
+    "switches": 0,
+    "lost_at_switch": 0
+   },
+   "fixed:1pf|OHOL|WFQ-pdb|FIFO|late|none": {
+    "whole": {
+     "voice": 0.0,
+     "gaming": 23.538006604338094,
+     "gaming_heavy": NaN,
+     "be_mbps": 1.8870106666666666,
+     "be_share_median": 0.10394075718709285,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 1.0,
+     "score": -23.138006604338095
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 26.78183837262127,
+     "gaming_heavy": NaN,
+     "be_mbps": 1.8935799999999998,
+     "be_share_median": 0.10394075718709285,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 1.0,
+     "score": -26.38183837262127
+    },
+    "configs": [
+     "1pf|OHOL|WFQ-pdb|FIFO|late|none"
+    ],
+    "switches": 0,
+    "lost_at_switch": 0
+   },
+   "fixed:1q|-|-|FIFO|tail|none": {
+    "whole": {
+     "voice": 14.999333288885925,
+     "gaming": 29.934494844120525,
+     "gaming_heavy": NaN,
+     "be_mbps": 1.7461946666666668,
+     "be_share_median": NaN,
+     "fail": true,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.9253761504969412,
+     "score": -64.56367767280767
+    },
+    "settled": {
+     "voice": 17.741061755146262,
+     "gaming": 33.089120762635474,
+     "gaming_heavy": NaN,
+     "be_mbps": 1.71756,
+     "be_share_median": NaN,
+     "fail": true,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.9070438006316078,
+     "score": -70.46736499752909
+    },
+    "configs": [
+     "1q|-|-|FIFO|tail|none"
+    ],
+    "switches": 0,
+    "lost_at_switch": 0
+   }
+  },
+  {
+   "period": 5,
+   "mix": [
+    4,
+    8,
+    0.8,
+    2
+   ],
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2c/ppo_s0_shield.zip": {
+    "whole": {
+     "voice": 0.005000333355557037,
+     "gaming": 8.831797384210299,
+     "gaming_heavy": 10.212295793544314,
+     "be_mbps": 3.3570506666666673,
+     "be_share_median": 0.09564155517139816,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.6466946702016121,
+     "score": -8.578119849485212
+    },
+    "settled": {
+     "voice": 0.006250520876739728,
+     "gaming": 8.637901834767609,
+     "gaming_heavy": 11.536572027103436,
+     "be_mbps": 2.9016,
+     "be_share_median": 0.0952881922933118,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.5587916214637403,
+     "score": -8.420635707058853
+    },
+    "configs": [
+     "1pc|-|WFQ-gbr|FIFO|late|none",
+     "4pc.JSQP-pkt|OHOL|WFQ-gbr|FIFO|late|class",
+     "4pc.JSQP-pkt|OHOL|WFQ-gbr|FIFO|late|none",
+     "4pc.RR-flow|LQF|WFQ-gbr|FIFO|tail|flow",
+     "4pc.RR-flow|LQF|WFQ-prio|FIFO|tail|flow",
+     "4pc.RR-flow|OHOL|WFQ-gbr|FIFO|late|flow"
+    ],
+    "switches": 8,
+    "lost_at_switch": 2549
+   },
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2c_off065/ppo_s0_shield.zip": {
+    "whole": {
+     "voice": 0.001666777785185679,
+     "gaming": 8.121196097897872,
+     "gaming_heavy": 32.94215136926841,
+     "be_mbps": 4.149357333333334,
+     "be_share_median": 0.22932748142195372,
+     "fail": false,
+     "sender_late_frac": 3.24123893116905e-06,
+     "be_frac": 0.7993228397988553,
+     "score": -7.803133739763516
+    },
+    "settled": {
+     "voice": 0.002083506958913243,
+     "gaming": 8.89115673942919,
+     "gaming_heavy": 38.658546758988905,
+     "be_mbps": 3.8914633333333333,
+     "be_share_median": 0.20913671372127257,
+     "fail": false,
+     "sender_late_frac": 3.95396790564251e-06,
+     "be_frac": 0.7494200116832179,
+     "score": -8.593472241714815
+    },
+    "configs": [
+     "1pc|-|WFQ-gbr|FIFO|late|flow",
+     "1pc|-|WFQ-prio|FIFO|late|flow",
+     "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|late|none",
+     "4pc.JSQB-pkt|OHOL|WFQ-gbr|FIFO|late|none",
+     "4pc.JSQP-flow|OHOL|WFQ-gbr|FIFO|late|flow",
+     "4pc.JSQP-flow|OHOL|WFQ-pdb|FIFO|late|flow",
+     "4pc.JSQP-flow|OHOL|WFQ-prio|FIFO|late|flow"
+    ],
+    "switches": 8,
+    "lost_at_switch": 2213
+   },
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2d/ppo_s0_shield.zip": {
+    "whole": {
+     "voice": 0.003333555570371358,
+     "gaming": 4.465403375491,
+     "gaming_heavy": 28.99297608712809,
+     "be_mbps": 3.806330666666667,
+     "be_share_median": 0.15646699783192664,
+     "fail": false,
+     "sender_late_frac": 1.6205406771915381e-06,
+     "be_frac": 0.7332429562650675,
+     "score": -4.175439748555345
+    },
+    "settled": {
+     "voice": 0.004167013917826486,
+     "gaming": 5.181238475962697,
+     "gaming_heavy": 34.052631091089424,
+     "be_mbps": 3.4812266666666667,
+     "be_share_median": 0.1461414932757384,
+     "fail": false,
+     "sender_late_frac": 1.9780085014805393e-06,
+     "be_frac": 0.6704164232662939,
+     "score": -4.917238920574007
+    },
+    "configs": [
+     "1pc|-|WFQ-gbr|FIFO|late|none",
+     "1pf|OHOL|WFQ-gbr|FIFO|late|flow",
+     "1pf|OHOL|WFQ-gbr|FIFO|late|none",
+     "1pf|OHOL|WFQ-gbr|FIFO|tail|flow"
+    ],
+    "switches": 3,
+    "lost_at_switch": 601
+   },
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2d/ppo_s0_shield_reset.zip": {
+    "whole": {
+     "voice": 0.0,
+     "gaming": 4.649933094487849,
+     "gaming_heavy": 29.152395233209692,
+     "be_mbps": 3.803730666666667,
+     "be_share_median": 0.16477630589808773,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.7327420981281262,
+     "score": -4.356836255236599
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 5.395675570762676,
+     "gaming_heavy": 34.23987097133005,
+     "be_mbps": 3.478063333333334,
+     "be_share_median": 0.1497339657936994,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.6698072269047818,
+     "score": -5.127752680000763
+    },
+    "configs": [
+     "1pc|-|WFQ-gbr|FIFO|late|none",
+     "1pf|OHOL|WFQ-gbr|FIFO|late|flow",
+     "1pf|OHOL|WFQ-gbr|FIFO|late|none",
+     "1pf|OHOL|WFQ-gbr|FIFO|tail|flow"
+    ],
+    "switches": 3,
+    "lost_at_switch": 604
+   },
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2d/ppo_s0_shield_nominal.zip": {
+    "whole": {
+     "voice": 0.001666777785185679,
+     "gaming": 4.41225665817758,
+     "gaming_heavy": 30.466419382842712,
+     "be_mbps": 3.805429333333333,
+     "be_share_median": 0.15641280719106587,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.7330693254442612,
+     "score": -4.120695705785061
+    },
+    "settled": {
+     "voice": 0.002083506958913243,
+     "gaming": 5.119881292633068,
+     "gaming_heavy": 34.00721151617957,
+     "be_mbps": 3.480013333333333,
+     "be_share_median": 0.14810464356797554,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.6701827589084537,
+     "score": -4.8538916960286
+    },
+    "configs": [
+     "1pc|-|WFQ-gbr|FIFO|late|none",
+     "1pf|OHOL|WFQ-gbr|FIFO|late|flow",
+     "1pf|OHOL|WFQ-gbr|FIFO|late|none",
+     "1pf|OHOL|WFQ-gbr|FIFO|tail|flow"
+    ],
+    "switches": 3,
+    "lost_at_switch": 609
+   },
+   "fixed:1pc|-|SP|FIFO|tail|none": {
+    "whole": {
+     "voice": 0.0,
+     "gaming": 1.8115746536021065,
+     "gaming_heavy": 0.37723936548023046,
+     "be_mbps": 2.4108239999999994,
+     "be_share_median": 0.07482765303556589,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.4644156988974443,
+     "score": -1.6258083740431286
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 2.1021096227472365,
+     "gaming_heavy": 0.44307258789614673,
+     "be_mbps": 1.73316,
+     "be_share_median": 0.06028408713155069,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.3337728448635567,
+     "score": -1.9686004848018137
+    },
+    "configs": [
+     "1pc|-|SP|FIFO|tail|none"
+    ],
+    "switches": 0,
+    "lost_at_switch": 0
+   },
+   "fixed:1pf|OHOL|WFQ-pdb|FIFO|late|none": {
+    "whole": {
+     "voice": 0.0,
+     "gaming": 11.959630077265075,
+     "gaming_heavy": 8.89274721805698,
+     "be_mbps": 3.5903573333333334,
+     "be_share_median": 0.13991752478719235,
+     "fail": false,
+     "sender_late_frac": 1.6067483430407712e-06,
+     "be_frac": 0.6916383403564774,
+     "score": -11.682974741122484
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 13.814444607924468,
+     "gaming_heavy": 10.436305998164679,
+     "be_mbps": 3.2052799999999997,
+     "be_share_median": 0.13987340466681317,
+     "fail": false,
+     "sender_late_frac": 1.957655902821961e-06,
+     "be_frac": 0.617274472168906,
+     "score": -13.567534819056906
+    },
+    "configs": [
+     "1pf|OHOL|WFQ-pdb|FIFO|late|none"
+    ],
+    "switches": 0,
+    "lost_at_switch": 0
+   },
+   "fixed:1q|-|-|FIFO|tail|none": {
+    "whole": {
+     "voice": 22.154810320688046,
+     "gaming": 38.91122070186041,
+     "gaming_heavy": 35.34448741220109,
+     "be_mbps": 4.745589333333333,
+     "be_share_median": NaN,
+     "fail": true,
+     "sender_late_frac": 6.453934237637085e-06,
+     "be_frac": 0.9141796277622326,
+     "score": -80.70035917144357
+    },
+    "settled": {
+     "voice": 23.24568714059505,
+     "gaming": 40.62502934814253,
+     "gaming_heavy": 37.405337263516955,
+     "be_mbps": 4.6357566666666665,
+     "be_share_median": NaN,
+     "fail": true,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.8927564049069515,
+     "score": -83.51361392677481
+    },
+    "configs": [
+     "1q|-|-|FIFO|tail|none"
+    ],
+    "switches": 0,
+    "lost_at_switch": 0
+   }
+  },
+  {
+   "period": 6,
+   "mix": [
+    12,
+    6,
+    0.6,
+    null
+   ],
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2c/ppo_s0_shield.zip": {
+    "whole": {
+     "voice": 0.001666777785185679,
+     "gaming": 0.24459375468827022,
+     "gaming_heavy": NaN,
+     "be_mbps": 6.163386666666667,
+     "be_share_median": 0.3397958743135861,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.7603582181469823,
+     "score": 0.05788275478533708
+    },
+    "settled": {
+     "voice": 0.0013890046392754953,
+     "gaming": 0.29487183664426075,
+     "gaming_heavy": NaN,
+     "be_mbps": 5.81932,
+     "be_share_median": 0.31395702215127974,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.7186886228506291,
+     "score": -0.00878539214328461
+    },
+    "configs": [
+     "1pc|-|WFQ-pdb|FIFO|late|none",
+     "4pc.JSQP-pkt|OHOL|WFQ-gbr|FIFO|late|none",
+     "4pc.RR-flow|LQF|WFQ-prio|FIFO|tail|flow",
+     "4pc.RR-flow|OHOL|WFQ-pdb|FIFO|late|flow"
+    ],
+    "switches": 4,
+    "lost_at_switch": 1875
+   },
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2c_off065/ppo_s0_shield.zip": {
+    "whole": {
+     "voice": 0.000555592595061893,
+     "gaming": 0.096712317023511,
+     "gaming_heavy": NaN,
+     "be_mbps": 6.159296,
+     "be_share_median": 0.3410922218757722,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.759853565074586,
+     "score": 0.20667351641126153
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 0.11631960848839899,
+     "gaming_heavy": NaN,
+     "be_mbps": 5.818626666666667,
+     "be_share_median": 0.3146752936214556,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.71860299587385,
+     "score": 0.171121589861141
+    },
+    "configs": [
+     "1pc|-|WFQ-prio|FIFO|late|flow",
+     "4pc.JSQB-flow|OHOL|WFQ-pdb|FIFO|late|none",
+     "4pc.JSQB-pkt|OHOL|WFQ-pdb|FIFO|late|none",
+     "4pc.JSQP-flow|OHOL|WFQ-pdb|FIFO|late|flow"
+    ],
+    "switches": 7,
+    "lost_at_switch": 3458
+   },
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2d/ppo_s0_shield.zip": {
+    "whole": {
+     "voice": 0.001111185190123786,
+     "gaming": 0.01821727855290512,
+     "gaming_heavy": NaN,
+     "be_mbps": 6.184984000000001,
+     "be_share_median": 0.34273530032718336,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.7630226153003968,
+     "score": 0.2858805823771299
+    },
+    "settled": {
+     "voice": 0.0006945023196377476,
+     "gaming": 0.02215611590255219,
+     "gaming_heavy": NaN,
+     "be_mbps": 5.811346666666666,
+     "be_share_median": 0.3143860223628229,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.7177039126176702,
+     "score": 0.2642309468248782
+    },
+    "configs": [
+     "1pc|-|WFQ-pdb|FIFO|late|none",
+     "1pc|-|WFQ-pdb|FIFO|tail|none",
+     "1pf|OHOL|WFQ-gbr|FIFO|late|flow",
+     "4pc.RR-pkt|OHOL|WFQ-pdb|FIFO|late|flow"
+    ],
+    "switches": 4,
+    "lost_at_switch": 1782
+   },
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2d/ppo_s0_shield_reset.zip": {
+    "whole": {
+     "voice": 0.004444740760495144,
+     "gaming": 0.012055551983540153,
+     "gaming_heavy": NaN,
+     "be_mbps": 6.186647999999999,
+     "be_share_median": 0.34202614826753786,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.7632278979061174,
+     "score": 0.2887908664184117
+    },
+    "settled": {
+     "voice": 0.0013890046392754953,
+     "gaming": 0.012707184120581402,
+     "gaming_heavy": NaN,
+     "be_mbps": 5.811823333333333,
+     "be_share_median": 0.31395818486450244,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.7177627811642058,
+     "score": 0.2730089237058254
+    },
+    "configs": [
+     "1pc|-|WFQ-pdb|FIFO|late|none",
+     "1pc|-|WFQ-pdb|FIFO|tail|none",
+     "4pc.RR-pkt|OHOL|WFQ-pdb|FIFO|late|flow"
+    ],
+    "switches": 6,
+    "lost_at_switch": 2979
+   },
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2d/ppo_s0_shield_nominal.zip": {
+    "whole": {
+     "voice": 0.001666777785185679,
+     "gaming": 0.016877772776956214,
+     "gaming_heavy": NaN,
+     "be_mbps": 6.183285333333333,
+     "be_share_median": 0.3423092562298354,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.7628130559737238,
+     "score": 0.2865806718273477
+    },
+    "settled": {
+     "voice": 0.0013890046392754953,
+     "gaming": 0.019875339265524757,
+     "gaming_heavy": NaN,
+     "be_mbps": 5.81217,
+     "be_share_median": 0.3153001436586417,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.7178055946525953,
+     "score": 0.2658578939562379
+    },
+    "configs": [
+     "1pc|-|WFQ-pdb|FIFO|late|none",
+     "1pc|-|WFQ-pdb|FIFO|tail|none",
+     "1pf|OHOL|WFQ-gbr|FIFO|late|flow",
+     "4pc.RR-pkt|OHOL|WFQ-pdb|FIFO|late|flow"
+    ],
+    "switches": 4,
+    "lost_at_switch": 2107
+   },
+   "fixed:1pc|-|SP|FIFO|tail|none": {
+    "whole": {
+     "voice": 0.0,
+     "gaming": 0.0,
+     "gaming_heavy": NaN,
+     "be_mbps": 6.176386666666668,
+     "be_share_median": 0.34385151289548277,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.7619619885041741,
+     "score": 0.30478479540166964
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 0.0,
+     "gaming_heavy": NaN,
+     "be_mbps": 5.810393333333334,
+     "be_share_median": 0.31639282768615096,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.717586175524599,
+     "score": 0.28703447020983963
+    },
+    "configs": [
+     "1pc|-|SP|FIFO|tail|none"
+    ],
+    "switches": 0,
+    "lost_at_switch": 0
+   },
+   "fixed:1pf|OHOL|WFQ-pdb|FIFO|late|none": {
+    "whole": {
+     "voice": 0.0,
+     "gaming": 0.026254313208598556,
+     "gaming_heavy": NaN,
+     "be_mbps": 6.138600000000001,
+     "be_share_median": 0.33833315375352935,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.7573003626659368,
+     "score": 0.2766658318577762
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 0.030953397216800852,
+     "gaming_heavy": NaN,
+     "be_mbps": 5.776116666666667,
+     "be_share_median": 0.31294524527640255,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.7133529918600855,
+     "score": 0.25438779952723334
+    },
+    "configs": [
+     "1pf|OHOL|WFQ-pdb|FIFO|late|none"
+    ],
+    "switches": 0,
+    "lost_at_switch": 0
+   },
+   "fixed:1q|-|-|FIFO|tail|none": {
+    "whole": {
+     "voice": 41.70166900015557,
+     "gaming": 57.512752094987036,
+     "gaming_heavy": NaN,
+     "be_mbps": 7.583264000000001,
+     "be_share_median": NaN,
+     "fail": true,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.9355241549199398,
+     "score": -118.84021143317462
+    },
+    "settled": {
+     "voice": 36.30024724282579,
+     "gaming": 52.57027235731299,
+     "gaming_heavy": NaN,
+     "be_mbps": 7.47734,
+     "be_share_median": NaN,
+     "fail": true,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.9234548344455921,
+     "score": -108.50113766636053
+    },
+    "configs": [
+     "1q|-|-|FIFO|tail|none"
+    ],
+    "switches": 0,
+    "lost_at_switch": 0
+   }
+  },
+  {
+   "period": 7,
+   "mix": [
+    14,
+    4,
+    0.45,
+    null
+   ],
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2c/ppo_s0_shield.zip": {
+    "whole": {
+     "voice": 0.0009524444486775309,
+     "gaming": 1.0464602250904058,
+     "gaming_heavy": NaN,
+     "be_mbps": 8.836949333333333,
+     "be_share_median": 0.46107259673447387,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.8267961454755395,
+     "score": -0.7166942113488675
+    },
+    "settled": {
+     "voice": 0.0011905754050932815,
+     "gaming": 1.2534190075109626,
+     "gaming_heavy": NaN,
+     "be_mbps": 8.485403333333334,
+     "be_share_median": 0.4477111091228934,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.7938966888705996,
+     "score": -0.9370509073678162
+    },
+    "configs": [
+     "1pc|-|WFQ-pdb|FIFO|late|none",
+     "4pc.JSQB-pkt|OHOL|WFQ-pdb|FIFO|late|none",
+     "4pc.JSQB-pkt|RR|WFQ-pdb|FIFO|late|none",
+     "4pc.RR-flow|LQF|WFQ-prio|FIFO|tail|flow"
+    ],
+    "switches": 6,
+    "lost_at_switch": 1891
+   },
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2c_off065/ppo_s0_shield.zip": {
+    "whole": {
+     "voice": 0.0,
+     "gaming": 1.0435614433034517,
+     "gaming_heavy": NaN,
+     "be_mbps": 8.842773333333334,
+     "be_share_median": 0.46029598035211416,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.827341046274403,
+     "score": -0.7126250247936905
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 1.2477749316198499,
+     "gaming_heavy": NaN,
+     "be_mbps": 8.484883333333334,
+     "be_share_median": 0.45054739671563104,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.7938480375264035,
+     "score": -0.9302357166092885
+    },
+    "configs": [
+     "1pc|-|WFQ-prio|FIFO|late|flow",
+     "4pc.JSQB-flow|OHOL|WFQ-pdb|FIFO|late|none",
+     "4pc.RR-flow|LQF|WFQ-pdb|FIFO|late|none"
+    ],
+    "switches": 3,
+    "lost_at_switch": 573
+   },
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2d/ppo_s0_shield.zip": {
+    "whole": {
+     "voice": 0.0,
+     "gaming": 0.0010870431701077623,
+     "gaming_heavy": NaN,
+     "be_mbps": 8.745221333333332,
+     "be_share_median": 0.45531259945391817,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.8182139578934394,
+     "score": 0.326198539987268
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 0.0004341596839317501,
+     "gaming_heavy": NaN,
+     "be_mbps": 8.358783333333333,
+     "be_share_median": 0.43835020716419315,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.7820500865588499,
+     "score": 0.31238587493960823
+    },
+    "configs": [
+     "1pc|-|WFQ-pdb|FIFO|late|none",
+     "1pc|-|WFQ-prio|FIFO|late|none",
+     "4pc.RR-pkt|OHOL|WFQ-pdb|FIFO|late|none"
+    ],
+    "switches": 2,
+    "lost_at_switch": 537
+   },
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2d/ppo_s0_shield_reset.zip": {
+    "whole": {
+     "voice": 0.0,
+     "gaming": 0.0,
+     "gaming_heavy": NaN,
+     "be_mbps": 8.746573333333334,
+     "be_share_median": 0.45504874971365195,
+     "fail": false,
+     "sender_late_frac": 1.3545198294930438e-06,
+     "be_frac": 0.818340452721747,
+     "score": 0.32733618108869883
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 0.0,
+     "gaming_heavy": NaN,
+     "be_mbps": 8.359779999999999,
+     "be_share_median": 0.44251678062167354,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.782143334968559,
+     "score": 0.31285733398742366
+    },
+    "configs": [
+     "1pc|-|WFQ-pdb|FIFO|late|none",
+     "1pc|-|WFQ-prio|FIFO|late|none",
+     "4pc.RR-pkt|OHOL|WFQ-pdb|FIFO|late|none"
+    ],
+    "switches": 2,
+    "lost_at_switch": 534
+   },
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2d/ppo_s0_shield_nominal.zip": {
+    "whole": {
+     "voice": 0.0,
+     "gaming": 0.0,
+     "gaming_heavy": NaN,
+     "be_mbps": 8.735064000000001,
+     "be_share_median": 0.4559656708291052,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.8172636249525644,
+     "score": 0.3269054499810258
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 0.0,
+     "gaming_heavy": NaN,
+     "be_mbps": 8.345393333333332,
+     "be_share_median": 0.4407368471946734,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.7807973144458004,
+     "score": 0.31231892577832016
+    },
+    "configs": [
+     "1pc|-|WFQ-pdb|FIFO|late|none",
+     "1pc|-|WFQ-prio|FIFO|late|none",
+     "4pc.RR-pkt|OHOL|WFQ-pdb|FIFO|late|none"
+    ],
+    "switches": 2,
+    "lost_at_switch": 532
+   },
+   "fixed:1pc|-|SP|FIFO|tail|none": {
+    "whole": {
+     "voice": 0.0,
+     "gaming": 0.0,
+     "gaming_heavy": NaN,
+     "be_mbps": 8.746607999999998,
+     "be_share_median": 0.455338420329121,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.8183436961788831,
+     "score": 0.32733747847155326
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 0.0,
+     "gaming_heavy": NaN,
+     "be_mbps": 8.359606666666666,
+     "be_share_median": 0.44072459929220076,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.782127117853827,
+     "score": 0.31285084714153083
+    },
+    "configs": [
+     "1pc|-|SP|FIFO|tail|none"
+    ],
+    "switches": 0,
+    "lost_at_switch": 0
+   },
+   "fixed:1pf|OHOL|WFQ-pdb|FIFO|late|none": {
+    "whole": {
+     "voice": 0.00047622222433876544,
+     "gaming": 0.0010870431701077623,
+     "gaming_heavy": NaN,
+     "be_mbps": 8.711456,
+     "be_share_median": 0.44975818410516666,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.8150548306428856,
+     "score": 0.32445866686270775
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 0.0,
+     "gaming_heavy": NaN,
+     "be_mbps": 8.359303333333335,
+     "be_share_median": 0.4390259206002497,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.782098737903046,
+     "score": 0.3128394951612184
+    },
+    "configs": [
+     "1pf|OHOL|WFQ-pdb|FIFO|late|none"
+    ],
+    "switches": 0,
+    "lost_at_switch": 0
+   },
+   "fixed:1q|-|-|FIFO|tail|none": {
+    "whole": {
+     "voice": 26.166506338517806,
+     "gaming": 40.58294501735646,
+     "gaming_heavy": NaN,
+     "be_mbps": 9.926106666666668,
+     "be_share_median": NaN,
+     "fail": true,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.9286990817772848,
+     "score": -86.37797172316336
+    },
+    "settled": {
+     "voice": 14.803019299227316,
+     "gaming": 32.30886119914905,
+     "gaming_heavy": NaN,
+     "be_mbps": 9.758016666666666,
+     "be_share_median": NaN,
+     "fail": true,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.9129627452331819,
+     "score": -66.74669540028309
+    },
+    "configs": [
+     "1q|-|-|FIFO|tail|none"
+    ],
+    "switches": 0,
+    "lost_at_switch": 0
+   }
+  },
+  {
+   "period": 8,
+   "mix": [
+    12,
+    6,
+    0.8,
+    null
+   ],
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2c/ppo_s0_shield.zip": {
+    "whole": {
+     "voice": 0.0027779629753094653,
+     "gaming": 19.161346210710878,
+     "gaming_heavy": NaN,
+     "be_mbps": 3.2058346666666666,
+     "be_share_median": 0.13325853637771132,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.7416413373860182,
+     "score": -18.867467638731778
+    },
+    "settled": {
+     "voice": 0.003472511598188738,
+     "gaming": 21.417197077128197,
+     "gaming_heavy": NaN,
+     "be_mbps": 2.9315,
+     "be_share_median": 0.1332278407134315,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.6774348601069475,
+     "score": -21.149695644683607
+    },
+    "configs": [
+     "1pc|-|WFQ-pdb|FIFO|late|none",
+     "4pc.JSQB-pkt|OHOL|WFQ-pdb|FIFO|late|none",
+     "4pc.JSQP-pkt|OHOL|WFQ-pdb|FIFO|late|none",
+     "4pc.RR-flow|LQF|WFQ-prio|FIFO|tail|flow"
+    ],
+    "switches": 6,
+    "lost_at_switch": 1823
+   },
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2c_off065/ppo_s0_shield.zip": {
+    "whole": {
+     "voice": 0.001111185190123786,
+     "gaming": 15.629438051567817,
+     "gaming_heavy": NaN,
+     "be_mbps": 3.2071866666666664,
+     "be_share_median": 0.13336857718243983,
+     "fail": false,
+     "sender_late_frac": 1.4463972414311811e-06,
+     "be_frac": 0.7419541105613076,
+     "score": -15.333767592533418
+    },
+    "settled": {
+     "voice": 0.0013890046392754953,
+     "gaming": 17.5230970003345,
+     "gaming_heavy": NaN,
+     "be_mbps": 2.9330600000000002,
+     "be_share_median": 0.13332984015850072,
+     "fail": false,
+     "sender_late_frac": 1.7385982725287563e-06,
+     "be_frac": 0.677795357593479,
+     "score": -17.253367861936383
+    },
+    "configs": [
+     "4pc.JSQB-flow|OHOL|WFQ-pdb|FIFO|late|none",
+     "4pc.JSQB-flow|RR|WFQ-pdb|FIFO|late|none",
+     "4pc.JSQB-pkt|OHOL|WFQ-pdb|FIFO|late|none",
+     "4pc.JSQP-flow|OHOL|WFQ-prio|FIFO|late|flow",
+     "4pc.RR-flow|LQF|WFQ-pdb|FIFO|late|none"
+    ],
+    "switches": 6,
+    "lost_at_switch": 1419
+   },
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2d/ppo_s0_shield.zip": {
+    "whole": {
+     "voice": 0.000555592595061893,
+     "gaming": 18.45375680414475,
+     "gaming_heavy": NaN,
+     "be_mbps": 3.1679786666666665,
+     "be_share_median": 0.13336773074366715,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.7328836884779174,
+     "score": -18.161158921348644
+    },
+    "settled": {
+     "voice": 0.0006945023196377476,
+     "gaming": 20.875401046844157,
+     "gaming_heavy": NaN,
+     "be_mbps": 2.8891633333333333,
+     "be_share_median": 0.13335682206144422,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.6676513588752478,
+     "score": -20.6090350056137
+    },
+    "configs": [
+     "1pc|-|WFQ-pdb|FIFO|late|none",
+     "1pc|-|WFQ-prio|FIFO|late|none",
+     "1pf|OHOL|WFQ-pdb|FIFO|late|none"
+    ],
+    "switches": 2,
+    "lost_at_switch": 598
+   },
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2d/ppo_s0_shield_reset.zip": {
+    "whole": {
+     "voice": 0.000555592595061893,
+     "gaming": 18.595982691338588,
+     "gaming_heavy": NaN,
+     "be_mbps": 3.1680826666666664,
+     "be_share_median": 0.1331879653947996,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.7329077479529397,
+     "score": -18.303375184752475
+    },
+    "settled": {
+     "voice": 0.0006945023196377476,
+     "gaming": 21.036290911489374,
+     "gaming_heavy": NaN,
+     "be_mbps": 2.8892933333333333,
+     "be_share_median": 0.13317580161819373,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.6676814003324588,
+     "score": -20.76991285367603
+    },
+    "configs": [
+     "1pc|-|WFQ-pdb|FIFO|late|none",
+     "1pc|-|WFQ-prio|FIFO|late|none",
+     "1pf|OHOL|WFQ-pdb|FIFO|late|none"
+    ],
+    "switches": 2,
+    "lost_at_switch": 592
+   },
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2d/ppo_s0_shield_nominal.zip": {
+    "whole": {
+     "voice": 0.0,
+     "gaming": 17.988763530200615,
+     "gaming_heavy": NaN,
+     "be_mbps": 3.152933333333333,
+     "be_share_median": 0.13332203904987433,
+     "fail": false,
+     "sender_late_frac": 1.4403286253791664e-06,
+     "be_frac": 0.7294030844246978,
+     "score": -17.697002296430735
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 20.34938777048578,
+     "gaming_heavy": NaN,
+     "be_mbps": 2.87417,
+     "be_share_median": 0.13330831901576784,
+     "fail": false,
+     "sender_late_frac": 1.7302385133790693e-06,
+     "be_frac": 0.6641865774769181,
+     "score": -20.083713139495014
+    },
+    "configs": [
+     "1pc|-|WFQ-pdb|FIFO|late|none",
+     "1pc|-|WFQ-prio|FIFO|late|none",
+     "1pf|OHOL|WFQ-pdb|FIFO|late|none"
+    ],
+    "switches": 2,
+    "lost_at_switch": 591
+   },
+   "fixed:1pc|-|SP|FIFO|tail|none": {
+    "whole": {
+     "voice": 0.0,
+     "gaming": 3.88216283302306,
+     "gaming_heavy": NaN,
+     "be_mbps": 1.6546746666666667,
+     "be_share_median": 0.0,
+     "fail": true,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.3827942674290847,
+     "score": -23.729045126051425
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 4.391610170689306,
+     "gaming_heavy": NaN,
+     "be_mbps": 0.9924199999999999,
+     "be_share_median": 0.0,
+     "fail": true,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.2293364843484008,
+     "score": -24.299875576949944
+    },
+    "configs": [
+     "1pc|-|SP|FIFO|tail|none"
+    ],
+    "switches": 0,
+    "lost_at_switch": 0
+   },
+   "fixed:1pf|OHOL|WFQ-pdb|FIFO|late|none": {
+    "whole": {
+     "voice": 0.0,
+     "gaming": 18.804844426119587,
+     "gaming_heavy": NaN,
+     "be_mbps": 3.1629519999999998,
+     "be_share_median": 0.13332030154907099,
+     "fail": false,
+     "sender_late_frac": 1.4398267600442315e-06,
+     "be_frac": 0.7317208138518417,
+     "score": -18.51215610057885
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 21.272561093391502,
+     "gaming_heavy": NaN,
+     "be_mbps": 2.8829233333333333,
+     "be_share_median": 0.13330512414111986,
+     "fail": false,
+     "sender_late_frac": 1.729774610368269e-06,
+     "be_frac": 0.6662093689291222,
+     "score": -21.006077345819854
+    },
+    "configs": [
+     "1pf|OHOL|WFQ-pdb|FIFO|late|none"
+    ],
+    "switches": 0,
+    "lost_at_switch": 0
+   },
+   "fixed:1q|-|-|FIFO|tail|none": {
+    "whole": {
+     "voice": 3.3635575705047005,
+     "gaming": 29.333308344890487,
+     "gaming_heavy": NaN,
+     "be_mbps": 4.322621333333334,
+     "be_share_median": NaN,
+     "fail": true,
+     "sender_late_frac": 0.0,
+     "be_frac": 1.0,
+     "score": -52.29686591539519
+    },
+    "settled": {
+     "voice": 3.6301636247465066,
+     "gaming": 31.881634056827338,
+     "gaming_heavy": NaN,
+     "be_mbps": 4.327353333333334,
+     "be_share_median": NaN,
+     "fail": true,
+     "sender_late_frac": 0.0,
+     "be_frac": 1.0,
+     "score": -55.11179768157385
+    },
+    "configs": [
+     "1q|-|-|FIFO|tail|none"
+    ],
+    "switches": 0,
+    "lost_at_switch": 0
+   }
+  },
+  {
+   "period": 9,
+   "mix": [
+    10,
+    8,
+    0.85,
+    4
+   ],
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2c/ppo_s0_shield.zip": {
+    "whole": {
+     "voice": 0.0,
+     "gaming": 0.3441432841819689,
+     "gaming_heavy": 69.01163736979167,
+     "be_mbps": 3.589941333333333,
+     "be_share_median": 0.17503769235177138,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.9977550607482488,
+     "score": 0.05495874011733065
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 0.003482955287561496,
+     "gaming_heavy": 73.63448085828823,
+     "be_mbps": 3.59385,
+     "be_share_median": 0.17807812241946586,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.9973783266989766,
+     "score": 0.39546837539202917
+    },
+    "configs": [
+     "1pc|-|WFQ-gbr|FIFO|late|none",
+     "4pc.JSQP-pkt|OHOL|WFQ-pdb|FIFO|late|none",
+     "4pc.RR-flow|LQF|WFQ-gbr|FIFO|tail|flow",
+     "4pc.RR-flow|OHOL|WFQ-gbr|FIFO|late|flow",
+     "4pc.RR-flow|OHOL|WFQ-prio|FIFO|late|flow"
+    ],
+    "switches": 7,
+    "lost_at_switch": 1
+   },
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2c_off065/ppo_s0_shield.zip": {
+    "whole": {
+     "voice": 0.0,
+     "gaming": 0.030502793697046254,
+     "gaming_heavy": 64.89827473958333,
+     "be_mbps": 3.5136746666666663,
+     "be_share_median": 0.13499196127382476,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.9765582094441607,
+     "score": 0.3601204900806181
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 0.0370063999303409,
+     "gaming_heavy": 69.12793436619468,
+     "be_mbps": 3.49843,
+     "be_share_median": 0.1349612019527566,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.9708970211537767,
+     "score": 0.35135240853116984
+    },
+    "configs": [
+     "4pc.JSQB-flow|RR|WFQ-pdb|FIFO|late|none",
+     "4pc.JSQB-pkt|OHOL|WFQ-gbr|FIFO|late|flow",
+     "4pc.JSQB-pkt|OHOL|WFQ-gbr|FIFO|late|none",
+     "4pc.JSQP-flow|OHOL|WFQ-gbr|FIFO|late|flow",
+     "4pc.JSQP-flow|OHOL|WFQ-pdb|FIFO|late|flow",
+     "4pc.JSQP-flow|OHOL|WFQ-pdb|FIFO|late|none"
+    ],
+    "switches": 6,
+    "lost_at_switch": 572
+   },
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2d/ppo_s0_shield.zip": {
+    "whole": {
+     "voice": 0.0006667111140742716,
+     "gaming": 0.01650739423604856,
+     "gaming_heavy": 64.769287109375,
+     "be_mbps": 3.394941333333333,
+     "be_share_median": 0.0569202150124275,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.94355856593666,
+     "score": 0.3602493210245412
+    },
+    "settled": {
+     "voice": 0.0008334027835652971,
+     "gaming": 0.0200269929034786,
+     "gaming_heavy": 70.19679475213994,
+     "be_mbps": 3.372546666666667,
+     "be_share_median": 0.056889069992655784,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.9359614205139922,
+     "score": 0.353524172518553
+    },
+    "configs": [
+     "1pc|-|WFQ-gbr|FIFO|late|none",
+     "1pc|-|WFQ-pdb|FIFO|late|none",
+     "1pf|OHOL|WFQ-gbr|FIFO|late|flow",
+     "1pf|OHOL|WFQ-gbr|FIFO|late|none",
+     "1pf|OHOL|WFQ-gbr|FIFO|tail|flow"
+    ],
+    "switches": 4,
+    "lost_at_switch": 605
+   },
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2d/ppo_s0_shield_reset.zip": {
+    "whole": {
+     "voice": 0.0006667111140742716,
+     "gaming": 0.020454814596842782,
+     "gaming_heavy": 64.80387369791667,
+     "be_mbps": 3.397472,
+     "be_share_median": 0.05713284411991227,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.9442619160026593,
+     "score": 0.3565832406901467
+    },
+    "settled": {
+     "voice": 0.0008334027835652971,
+     "gaming": 0.02481605642387566,
+     "gaming_heavy": 70.22079411215701,
+     "be_mbps": 3.3756666666666666,
+     "be_share_median": 0.05690794575019132,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.9368272942647891,
+     "score": 0.3490814584984747
+    },
+    "configs": [
+     "1pc|-|WFQ-gbr|FIFO|late|none",
+     "1pc|-|WFQ-pdb|FIFO|late|none",
+     "1pf|OHOL|WFQ-gbr|FIFO|late|flow",
+     "1pf|OHOL|WFQ-gbr|FIFO|late|none",
+     "1pf|OHOL|WFQ-gbr|FIFO|tail|flow"
+    ],
+    "switches": 4,
+    "lost_at_switch": 612
+   },
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2d/ppo_s0_shield_nominal.zip": {
+    "whole": {
+     "voice": 0.0006667111140742716,
+     "gaming": 0.014713112253869369,
+     "gaming_heavy": 64.75138346354167,
+     "be_mbps": 3.3931386666666667,
+     "be_share_median": 0.05706503198323303,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.9430575494512906,
+     "score": 0.3618431964125726
+    },
+    "settled": {
+     "voice": 0.0008334027835652971,
+     "gaming": 0.016544037615917107,
+     "gaming_heavy": 70.1839062069456,
+     "be_mbps": 3.3737166666666667,
+     "be_share_median": 0.05693443337727792,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.936286123170541,
+     "score": 0.357137008868734
+    },
+    "configs": [
+     "1pc|-|WFQ-gbr|FIFO|late|none",
+     "1pc|-|WFQ-pdb|FIFO|late|none",
+     "1pf|OHOL|WFQ-gbr|FIFO|late|flow",
+     "1pf|OHOL|WFQ-gbr|FIFO|late|none",
+     "1pf|OHOL|WFQ-gbr|FIFO|tail|flow"
+    ],
+    "switches": 3,
+    "lost_at_switch": 608
+   },
+   "fixed:1pc|-|SP|FIFO|tail|none": {
+    "whole": {
+     "voice": 0.0,
+     "gaming": 0.001435425585743353,
+     "gaming_heavy": 9.163411458333334,
+     "be_mbps": 1.226056,
+     "be_share_median": 0.0,
+     "fail": true,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.3407586545780381,
+     "score": -19.86513196375453
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 0.000435369410945187,
+     "gaming_heavy": 9.746851195079243,
+     "be_mbps": 0.6729233333333334,
+     "be_share_median": 0.0,
+     "fail": true,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.18675213161281012,
+     "score": -19.92573451676582
+    },
+    "configs": [
+     "1pc|-|SP|FIFO|tail|none"
+    ],
+    "switches": 0,
+    "lost_at_switch": 0
+   },
+   "fixed:1pf|OHOL|WFQ-pdb|FIFO|late|none": {
+    "whole": {
+     "voice": 0.0,
+     "gaming": 0.03983306000437805,
+     "gaming_heavy": 31.123860677083332,
+     "be_mbps": 2.9137333333333335,
+     "be_share_median": 0.13465002219719985,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.8098160691402749,
+     "score": 0.284093367651732
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 0.04701989638208019,
+     "gaming_heavy": 32.75601539514502,
+     "be_mbps": 2.7510166666666667,
+     "be_share_median": 0.13463666815182895,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.7634721537406949,
+     "score": 0.25836896511419777
+    },
+    "configs": [
+     "1pf|OHOL|WFQ-pdb|FIFO|late|none"
+    ],
+    "switches": 0,
+    "lost_at_switch": 0
+   },
+   "fixed:1q|-|-|FIFO|tail|none": {
+    "whole": {
+     "voice": 37.04913660910727,
+     "gaming": 62.48838202416539,
+     "gaming_heavy": 59.129231770833336,
+     "be_mbps": 3.587757333333333,
+     "be_share_median": NaN,
+     "fail": true,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.997148060006359,
+     "score": -119.13865940927012
+    },
+    "settled": {
+     "voice": 46.233019418284854,
+     "gaming": 72.8490574252253,
+     "gaming_heavy": 64.55738958072229,
+     "be_mbps": 3.59047,
+     "be_share_median": NaN,
+     "fail": true,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.9964402968022801,
+     "score": -138.68350072478924
+    },
+    "configs": [
+     "1q|-|-|FIFO|tail|none"
+    ],
+    "switches": 0,
+    "lost_at_switch": 0
+   }
+  },
+  {
+   "period": 10,
+   "mix": [
+    8,
+    2,
+    0.25,
+    null
+   ],
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2c/ppo_s0_shield.zip": {
+    "whole": {
+     "voice": 0.001666777785185679,
+     "gaming": 7.2478811038093856,
+     "gaming_heavy": NaN,
+     "be_mbps": 13.54288,
+     "be_share_median": 0.7327786570440716,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.898819014487952,
+     "score": -6.89002027579939
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 6.876434429518353,
+     "gaming_heavy": NaN,
+     "be_mbps": 13.426876666666665,
+     "be_share_median": 0.73205765441892,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.8897066002032952,
+     "score": -6.520551789437035
+    },
+    "configs": [
+     "4pc.JSQB-pkt|RR|WFQ-pdb|FIFO|tail|none",
+     "4pc.RR-flow|LQF|WFQ-pdb|FIFO|tail|flow",
+     "4pc.RR-flow|LQF|WFQ-prio|FIFO|tail|flow",
+     "4pc.RR-flow|OHOL|WFQ-gbr|FIFO|late|flow",
+     "4pc.RR-flow|OHOL|WFQ-pdb|FIFO|tail|flow"
+    ],
+    "switches": 8,
+    "lost_at_switch": 3488
+   },
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2c_off065/ppo_s0_shield.zip": {
+    "whole": {
+     "voice": 0.0,
+     "gaming": 15.426622062965265,
+     "gaming_heavy": NaN,
+     "be_mbps": 13.97552,
+     "be_share_median": 0.7442749002201094,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.9275326306780141,
+     "score": -15.05560901069406
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 15.958881024603977,
+     "gaming_heavy": NaN,
+     "be_mbps": 13.92872,
+     "be_share_median": 0.7455179894680115,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.92296030000402,
+     "score": -15.58969690460237
+    },
+    "configs": [
+     "1pc|-|WFQ-pdb|FIFO|late|flow",
+     "1pc|-|WFQ-prio|FIFO|late|flow",
+     "4pc.JSQP-flow|OHOL|WFQ-pdb|FIFO|late|flow"
+    ],
+    "switches": 6,
+    "lost_at_switch": 2340
+   },
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2d/ppo_s0_shield.zip": {
+    "whole": {
+     "voice": 0.0,
+     "gaming": 8.217086038424414,
+     "gaming_heavy": NaN,
+     "be_mbps": 13.303472000000001,
+     "be_share_median": 0.727929416063725,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.8829298932212398,
+     "score": -7.863914081135918
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 0.0,
+     "gaming_heavy": NaN,
+     "be_mbps": 13.054860000000001,
+     "be_share_median": 0.7210288527807293,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.8650556190454313,
+     "score": 0.3460222476181725
+    },
+    "configs": [
+     "1pf|OHOL|WFQ-gbr|FIFO|tail|flow",
+     "4pc.RR-pkt|RR|WFQ-pdb|FIFO|tail|none"
+    ],
+    "switches": 1,
+    "lost_at_switch": 244
+   },
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2d/ppo_s0_shield_reset.zip": {
+    "whole": {
+     "voice": 0.001666777785185679,
+     "gaming": 4.262915019370876,
+     "gaming_heavy": NaN,
+     "be_mbps": 13.250952,
+     "be_share_median": 0.7247934185767523,
+     "fail": false,
+     "sender_late_frac": 1.5351715477446027e-06,
+     "be_frac": 0.8794442258712443,
+     "score": -3.912804106807564
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 0.0,
+     "gaming_heavy": NaN,
+     "be_mbps": 13.055856666666667,
+     "be_share_median": 0.7204626385862567,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.8651216612780034,
+     "score": 0.34604866451120136
+    },
+    "configs": [
+     "1pf|OHOL|WFQ-gbr|FIFO|tail|flow",
+     "4pc.RR-pkt|RR|WFQ-pdb|FIFO|tail|none"
+    ],
+    "switches": 1,
+    "lost_at_switch": 341
+   },
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2d/ppo_s0_shield_nominal.zip": {
+    "whole": {
+     "voice": 0.0,
+     "gaming": 0.013883563183434925,
+     "gaming_heavy": NaN,
+     "be_mbps": 13.163037333333335,
+     "be_share_median": 0.7220976938601793,
+     "fail": false,
+     "sender_late_frac": 1.536258779718926e-06,
+     "be_frac": 0.8736094718121099,
+     "score": 0.3355602255414091
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 0.0,
+     "gaming_heavy": NaN,
+     "be_mbps": 13.035013333333332,
+     "be_share_median": 0.7207534593555245,
+     "fail": false,
+     "sender_late_frac": 1.917861814220562e-06,
+     "be_frac": 0.8637405171968231,
+     "score": 0.3454962068787293
+    },
+    "configs": [
+     "1pf|OHOL|WFQ-gbr|FIFO|tail|flow",
+     "4pc.RR-pkt|RR|WFQ-pdb|FIFO|tail|none"
+    ],
+    "switches": 0,
+    "lost_at_switch": 0
+   },
+   "fixed:1pc|-|SP|FIFO|tail|none": {
+    "whole": {
+     "voice": 0.0,
+     "gaming": 0.0,
+     "gaming_heavy": NaN,
+     "be_mbps": 13.158287999999999,
+     "be_share_median": 0.7215808656398519,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.873294266249767,
+     "score": 0.34931770649990684
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 0.0,
+     "gaming_heavy": NaN,
+     "be_mbps": 13.055293333333333,
+     "be_share_median": 0.7211196715845343,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.8650843330595931,
+     "score": 0.34603373322383724
+    },
+    "configs": [
+     "1pc|-|SP|FIFO|tail|none"
+    ],
+    "switches": 0,
+    "lost_at_switch": 0
+   },
+   "fixed:1pf|OHOL|WFQ-pdb|FIFO|late|none": {
+    "whole": {
+     "voice": 0.0,
+     "gaming": 0.0,
+     "gaming_heavy": NaN,
+     "be_mbps": 13.148719999999999,
+     "be_share_median": 0.7212357152902973,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.8726592535840253,
+     "score": 0.34906370143361015
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 0.0,
+     "gaming_heavy": NaN,
+     "be_mbps": 13.046409999999998,
+     "be_share_median": 0.7216731282105981,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.8644956957692772,
+     "score": 0.3457982783077109
+    },
+    "configs": [
+     "1pf|OHOL|WFQ-pdb|FIFO|late|none"
+    ],
+    "switches": 0,
+    "lost_at_switch": 0
+   },
+   "fixed:1q|-|-|FIFO|tail|none": {
+    "whole": {
+     "voice": 25.39835989065938,
+     "gaming": 30.061219902418383,
+     "gaming_heavy": NaN,
+     "be_mbps": 13.949104,
+     "be_share_median": NaN,
+     "fail": true,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.9257794435356401,
+     "score": -75.0892680156635
+    },
+    "settled": {
+     "voice": 11.57804817068089,
+     "gaming": 16.305551543165294,
+     "gaming_heavy": NaN,
+     "be_mbps": 13.873426666666665,
+     "be_share_median": NaN,
+     "fail": true,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.9192963917969804,
+     "score": -47.51588115712739
+    },
+    "configs": [
+     "1q|-|-|FIFO|tail|none"
+    ],
+    "switches": 0,
+    "lost_at_switch": 0
+   }
+  },
+  {
+   "period": 11,
+   "mix": [
+    4,
+    8,
+    0.9,
+    null
+   ],
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2c/ppo_s0_shield.zip": {
+    "whole": {
+     "voice": 0.0,
+     "gaming": 8.594335259067122,
+     "gaming_heavy": NaN,
+     "be_mbps": 2.390405333333333,
+     "be_share_median": 0.0951235122344316,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.7212836954361447,
+     "score": -8.305821780892664
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 9.14947549380767,
+     "gaming_heavy": NaN,
+     "be_mbps": 2.1949633333333334,
+     "be_share_median": 0.09510126561378207,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.6620787912059185,
+     "score": -8.884643977325302
+    },
+    "configs": [
+     "1pc|-|WFQ-gbr|FIFO|late|none",
+     "4pc.JSQB-pkt|RR|WFQ-pdb|FIFO|tail|none",
+     "4pc.JSQP-pkt|OHOL|WFQ-gbr|FIFO|late|class",
+     "4pc.JSQP-pkt|OHOL|WFQ-gbr|FIFO|late|none",
+     "4pc.RR-flow|LQF|WFQ-prio|FIFO|tail|flow"
+    ],
+    "switches": 5,
+    "lost_at_switch": 1415
+   },
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2c_off065/ppo_s0_shield.zip": {
+    "whole": {
+     "voice": 0.001666777785185679,
+     "gaming": 8.523412630032377,
+     "gaming_heavy": NaN,
+     "be_mbps": 2.3821893333333333,
+     "be_share_median": 0.09505742875672099,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.7188045900061716,
+     "score": -8.237557571815094
+    },
+    "settled": {
+     "voice": 0.002083506958913243,
+     "gaming": 9.22994947900221,
+     "gaming_heavy": NaN,
+     "be_mbps": 2.193446666666667,
+     "be_share_median": 0.09502175463229362,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.6616213107468695,
+     "score": -8.967384461662375
+    },
+    "configs": [
+     "1pc|-|WFQ-pdb|FIFO|late|flow",
+     "1pc|-|WFQ-prio|FIFO|late|flow",
+     "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|late|none",
+     "4pc.JSQB-pkt|OHOL|WFQ-gbr|FIFO|late|none",
+     "4pc.JSQP-flow|OHOL|WFQ-gbr|FIFO|late|flow"
+    ],
+    "switches": 6,
+    "lost_at_switch": 2241
+   },
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2d/ppo_s0_shield.zip": {
+    "whole": {
+     "voice": 0.0,
+     "gaming": 8.228113294818657,
+     "gaming_heavy": NaN,
+     "be_mbps": 2.3958826666666666,
+     "be_share_median": 0.09513194409128016,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.7229364323894601,
+     "score": -7.938938721862873
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 9.146186366347402,
+     "gaming_heavy": NaN,
+     "be_mbps": 2.1878566666666663,
+     "be_share_median": 0.09511298010471204,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.6599351684835176,
+     "score": -8.882212298953995
+    },
+    "configs": [
+     "1pc|-|WFQ-gbr|FIFO|late|none",
+     "1pf|OHOL|WFQ-gbr|FIFO|late|none",
+     "4pc.RR-pkt|RR|WFQ-pdb|FIFO|tail|none"
+    ],
+    "switches": 2,
+    "lost_at_switch": 0
+   },
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2d/ppo_s0_shield_reset.zip": {
+    "whole": {
+     "voice": 0.0,
+     "gaming": 8.270920815156764,
+     "gaming_heavy": NaN,
+     "be_mbps": 2.396264,
+     "be_share_median": 0.09501961234250214,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.7230514963545643,
+     "score": -7.981700216614938
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 9.203197908992037,
+     "gaming_heavy": NaN,
+     "be_mbps": 2.18842,
+     "be_share_median": 0.09495342797456055,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.6601050897968787,
+     "score": -8.939155873073284
+    },
+    "configs": [
+     "1pc|-|WFQ-gbr|FIFO|late|none",
+     "1pf|OHOL|WFQ-gbr|FIFO|late|none",
+     "4pc.RR-pkt|RR|WFQ-pdb|FIFO|tail|none"
+    ],
+    "switches": 2,
+    "lost_at_switch": 7
+   },
+   "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2d/ppo_s0_shield_nominal.zip": {
+    "whole": {
+     "voice": 0.0,
+     "gaming": 8.209067576024161,
+     "gaming_heavy": NaN,
+     "be_mbps": 2.3946346666666667,
+     "be_share_median": 0.09512659858115736,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.7225598594127554,
+     "score": -7.920043632259059
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 9.144212889871241,
+     "gaming_heavy": NaN,
+     "be_mbps": 2.1879866666666667,
+     "be_share_median": 0.09510372448971245,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.6599743810942933,
+     "score": -8.880223137433523
+    },
+    "configs": [
+     "1pc|-|WFQ-gbr|FIFO|late|none",
+     "1pf|OHOL|WFQ-gbr|FIFO|late|none",
+     "4pc.RR-pkt|RR|WFQ-pdb|FIFO|tail|none"
+    ],
+    "switches": 2,
+    "lost_at_switch": 0
+   },
+   "fixed:1pc|-|SP|FIFO|tail|none": {
+    "whole": {
+     "voice": 0.0,
+     "gaming": 2.846881490282149,
+     "gaming_heavy": NaN,
+     "be_mbps": 1.3762666666666665,
+     "be_share_median": 0.022983125869649013,
+     "fail": true,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.41527631042165714,
+     "score": -22.68077096611349
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 3.0735799740378207,
+     "gaming_heavy": NaN,
+     "be_mbps": 0.9660299999999998,
+     "be_share_median": 0.012042742169700279,
+     "fail": true,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.2913889106736727,
+     "score": -22.95702440976835
+    },
+    "configs": [
+     "1pc|-|SP|FIFO|tail|none"
+    ],
+    "switches": 0,
+    "lost_at_switch": 0
+   },
+   "fixed:1pf|OHOL|WFQ-pdb|FIFO|late|none": {
+    "whole": {
+     "voice": 0.0,
+     "gaming": 12.48619185387399,
+     "gaming_heavy": NaN,
+     "be_mbps": 2.894562666666667,
+     "be_share_median": 0.13988635508014152,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.8734087176644107,
+     "score": -12.136828366808226
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 14.002692699014139,
+     "gaming_heavy": NaN,
+     "be_mbps": 2.798293333333334,
+     "be_share_median": 0.13985535552517286,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 0.8440645178155962,
+     "score": -13.6650668918879
+    },
+    "configs": [
+     "1pf|OHOL|WFQ-pdb|FIFO|late|none"
+    ],
+    "switches": 0,
+    "lost_at_switch": 0
+   },
+   "fixed:1q|-|-|FIFO|tail|none": {
+    "whole": {
+     "voice": 0.4566971131408761,
+     "gaming": 22.43494980092689,
+     "gaming_heavy": NaN,
+     "be_mbps": 3.3140986666666667,
+     "be_share_median": NaN,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 1.0,
+     "score": -22.49164691406777
+    },
+    "settled": {
+     "voice": 0.0,
+     "gaming": 22.863602076974352,
+     "gaming_heavy": NaN,
+     "be_mbps": 3.31526,
+     "be_share_median": NaN,
+     "fail": false,
+     "sender_late_frac": 0.0,
+     "be_frac": 1.0,
+     "score": -22.463602076974354
+    },
+    "configs": [
+     "1q|-|-|FIFO|tail|none"
+    ],
+    "switches": 0,
+    "lost_at_switch": 0
+   }
+  }
+ ],
+ "totals": {
+  "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2c/ppo_s0_shield.zip": {
+   "voice": 0.0019048888973550618,
+   "gaming": 9.28793931784458,
+   "gaming_heavy": 49.00877923054205,
+   "be_mbps": 5.665206444444444,
+   "be_share_median": 0.27576571146789247,
+   "fail": false,
+   "sender_late_frac": 0.0,
+   "be_frac": 0.8155583964919518,
+   "score": -8.963620848145155
+  },
+  "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2c_off065/ppo_s0_shield.zip": {
+   "voice": 0.0008730740779544033,
+   "gaming": 9.644623382552842,
+   "gaming_heavy": 54.027169973420676,
+   "be_mbps": 5.788992444444444,
+   "be_share_median": 0.2683084530982666,
+   "fail": false,
+   "sender_late_frac": 3.8196134092876194e-07,
+   "be_frac": 0.8333785258479003,
+   "score": -9.312145046291636
+  },
+  "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2d/ppo_s0_shield.zip": {
+   "voice": 0.0007143333365081482,
+   "gaming": 8.67059592616036,
+   "gaming_heavy": 52.59859854484925,
+   "be_mbps": 5.648846666666667,
+   "be_share_median": 0.262665348027037,
+   "fail": false,
+   "sender_late_frac": 1.2722172061524933e-07,
+   "be_frac": 0.8132032565226939,
+   "score": -8.34602895688779
+  },
+  "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2d/ppo_s0_shield_reset.zip": {
+   "voice": 0.0010318148194006585,
+   "gaming": 9.113945066461902,
+   "gaming_heavy": 52.6756517303407,
+   "be_mbps": 5.645836444444445,
+   "be_share_median": 0.2641545130902627,
+   "fail": false,
+   "sender_late_frac": 3.816350108905911e-07,
+   "be_frac": 0.8127699074412941,
+   "score": -8.789868918304785
+  },
+  "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2d/ppo_s0_shield_nominal.zip": {
+   "voice": 0.0008730740779544033,
+   "gaming": 8.336636540037977,
+   "gaming_heavy": 53.088033935618974,
+   "be_mbps": 5.634191333333333,
+   "be_share_median": 0.264344675412516,
+   "fail": false,
+   "sender_late_frac": 5.090535815800998e-07,
+   "be_frac": 0.8110934869546123,
+   "score": -8.013072219334088
+  },
+  "fixed:1pc|-|SP|FIFO|tail|none": {
+   "voice": 0.0,
+   "gaming": 3.913583961980264,
+   "gaming_heavy": 6.174457003248584,
+   "be_mbps": 4.859119777777779,
+   "be_share_median": 0.21004018388558682,
+   "fail": false,
+   "sender_late_frac": 0.0,
+   "be_frac": 0.6995148320169281,
+   "score": -3.6337780291734925
+  },
+  "fixed:1pf|OHOL|WFQ-pdb|FIFO|late|none": {
+   "voice": 7.937037072312758e-05,
+   "gaming": 10.595282813294455,
+   "gaming_heavy": 23.561092168496792,
+   "be_mbps": 5.6814131111111115,
+   "be_share_median": 0.2661516589043122,
+   "fail": false,
+   "sender_late_frac": 3.78224744168783e-07,
+   "be_frac": 0.8178914947133076,
+   "score": -10.268205585779857
+  },
+  "fixed:1q|-|-|FIFO|tail|none": {
+   "voice": 23.28472691830249,
+   "gaming": 35.490282346349005,
+   "gaming_heavy": 51.03793594114962,
+   "be_mbps": 6.494730666666666,
+   "be_share_median": NaN,
+   "fail": true,
+   "sender_late_frac": 1.0286621271806994e-06,
+   "be_frac": 0.9349760119241697,
+   "score": -78.40101885988182
+  }
+ },
+ "validity": {
+  "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2c/ppo_s0_shield.zip": {
+   "hidden_socket_drops": 46,
+   "meter_done": true,
+   "baseline_spread_ms": 40.5014725,
+   "sender_late_frac": 0.0,
+   "ue_rcvbuf_errors": 0,
+   "switches": 59,
+   "reinstalls": 59
+  },
+  "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2c_off065/ppo_s0_shield.zip": {
+   "hidden_socket_drops": 45,
+   "meter_done": true,
+   "baseline_spread_ms": 81.741665,
+   "sender_late_frac": 3.8196134092876194e-07,
+   "ue_rcvbuf_errors": 0,
+   "switches": 60,
+   "reinstalls": 60
+  },
+  "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2d/ppo_s0_shield.zip": {
+   "hidden_socket_drops": 23,
+   "meter_done": true,
+   "baseline_spread_ms": 75.399462,
+   "sender_late_frac": 1.2722172061524933e-07,
+   "ue_rcvbuf_errors": 0,
+   "switches": 27,
+   "reinstalls": 29
+  },
+  "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2d/ppo_s0_shield_reset.zip": {
+   "hidden_socket_drops": 38,
+   "meter_done": true,
+   "baseline_spread_ms": 154.24446899999998,
+   "sender_late_frac": 3.816350108905911e-07,
+   "ue_rcvbuf_errors": 0,
+   "switches": 29,
+   "reinstalls": 32
+  },
+  "agent:/home/g6/Aly/open5gs-k8s-pcf/results/pktsched/phase2d/ppo_s0_shield_nominal.zip": {
+   "hidden_socket_drops": 10,
+   "meter_done": true,
+   "baseline_spread_ms": 33.400985,
+   "sender_late_frac": 5.090535815800998e-07,
+   "ue_rcvbuf_errors": 0,
+   "switches": 25,
+   "reinstalls": 32
+  },
+  "fixed:1pc|-|SP|FIFO|tail|none": {
+   "hidden_socket_drops": 0,
+   "meter_done": true,
+   "baseline_spread_ms": 13.912035000000003,
+   "sender_late_frac": 0.0,
+   "ue_rcvbuf_errors": 0,
+   "switches": 0,
+   "reinstalls": 0
+  },
+  "fixed:1pf|OHOL|WFQ-pdb|FIFO|late|none": {
+   "hidden_socket_drops": 3,
+   "meter_done": true,
+   "baseline_spread_ms": 70.3093735,
+   "sender_late_frac": 3.78224744168783e-07,
+   "ue_rcvbuf_errors": 0,
+   "switches": 0,
+   "reinstalls": 4
+  },
+  "fixed:1q|-|-|FIFO|tail|none": {
+   "hidden_socket_drops": 0,
+   "meter_done": true,
+   "baseline_spread_ms": 696.48923,
+   "sender_late_frac": 1.0286621271806994e-06,
+   "ue_rcvbuf_errors": 0,
+   "switches": 0,
+   "reinstalls": 0
+  }
+ }
+}

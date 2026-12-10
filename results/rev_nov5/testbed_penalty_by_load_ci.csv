@@ -1,0 +1,101 @@
+distribution,arm,rho,n_windows,mean,ci_lo,ci_hi
+balanced,fixed,0.6,22,0.00,0.00,0.00
+balanced,fixed,0.8,22,34.61,19.05,53.62
+balanced,fixed,1.0,22,88.93,72.69,105.09
+balanced,fixed,1.2,22,111.53,96.93,122.08
+balanced,fixed,1.4,22,136.78,135.01,138.42
+balanced,rule,0.6,22,0.01,0.00,0.01
+balanced,rule,0.8,22,22.93,10.01,38.76
+balanced,rule,1.0,22,59.75,53.11,69.18
+balanced,rule,1.2,22,99.25,85.14,113.27
+balanced,rule,1.4,22,127.22,119.88,132.74
+balanced,DQN RL-PCF,0.6,22,0.09,0.04,0.12
+balanced,DQN RL-PCF,0.8,22,17.07,10.73,23.53
+balanced,DQN RL-PCF,1.0,22,52.78,39.44,69.92
+balanced,DQN RL-PCF,1.2,22,82.95,76.41,86.61
+balanced,DQN RL-PCF,1.4,22,102.97,96.06,111.43
+balanced,DQN RL-UPF,0.6,22,0.10,0.03,0.17
+balanced,DQN RL-UPF,0.8,22,14.22,10.67,17.22
+balanced,DQN RL-UPF,1.0,22,32.11,24.57,41.46
+balanced,DQN RL-UPF,1.2,22,60.94,53.31,65.43
+balanced,DQN RL-UPF,1.4,22,83.55,80.09,87.53
+gaming-heavy,fixed,0.6,22,0.00,0.00,0.00
+gaming-heavy,fixed,0.8,22,0.00,0.00,0.01
+gaming-heavy,fixed,1.0,22,52.02,40.05,58.78
+gaming-heavy,fixed,1.2,22,103.39,95.31,109.10
+gaming-heavy,fixed,1.4,22,119.06,115.89,121.79
+gaming-heavy,rule,0.6,22,0.00,0.00,0.00
+gaming-heavy,rule,0.8,22,0.01,0.00,0.01
+gaming-heavy,rule,1.0,22,52.86,41.12,59.61
+gaming-heavy,rule,1.2,22,109.56,104.50,112.39
+gaming-heavy,rule,1.4,22,118.06,115.09,120.53
+gaming-heavy,DQN RL-PCF,0.6,22,0.00,0.00,0.01
+gaming-heavy,DQN RL-PCF,0.8,22,9.77,0.11,23.09
+gaming-heavy,DQN RL-PCF,1.0,22,49.19,33.76,64.30
+gaming-heavy,DQN RL-PCF,1.2,22,110.18,91.41,121.65
+gaming-heavy,DQN RL-PCF,1.4,22,146.22,132.40,159.43
+gaming-heavy,DQN RL-UPF,0.6,22,0.01,0.00,0.02
+gaming-heavy,DQN RL-UPF,0.8,22,7.91,4.77,11.60
+gaming-heavy,DQN RL-UPF,1.0,22,30.72,21.44,41.05
+gaming-heavy,DQN RL-UPF,1.2,22,77.79,59.96,87.47
+gaming-heavy,DQN RL-UPF,1.4,22,114.35,96.08,126.58
+video-heavy,fixed,0.6,22,0.01,0.00,0.01
+video-heavy,fixed,0.8,22,0.15,0.08,0.23
+video-heavy,fixed,1.0,22,42.69,33.71,51.97
+video-heavy,fixed,1.2,22,63.54,62.56,64.39
+video-heavy,fixed,1.4,22,70.62,69.69,71.62
+video-heavy,rule,0.6,22,0.01,0.01,0.02
+video-heavy,rule,0.8,22,0.14,0.08,0.22
+video-heavy,rule,1.0,22,42.65,33.69,51.96
+video-heavy,rule,1.2,22,63.40,62.41,64.27
+video-heavy,rule,1.4,22,70.41,69.45,71.43
+video-heavy,DQN RL-PCF,0.6,22,0.01,0.00,0.01
+video-heavy,DQN RL-PCF,0.8,22,18.99,6.03,34.67
+video-heavy,DQN RL-PCF,1.0,22,54.12,38.96,67.38
+video-heavy,DQN RL-PCF,1.2,22,103.55,97.73,110.67
+video-heavy,DQN RL-PCF,1.4,22,120.99,113.53,127.55
+video-heavy,DQN RL-UPF,0.6,22,0.30,0.27,0.34
+video-heavy,DQN RL-UPF,0.8,22,14.30,13.15,15.38
+video-heavy,DQN RL-UPF,1.0,22,34.14,26.93,42.67
+video-heavy,DQN RL-UPF,1.2,22,74.85,73.18,76.38
+video-heavy,DQN RL-UPF,1.4,22,84.62,83.58,85.54
+voice-video,fixed,0.6,22,0.00,0.00,0.00
+voice-video,fixed,0.8,22,0.00,0.00,0.01
+voice-video,fixed,1.0,22,43.12,33.63,51.05
+voice-video,fixed,1.2,22,65.06,63.26,66.90
+voice-video,fixed,1.4,22,75.65,72.50,78.47
+voice-video,rule,0.6,22,0.00,0.00,0.00
+voice-video,rule,0.8,22,0.00,0.00,0.01
+voice-video,rule,1.0,22,45.86,36.98,53.72
+voice-video,rule,1.2,22,64.86,63.03,66.72
+voice-video,rule,1.4,22,74.96,71.91,77.72
+voice-video,DQN RL-PCF,0.6,22,0.00,0.00,0.00
+voice-video,DQN RL-PCF,0.8,22,1.56,0.01,3.58
+voice-video,DQN RL-PCF,1.0,22,28.56,27.38,29.84
+voice-video,DQN RL-PCF,1.2,22,65.90,57.07,74.97
+voice-video,DQN RL-PCF,1.4,22,93.88,92.43,95.02
+voice-video,DQN RL-UPF,0.6,22,0.03,0.01,0.04
+voice-video,DQN RL-UPF,0.8,22,10.66,9.17,11.68
+voice-video,DQN RL-UPF,1.0,22,20.44,19.69,21.35
+voice-video,DQN RL-UPF,1.2,22,44.61,39.04,50.44
+voice-video,DQN RL-UPF,1.4,22,77.74,75.20,79.53
+mean of four,fixed,0.6,88,0.00,0.00,0.00
+mean of four,fixed,0.8,88,8.69,2.44,16.46
+mean of four,fixed,1.0,88,56.69,48.34,65.84
+mean of four,fixed,1.2,88,85.88,77.51,94.59
+mean of four,fixed,1.4,88,100.53,90.46,110.59
+mean of four,rule,0.6,88,0.00,0.00,0.01
+mean of four,rule,0.8,88,5.77,1.38,11.31
+mean of four,rule,1.0,88,50.28,45.26,54.85
+mean of four,rule,1.2,88,84.27,76.52,93.20
+mean of four,rule,1.4,88,97.66,88.52,106.70
+mean of four,DQN RL-PCF,0.6,88,0.02,0.01,0.04
+mean of four,DQN RL-PCF,0.8,88,11.85,6.74,17.95
+mean of four,DQN RL-PCF,1.0,88,46.16,39.51,54.20
+mean of four,DQN RL-PCF,1.2,88,90.64,82.90,97.92
+mean of four,DQN RL-PCF,1.4,88,116.02,108.27,124.68
+mean of four,DQN RL-UPF,0.6,88,0.11,0.07,0.16
+mean of four,DQN RL-UPF,0.8,88,11.77,10.27,13.23
+mean of four,DQN RL-UPF,1.0,88,29.35,25.58,34.03
+mean of four,DQN RL-UPF,1.2,88,64.55,58.30,70.54
+mean of four,DQN RL-UPF,1.4,88,90.07,84.59,96.69

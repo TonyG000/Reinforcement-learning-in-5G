@@ -1,0 +1,8 @@
+beta,best_config,mean_penalty,threshold_part,linear_part,miss_ptt,miss_voice,miss_gaming,miss_cvideo,miss_bvideo,miss_tcp,miss_igame,total_miss_Kprime,min_total_miss_any_config,config_with_min_total_miss,penalty_of_min_total_miss_config,hard_violation_mixes,runner_up,runner_up_penalty,is_bss
+0.0,1pc|-|SP|FIFO|late|none,25.458,25.458,0.0,0.0,0.0,0.0,4.61,16.61,37.67,52.83,111.72,36.99,1pf|OHOL|WFQ-pdb|FIFO|late|none,33.417,0,1pf|OHOL|SP|FIFO|late|none,25.458,False
+0.05,1pc|-|SP|FIFO|late|none,31.044,25.458,5.586,0.0,0.0,0.0,4.61,16.61,37.67,52.83,111.72,36.99,1pf|OHOL|WFQ-pdb|FIFO|late|none,35.266,0,4pc.JSQP-pkt|OHOL|SP|FIFO|late|none,31.044,False
+0.1,1pc|-|SP|FIFO|late|none,36.63,25.458,11.172,0.0,0.0,0.0,4.61,16.61,37.67,52.83,111.72,36.99,1pf|OHOL|WFQ-pdb|FIFO|late|none,37.115,0,4pc.JSQP-pkt|OHOL|SP|FIFO|late|none,36.63,False
+0.2,1pf|OHOL|WFQ-pdb|FIFO|late|none,40.814,33.417,7.397,0.0,0.0,2.62,9.95,19.36,3.78,1.28,36.99,36.99,1pf|OHOL|WFQ-pdb|FIFO|late|none,40.814,0,4pc.JSQP-flow|OHOL|WFQ-pdb|FIFO|late|none,40.814,True
+0.3,1pf|OHOL|WFQ-pdb|FIFO|late|none,44.512,33.417,11.096,0.0,0.0,2.62,9.95,19.36,3.78,1.28,36.99,36.99,1pf|OHOL|WFQ-pdb|FIFO|late|none,44.512,0,4pc.RR-flow|OHOL|WFQ-pdb|FIFO|late|none,44.513,True
+0.5,1pf|OHOL|WFQ-pdb|FIFO|late|none,51.909,33.417,18.493,0.0,0.0,2.62,9.95,19.36,3.78,1.28,36.99,36.99,1pf|OHOL|WFQ-pdb|FIFO|late|none,51.909,0,4pc.RR-flow|OHOL|WFQ-pdb|FIFO|late|none,51.911,True
+1.0,1pf|OHOL|WFQ-pdb|FIFO|late|none,70.402,33.417,36.985,0.0,0.0,2.62,9.95,19.36,3.78,1.28,36.99,36.99,1pf|OHOL|WFQ-pdb|FIFO|late|none,70.402,0,4pc.JSQP-flow|OHOL|WFQ-pdb|FIFO|late|none,70.405,True

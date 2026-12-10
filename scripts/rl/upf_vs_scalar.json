@@ -1,0 +1,36 @@
+{
+  "moderate_1g2BE_tc24": {
+    "static": {
+      "gaming": 5.0,
+      "besteffort": 16.5,
+      "n_samples": 5
+    },
+    "RL-scalar": {
+      "gaming": 9.8,
+      "besteffort": 11.6,
+      "n_samples": 6
+    },
+    "RL-UPF": {
+      "gaming": 11.4,
+      "besteffort": 2.8,
+      "n_samples": 6
+    }
+  },
+  "congested_1g3BE_tc20": {
+    "static": {
+      "gaming": 3.2,
+      "besteffort": 14.8,
+      "n_samples": 5
+    },
+    "RL-scalar": {
+      "gaming": 11.4,
+      "besteffort": 3.0,
+      "n_samples": 6
+    },
+    "RL-UPF": {
+      "gaming": 11.6,
+      "besteffort": 2.4,
+      "n_samples": 3
+    }
+  }
+}

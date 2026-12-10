@@ -1,0 +1,203 @@
+{
+ "agent": "pcf",
+ "seed": 1,
+ "gamma": 0.0,
+ "curve": [
+  {
+   "rollout": 10,
+   "steps": 240,
+   "excess": 48.38396448062724,
+   "per_dist": [
+    {
+     "dist": "gaming-heavy",
+     "excess": 31.530644436714866,
+     "penalty": 76.9387806974626,
+     "switches": 16,
+     "flushed": 8006
+    },
+    {
+     "dist": "video-heavy",
+     "excess": 30.360488689067786,
+     "penalty": 62.84857746105771,
+     "switches": 31,
+     "flushed": 22992
+    },
+    {
+     "dist": "balanced",
+     "excess": 83.26076031609908,
+     "penalty": 118.05777271230139,
+     "switches": 31,
+     "flushed": 31822
+    }
+   ],
+   "fit_s": 1.8629686832427979,
+   "eval_s": 119.68886160850525,
+   "train_switches": 20.6,
+   "train_flushed": 14364.6
+  },
+  {
+   "rollout": 20,
+   "steps": 480,
+   "excess": 40.67025519741913,
+   "per_dist": [
+    {
+     "dist": "gaming-heavy",
+     "excess": 31.06141843028359,
+     "penalty": 76.46955469103135,
+     "switches": 38,
+     "flushed": 24753
+    },
+    {
+     "dist": "video-heavy",
+     "excess": 25.190733035723103,
+     "penalty": 57.67882180771302,
+     "switches": 37,
+     "flushed": 32630
+    },
+    {
+     "dist": "balanced",
+     "excess": 65.7586141262507,
+     "penalty": 100.55562652245298,
+     "switches": 55,
+     "flushed": 47914
+    }
+   ],
+   "fit_s": 1.3611698150634766,
+   "eval_s": 112.06055927276611,
+   "train_switches": 10.4,
+   "train_flushed": 5908.2
+  },
+  {
+   "rollout": 30,
+   "steps": 720,
+   "excess": 38.74573126990892,
+   "per_dist": [
+    {
+     "dist": "gaming-heavy",
+     "excess": 29.521694429681663,
+     "penalty": 74.92983069042943,
+     "switches": 57,
+     "flushed": 34117
+    },
+    {
+     "dist": "video-heavy",
+     "excess": 30.923127370530317,
+     "penalty": 63.411216142520225,
+     "switches": 32,
+     "flushed": 28485
+    },
+    {
+     "dist": "balanced",
+     "excess": 55.79237200951479,
+     "penalty": 90.5893844057171,
+     "switches": 41,
+     "flushed": 24157
+    }
+   ],
+   "fit_s": 1.521923542022705,
+   "eval_s": 116.72846865653992,
+   "train_switches": 10.5,
+   "train_flushed": 6556.9
+  },
+  {
+   "rollout": 40,
+   "steps": 960,
+   "excess": 26.36370447005952,
+   "per_dist": [
+    {
+     "dist": "gaming-heavy",
+     "excess": 22.8869960775907,
+     "penalty": 68.29513233833845,
+     "switches": 37,
+     "flushed": 31324
+    },
+    {
+     "dist": "video-heavy",
+     "excess": 28.69803816658016,
+     "penalty": 61.18612693857008,
+     "switches": 50,
+     "flushed": 44743
+    },
+    {
+     "dist": "balanced",
+     "excess": 27.5060791660077,
+     "penalty": 62.30309156220999,
+     "switches": 30,
+     "flushed": 18193
+    }
+   ],
+   "fit_s": 2.6425974369049072,
+   "eval_s": 113.32103896141052,
+   "train_switches": 11.7,
+   "train_flushed": 8049.7
+  },
+  {
+   "rollout": 50,
+   "steps": 1200,
+   "excess": 20.49917034230986,
+   "per_dist": [
+    {
+     "dist": "gaming-heavy",
+     "excess": 21.892497516640486,
+     "penalty": 67.30063377738823,
+     "switches": 19,
+     "flushed": 19043
+    },
+    {
+     "dist": "video-heavy",
+     "excess": 19.76891771279913,
+     "penalty": 52.257006484789045,
+     "switches": 25,
+     "flushed": 25359
+    },
+    {
+     "dist": "balanced",
+     "excess": 19.836095797489968,
+     "penalty": 54.63310819369226,
+     "switches": 20,
+     "flushed": 10539
+    }
+   ],
+   "fit_s": 0.5971701145172119,
+   "eval_s": 90.36882662773132,
+   "train_switches": 11.2,
+   "train_flushed": 6169.3
+  },
+  {
+   "rollout": 60,
+   "steps": 1440,
+   "excess": 22.119686044198108,
+   "per_dist": [
+    {
+     "dist": "gaming-heavy",
+     "excess": 23.587329628055194,
+     "penalty": 68.99546588880294,
+     "switches": 34,
+     "flushed": 22117
+    },
+    {
+     "dist": "video-heavy",
+     "excess": 17.949498254259765,
+     "penalty": 50.43758702624969,
+     "switches": 22,
+     "flushed": 19106
+    },
+    {
+     "dist": "balanced",
+     "excess": 24.822230250279365,
+     "penalty": 59.61924264648165,
+     "switches": 41,
+     "flushed": 24403
+    }
+   ],
+   "fit_s": 0.8126339912414551,
+   "eval_s": 104.51004934310913,
+   "train_switches": 8.4,
+   "train_flushed": 4602.2
+  }
+ ],
+ "cap": 1000,
+ "batch": 10,
+ "iters": 10,
+ "eps": 0.1
+}

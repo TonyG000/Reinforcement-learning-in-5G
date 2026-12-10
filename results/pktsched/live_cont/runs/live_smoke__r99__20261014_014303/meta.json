@@ -1,0 +1,935 @@
+{
+ "run": "live_smoke__r99__20261014_014303",
+ "policy": "cycle:1pf|OHOL|WFQ-pdb|FIFO|late|none,4pc.JSQB-flow|OHOL|SP|FIFO|tail|class",
+ "rep": 99,
+ "periods": [
+  {
+   "period": 0,
+   "mix": [
+    4,
+    8,
+    0.8,
+    null
+   ],
+   "t0": 3.0,
+   "t1": 63.0,
+   "classes": {
+    "1": "gaming",
+    "2": "gaming",
+    "3": "gaming",
+    "4": "gaming",
+    "5": "gaming",
+    "6": "gaming",
+    "7": "gaming",
+    "8": "gaming",
+    "9": "voice",
+    "10": "voice",
+    "11": "voice",
+    "12": "voice",
+    "19": "be",
+    "20": "be",
+    "21": "be",
+    "22": "be",
+    "23": "be",
+    "24": "be"
+   },
+   "gaming_rates": [
+    2000000.0,
+    2000000.0,
+    2000000.0,
+    2000000.0,
+    2000000.0,
+    2000000.0,
+    2000000.0,
+    2000000.0
+   ],
+   "be_rate": 5542400.000000001
+  },
+  {
+   "period": 1,
+   "mix": [
+    12,
+    6,
+    0.6,
+    null
+   ],
+   "t0": 63.0,
+   "t1": 123.0,
+   "classes": {
+    "1": "gaming",
+    "2": "gaming",
+    "3": "gaming",
+    "4": "gaming",
+    "5": "gaming",
+    "6": "gaming",
+    "7": "voice",
+    "8": "voice",
+    "9": "voice",
+    "10": "voice",
+    "11": "voice",
+    "12": "voice",
+    "13": "voice",
+    "14": "voice",
+    "15": "voice",
+    "16": "voice",
+    "17": "voice",
+    "18": "voice",
+    "19": "be",
+    "20": "be",
+    "21": "be",
+    "22": "be",
+    "23": "be",
+    "24": "be"
+   },
+   "gaming_rates": [
+    2000000.0,
+    2000000.0,
+    2000000.0,
+    2000000.0,
+    2000000.0,
+    2000000.0
+   ],
+   "be_rate": 8627200.000000002
+  },
+  {
+   "period": 2,
+   "mix": [
+    4,
+    8,
+    0.95,
+    null
+   ],
+   "t0": 123.0,
+   "t1": 183.0,
+   "classes": {
+    "1": "gaming",
+    "2": "gaming",
+    "3": "gaming",
+    "4": "gaming",
+    "5": "gaming",
+    "6": "gaming",
+    "7": "gaming",
+    "8": "gaming",
+    "9": "voice",
+    "10": "voice",
+    "11": "voice",
+    "12": "voice",
+    "19": "be",
+    "20": "be",
+    "21": "be",
+    "22": "be",
+    "23": "be",
+    "24": "be"
+   },
+   "gaming_rates": [
+    2375000.0,
+    2375000.0,
+    2375000.0,
+    2375000.0,
+    2375000.0,
+    2375000.0,
+    2375000.0,
+    2375000.0
+   ],
+   "be_rate": 2542400.0000000023
+  }
+ ],
+ "epoch_s": 60.0,
+ "decide_s": 10.0,
+ "confirm": 2,
+ "obs_s": 30.0,
+ "heavy_s": 60.0,
+ "flows": [
+  {
+   "fid": 1,
+   "ip": "10.42.0.32",
+   "port": 27800,
+   "tunnel": 0,
+   "slot": 0
+  },
+  {
+   "fid": 2,
+   "ip": "10.42.0.33",
+   "port": 27801,
+   "tunnel": 1,
+   "slot": 1
+  },
+  {
+   "fid": 3,
+   "ip": "10.42.0.34",
+   "port": 27802,
+   "tunnel": 2,
+   "slot": 2
+  },
+  {
+   "fid": 4,
+   "ip": "10.42.0.35",
+   "port": 27803,
+   "tunnel": 3,
+   "slot": 3
+  },
+  {
+   "fid": 5,
+   "ip": "10.42.0.36",
+   "port": 27804,
+   "tunnel": 4,
+   "slot": 4
+  },
+  {
+   "fid": 6,
+   "ip": "10.42.0.37",
+   "port": 27805,
+   "tunnel": 5,
+   "slot": 5
+  },
+  {
+   "fid": 7,
+   "ip": "10.42.0.38",
+   "port": 27806,
+   "tunnel": 6,
+   "slot": 6
+  },
+  {
+   "fid": 8,
+   "ip": "10.42.0.40",
+   "port": 27807,
+   "tunnel": 7,
+   "slot": 7
+  },
+  {
+   "fid": 9,
+   "ip": "10.42.0.39",
+   "port": 17008,
+   "tunnel": 8,
+   "slot": 8
+  },
+  {
+   "fid": 10,
+   "ip": "10.42.0.41",
+   "port": 17009,
+   "tunnel": 9,
+   "slot": 9
+  },
+  {
+   "fid": 11,
+   "ip": "10.42.0.44",
+   "port": 17010,
+   "tunnel": 11,
+   "slot": 10
+  },
+  {
+   "fid": 12,
+   "ip": "10.42.0.43",
+   "port": 17011,
+   "tunnel": 12,
+   "slot": 11
+  },
+  {
+   "fid": 13,
+   "ip": "10.42.0.45",
+   "port": 17012,
+   "tunnel": 13,
+   "slot": 12
+  },
+  {
+   "fid": 14,
+   "ip": "10.42.0.46",
+   "port": 17013,
+   "tunnel": 14,
+   "slot": 13
+  },
+  {
+   "fid": 15,
+   "ip": "10.42.0.49",
+   "port": 17014,
+   "tunnel": 16,
+   "slot": 14
+  },
+  {
+   "fid": 16,
+   "ip": "10.42.0.51",
+   "port": 17015,
+   "tunnel": 18,
+   "slot": 15
+  },
+  {
+   "fid": 17,
+   "ip": "10.42.0.52",
+   "port": 17016,
+   "tunnel": 20,
+   "slot": 16
+  },
+  {
+   "fid": 18,
+   "ip": "10.42.0.54",
+   "port": 17017,
+   "tunnel": 21,
+   "slot": 17
+  },
+  {
+   "fid": 19,
+   "ip": "10.42.0.47",
+   "port": 7000,
+   "tunnel": 15,
+   "slot": "be0"
+  },
+  {
+   "fid": 20,
+   "ip": "10.42.0.48",
+   "port": 7001,
+   "tunnel": 17,
+   "slot": "be1"
+  },
+  {
+   "fid": 21,
+   "ip": "10.42.0.55",
+   "port": 7002,
+   "tunnel": 23,
+   "slot": "be2"
+  },
+  {
+   "fid": 22,
+   "ip": "10.42.0.56",
+   "port": 7003,
+   "tunnel": 25,
+   "slot": "be3"
+  },
+  {
+   "fid": 23,
+   "ip": "10.42.0.50",
+   "port": 7004,
+   "tunnel": 22,
+   "slot": "be4"
+  },
+  {
+   "fid": 24,
+   "ip": "10.42.0.57",
+   "port": 7005,
+   "tunnel": 24,
+   "slot": "be5"
+  }
+ ],
+ "t_start": 1791931394.667874,
+ "clock_offset_local_minus_pc2": -0.05708146095275879,
+ "dur": 183.0,
+ "initial_cfg": "1pf|OHOL|WFQ-pdb|FIFO|late|none",
+ "upf": "open5gs-upf2-7857cd87dc-lm2zg",
+ "ue": "ueransim-ue1-6f8db858f4-zqk2d",
+ "obj_sha": "0cc72ac5fb006acf",
+ "started": "2026-10-14 01:43:05",
+ "sent": {
+  "1": [
+   39206,
+   39206,
+   287
+  ],
+  "2": [
+   39285,
+   39285,
+   301
+  ],
+  "3": [
+   39165,
+   39165,
+   1413
+  ],
+  "4": [
+   39126,
+   39126,
+   242
+  ],
+  "5": [
+   39208,
+   39208,
+   1207
+  ],
+  "6": [
+   38781,
+   38781,
+   319
+  ],
+  "7": [
+   29393,
+   29393,
+   1078
+  ],
+  "8": [
+   29829,
+   29829,
+   1199
+  ],
+  "9": [
+   8997,
+   8997,
+   107
+  ],
+  "10": [
+   8997,
+   8997,
+   215
+  ],
+  "11": [
+   8997,
+   8997,
+   1282
+  ],
+  "12": [
+   8997,
+   8997,
+   104
+  ],
+  "13": [
+   2999,
+   2999,
+   59
+  ],
+  "14": [
+   2999,
+   2999,
+   73
+  ],
+  "15": [
+   2999,
+   2999,
+   4
+  ],
+  "16": [
+   2999,
+   2999,
+   69
+  ],
+  "17": [
+   2999,
+   2999,
+   126
+  ],
+  "18": [
+   2999,
+   2999,
+   8
+  ],
+  "19": [
+   33709,
+   33709,
+   1456
+  ],
+  "20": [
+   11171,
+   11171,
+   93
+  ],
+  "21": [
+   11427,
+   11427,
+   953
+  ],
+  "22": [
+   11312,
+   11312,
+   222
+  ],
+  "23": [
+   11405,
+   11405,
+   1295
+  ],
+  "24": [
+   11288,
+   11288,
+   95
+  ]
+ },
+ "stats_after": {
+  "mono_ns": 107918750146474,
+  "class": [
+   {
+    "enq_p": 3993,
+    "enq_b": 1138324,
+    "deq_p": 3993,
+    "deq_b": 1138324,
+    "late_p": 0,
+    "drop_tb": 0,
+    "drop_buf": 0,
+    "drop_red": 0,
+    "drop_codel": 0,
+    "drop_dl": 0,
+    "ooo_p": 0
+   },
+   {
+    "enq_p": 39320,
+    "enq_b": 48804561,
+    "deq_p": 35276,
+    "deq_b": 43245626,
+    "late_p": 0,
+    "drop_tb": 4044,
+    "drop_buf": 0,
+    "drop_red": 0,
+    "drop_codel": 0,
+    "drop_dl": 0,
+    "ooo_p": 0
+   },
+   {
+    "enq_p": 4543,
+    "enq_b": 6296598,
+    "deq_p": 4120,
+    "deq_b": 5710320,
+    "late_p": 0,
+    "drop_tb": 0,
+    "drop_buf": 423,
+    "drop_red": 0,
+    "drop_codel": 0,
+    "drop_dl": 0,
+    "ooo_p": 0
+   }
+  ],
+  "flow": {
+   "0": {
+    "enq_p": 2,
+    "enq_b": 84,
+    "deq_p": 2,
+    "deq_b": 84,
+    "late_p": 0,
+    "drop_tb": 0,
+    "drop_buf": 0,
+    "drop_red": 0,
+    "drop_codel": 0,
+    "drop_dl": 0,
+    "ooo_p": 0
+   },
+   "1": {
+    "enq_p": 5516,
+    "enq_b": 6927637,
+    "deq_p": 5366,
+    "deq_b": 6719737,
+    "late_p": 0,
+    "drop_tb": 150,
+    "drop_buf": 0,
+    "drop_red": 0,
+    "drop_codel": 0,
+    "drop_dl": 0,
+    "ooo_p": 0
+   },
+   "2": {
+    "enq_p": 5164,
+    "enq_b": 6432374,
+    "deq_p": 5164,
+    "deq_b": 6432374,
+    "late_p": 0,
+    "drop_tb": 0,
+    "drop_buf": 0,
+    "drop_red": 0,
+    "drop_codel": 0,
+    "drop_dl": 0,
+    "ooo_p": 0
+   },
+   "3": {
+    "enq_p": 2952,
+    "enq_b": 3390001,
+    "deq_p": 2273,
+    "deq_b": 2451710,
+    "late_p": 0,
+    "drop_tb": 679,
+    "drop_buf": 0,
+    "drop_red": 0,
+    "drop_codel": 0,
+    "drop_dl": 0,
+    "ooo_p": 0
+   },
+   "4": {
+    "enq_p": 5500,
+    "enq_b": 6929655,
+    "deq_p": 4724,
+    "deq_b": 5854119,
+    "late_p": 0,
+    "drop_tb": 776,
+    "drop_buf": 0,
+    "drop_red": 0,
+    "drop_codel": 0,
+    "drop_dl": 0,
+    "ooo_p": 0
+   },
+   "5": {
+    "enq_p": 6329,
+    "enq_b": 8044922,
+    "deq_p": 6304,
+    "deq_b": 8010272,
+    "late_p": 0,
+    "drop_tb": 25,
+    "drop_buf": 0,
+    "drop_red": 0,
+    "drop_codel": 0,
+    "drop_dl": 0,
+    "ooo_p": 0
+   },
+   "6": {
+    "enq_p": 4475,
+    "enq_b": 5503521,
+    "deq_p": 2636,
+    "deq_b": 2997698,
+    "late_p": 0,
+    "drop_tb": 1839,
+    "drop_buf": 0,
+    "drop_red": 0,
+    "drop_codel": 0,
+    "drop_dl": 0,
+    "ooo_p": 0
+   },
+   "7": {
+    "enq_p": 6419,
+    "enq_b": 8185231,
+    "deq_p": 6419,
+    "deq_b": 8185231,
+    "late_p": 0,
+    "drop_tb": 0,
+    "drop_buf": 0,
+    "drop_red": 0,
+    "drop_codel": 0,
+    "drop_dl": 0,
+    "ooo_p": 0
+   },
+   "8": {
+    "enq_p": 2965,
+    "enq_b": 3391220,
+    "deq_p": 2390,
+    "deq_b": 2594485,
+    "late_p": 0,
+    "drop_tb": 575,
+    "drop_buf": 0,
+    "drop_red": 0,
+    "drop_codel": 0,
+    "drop_dl": 0,
+    "ooo_p": 0
+   },
+   "9": {
+    "enq_p": 995,
+    "enq_b": 284236,
+    "deq_p": 995,
+    "deq_b": 284236,
+    "late_p": 0,
+    "drop_tb": 0,
+    "drop_buf": 0,
+    "drop_red": 0,
+    "drop_codel": 0,
+    "drop_dl": 0,
+    "ooo_p": 0
+   },
+   "10": {
+    "enq_p": 993,
+    "enq_b": 283998,
+    "deq_p": 993,
+    "deq_b": 283998,
+    "late_p": 0,
+    "drop_tb": 0,
+    "drop_buf": 0,
+    "drop_red": 0,
+    "drop_codel": 0,
+    "drop_dl": 0,
+    "ooo_p": 0
+   },
+   "11": {
+    "enq_p": 992,
+    "enq_b": 283712,
+    "deq_p": 992,
+    "deq_b": 283712,
+    "late_p": 0,
+    "drop_tb": 0,
+    "drop_buf": 0,
+    "drop_red": 0,
+    "drop_codel": 0,
+    "drop_dl": 0,
+    "ooo_p": 0
+   },
+   "12": {
+    "enq_p": 993,
+    "enq_b": 283998,
+    "deq_p": 993,
+    "deq_b": 283998,
+    "late_p": 0,
+    "drop_tb": 0,
+    "drop_buf": 0,
+    "drop_red": 0,
+    "drop_codel": 0,
+    "drop_dl": 0,
+    "ooo_p": 0
+   },
+   "13": {
+    "enq_p": 4,
+    "enq_b": 476,
+    "deq_p": 4,
+    "deq_b": 476,
+    "late_p": 0,
+    "drop_tb": 0,
+    "drop_buf": 0,
+    "drop_red": 0,
+    "drop_codel": 0,
+    "drop_dl": 0,
+    "ooo_p": 0
+   },
+   "14": {
+    "enq_p": 4,
+    "enq_b": 476,
+    "deq_p": 4,
+    "deq_b": 476,
+    "late_p": 0,
+    "drop_tb": 0,
+    "drop_buf": 0,
+    "drop_red": 0,
+    "drop_codel": 0,
+    "drop_dl": 0,
+    "ooo_p": 0
+   },
+   "15": {
+    "enq_p": 4,
+    "enq_b": 476,
+    "deq_p": 4,
+    "deq_b": 476,
+    "late_p": 0,
+    "drop_tb": 0,
+    "drop_buf": 0,
+    "drop_red": 0,
+    "drop_codel": 0,
+    "drop_dl": 0,
+    "ooo_p": 0
+   },
+   "17": {
+    "enq_p": 4,
+    "enq_b": 476,
+    "deq_p": 4,
+    "deq_b": 476,
+    "late_p": 0,
+    "drop_tb": 0,
+    "drop_buf": 0,
+    "drop_red": 0,
+    "drop_codel": 0,
+    "drop_dl": 0,
+    "ooo_p": 0
+   },
+   "18": {
+    "enq_p": 4,
+    "enq_b": 476,
+    "deq_p": 4,
+    "deq_b": 476,
+    "late_p": 0,
+    "drop_tb": 0,
+    "drop_buf": 0,
+    "drop_red": 0,
+    "drop_codel": 0,
+    "drop_dl": 0,
+    "ooo_p": 0
+   },
+   "19": {
+    "enq_p": 1691,
+    "enq_b": 2343726,
+    "deq_p": 1380,
+    "deq_b": 1912680,
+    "late_p": 0,
+    "drop_tb": 0,
+    "drop_buf": 311,
+    "drop_red": 0,
+    "drop_codel": 0,
+    "drop_dl": 0,
+    "ooo_p": 0
+   },
+   "20": {
+    "enq_p": 557,
+    "enq_b": 772002,
+    "deq_p": 557,
+    "deq_b": 772002,
+    "late_p": 0,
+    "drop_tb": 0,
+    "drop_buf": 0,
+    "drop_red": 0,
+    "drop_codel": 0,
+    "drop_dl": 0,
+    "ooo_p": 0
+   },
+   "21": {
+    "enq_p": 562,
+    "enq_b": 778932,
+    "deq_p": 562,
+    "deq_b": 778932,
+    "late_p": 0,
+    "drop_tb": 0,
+    "drop_buf": 0,
+    "drop_red": 0,
+    "drop_codel": 0,
+    "drop_dl": 0,
+    "ooo_p": 0
+   },
+   "22": {
+    "enq_p": 574,
+    "enq_b": 795564,
+    "deq_p": 574,
+    "deq_b": 795564,
+    "late_p": 0,
+    "drop_tb": 0,
+    "drop_buf": 0,
+    "drop_red": 0,
+    "drop_codel": 0,
+    "drop_dl": 0,
+    "ooo_p": 0
+   },
+   "23": {
+    "enq_p": 559,
+    "enq_b": 774774,
+    "deq_p": 447,
+    "deq_b": 619542,
+    "late_p": 0,
+    "drop_tb": 0,
+    "drop_buf": 112,
+    "drop_red": 0,
+    "drop_codel": 0,
+    "drop_dl": 0,
+    "ooo_p": 0
+   },
+   "24": {
+    "enq_p": 600,
+    "enq_b": 831600,
+    "deq_p": 600,
+    "deq_b": 831600,
+    "late_p": 0,
+    "drop_tb": 0,
+    "drop_buf": 0,
+    "drop_red": 0,
+    "drop_codel": 0,
+    "drop_dl": 0,
+    "ooo_p": 0
+   }
+  },
+  "qlen_p": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "qlen_b": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "flow_q": [
+   -1,
+   11,
+   10,
+   8,
+   11,
+   9,
+   10,
+   8,
+   9,
+   2,
+   1,
+   3,
+   0,
+   0,
+   1,
+   3,
+   -1,
+   2,
+   0,
+   18,
+   16,
+   17,
+   16,
+   18,
+   19,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "V": 43249161000000,
+  "seq": 47858,
+  "ev_lost": 0,
+  "n_watchdog": 133648,
+  "n_nostat": 0,
+  "n_sendmiss": 0
+ },
+ "scheduler_enqueue_drops": 32613,
+ "hidden_socket_drops": 0,
+ "upf_sndbuf_errors": 32613,
+ "ue_rcvbuf_errors": 0,
+ "meter_done": true,
+ "detach": "qdisc noqueue 0: root refcnt 2 \n",
+ "n_samples": 392,
+ "ended": "2026-10-14 01:46:31",
+ "n_reinstall": 5,
+ "n_inplace": 2,
+ "n_policy_switches": 5
+}

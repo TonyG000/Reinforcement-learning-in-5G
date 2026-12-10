@@ -1,0 +1,32 @@
+{
+ "eps": 0.05,
+ "N": 10000,
+ "seed": 0,
+ "loggers": [
+  "strict priority",
+  "R0 (run 1 rule)",
+  "R1 (theta 0.91)",
+  "R2 (strict priority + class policer)",
+  "R3 (theta 0.95, class policer)",
+  "R4",
+  "best single safe",
+  "PCF-reach strict"
+ ],
+ "F": [
+  "1pc|-|SP|FIFO|late|class",
+  "1pf|OHOL|SP|FIFO|late|none",
+  "1pf|RR|SP|FIFO|tail|none",
+  "1pf|RR|WFQ-pdb|FIFO|late|none",
+  "1pf|RR|WFQ-pdb|FIFO|tail|none",
+  "1pf|RR|WFQ-prio|FIFO|late|none",
+  "1pf|RR|WFQ-prio|FIFO|tail|none",
+  "1pf|RR|WFQ-gbr|FIFO|late|none",
+  "1pf|RR|WFQ-gbr|FIFO|tail|none",
+  "1pf|OHOL|SP|FIFO|late|flow",
+  "1pc|-|SP|FIFO|late|none",
+  "4pc.RR-pkt|RR|SP|FIFO|late|none"
+ ],
+ "best_single_safe": "1pf|OHOL|SP|FIFO|late|none",
+ "pcf_strict_pick": "1pc|-|SP|FIFO|tail|flow",
+ "train_gap_within_F_first60": 1.5659674166666666
+}

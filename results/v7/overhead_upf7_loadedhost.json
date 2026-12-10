@@ -1,0 +1,209 @@
+[
+ {
+  "rho": 0.8,
+  "condition": "no agent",
+  "arm": "fixed:1pf|OHOL|WFQ-pdb|FIFO|late|none",
+  "run": "live7_overhead_no_r0.8__r1__20261105_132835",
+  "score": null,
+  "installs": 0,
+  "upf_millicores": {
+   "n": 64,
+   "mean": 43.90950597216037,
+   "p50": 45.96917906997067,
+   "p95": 50.31526662822805,
+   "max": 51.97548415293876
+  },
+  "rtt_half_ms": {
+   "n": 306,
+   "mean": 0.9418366013071895,
+   "p50": 0.9275,
+   "p95": 1.31,
+   "max": 2.395
+  },
+  "ping_sent": 326
+ },
+ {
+  "rho": 0.8,
+  "condition": "DQN RL-UPF agent",
+  "arm": "dqn:results/v7/ppo/dqn_upf_seed0_best.zip",
+  "run": "live7_overhead_DQN_r0.8__r1__20261105_133412",
+  "score": null,
+  "installs": 10,
+  "upf_millicores": {
+   "n": 64,
+   "mean": 50.9911679132974,
+   "p50": 53.49902394543349,
+   "p95": 57.74193985549408,
+   "max": 58.90690572821017
+  },
+  "rtt_half_ms": {
+   "n": 283,
+   "mean": 0.974321554770318,
+   "p50": 0.96,
+   "p95": 1.345,
+   "max": 2.835
+  },
+  "ping_sent": 303
+ },
+ {
+  "rho": 1.0,
+  "condition": "no agent",
+  "arm": "fixed:1pf|OHOL|WFQ-pdb|FIFO|late|none",
+  "run": "live7_overhead_no_r1.0__r1__20261105_133944",
+  "score": null,
+  "installs": 0,
+  "upf_millicores": {
+   "n": 64,
+   "mean": 42.69548647576757,
+   "p50": 45.02940803647317,
+   "p95": 49.56249833457369,
+   "max": 50.10679737656962
+  },
+  "rtt_half_ms": {
+   "n": 306,
+   "mean": 0.9954722222222223,
+   "p50": 1.0,
+   "p95": 1.3487500000000001,
+   "max": 1.945
+  },
+  "ping_sent": 326
+ },
+ {
+  "rho": 1.0,
+  "condition": "DQN RL-UPF agent",
+  "arm": "dqn:results/v7/ppo/dqn_upf_seed0_best.zip",
+  "run": "live7_overhead_DQN_r1.0__r1__20261105_134522",
+  "score": null,
+  "installs": 4,
+  "upf_millicores": {
+   "n": 64,
+   "mean": 51.44103949610874,
+   "p50": 54.07533478655588,
+   "p95": 59.087902975065276,
+   "max": 61.829053748702776
+  },
+  "rtt_half_ms": {
+   "n": 304,
+   "mean": 0.9830279605263158,
+   "p50": 0.9824999999999999,
+   "p95": 1.29,
+   "max": 1.89
+  },
+  "ping_sent": 324
+ },
+ {
+  "rho": 1.2,
+  "condition": "no agent",
+  "arm": "fixed:1pf|OHOL|WFQ-pdb|FIFO|late|none",
+  "run": "live7_overhead_no_r1.2__r1__20261105_135055",
+  "score": null,
+  "installs": 0,
+  "upf_millicores": {
+   "n": 64,
+   "mean": 48.281895710018816,
+   "p50": 50.771989920622886,
+   "p95": 57.01605389866208,
+   "max": 57.79664638403058
+  },
+  "rtt_half_ms": {
+   "n": 306,
+   "mean": 0.9891977124183007,
+   "p50": 0.9775,
+   "p95": 1.33,
+   "max": 2.655
+  },
+  "ping_sent": 326
+ },
+ {
+  "rho": 1.2,
+  "condition": "DQN RL-UPF agent",
+  "arm": "dqn:results/v7/ppo/dqn_upf_seed0_best.zip",
+  "run": "live7_overhead_DQN_r1.2__r1__20261105_140100",
+  "score": null,
+  "installs": 1,
+  "upf_millicores": {
+   "n": 118,
+   "mean": 32.404518728422616,
+   "p50": 48.57941017287247,
+   "p95": 63.66327718447012,
+   "max": 68.01954896237116
+  },
+  "rtt_half_ms": {
+   "n": 306,
+   "mean": 1.2808692810457516,
+   "p50": 1.295,
+   "p95": 1.5037500000000001,
+   "max": 3.725
+  },
+  "ping_sent": 326
+ },
+ {
+  "rho": 0.8,
+  "condition": "telemetry only",
+  "arm": "fixed:1pf|OHOL|WFQ-pdb|FIFO|late|none",
+  "run": "live7_overhead_telemetry_r0.8__r1__20261105_141708",
+  "score": -13.241492093384782,
+  "installs": 0,
+  "upf_millicores": {
+   "n": 154,
+   "mean": 24.369849392087406,
+   "p50": 5.4351900082734685,
+   "p95": 57.89191899772982,
+   "max": 62.672524195634814
+  },
+  "rtt_half_ms": {
+   "n": 306,
+   "mean": 1.2837908496732027,
+   "p50": 1.28,
+   "p95": 1.46,
+   "max": 2.07
+  },
+  "ping_sent": 326
+ },
+ {
+  "rho": 1.0,
+  "condition": "telemetry only",
+  "arm": "fixed:1pf|OHOL|WFQ-pdb|FIFO|late|none",
+  "run": "live7_overhead_telemetry_r1.0__r1__20261105_150643",
+  "score": -53.959822750688154,
+  "installs": 0,
+  "upf_millicores": {
+   "n": 592,
+   "mean": 10.10015820412032,
+   "p50": 5.141031049513606,
+   "p95": 53.74270886892443,
+   "max": 66.83738744857082
+  },
+  "rtt_half_ms": {
+   "n": 306,
+   "mean": 1.4309313725490196,
+   "p50": 1.2774999999999999,
+   "p95": 2.54125,
+   "max": 4.18
+  },
+  "ping_sent": 326
+ },
+ {
+  "rho": 1.2,
+  "condition": "telemetry only",
+  "arm": "fixed:1pf|OHOL|WFQ-pdb|FIFO|late|none",
+  "run": "live7_overhead_telemetry_r1.2__r1__20261105_152847",
+  "score": -103.71206772462573,
+  "installs": 0,
+  "upf_millicores": {
+   "n": 262,
+   "mean": 17.23851282676772,
+   "p50": 5.231924573669506,
+   "p95": 60.709202631830614,
+   "max": 66.81219502380455
+  },
+  "rtt_half_ms": {
+   "n": 306,
+   "mean": 1.3095261437908499,
+   "p50": 1.3075,
+   "p95": 1.47,
+   "max": 2.06
+  },
+  "ping_sent": 326
+ }
+]

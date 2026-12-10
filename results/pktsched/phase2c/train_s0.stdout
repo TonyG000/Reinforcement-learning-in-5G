@@ -1,0 +1,13 @@
+s0: update 250, pool mean regret 0.177, distinct picks 11, 32 s
+s0: update 500, pool mean regret 0.172, distinct picks 13, 62 s
+s0: update 750, pool mean regret 0.172, distinct picks 11, 92 s
+s0: update 1000, pool mean regret 0.172, distinct picks 11, 120 s
+s0: update 1250, pool mean regret 0.172, distinct picks 15, 150 s
+s0: update 1500, pool mean regret 0.172, distinct picks 15, 181 s
+s0: update 1750, pool mean regret 0.172, distinct picks 17, 223 s
+s0: update 2000, pool mean regret 0.172, distinct picks 11, 263 s
+s0: update 2250, pool mean regret 0.172, distinct picks 11, 301 s
+s0: update 2500, pool mean regret 0.172, distinct picks 9, 334 s
+s0: update 2750, pool mean regret 0.172, distinct picks 14, 364 s
+s0: update 3000, pool mean regret 0.172, distinct picks 12, 395 s
+s0: done

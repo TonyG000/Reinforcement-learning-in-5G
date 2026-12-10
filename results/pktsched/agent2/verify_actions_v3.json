@@ -1,0 +1,131 @@
+{
+ "n": 792,
+ "simulator": {
+  "ran": 792,
+  "refused": []
+ },
+ "testbed_translation": {
+  "unsupported": [],
+  "values_used": {
+   "DISP": {
+    "0": 252,
+    "1": 324,
+    "2": 216
+   },
+   "GRAN": {
+    "0": 360,
+    "1": 432
+   },
+   "INNER": {
+    "0": 288,
+    "1": 252,
+    "2": 252
+   },
+   "OUTER": {
+    "0": 132,
+    "1": 396,
+    "2": 132,
+    "3": 132
+   },
+   "ORD": {
+    "0": 792
+   },
+   "TB": {
+    "0": 264,
+    "1": 264,
+    "2": 264
+   },
+   "ADD": {
+    "0": 396,
+    "1": 396
+   }
+  },
+  "handled": {
+   "OUTER": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "ORD": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "ADD": [
+    1,
+    2,
+    4
+   ],
+   "INNER": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "DISP": [
+    0,
+    1,
+    2
+   ],
+   "TB": [
+    0,
+    1,
+    2
+   ],
+   "GRAN": [
+    0,
+    1
+   ]
+  }
+ },
+ "dequeue_order": {
+  "qdisc_outer_before_inner": true,
+  "simulator_outer_before_inner": true
+ },
+ "v3_testbed_runs_per_value": {
+  "setup": {
+   "4pc.RR-flow": 26,
+   "4pc.JSQB-flow": 223,
+   "1pf": 197,
+   "4pc.JSQP-pkt": 27,
+   "4pc.JSQB-pkt": 66,
+   "1pc": 93,
+   "4pc.JSQP-flow": 13
+  },
+  "inner": {
+   "OHOL": 249,
+   "LQF": 144,
+   "RR": 159,
+   "-": 93
+  },
+  "outer": {
+   "WFQ": 381,
+   "SP": 159,
+   "EDF": 105
+  },
+  "wfq": {
+   "gbr": 157,
+   "pdb": 118,
+   "None": 264,
+   "prio": 106
+  },
+  "order": {
+   "FIFO": 643,
+   "EDFSEND": 2
+  },
+  "drop": {
+   "tail": 643,
+   "late": 2
+  },
+  "tb": {
+   "none": 639,
+   "link": 2,
+   "class": 2,
+   "flow": 2
+  }
+ },
+ "v3_testbed_exact_configs_in_reduced_space": 48
+}

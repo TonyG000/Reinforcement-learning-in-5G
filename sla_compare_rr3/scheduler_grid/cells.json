@@ -1,0 +1,2330 @@
+{
+ "balanced_smooth__d00": {
+  "model": "balanced, smooth",
+  "draw": 0,
+  "mix": [
+   1,
+   5,
+   1
+  ],
+  "rho": 1.1844636795925556,
+  "be_source": "constant",
+  "gaming_source": "constant",
+  "be_onoff_duty": 0.6014726208766377,
+  "be_onoff_period_s": 2.6550153301936423,
+  "gaming_onoff_duty": 0.6454888302833554,
+  "gaming_onoff_period_s": 1.7080583313588826,
+  "pareto_alpha": 1.4241863316030694,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "balanced_smooth__d01": {
+  "model": "balanced, smooth",
+  "draw": 1,
+  "mix": [
+   2,
+   1,
+   4
+  ],
+  "rho": 1.2875194056357362,
+  "be_source": "constant",
+  "gaming_source": "constant",
+  "be_onoff_duty": 0.5610417263448224,
+  "be_onoff_period_s": 3.6964225862453945,
+  "gaming_onoff_duty": 0.6899055122828668,
+  "gaming_onoff_period_s": 0.7308985542533066,
+  "pareto_alpha": 1.6495446376850524,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "balanced_smooth__d02": {
+  "model": "balanced, smooth",
+  "draw": 2,
+  "mix": [
+   1,
+   7,
+   2
+  ],
+  "rho": 1.3108000917605378,
+  "be_source": "constant",
+  "gaming_source": "constant",
+  "be_onoff_duty": 0.354580127458761,
+  "be_onoff_period_s": 2.0296272203977215,
+  "gaming_onoff_duty": 0.6247978410382549,
+  "gaming_onoff_period_s": 0.7227410007879599,
+  "pareto_alpha": 1.3296628457540831,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "balanced_smooth__d03": {
+  "model": "balanced, smooth",
+  "draw": 3,
+  "mix": [
+   1,
+   5,
+   2
+  ],
+  "rho": 1.2676060956598176,
+  "be_source": "constant",
+  "gaming_source": "constant",
+  "be_onoff_duty": 0.3011554535245318,
+  "be_onoff_period_s": 1.89327270785792,
+  "gaming_onoff_duty": 0.3215196435347895,
+  "gaming_onoff_period_s": 1.3515031307632814,
+  "pareto_alpha": 1.7702790748182258,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "balanced_smooth__d04": {
+  "model": "balanced, smooth",
+  "draw": 4,
+  "mix": [
+   2,
+   1,
+   6
+  ],
+  "rho": 1.3965224370224898,
+  "be_source": "constant",
+  "gaming_source": "constant",
+  "be_onoff_duty": 0.656896363509786,
+  "be_onoff_period_s": 2.5589253429331236,
+  "gaming_onoff_duty": 0.3832827354189101,
+  "gaming_onoff_period_s": 0.9484107682896044,
+  "pareto_alpha": 1.7177627046771693,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "balanced_smooth__d05": {
+  "model": "balanced, smooth",
+  "draw": 5,
+  "mix": [
+   1,
+   5,
+   3
+  ],
+  "rho": 1.3471571703729452,
+  "be_source": "constant",
+  "gaming_source": "constant",
+  "be_onoff_duty": 0.3758632047232161,
+  "be_onoff_period_s": 3.941438658954282,
+  "gaming_onoff_duty": 0.45713801657234654,
+  "gaming_onoff_period_s": 1.180179926080698,
+  "pareto_alpha": 1.4371423104841923,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "balanced_smooth__d06": {
+  "model": "balanced, smooth",
+  "draw": 6,
+  "mix": [
+   6,
+   1,
+   1
+  ],
+  "rho": 1.312325450934479,
+  "be_source": "constant",
+  "gaming_source": "constant",
+  "be_onoff_duty": 0.6633968158331132,
+  "be_onoff_period_s": 2.207626401050638,
+  "gaming_onoff_duty": 0.5012256834258937,
+  "gaming_onoff_period_s": 0.862828379701339,
+  "pareto_alpha": 1.6493714968605855,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "balanced_smooth__d07": {
+  "model": "balanced, smooth",
+  "draw": 7,
+  "mix": [
+   1,
+   2,
+   4
+  ],
+  "rho": 1.3222100555109342,
+  "be_source": "constant",
+  "gaming_source": "constant",
+  "be_onoff_duty": 0.47362545348678875,
+  "be_onoff_period_s": 2.8599887675083107,
+  "gaming_onoff_duty": 0.5118595648219928,
+  "gaming_onoff_period_s": 1.4898089459733619,
+  "pareto_alpha": 1.6989865656956267,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "balanced_smooth__d08": {
+  "model": "balanced, smooth",
+  "draw": 8,
+  "mix": [
+   2,
+   4,
+   2
+  ],
+  "rho": 1.2390364530596358,
+  "be_source": "constant",
+  "gaming_source": "constant",
+  "be_onoff_duty": 0.4761799340979929,
+  "be_onoff_period_s": 1.3238316464900675,
+  "gaming_onoff_duty": 0.5267936305184352,
+  "gaming_onoff_period_s": 0.8285565800094485,
+  "pareto_alpha": 1.4916746316186544,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "balanced_smooth__d09": {
+  "model": "balanced, smooth",
+  "draw": 9,
+  "mix": [
+   5,
+   1,
+   1
+  ],
+  "rho": 1.175362669962198,
+  "be_source": "constant",
+  "gaming_source": "constant",
+  "be_onoff_duty": 0.6542401529588862,
+  "be_onoff_period_s": 1.5172643530796095,
+  "gaming_onoff_duty": 0.4639882417456562,
+  "gaming_onoff_period_s": 1.2077093615396697,
+  "pareto_alpha": 1.3674067050666412,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "balanced_smooth__d10": {
+  "model": "balanced, smooth",
+  "draw": 10,
+  "mix": [
+   2,
+   3,
+   2
+  ],
+  "rho": 1.3868396065773745,
+  "be_source": "constant",
+  "gaming_source": "constant",
+  "be_onoff_duty": 0.3797716951804988,
+  "be_onoff_period_s": 1.8505265956859671,
+  "gaming_onoff_duty": 0.4451448916126617,
+  "gaming_onoff_period_s": 1.164530315907618,
+  "pareto_alpha": 1.510299812302458,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "balanced_smooth__d11": {
+  "model": "balanced, smooth",
+  "draw": 11,
+  "mix": [
+   1,
+   6,
+   1
+  ],
+  "rho": 1.3049472126632058,
+  "be_source": "constant",
+  "gaming_source": "constant",
+  "be_onoff_duty": 0.3316098054315284,
+  "be_onoff_period_s": 1.2557597333987367,
+  "gaming_onoff_duty": 0.5242039035155688,
+  "gaming_onoff_period_s": 0.6834483959482891,
+  "pareto_alpha": 1.6855144866762488,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "balanced_bursty__d00": {
+  "model": "balanced, bursty",
+  "draw": 0,
+  "mix": [
+   1,
+   6,
+   3
+  ],
+  "rho": 1.28903029981192,
+  "be_source": "pareto",
+  "gaming_source": "onoff",
+  "be_onoff_duty": 0.36088176180411985,
+  "be_onoff_period_s": 1.540735022238127,
+  "gaming_onoff_duty": 0.3527713552071967,
+  "gaming_onoff_period_s": 1.9761754693984335,
+  "pareto_alpha": 1.6825766055904698,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "balanced_bursty__d01": {
+  "model": "balanced, bursty",
+  "draw": 1,
+  "mix": [
+   1,
+   2,
+   3
+  ],
+  "rho": 1.118830010458056,
+  "be_source": "pareto",
+  "gaming_source": "onoff",
+  "be_onoff_duty": 0.4064228138587721,
+  "be_onoff_period_s": 3.8689936220481846,
+  "gaming_onoff_duty": 0.6135630706322657,
+  "gaming_onoff_period_s": 0.6627862317631783,
+  "pareto_alpha": 1.7446200466088184,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "balanced_bursty__d02": {
+  "model": "balanced, bursty",
+  "draw": 2,
+  "mix": [
+   1,
+   4,
+   1
+  ],
+  "rho": 1.2132829311791338,
+  "be_source": "onoff",
+  "gaming_source": "onoff",
+  "be_onoff_duty": 0.3181352559606055,
+  "be_onoff_period_s": 2.0745839788143305,
+  "gaming_onoff_duty": 0.34973533668111356,
+  "gaming_onoff_period_s": 0.6304360596786502,
+  "pareto_alpha": 1.435536207006475,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "balanced_bursty__d03": {
+  "model": "balanced, bursty",
+  "draw": 3,
+  "mix": [
+   1,
+   4,
+   2
+  ],
+  "rho": 1.2306572184634177,
+  "be_source": "onoff",
+  "gaming_source": "trace",
+  "be_onoff_duty": 0.6213114569717988,
+  "be_onoff_period_s": 2.1807537243372996,
+  "gaming_onoff_duty": 0.6143062097934349,
+  "gaming_onoff_period_s": 1.5376050519012667,
+  "pareto_alpha": 1.5021890693985958,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "balanced_bursty__d04": {
+  "model": "balanced, bursty",
+  "draw": 4,
+  "mix": [
+   1,
+   4,
+   2
+  ],
+  "rho": 1.3028797209528737,
+  "be_source": "pareto",
+  "gaming_source": "trace",
+  "be_onoff_duty": 0.690176642083071,
+  "be_onoff_period_s": 3.234396405933798,
+  "gaming_onoff_duty": 0.3097443957768791,
+  "gaming_onoff_period_s": 0.6686229732303178,
+  "pareto_alpha": 1.4285862540912146,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "balanced_bursty__d05": {
+  "model": "balanced, bursty",
+  "draw": 5,
+  "mix": [
+   1,
+   5,
+   1
+  ],
+  "rho": 1.2977305151428595,
+  "be_source": "onoff",
+  "gaming_source": "trace",
+  "be_onoff_duty": 0.4249293369745016,
+  "be_onoff_period_s": 2.679642075855052,
+  "gaming_onoff_duty": 0.6853648723928851,
+  "gaming_onoff_period_s": 1.5869472646875948,
+  "pareto_alpha": 1.3952012247093966,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "balanced_bursty__d06": {
+  "model": "balanced, bursty",
+  "draw": 6,
+  "mix": [
+   1,
+   4,
+   5
+  ],
+  "rho": 1.1985642167348554,
+  "be_source": "pareto",
+  "gaming_source": "trace",
+  "be_onoff_duty": 0.4896673422945763,
+  "be_onoff_period_s": 2.6530339508477345,
+  "gaming_onoff_duty": 0.6863500501762233,
+  "gaming_onoff_period_s": 1.6671901917812568,
+  "pareto_alpha": 1.5502537840178006,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "balanced_bursty__d07": {
+  "model": "balanced, bursty",
+  "draw": 7,
+  "mix": [
+   1,
+   5,
+   3
+  ],
+  "rho": 1.3384574890458192,
+  "be_source": "onoff",
+  "gaming_source": "onoff",
+  "be_onoff_duty": 0.4062190930689402,
+  "be_onoff_period_s": 3.3959536947939952,
+  "gaming_onoff_duty": 0.30578013868079906,
+  "gaming_onoff_period_s": 1.0070551650171438,
+  "pareto_alpha": 1.5738267976249287,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "balanced_bursty__d08": {
+  "model": "balanced, bursty",
+  "draw": 8,
+  "mix": [
+   1,
+   2,
+   3
+  ],
+  "rho": 1.1336941401378469,
+  "be_source": "onoff",
+  "gaming_source": "trace",
+  "be_onoff_duty": 0.3109559188859399,
+  "be_onoff_period_s": 3.114590774872218,
+  "gaming_onoff_duty": 0.41663350019741086,
+  "gaming_onoff_period_s": 1.0133894684211084,
+  "pareto_alpha": 1.4763912156844012,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "balanced_bursty__d09": {
+  "model": "balanced, bursty",
+  "draw": 9,
+  "mix": [
+   1,
+   4,
+   1
+  ],
+  "rho": 1.1335305063168335,
+  "be_source": "pareto",
+  "gaming_source": "trace",
+  "be_onoff_duty": 0.48022808151522367,
+  "be_onoff_period_s": 3.630522117003755,
+  "gaming_onoff_duty": 0.5913323243898982,
+  "gaming_onoff_period_s": 0.7754491532116199,
+  "pareto_alpha": 1.4196993220749101,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "balanced_bursty__d10": {
+  "model": "balanced, bursty",
+  "draw": 10,
+  "mix": [
+   1,
+   1,
+   5
+  ],
+  "rho": 1.3214089530497417,
+  "be_source": "onoff",
+  "gaming_source": "onoff",
+  "be_onoff_duty": 0.6121586876318066,
+  "be_onoff_period_s": 2.638446969459623,
+  "gaming_onoff_duty": 0.6756647690171438,
+  "gaming_onoff_period_s": 1.0809457335478903,
+  "pareto_alpha": 1.788936050890371,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "balanced_bursty__d11": {
+  "model": "balanced, bursty",
+  "draw": 11,
+  "mix": [
+   1,
+   1,
+   7
+  ],
+  "rho": 1.318290257026878,
+  "be_source": "pareto",
+  "gaming_source": "onoff",
+  "be_onoff_duty": 0.6379408281170367,
+  "be_onoff_period_s": 2.998531112565049,
+  "gaming_onoff_duty": 0.4009467835375119,
+  "gaming_onoff_period_s": 0.752701265828496,
+  "pareto_alpha": 1.4933170893849845,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "gaming-heavy_smooth__d00": {
+  "model": "gaming-heavy, smooth",
+  "draw": 0,
+  "mix": [
+   1,
+   7,
+   1
+  ],
+  "rho": 1.2664683588588872,
+  "be_source": "constant",
+  "gaming_source": "constant",
+  "be_onoff_duty": 0.3748873606658323,
+  "be_onoff_period_s": 1.358957137110636,
+  "gaming_onoff_duty": 0.6361399298340001,
+  "gaming_onoff_period_s": 1.104050086197955,
+  "pareto_alpha": 1.7644257264991312,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "gaming-heavy_smooth__d01": {
+  "model": "gaming-heavy, smooth",
+  "draw": 1,
+  "mix": [
+   1,
+   6,
+   1
+  ],
+  "rho": 1.1096212495357887,
+  "be_source": "constant",
+  "gaming_source": "constant",
+  "be_onoff_duty": 0.30113022030127845,
+  "be_onoff_period_s": 3.4513302626723164,
+  "gaming_onoff_duty": 0.35764608930367453,
+  "gaming_onoff_period_s": 0.731600998540904,
+  "pareto_alpha": 1.426128223766558,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "gaming-heavy_smooth__d02": {
+  "model": "gaming-heavy, smooth",
+  "draw": 2,
+  "mix": [
+   1,
+   4,
+   1
+  ],
+  "rho": 1.1071277243418702,
+  "be_source": "constant",
+  "gaming_source": "constant",
+  "be_onoff_duty": 0.39440419225574763,
+  "be_onoff_period_s": 1.4012068457398155,
+  "gaming_onoff_duty": 0.3846055263163431,
+  "gaming_onoff_period_s": 1.5734784134893791,
+  "pareto_alpha": 1.7634227236791162,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "gaming-heavy_smooth__d03": {
+  "model": "gaming-heavy, smooth",
+  "draw": 3,
+  "mix": [
+   1,
+   6,
+   1
+  ],
+  "rho": 1.3242356578074534,
+  "be_source": "constant",
+  "gaming_source": "constant",
+  "be_onoff_duty": 0.46506942128242534,
+  "be_onoff_period_s": 2.0420660561157487,
+  "gaming_onoff_duty": 0.5254351119023558,
+  "gaming_onoff_period_s": 1.2009484361128246,
+  "pareto_alpha": 1.7338974608719702,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "gaming-heavy_smooth__d04": {
+  "model": "gaming-heavy, smooth",
+  "draw": 4,
+  "mix": [
+   1,
+   5,
+   1
+  ],
+  "rho": 1.178076502412239,
+  "be_source": "constant",
+  "gaming_source": "constant",
+  "be_onoff_duty": 0.3071849473182332,
+  "be_onoff_period_s": 1.4282071011201904,
+  "gaming_onoff_duty": 0.5545896601893563,
+  "gaming_onoff_period_s": 1.1435728174076671,
+  "pareto_alpha": 1.4755326089593213,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "gaming-heavy_smooth__d05": {
+  "model": "gaming-heavy, smooth",
+  "draw": 5,
+  "mix": [
+   2,
+   6,
+   1
+  ],
+  "rho": 1.1140816179613582,
+  "be_source": "constant",
+  "gaming_source": "constant",
+  "be_onoff_duty": 0.42940869231652673,
+  "be_onoff_period_s": 2.9536428060477737,
+  "gaming_onoff_duty": 0.6849377610748124,
+  "gaming_onoff_period_s": 1.9723446706653065,
+  "pareto_alpha": 1.301103965425053,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "gaming-heavy_smooth__d06": {
+  "model": "gaming-heavy, smooth",
+  "draw": 6,
+  "mix": [
+   1,
+   4,
+   1
+  ],
+  "rho": 1.1769729447810944,
+  "be_source": "constant",
+  "gaming_source": "constant",
+  "be_onoff_duty": 0.5836227658816362,
+  "be_onoff_period_s": 3.373511430330777,
+  "gaming_onoff_duty": 0.4832894460892103,
+  "gaming_onoff_period_s": 0.9696174718315191,
+  "pareto_alpha": 1.502526603693392,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "gaming-heavy_smooth__d07": {
+  "model": "gaming-heavy, smooth",
+  "draw": 7,
+  "mix": [
+   6,
+   3,
+   1
+  ],
+  "rho": 1.3068989310442698,
+  "be_source": "constant",
+  "gaming_source": "constant",
+  "be_onoff_duty": 0.6895084717380402,
+  "be_onoff_period_s": 3.0032521470975984,
+  "gaming_onoff_duty": 0.6224533742116969,
+  "gaming_onoff_period_s": 1.7603958840487828,
+  "pareto_alpha": 1.6423951471442138,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "gaming-heavy_smooth__d08": {
+  "model": "gaming-heavy, smooth",
+  "draw": 8,
+  "mix": [
+   1,
+   7,
+   1
+  ],
+  "rho": 1.3288985826678363,
+  "be_source": "constant",
+  "gaming_source": "constant",
+  "be_onoff_duty": 0.5126768499979958,
+  "be_onoff_period_s": 2.9595324444067717,
+  "gaming_onoff_duty": 0.5485069854667888,
+  "gaming_onoff_period_s": 0.7638865086839886,
+  "pareto_alpha": 1.7803912135001232,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "gaming-heavy_smooth__d09": {
+  "model": "gaming-heavy, smooth",
+  "draw": 9,
+  "mix": [
+   1,
+   8,
+   1
+  ],
+  "rho": 1.262939105600851,
+  "be_source": "constant",
+  "gaming_source": "constant",
+  "be_onoff_duty": 0.6411597037640892,
+  "be_onoff_period_s": 2.3916975257627064,
+  "gaming_onoff_duty": 0.3468308688991508,
+  "gaming_onoff_period_s": 1.838121831585649,
+  "pareto_alpha": 1.4199044904967157,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "gaming-heavy_smooth__d10": {
+  "model": "gaming-heavy, smooth",
+  "draw": 10,
+  "mix": [
+   1,
+   7,
+   1
+  ],
+  "rho": 1.1097404416766574,
+  "be_source": "constant",
+  "gaming_source": "constant",
+  "be_onoff_duty": 0.32584022613601527,
+  "be_onoff_period_s": 1.0400754754554111,
+  "gaming_onoff_duty": 0.6137879787322945,
+  "gaming_onoff_period_s": 0.6657475959205106,
+  "pareto_alpha": 1.7954003346191987,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "gaming-heavy_smooth__d11": {
+  "model": "gaming-heavy, smooth",
+  "draw": 11,
+  "mix": [
+   1,
+   5,
+   2
+  ],
+  "rho": 1.2129194512685455,
+  "be_source": "constant",
+  "gaming_source": "constant",
+  "be_onoff_duty": 0.423847605347768,
+  "be_onoff_period_s": 1.0637820948531498,
+  "gaming_onoff_duty": 0.4174891155712917,
+  "gaming_onoff_period_s": 1.0638072497763083,
+  "pareto_alpha": 1.448380018961227,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "gaming-heavy_bursty__d00": {
+  "model": "gaming-heavy, bursty",
+  "draw": 0,
+  "mix": [
+   1,
+   4,
+   2
+  ],
+  "rho": 1.316929360441903,
+  "be_source": "onoff",
+  "gaming_source": "trace",
+  "be_onoff_duty": 0.5390162353992625,
+  "be_onoff_period_s": 3.9117313375362173,
+  "gaming_onoff_duty": 0.5826816561866835,
+  "gaming_onoff_period_s": 0.8255521031985087,
+  "pareto_alpha": 1.3703501546975496,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "gaming-heavy_bursty__d01": {
+  "model": "gaming-heavy, bursty",
+  "draw": 1,
+  "mix": [
+   1,
+   6,
+   1
+  ],
+  "rho": 1.2606750351792138,
+  "be_source": "trace_netflix",
+  "gaming_source": "onoff",
+  "be_onoff_duty": 0.6319281417361367,
+  "be_onoff_period_s": 1.3281325937216932,
+  "gaming_onoff_duty": 0.6880454036720638,
+  "gaming_onoff_period_s": 1.5670548003505684,
+  "pareto_alpha": 1.3424941951930707,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "gaming-heavy_bursty__d02": {
+  "model": "gaming-heavy, bursty",
+  "draw": 2,
+  "mix": [
+   3,
+   5,
+   1
+  ],
+  "rho": 1.3699125002335206,
+  "be_source": "trace_netflix",
+  "gaming_source": "trace",
+  "be_onoff_duty": 0.4417549033383523,
+  "be_onoff_period_s": 2.556458937794817,
+  "gaming_onoff_duty": 0.4498489556222515,
+  "gaming_onoff_period_s": 1.3484922256258356,
+  "pareto_alpha": 1.765598289632384,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "gaming-heavy_bursty__d03": {
+  "model": "gaming-heavy, bursty",
+  "draw": 3,
+  "mix": [
+   1,
+   4,
+   1
+  ],
+  "rho": 1.291180364849667,
+  "be_source": "onoff",
+  "gaming_source": "trace",
+  "be_onoff_duty": 0.4228252866729498,
+  "be_onoff_period_s": 1.9888426110861186,
+  "gaming_onoff_duty": 0.5366915961531445,
+  "gaming_onoff_period_s": 0.782812441163689,
+  "pareto_alpha": 1.790404860930922,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "gaming-heavy_bursty__d04": {
+  "model": "gaming-heavy, bursty",
+  "draw": 4,
+  "mix": [
+   1,
+   6,
+   1
+  ],
+  "rho": 1.176624910473519,
+  "be_source": "onoff",
+  "gaming_source": "onoff",
+  "be_onoff_duty": 0.5638766517230294,
+  "be_onoff_period_s": 3.8910595308740152,
+  "gaming_onoff_duty": 0.3181971298225071,
+  "gaming_onoff_period_s": 1.9757625801116212,
+  "pareto_alpha": 1.3154349723528196,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "gaming-heavy_bursty__d05": {
+  "model": "gaming-heavy, bursty",
+  "draw": 5,
+  "mix": [
+   1,
+   6,
+   1
+  ],
+  "rho": 1.2519281441135153,
+  "be_source": "trace_netflix",
+  "gaming_source": "onoff",
+  "be_onoff_duty": 0.36385801771127124,
+  "be_onoff_period_s": 2.020726669450662,
+  "gaming_onoff_duty": 0.5336570683327592,
+  "gaming_onoff_period_s": 1.7376284986531998,
+  "pareto_alpha": 1.3731038263461035,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "gaming-heavy_bursty__d06": {
+  "model": "gaming-heavy, bursty",
+  "draw": 6,
+  "mix": [
+   1,
+   6,
+   1
+  ],
+  "rho": 1.2052847719493862,
+  "be_source": "onoff",
+  "gaming_source": "onoff",
+  "be_onoff_duty": 0.36059787812862837,
+  "be_onoff_period_s": 1.940676265122437,
+  "gaming_onoff_duty": 0.4863956221058069,
+  "gaming_onoff_period_s": 1.682732985907467,
+  "pareto_alpha": 1.660245850139459,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "gaming-heavy_bursty__d07": {
+  "model": "gaming-heavy, bursty",
+  "draw": 7,
+  "mix": [
+   1,
+   5,
+   1
+  ],
+  "rho": 1.3292481204776367,
+  "be_source": "trace_netflix",
+  "gaming_source": "onoff",
+  "be_onoff_duty": 0.6051884758883597,
+  "be_onoff_period_s": 1.5958009388758057,
+  "gaming_onoff_duty": 0.5108919436204828,
+  "gaming_onoff_period_s": 1.5150053341496634,
+  "pareto_alpha": 1.6668806606039521,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "gaming-heavy_bursty__d08": {
+  "model": "gaming-heavy, bursty",
+  "draw": 8,
+  "mix": [
+   1,
+   6,
+   1
+  ],
+  "rho": 1.1851129789432409,
+  "be_source": "trace_netflix",
+  "gaming_source": "trace",
+  "be_onoff_duty": 0.6426995477427654,
+  "be_onoff_period_s": 3.942181800449533,
+  "gaming_onoff_duty": 0.4332038473553185,
+  "gaming_onoff_period_s": 1.731490592254991,
+  "pareto_alpha": 1.7461841311697,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "gaming-heavy_bursty__d09": {
+  "model": "gaming-heavy, bursty",
+  "draw": 9,
+  "mix": [
+   1,
+   5,
+   2
+  ],
+  "rho": 1.203189359660128,
+  "be_source": "onoff",
+  "gaming_source": "onoff",
+  "be_onoff_duty": 0.5126130124237465,
+  "be_onoff_period_s": 1.1286678080521786,
+  "gaming_onoff_duty": 0.6769913250620971,
+  "gaming_onoff_period_s": 1.8115752879401468,
+  "pareto_alpha": 1.339419920223593,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "gaming-heavy_bursty__d10": {
+  "model": "gaming-heavy, bursty",
+  "draw": 10,
+  "mix": [
+   1,
+   7,
+   1
+  ],
+  "rho": 1.3586823937068833,
+  "be_source": "onoff",
+  "gaming_source": "onoff",
+  "be_onoff_duty": 0.40419027673684965,
+  "be_onoff_period_s": 2.053610038043197,
+  "gaming_onoff_duty": 0.38627549936380895,
+  "gaming_onoff_period_s": 0.8946891979006572,
+  "pareto_alpha": 1.4879519617997798,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "gaming-heavy_bursty__d11": {
+  "model": "gaming-heavy, bursty",
+  "draw": 11,
+  "mix": [
+   1,
+   8,
+   1
+  ],
+  "rho": 1.240811550685219,
+  "be_source": "onoff",
+  "gaming_source": "onoff",
+  "be_onoff_duty": 0.3949891024052299,
+  "be_onoff_period_s": 3.8181088118311943,
+  "gaming_onoff_duty": 0.3865359686676202,
+  "gaming_onoff_period_s": 0.9308005337491357,
+  "pareto_alpha": 1.529302473794294,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "best-effort-heavy_streaming__d00": {
+  "model": "best-effort-heavy, streaming",
+  "draw": 0,
+  "mix": [
+   1,
+   1,
+   8
+  ],
+  "rho": 1.3511278303747956,
+  "be_source": "trace_netflix",
+  "gaming_source": "constant",
+  "be_onoff_duty": 0.5241906669753769,
+  "be_onoff_period_s": 1.8227487248284175,
+  "gaming_onoff_duty": 0.6299947979321586,
+  "gaming_onoff_period_s": 1.4626253563274185,
+  "pareto_alpha": 1.4073543231149443,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "best-effort-heavy_streaming__d01": {
+  "model": "best-effort-heavy, streaming",
+  "draw": 1,
+  "mix": [
+   1,
+   1,
+   5
+  ],
+  "rho": 1.333872790843833,
+  "be_source": "trace_amazon",
+  "gaming_source": "trace",
+  "be_onoff_duty": 0.6987045584297386,
+  "be_onoff_period_s": 3.3113910840521115,
+  "gaming_onoff_duty": 0.6015610658200836,
+  "gaming_onoff_period_s": 1.2539768110708116,
+  "pareto_alpha": 1.49488134816983,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "best-effort-heavy_streaming__d02": {
+  "model": "best-effort-heavy, streaming",
+  "draw": 2,
+  "mix": [
+   1,
+   1,
+   6
+  ],
+  "rho": 1.16402812607112,
+  "be_source": "trace_netflix",
+  "gaming_source": "trace",
+  "be_onoff_duty": 0.35785742934666626,
+  "be_onoff_period_s": 3.80774346867285,
+  "gaming_onoff_duty": 0.6220503273420925,
+  "gaming_onoff_period_s": 1.4167360466083225,
+  "pareto_alpha": 1.468227893467513,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "best-effort-heavy_streaming__d03": {
+  "model": "best-effort-heavy, streaming",
+  "draw": 3,
+  "mix": [
+   1,
+   1,
+   8
+  ],
+  "rho": 1.1291589890800278,
+  "be_source": "trace_netflix",
+  "gaming_source": "trace",
+  "be_onoff_duty": 0.43239023331657916,
+  "be_onoff_period_s": 2.5789246363295595,
+  "gaming_onoff_duty": 0.5394010863983382,
+  "gaming_onoff_period_s": 1.2143055121116535,
+  "pareto_alpha": 1.6923307060124773,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "best-effort-heavy_streaming__d04": {
+  "model": "best-effort-heavy, streaming",
+  "draw": 4,
+  "mix": [
+   1,
+   2,
+   5
+  ],
+  "rho": 1.1963868436745695,
+  "be_source": "trace_amazon",
+  "gaming_source": "trace",
+  "be_onoff_duty": 0.6349511193298985,
+  "be_onoff_period_s": 3.5321367224052818,
+  "gaming_onoff_duty": 0.6890566411191809,
+  "gaming_onoff_period_s": 1.045979429335244,
+  "pareto_alpha": 1.792364901957849,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "best-effort-heavy_streaming__d05": {
+  "model": "best-effort-heavy, streaming",
+  "draw": 5,
+  "mix": [
+   1,
+   1,
+   7
+  ],
+  "rho": 1.2690293192765576,
+  "be_source": "trace_amazon",
+  "gaming_source": "trace",
+  "be_onoff_duty": 0.6844972039490053,
+  "be_onoff_period_s": 2.9816432781062403,
+  "gaming_onoff_duty": 0.3360624768514327,
+  "gaming_onoff_period_s": 1.2162800000226164,
+  "pareto_alpha": 1.4887407482397723,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "best-effort-heavy_streaming__d06": {
+  "model": "best-effort-heavy, streaming",
+  "draw": 6,
+  "mix": [
+   1,
+   1,
+   7
+  ],
+  "rho": 1.2612376668980332,
+  "be_source": "trace_amazon",
+  "gaming_source": "trace",
+  "be_onoff_duty": 0.6772408675909686,
+  "be_onoff_period_s": 3.559673385768598,
+  "gaming_onoff_duty": 0.4069653170397971,
+  "gaming_onoff_period_s": 0.8194802621332442,
+  "pareto_alpha": 1.4021348163515677,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "best-effort-heavy_streaming__d07": {
+  "model": "best-effort-heavy, streaming",
+  "draw": 7,
+  "mix": [
+   1,
+   1,
+   9
+  ],
+  "rho": 1.2590849784233815,
+  "be_source": "trace_netflix",
+  "gaming_source": "constant",
+  "be_onoff_duty": 0.4514706878215837,
+  "be_onoff_period_s": 1.1709035948441022,
+  "gaming_onoff_duty": 0.6511079249615139,
+  "gaming_onoff_period_s": 1.9424979899496242,
+  "pareto_alpha": 1.314342772634376,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "best-effort-heavy_streaming__d08": {
+  "model": "best-effort-heavy, streaming",
+  "draw": 8,
+  "mix": [
+   1,
+   1,
+   4
+  ],
+  "rho": 1.2628132347970835,
+  "be_source": "trace_amazon",
+  "gaming_source": "constant",
+  "be_onoff_duty": 0.33776880319218805,
+  "be_onoff_period_s": 3.9285096768169367,
+  "gaming_onoff_duty": 0.41089002759705523,
+  "gaming_onoff_period_s": 1.7641039329149517,
+  "pareto_alpha": 1.3985104889490025,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "best-effort-heavy_streaming__d09": {
+  "model": "best-effort-heavy, streaming",
+  "draw": 9,
+  "mix": [
+   1,
+   1,
+   6
+  ],
+  "rho": 1.273458219422522,
+  "be_source": "trace_amazon",
+  "gaming_source": "trace",
+  "be_onoff_duty": 0.4073044060677751,
+  "be_onoff_period_s": 3.345346841221736,
+  "gaming_onoff_duty": 0.33222338807240137,
+  "gaming_onoff_period_s": 1.7380935418520016,
+  "pareto_alpha": 1.5321483191056187,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "best-effort-heavy_streaming__d10": {
+  "model": "best-effort-heavy, streaming",
+  "draw": 10,
+  "mix": [
+   2,
+   1,
+   5
+  ],
+  "rho": 1.1552001499828117,
+  "be_source": "trace_amazon",
+  "gaming_source": "trace",
+  "be_onoff_duty": 0.5049571216778936,
+  "be_onoff_period_s": 2.875895718401503,
+  "gaming_onoff_duty": 0.3184409699920831,
+  "gaming_onoff_period_s": 0.9643850777511582,
+  "pareto_alpha": 1.7685458301363919,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "best-effort-heavy_streaming__d11": {
+  "model": "best-effort-heavy, streaming",
+  "draw": 11,
+  "mix": [
+   1,
+   1,
+   8
+  ],
+  "rho": 1.2056314228970477,
+  "be_source": "trace_netflix",
+  "gaming_source": "trace",
+  "be_onoff_duty": 0.5435208852972134,
+  "be_onoff_period_s": 2.6221741018640357,
+  "gaming_onoff_duty": 0.46511895101732065,
+  "gaming_onoff_period_s": 0.6388744478458783,
+  "pareto_alpha": 1.7348638433722123,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "best-effort-heavy_downloads__d00": {
+  "model": "best-effort-heavy, downloads",
+  "draw": 0,
+  "mix": [
+   1,
+   1,
+   6
+  ],
+  "rho": 1.393016601035912,
+  "be_source": "trace_download",
+  "gaming_source": "constant",
+  "be_onoff_duty": 0.3648938816360632,
+  "be_onoff_period_s": 2.4904139643361347,
+  "gaming_onoff_duty": 0.5867308540006255,
+  "gaming_onoff_period_s": 1.0100055348498813,
+  "pareto_alpha": 1.7722960140001787,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "best-effort-heavy_downloads__d01": {
+  "model": "best-effort-heavy, downloads",
+  "draw": 1,
+  "mix": [
+   1,
+   1,
+   4
+  ],
+  "rho": 1.3232562651252677,
+  "be_source": "trace_download",
+  "gaming_source": "constant",
+  "be_onoff_duty": 0.3666856843563256,
+  "be_onoff_period_s": 3.3715477177281556,
+  "gaming_onoff_duty": 0.6327603310909544,
+  "gaming_onoff_period_s": 1.2698869335090404,
+  "pareto_alpha": 1.311185512928103,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "best-effort-heavy_downloads__d02": {
+  "model": "best-effort-heavy, downloads",
+  "draw": 2,
+  "mix": [
+   1,
+   1,
+   6
+  ],
+  "rho": 1.2292287599027247,
+  "be_source": "constant",
+  "gaming_source": "constant",
+  "be_onoff_duty": 0.6596758100584178,
+  "be_onoff_period_s": 1.637531348442443,
+  "gaming_onoff_duty": 0.6765638579507707,
+  "gaming_onoff_period_s": 1.217922267105671,
+  "pareto_alpha": 1.5834649871969706,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "best-effort-heavy_downloads__d03": {
+  "model": "best-effort-heavy, downloads",
+  "draw": 3,
+  "mix": [
+   1,
+   1,
+   7
+  ],
+  "rho": 1.320156538154965,
+  "be_source": "trace_download",
+  "gaming_source": "constant",
+  "be_onoff_duty": 0.6292152237994368,
+  "be_onoff_period_s": 1.4236716702809913,
+  "gaming_onoff_duty": 0.3426510068598796,
+  "gaming_onoff_period_s": 1.0827651438828227,
+  "pareto_alpha": 1.4601177823738714,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "best-effort-heavy_downloads__d04": {
+  "model": "best-effort-heavy, downloads",
+  "draw": 4,
+  "mix": [
+   1,
+   1,
+   7
+  ],
+  "rho": 1.3004804848929257,
+  "be_source": "constant",
+  "gaming_source": "constant",
+  "be_onoff_duty": 0.47472466969676885,
+  "be_onoff_period_s": 1.3627589974059462,
+  "gaming_onoff_duty": 0.4893519250616418,
+  "gaming_onoff_period_s": 0.6105885088286611,
+  "pareto_alpha": 1.3192776162573454,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "best-effort-heavy_downloads__d05": {
+  "model": "best-effort-heavy, downloads",
+  "draw": 5,
+  "mix": [
+   1,
+   1,
+   8
+  ],
+  "rho": 1.3932480435660584,
+  "be_source": "trace_download",
+  "gaming_source": "constant",
+  "be_onoff_duty": 0.6882689821234863,
+  "be_onoff_period_s": 1.832761167378707,
+  "gaming_onoff_duty": 0.36369955575644036,
+  "gaming_onoff_period_s": 1.3704858742316097,
+  "pareto_alpha": 1.5645947126568744,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "best-effort-heavy_downloads__d06": {
+  "model": "best-effort-heavy, downloads",
+  "draw": 6,
+  "mix": [
+   2,
+   1,
+   7
+  ],
+  "rho": 1.2769081658112393,
+  "be_source": "constant",
+  "gaming_source": "constant",
+  "be_onoff_duty": 0.5729855752487955,
+  "be_onoff_period_s": 1.597342229775283,
+  "gaming_onoff_duty": 0.4574704871885801,
+  "gaming_onoff_period_s": 1.4342447356656551,
+  "pareto_alpha": 1.3045706462396096,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "best-effort-heavy_downloads__d07": {
+  "model": "best-effort-heavy, downloads",
+  "draw": 7,
+  "mix": [
+   1,
+   3,
+   5
+  ],
+  "rho": 1.2844992532585087,
+  "be_source": "trace_download",
+  "gaming_source": "constant",
+  "be_onoff_duty": 0.49764632559508765,
+  "be_onoff_period_s": 1.57873156820531,
+  "gaming_onoff_duty": 0.3516914627188323,
+  "gaming_onoff_period_s": 1.1209899081338237,
+  "pareto_alpha": 1.7423970427730309,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "best-effort-heavy_downloads__d08": {
+  "model": "best-effort-heavy, downloads",
+  "draw": 8,
+  "mix": [
+   1,
+   1,
+   6
+  ],
+  "rho": 1.2398555379477478,
+  "be_source": "constant",
+  "gaming_source": "constant",
+  "be_onoff_duty": 0.3831948640579102,
+  "be_onoff_period_s": 1.9964835338664697,
+  "gaming_onoff_duty": 0.3642300461982521,
+  "gaming_onoff_period_s": 0.7281885922437735,
+  "pareto_alpha": 1.628319844816904,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "best-effort-heavy_downloads__d09": {
+  "model": "best-effort-heavy, downloads",
+  "draw": 9,
+  "mix": [
+   1,
+   1,
+   7
+  ],
+  "rho": 1.307411355146194,
+  "be_source": "constant",
+  "gaming_source": "constant",
+  "be_onoff_duty": 0.3537287791495076,
+  "be_onoff_period_s": 3.7844151011780607,
+  "gaming_onoff_duty": 0.3246737308804756,
+  "gaming_onoff_period_s": 1.7162798377547768,
+  "pareto_alpha": 1.5160914064215003,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "best-effort-heavy_downloads__d10": {
+  "model": "best-effort-heavy, downloads",
+  "draw": 10,
+  "mix": [
+   1,
+   1,
+   9
+  ],
+  "rho": 1.1212250837341389,
+  "be_source": "trace_download",
+  "gaming_source": "constant",
+  "be_onoff_duty": 0.34178024460968937,
+  "be_onoff_period_s": 3.982310012544723,
+  "gaming_onoff_duty": 0.547953952135482,
+  "gaming_onoff_period_s": 1.4779368899293168,
+  "pareto_alpha": 1.723839676609934,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "best-effort-heavy_downloads__d11": {
+  "model": "best-effort-heavy, downloads",
+  "draw": 11,
+  "mix": [
+   3,
+   1,
+   5
+  ],
+  "rho": 1.1774702326659863,
+  "be_source": "constant",
+  "gaming_source": "constant",
+  "be_onoff_duty": 0.5755260264311293,
+  "be_onoff_period_s": 2.3059134491029525,
+  "gaming_onoff_duty": 0.3790052502574848,
+  "gaming_onoff_period_s": 1.2740479331319456,
+  "pareto_alpha": 1.7590839685835207,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "voice-heavy__d00": {
+  "model": "voice-heavy",
+  "draw": 0,
+  "mix": [
+   9,
+   1,
+   1
+  ],
+  "rho": 1.1005135465585947,
+  "be_source": "onoff",
+  "gaming_source": "constant",
+  "be_onoff_duty": 0.4425742728683373,
+  "be_onoff_period_s": 3.0245618311644487,
+  "gaming_onoff_duty": 0.49557825168440905,
+  "gaming_onoff_period_s": 1.794367146490808,
+  "pareto_alpha": 1.6859327528730024,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "voice-heavy__d01": {
+  "model": "voice-heavy",
+  "draw": 1,
+  "mix": [
+   6,
+   4,
+   1
+  ],
+  "rho": 1.1196554547084343,
+  "be_source": "constant",
+  "gaming_source": "onoff",
+  "be_onoff_duty": 0.5203677485985839,
+  "be_onoff_period_s": 3.913151504647634,
+  "gaming_onoff_duty": 0.3560445009562984,
+  "gaming_onoff_period_s": 1.6854605963052285,
+  "pareto_alpha": 1.735371274478521,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "voice-heavy__d02": {
+  "model": "voice-heavy",
+  "draw": 2,
+  "mix": [
+   10,
+   1,
+   1
+  ],
+  "rho": 1.0259847433178557,
+  "be_source": "onoff",
+  "gaming_source": "constant",
+  "be_onoff_duty": 0.3769413259461174,
+  "be_onoff_period_s": 3.24454844294079,
+  "gaming_onoff_duty": 0.5577372219069124,
+  "gaming_onoff_period_s": 1.2593981792614755,
+  "pareto_alpha": 1.3907155865313772,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "voice-heavy__d03": {
+  "model": "voice-heavy",
+  "draw": 3,
+  "mix": [
+   13,
+   1,
+   1
+  ],
+  "rho": 1.0393404380314717,
+  "be_source": "onoff",
+  "gaming_source": "constant",
+  "be_onoff_duty": 0.3087235408443161,
+  "be_onoff_period_s": 3.289517393313583,
+  "gaming_onoff_duty": 0.5158048238760243,
+  "gaming_onoff_period_s": 1.097299084628799,
+  "pareto_alpha": 1.4411530480380241,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "voice-heavy__d04": {
+  "model": "voice-heavy",
+  "draw": 4,
+  "mix": [
+   11,
+   1,
+   1
+  ],
+  "rho": 1.0867095846004444,
+  "be_source": "onoff",
+  "gaming_source": "constant",
+  "be_onoff_duty": 0.39262140558658265,
+  "be_onoff_period_s": 3.707770196222788,
+  "gaming_onoff_duty": 0.5458684598828993,
+  "gaming_onoff_period_s": 1.7815687480707894,
+  "pareto_alpha": 1.6448643542412653,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "voice-heavy__d05": {
+  "model": "voice-heavy",
+  "draw": 5,
+  "mix": [
+   9,
+   1,
+   1
+  ],
+  "rho": 1.0472411387522385,
+  "be_source": "constant",
+  "gaming_source": "onoff",
+  "be_onoff_duty": 0.5224761826469938,
+  "be_onoff_period_s": 1.589528738993684,
+  "gaming_onoff_duty": 0.38238666672713084,
+  "gaming_onoff_period_s": 1.7582505975559874,
+  "pareto_alpha": 1.3792560189813843,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "voice-heavy__d06": {
+  "model": "voice-heavy",
+  "draw": 6,
+  "mix": [
+   6,
+   1,
+   1
+  ],
+  "rho": 1.0648879665197293,
+  "be_source": "onoff",
+  "gaming_source": "onoff",
+  "be_onoff_duty": 0.3047587897681335,
+  "be_onoff_period_s": 3.5833286926172425,
+  "gaming_onoff_duty": 0.6263061643534498,
+  "gaming_onoff_period_s": 0.6001321955204653,
+  "pareto_alpha": 1.517445013472955,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "voice-heavy__d07": {
+  "model": "voice-heavy",
+  "draw": 7,
+  "mix": [
+   12,
+   1,
+   1
+  ],
+  "rho": 1.2561332672333059,
+  "be_source": "constant",
+  "gaming_source": "constant",
+  "be_onoff_duty": 0.5753886684537421,
+  "be_onoff_period_s": 2.731243300500746,
+  "gaming_onoff_duty": 0.4723087540163341,
+  "gaming_onoff_period_s": 1.414406081768024,
+  "pareto_alpha": 1.3289978868752539,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "voice-heavy__d08": {
+  "model": "voice-heavy",
+  "draw": 8,
+  "mix": [
+   7,
+   1,
+   1
+  ],
+  "rho": 1.0548207555160891,
+  "be_source": "onoff",
+  "gaming_source": "onoff",
+  "be_onoff_duty": 0.5317407588557925,
+  "be_onoff_period_s": 1.3626071999607943,
+  "gaming_onoff_duty": 0.6009142809572995,
+  "gaming_onoff_period_s": 1.5731518829672098,
+  "pareto_alpha": 1.3353416147065416,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "voice-heavy__d09": {
+  "model": "voice-heavy",
+  "draw": 9,
+  "mix": [
+   6,
+   3,
+   1
+  ],
+  "rho": 1.288987214701854,
+  "be_source": "onoff",
+  "gaming_source": "onoff",
+  "be_onoff_duty": 0.4579602574906909,
+  "be_onoff_period_s": 2.570162561486582,
+  "gaming_onoff_duty": 0.5144903646235695,
+  "gaming_onoff_period_s": 1.3952455182046726,
+  "pareto_alpha": 1.455697551907899,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "voice-heavy__d10": {
+  "model": "voice-heavy",
+  "draw": 10,
+  "mix": [
+   12,
+   1,
+   1
+  ],
+  "rho": 1.0824156315593259,
+  "be_source": "onoff",
+  "gaming_source": "onoff",
+  "be_onoff_duty": 0.3756725948529575,
+  "be_onoff_period_s": 3.3026431869996196,
+  "gaming_onoff_duty": 0.5766027655803931,
+  "gaming_onoff_period_s": 1.2669196732663917,
+  "pareto_alpha": 1.6561178231854519,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "voice-heavy__d11": {
+  "model": "voice-heavy",
+  "draw": 11,
+  "mix": [
+   5,
+   3,
+   2
+  ],
+  "rho": 1.0540250857443871,
+  "be_source": "onoff",
+  "gaming_source": "onoff",
+  "be_onoff_duty": 0.5419639581221534,
+  "be_onoff_period_s": 2.085043869584227,
+  "gaming_onoff_duty": 0.6840641589116165,
+  "gaming_onoff_period_s": 1.2649806264208312,
+  "pareto_alpha": 1.5294528565735526,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "gaming-heavy-hitter__d00": {
+  "model": "gaming heavy hitter",
+  "draw": 0,
+  "mix": [
+   1,
+   4,
+   1
+  ],
+  "rho": 1.1353542579006546,
+  "be_source": "onoff",
+  "gaming_source": "trace",
+  "be_onoff_duty": 0.4431961363448277,
+  "be_onoff_period_s": 1.1288769937981875,
+  "gaming_onoff_duty": 0.6265774156052153,
+  "gaming_onoff_period_s": 1.227314012668004,
+  "pareto_alpha": 1.7044872785229506,
+  "heavy": {
+   "gaming": 3.1193456290448234
+  },
+  "police_gbr_mbr": true
+ },
+ "gaming-heavy-hitter__d01": {
+  "model": "gaming heavy hitter",
+  "draw": 1,
+  "mix": [
+   1,
+   6,
+   1
+  ],
+  "rho": 1.1008367986861187,
+  "be_source": "constant",
+  "gaming_source": "trace",
+  "be_onoff_duty": 0.5525660351684262,
+  "be_onoff_period_s": 3.167211511001479,
+  "gaming_onoff_duty": 0.46565225366690366,
+  "gaming_onoff_period_s": 1.6248572130698158,
+  "pareto_alpha": 1.7312557113445817,
+  "heavy": {
+   "gaming": 3.482568710804684
+  },
+  "police_gbr_mbr": true
+ },
+ "gaming-heavy-hitter__d02": {
+  "model": "gaming heavy hitter",
+  "draw": 2,
+  "mix": [
+   1,
+   3,
+   7
+  ],
+  "rho": 1.2767947773152721,
+  "be_source": "onoff",
+  "gaming_source": "trace",
+  "be_onoff_duty": 0.698607261502189,
+  "be_onoff_period_s": 2.870379251237565,
+  "gaming_onoff_duty": 0.6711261274894657,
+  "gaming_onoff_period_s": 1.6291458195277237,
+  "pareto_alpha": 1.6037173434105465,
+  "heavy": {
+   "gaming": 2.7707433885318578
+  },
+  "police_gbr_mbr": true
+ },
+ "gaming-heavy-hitter__d03": {
+  "model": "gaming heavy hitter",
+  "draw": 3,
+  "mix": [
+   1,
+   8,
+   1
+  ],
+  "rho": 1.1015245252458215,
+  "be_source": "constant",
+  "gaming_source": "constant",
+  "be_onoff_duty": 0.6327176340008587,
+  "be_onoff_period_s": 2.746620264208427,
+  "gaming_onoff_duty": 0.3692799691312425,
+  "gaming_onoff_period_s": 1.440440612673352,
+  "pareto_alpha": 1.6452555633568746,
+  "heavy": {
+   "gaming": 2.441947529266104
+  },
+  "police_gbr_mbr": true
+ },
+ "gaming-heavy-hitter__d04": {
+  "model": "gaming heavy hitter",
+  "draw": 4,
+  "mix": [
+   2,
+   4,
+   1
+  ],
+  "rho": 1.0293497346726468,
+  "be_source": "onoff",
+  "gaming_source": "trace",
+  "be_onoff_duty": 0.6032147590568734,
+  "be_onoff_period_s": 3.8813310934778933,
+  "gaming_onoff_duty": 0.6749669020594591,
+  "gaming_onoff_period_s": 1.596084296279613,
+  "pareto_alpha": 1.587087665691819,
+  "heavy": {
+   "gaming": 3.847568418239075
+  },
+  "police_gbr_mbr": true
+ },
+ "gaming-heavy-hitter__d05": {
+  "model": "gaming heavy hitter",
+  "draw": 5,
+  "mix": [
+   1,
+   7,
+   1
+  ],
+  "rho": 1.2511847123370612,
+  "be_source": "constant",
+  "gaming_source": "trace",
+  "be_onoff_duty": 0.5634352813040283,
+  "be_onoff_period_s": 3.094364780751468,
+  "gaming_onoff_duty": 0.46160358979187754,
+  "gaming_onoff_period_s": 1.654778449777312,
+  "pareto_alpha": 1.5477713647270288,
+  "heavy": {
+   "gaming": 3.9109029791352805
+  },
+  "police_gbr_mbr": true
+ },
+ "gaming-heavy-hitter__d06": {
+  "model": "gaming heavy hitter",
+  "draw": 6,
+  "mix": [
+   1,
+   8,
+   1
+  ],
+  "rho": 1.242307751572051,
+  "be_source": "constant",
+  "gaming_source": "trace",
+  "be_onoff_duty": 0.5670416888327794,
+  "be_onoff_period_s": 3.457567367272561,
+  "gaming_onoff_duty": 0.3714217276330899,
+  "gaming_onoff_period_s": 0.7601669118820121,
+  "pareto_alpha": 1.7130680278358188,
+  "heavy": {
+   "gaming": 3.7859054774853873
+  },
+  "police_gbr_mbr": true
+ },
+ "gaming-heavy-hitter__d07": {
+  "model": "gaming heavy hitter",
+  "draw": 7,
+  "mix": [
+   1,
+   1,
+   4
+  ],
+  "rho": 1.2402856572844043,
+  "be_source": "constant",
+  "gaming_source": "trace",
+  "be_onoff_duty": 0.5070778002907954,
+  "be_onoff_period_s": 3.7668689575979357,
+  "gaming_onoff_duty": 0.48214547979344924,
+  "gaming_onoff_period_s": 1.969387534919593,
+  "pareto_alpha": 1.3476140692687302,
+  "heavy": {
+   "gaming": 2.921809668368148
+  },
+  "police_gbr_mbr": true
+ },
+ "gaming-heavy-hitter__d08": {
+  "model": "gaming heavy hitter",
+  "draw": 8,
+  "mix": [
+   1,
+   1,
+   5
+  ],
+  "rho": 1.0770531339118015,
+  "be_source": "constant",
+  "gaming_source": "trace",
+  "be_onoff_duty": 0.3536147945762851,
+  "be_onoff_period_s": 3.8619725499499538,
+  "gaming_onoff_duty": 0.36609570724151314,
+  "gaming_onoff_period_s": 0.847490408718106,
+  "pareto_alpha": 1.3292337247891117,
+  "heavy": {
+   "gaming": 2.9221659493512995
+  },
+  "police_gbr_mbr": true
+ },
+ "gaming-heavy-hitter__d09": {
+  "model": "gaming heavy hitter",
+  "draw": 9,
+  "mix": [
+   1,
+   6,
+   2
+  ],
+  "rho": 1.1166583593594936,
+  "be_source": "constant",
+  "gaming_source": "trace",
+  "be_onoff_duty": 0.6323292558103094,
+  "be_onoff_period_s": 3.2899716080935733,
+  "gaming_onoff_duty": 0.49620888161336374,
+  "gaming_onoff_period_s": 0.941624431789351,
+  "pareto_alpha": 1.5533368134335326,
+  "heavy": {
+   "gaming": 2.024749064782375
+  },
+  "police_gbr_mbr": true
+ },
+ "gaming-heavy-hitter__d10": {
+  "model": "gaming heavy hitter",
+  "draw": 10,
+  "mix": [
+   1,
+   6,
+   1
+  ],
+  "rho": 1.1546986762690647,
+  "be_source": "onoff",
+  "gaming_source": "constant",
+  "be_onoff_duty": 0.4811563014100395,
+  "be_onoff_period_s": 2.6247154593117776,
+  "gaming_onoff_duty": 0.5566803523899739,
+  "gaming_onoff_period_s": 1.7529553202730777,
+  "pareto_alpha": 1.7967021278376785,
+  "heavy": {
+   "gaming": 3.3289720782685364
+  },
+  "police_gbr_mbr": true
+ },
+ "gaming-heavy-hitter__d11": {
+  "model": "gaming heavy hitter",
+  "draw": 11,
+  "mix": [
+   1,
+   5,
+   1
+  ],
+  "rho": 1.2007889434816277,
+  "be_source": "constant",
+  "gaming_source": "constant",
+  "be_onoff_duty": 0.39759052526087224,
+  "be_onoff_period_s": 1.062477301747215,
+  "gaming_onoff_duty": 0.47294342921962285,
+  "gaming_onoff_period_s": 1.27387410531862,
+  "pareto_alpha": 1.576606001534142,
+  "heavy": {
+   "gaming": 3.801806732507097
+  },
+  "police_gbr_mbr": true
+ },
+ "best-effort-heavy-hitter__d00": {
+  "model": "best-effort heavy hitter",
+  "draw": 0,
+  "mix": [
+   1,
+   1,
+   6
+  ],
+  "rho": 1.1566911219500893,
+  "be_source": "constant",
+  "gaming_source": "onoff",
+  "be_onoff_duty": 0.46780680621884185,
+  "be_onoff_period_s": 3.537098484162097,
+  "gaming_onoff_duty": 0.48064531140925315,
+  "gaming_onoff_period_s": 1.827526836188738,
+  "pareto_alpha": 1.5069545127630284,
+  "heavy": {
+   "nongbr": 3.9675539363293604
+  },
+  "police_gbr_mbr": true
+ },
+ "best-effort-heavy-hitter__d01": {
+  "model": "best-effort heavy hitter",
+  "draw": 1,
+  "mix": [
+   1,
+   1,
+   6
+  ],
+  "rho": 1.2080928969116351,
+  "be_source": "trace_download",
+  "gaming_source": "constant",
+  "be_onoff_duty": 0.39162128964729004,
+  "be_onoff_period_s": 1.1396142279502766,
+  "gaming_onoff_duty": 0.440290939564391,
+  "gaming_onoff_period_s": 0.8944902479753211,
+  "pareto_alpha": 1.462358344820274,
+  "heavy": {
+   "nongbr": 5.771068705191585
+  },
+  "police_gbr_mbr": true
+ },
+ "best-effort-heavy-hitter__d02": {
+  "model": "best-effort heavy hitter",
+  "draw": 2,
+  "mix": [
+   1,
+   1,
+   5
+  ],
+  "rho": 1.1199926896651464,
+  "be_source": "constant",
+  "gaming_source": "onoff",
+  "be_onoff_duty": 0.34071319099759356,
+  "be_onoff_period_s": 1.102932908492241,
+  "gaming_onoff_duty": 0.6229694764785999,
+  "gaming_onoff_period_s": 0.7774254958613447,
+  "pareto_alpha": 1.3234466913496634,
+  "heavy": {
+   "nongbr": 3.6196823167791297
+  },
+  "police_gbr_mbr": true
+ },
+ "best-effort-heavy-hitter__d03": {
+  "model": "best-effort heavy hitter",
+  "draw": 3,
+  "mix": [
+   1,
+   5,
+   2
+  ],
+  "rho": 1.1559444514973913,
+  "be_source": "constant",
+  "gaming_source": "onoff",
+  "be_onoff_duty": 0.3088164341155405,
+  "be_onoff_period_s": 3.4508061332620885,
+  "gaming_onoff_duty": 0.6432358394492159,
+  "gaming_onoff_period_s": 1.1751730255340018,
+  "pareto_alpha": 1.5348667747775848,
+  "heavy": {
+   "nongbr": 4.02735076168371
+  },
+  "police_gbr_mbr": true
+ },
+ "best-effort-heavy-hitter__d04": {
+  "model": "best-effort heavy hitter",
+  "draw": 4,
+  "mix": [
+   1,
+   1,
+   6
+  ],
+  "rho": 1.368435926940753,
+  "be_source": "trace_download",
+  "gaming_source": "onoff",
+  "be_onoff_duty": 0.5178851990911791,
+  "be_onoff_period_s": 2.7739693953875677,
+  "gaming_onoff_duty": 0.3081816155210975,
+  "gaming_onoff_period_s": 1.9518272548705666,
+  "pareto_alpha": 1.47023056547473,
+  "heavy": {
+   "nongbr": 5.674461808711684
+  },
+  "police_gbr_mbr": true
+ },
+ "best-effort-heavy-hitter__d05": {
+  "model": "best-effort heavy hitter",
+  "draw": 5,
+  "mix": [
+   1,
+   4,
+   2
+  ],
+  "rho": 1.225563694072457,
+  "be_source": "trace_download",
+  "gaming_source": "onoff",
+  "be_onoff_duty": 0.5856231911771165,
+  "be_onoff_period_s": 2.4393090780530198,
+  "gaming_onoff_duty": 0.32461571247304005,
+  "gaming_onoff_period_s": 1.669638223255651,
+  "pareto_alpha": 1.7864523536173393,
+  "heavy": {
+   "nongbr": 3.7937004011429436
+  },
+  "police_gbr_mbr": true
+ },
+ "best-effort-heavy-hitter__d06": {
+  "model": "best-effort heavy hitter",
+  "draw": 6,
+  "mix": [
+   1,
+   2,
+   4
+  ],
+  "rho": 1.3564168233753646,
+  "be_source": "trace_download",
+  "gaming_source": "constant",
+  "be_onoff_duty": 0.4399914402371879,
+  "be_onoff_period_s": 1.4371907298691324,
+  "gaming_onoff_duty": 0.5875599103030578,
+  "gaming_onoff_period_s": 0.7307523172077852,
+  "pareto_alpha": 1.4960381643684186,
+  "heavy": {
+   "nongbr": 5.719277692180611
+  },
+  "police_gbr_mbr": true
+ },
+ "best-effort-heavy-hitter__d07": {
+  "model": "best-effort heavy hitter",
+  "draw": 7,
+  "mix": [
+   1,
+   6,
+   4
+  ],
+  "rho": 1.2778395301994938,
+  "be_source": "constant",
+  "gaming_source": "constant",
+  "be_onoff_duty": 0.5647889455680151,
+  "be_onoff_period_s": 3.612013021437729,
+  "gaming_onoff_duty": 0.5165514703754266,
+  "gaming_onoff_period_s": 0.7177467720609407,
+  "pareto_alpha": 1.5164994762352648,
+  "heavy": {
+   "nongbr": 5.4626673195217545
+  },
+  "police_gbr_mbr": true
+ },
+ "best-effort-heavy-hitter__d08": {
+  "model": "best-effort heavy hitter",
+  "draw": 8,
+  "mix": [
+   1,
+   1,
+   5
+  ],
+  "rho": 1.1477439353749097,
+  "be_source": "constant",
+  "gaming_source": "constant",
+  "be_onoff_duty": 0.48810913259722877,
+  "be_onoff_period_s": 2.5998267521465914,
+  "gaming_onoff_duty": 0.3028788263491774,
+  "gaming_onoff_period_s": 1.7427151087164863,
+  "pareto_alpha": 1.3464754907053345,
+  "heavy": {
+   "nongbr": 5.7071980335321975
+  },
+  "police_gbr_mbr": true
+ },
+ "best-effort-heavy-hitter__d09": {
+  "model": "best-effort heavy hitter",
+  "draw": 9,
+  "mix": [
+   1,
+   6,
+   1
+  ],
+  "rho": 1.2791080408144235,
+  "be_source": "constant",
+  "gaming_source": "onoff",
+  "be_onoff_duty": 0.39326895121974803,
+  "be_onoff_period_s": 3.8487435357603017,
+  "gaming_onoff_duty": 0.4155803550332864,
+  "gaming_onoff_period_s": 1.9030085184917238,
+  "pareto_alpha": 1.3936811013031836,
+  "heavy": {
+   "nongbr": 5.6370169597097775
+  },
+  "police_gbr_mbr": true
+ },
+ "best-effort-heavy-hitter__d10": {
+  "model": "best-effort heavy hitter",
+  "draw": 10,
+  "mix": [
+   1,
+   4,
+   2
+  ],
+  "rho": 1.2182651879655257,
+  "be_source": "constant",
+  "gaming_source": "onoff",
+  "be_onoff_duty": 0.6952895708197296,
+  "be_onoff_period_s": 1.1746024525048755,
+  "gaming_onoff_duty": 0.5424443047707779,
+  "gaming_onoff_period_s": 0.5218267361175644,
+  "pareto_alpha": 1.3384670357642414,
+  "heavy": {
+   "nongbr": 5.06427511767306
+  },
+  "police_gbr_mbr": true
+ },
+ "best-effort-heavy-hitter__d11": {
+  "model": "best-effort heavy hitter",
+  "draw": 11,
+  "mix": [
+   1,
+   1,
+   9
+  ],
+  "rho": 1.2949177986417717,
+  "be_source": "constant",
+  "gaming_source": "onoff",
+  "be_onoff_duty": 0.57606394390893,
+  "be_onoff_period_s": 1.5528130813399574,
+  "gaming_onoff_duty": 0.3712315154768575,
+  "gaming_onoff_period_s": 0.9869195919970222,
+  "pareto_alpha": 1.4053245327402881,
+  "heavy": {
+   "nongbr": 5.379327900766064
+  },
+  "police_gbr_mbr": true
+ },
+ "light-load_bursty__d00": {
+  "model": "light load, bursty",
+  "draw": 0,
+  "mix": [
+   1,
+   5,
+   3
+  ],
+  "rho": 0.9405809477912921,
+  "be_source": "onoff",
+  "gaming_source": "onoff",
+  "be_onoff_duty": 0.31126348416494903,
+  "be_onoff_period_s": 1.4567860296967514,
+  "gaming_onoff_duty": 0.6727847862737626,
+  "gaming_onoff_period_s": 0.5856275718747316,
+  "pareto_alpha": 1.6779927641296435,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "light-load_bursty__d01": {
+  "model": "light load, bursty",
+  "draw": 1,
+  "mix": [
+   1,
+   2,
+   5
+  ],
+  "rho": 0.8655717420794566,
+  "be_source": "trace_netflix",
+  "gaming_source": "onoff",
+  "be_onoff_duty": 0.3045731206998202,
+  "be_onoff_period_s": 2.1936226314451694,
+  "gaming_onoff_duty": 0.5946024836767821,
+  "gaming_onoff_period_s": 1.9807671247003757,
+  "pareto_alpha": 1.5151646901011315,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "light-load_bursty__d02": {
+  "model": "light load, bursty",
+  "draw": 2,
+  "mix": [
+   1,
+   2,
+   3
+  ],
+  "rho": 0.8536719888246895,
+  "be_source": "trace_netflix",
+  "gaming_source": "onoff",
+  "be_onoff_duty": 0.42311000147620564,
+  "be_onoff_period_s": 3.556099215968014,
+  "gaming_onoff_duty": 0.553224687524932,
+  "gaming_onoff_period_s": 1.7847111776338875,
+  "pareto_alpha": 1.7738925859341745,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "light-load_bursty__d03": {
+  "model": "light load, bursty",
+  "draw": 3,
+  "mix": [
+   1,
+   1,
+   5
+  ],
+  "rho": 1.012344713174284,
+  "be_source": "onoff",
+  "gaming_source": "trace",
+  "be_onoff_duty": 0.4844402003401056,
+  "be_onoff_period_s": 3.792357088855943,
+  "gaming_onoff_duty": 0.39970755462146323,
+  "gaming_onoff_period_s": 1.61546703321696,
+  "pareto_alpha": 1.33609357612808,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "light-load_bursty__d04": {
+  "model": "light load, bursty",
+  "draw": 4,
+  "mix": [
+   1,
+   2,
+   6
+  ],
+  "rho": 0.815750203379728,
+  "be_source": "pareto",
+  "gaming_source": "onoff",
+  "be_onoff_duty": 0.6317606419020377,
+  "be_onoff_period_s": 1.8245812921897158,
+  "gaming_onoff_duty": 0.47067840134500016,
+  "gaming_onoff_period_s": 1.055231876859112,
+  "pareto_alpha": 1.5221698136593287,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "light-load_bursty__d05": {
+  "model": "light load, bursty",
+  "draw": 5,
+  "mix": [
+   1,
+   6,
+   1
+  ],
+  "rho": 0.8276523718534722,
+  "be_source": "trace_netflix",
+  "gaming_source": "trace",
+  "be_onoff_duty": 0.3456102825342132,
+  "be_onoff_period_s": 3.6321225588915897,
+  "gaming_onoff_duty": 0.5500475371958462,
+  "gaming_onoff_period_s": 1.1348941253968943,
+  "pareto_alpha": 1.7154863196991879,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "light-load_bursty__d06": {
+  "model": "light load, bursty",
+  "draw": 6,
+  "mix": [
+   1,
+   5,
+   1
+  ],
+  "rho": 0.8556402672738107,
+  "be_source": "onoff",
+  "gaming_source": "trace",
+  "be_onoff_duty": 0.5394207347974735,
+  "be_onoff_period_s": 1.733638297475652,
+  "gaming_onoff_duty": 0.3878474013539197,
+  "gaming_onoff_period_s": 1.9953748182747044,
+  "pareto_alpha": 1.7935228246825412,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "light-load_bursty__d07": {
+  "model": "light load, bursty",
+  "draw": 7,
+  "mix": [
+   1,
+   2,
+   5
+  ],
+  "rho": 1.0362858524081469,
+  "be_source": "pareto",
+  "gaming_source": "onoff",
+  "be_onoff_duty": 0.6227896207784137,
+  "be_onoff_period_s": 2.4130545207017082,
+  "gaming_onoff_duty": 0.436545923095626,
+  "gaming_onoff_period_s": 0.8573827664054958,
+  "pareto_alpha": 1.6389876195769177,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "light-load_bursty__d08": {
+  "model": "light load, bursty",
+  "draw": 8,
+  "mix": [
+   1,
+   6,
+   1
+  ],
+  "rho": 0.8246404456480422,
+  "be_source": "pareto",
+  "gaming_source": "onoff",
+  "be_onoff_duty": 0.565780160172977,
+  "be_onoff_period_s": 2.7754255200964697,
+  "gaming_onoff_duty": 0.39369558805092847,
+  "gaming_onoff_period_s": 0.602380588073147,
+  "pareto_alpha": 1.3249549405232748,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "light-load_bursty__d09": {
+  "model": "light load, bursty",
+  "draw": 9,
+  "mix": [
+   1,
+   3,
+   2
+  ],
+  "rho": 0.8523958482545807,
+  "be_source": "pareto",
+  "gaming_source": "trace",
+  "be_onoff_duty": 0.6530204091742814,
+  "be_onoff_period_s": 3.829212859543354,
+  "gaming_onoff_duty": 0.34101486180156065,
+  "gaming_onoff_period_s": 1.3189861737578248,
+  "pareto_alpha": 1.6230684223524339,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "light-load_bursty__d10": {
+  "model": "light load, bursty",
+  "draw": 10,
+  "mix": [
+   1,
+   1,
+   8
+  ],
+  "rho": 0.8658219596253289,
+  "be_source": "pareto",
+  "gaming_source": "trace",
+  "be_onoff_duty": 0.6217650988590169,
+  "be_onoff_period_s": 1.1538208676298893,
+  "gaming_onoff_duty": 0.31330494062348263,
+  "gaming_onoff_period_s": 1.531459981291739,
+  "pareto_alpha": 1.7932417026356928,
+  "heavy": null,
+  "police_gbr_mbr": true
+ },
+ "light-load_bursty__d11": {
+  "model": "light load, bursty",
+  "draw": 11,
+  "mix": [
+   1,
+   3,
+   5
+  ],
+  "rho": 1.0257091183586398,
+  "be_source": "pareto",
+  "gaming_source": "onoff",
+  "be_onoff_duty": 0.5124047597331292,
+  "be_onoff_period_s": 2.909613846560655,
+  "gaming_onoff_duty": 0.6930137830885561,
+  "gaming_onoff_period_s": 0.9032381708825219,
+  "pareto_alpha": 1.4883846588106335,
+  "heavy": null,
+  "police_gbr_mbr": true
+ }
+}

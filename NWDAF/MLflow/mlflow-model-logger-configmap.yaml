@@ -1,0 +1,41 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: mlflow-model-logger
+data:
+  log-model.sh: |
+    #!/bin/sh
+    set -eu
+
+    TRACKING_URL="${TRACKING_URL:-http://mlflow-svc:5000/}"
+    MODEL_OPENAPI_URL="${MODEL_OPENAPI_URL:-http://modelprov-svc:8000/openapi.json}"
+    MODEL_LOG_URL="${MODEL_LOG_URL:-http://modelprov-svc:8000/log_model/}"
+    MODEL_NAME="${MODEL_NAME:-abnormal-behaviour-detector}"
+    MODEL_URL="${MODEL_URL:-https://drive.google.com/uc?export=download&id=10wTHq5JtcNKi1GFkf2xSN3eIYHxwATnZ}"
+    EVENT_NAME="${EVENT_NAME:-ABNORMAL_BEHAVIOUR}"
+
+    wait_for_url() {
+      url="$1"
+      name="$2"
+      echo "Waiting for $name at $url ..."
+      until curl -s --max-time 5 "$url" -o /dev/null; do
+        echo "Still waiting for $name; retrying in 5s"
+        sleep 5
+      done
+      echo "$name is reachable."
+    }
+
+    wait_for_url "$TRACKING_URL" "MLflow tracking"
+    wait_for_url "$MODEL_OPENAPI_URL" "model provisioning API"
+
+    printf '{\n  "model_name": "%s",\n  "model_url": "%s",\n  "mLEvent": {\n    "nwdafEvent": "%s"\n  },\n  "event_filter": null,\n  "inference_data": null,\n  "target_ue": null,\n  "is_update": false\n}\n' \
+      "$MODEL_NAME" \
+      "$MODEL_URL" \
+      "$EVENT_NAME" \
+      > /tmp/payload.json
+
+    echo "Registering ML model $MODEL_NAME via $MODEL_LOG_URL"
+    curl -s -X POST "$MODEL_LOG_URL" \
+      -H "Content-Type: application/json" \
+      -d @/tmp/payload.json
+    echo "Model registration request sent."

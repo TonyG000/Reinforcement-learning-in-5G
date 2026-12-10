@@ -1,0 +1,78 @@
+{
+ "seeds": [
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70,
+  71,
+  72,
+  73,
+  74,
+  75,
+  76,
+  77,
+  78,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84,
+  85,
+  86,
+  87,
+  88,
+  89,
+  90,
+  91,
+  92,
+  93,
+  94,
+  95,
+  96,
+  97,
+  98,
+  99
+ ],
+ "splits": [
+  "seen",
+  "unseen"
+ ],
+ "rl_checkpoint": "/home/g6/Aly/open5gs-k8s-pcf/scripts/rl/pl_agents/ppo_chooser_s2.zip",
+ "sla_keyed_rule": {
+  "base": "ADM-0|Q2/full|O-SP",
+  "threshold": 0.5,
+  "floor": 0.1,
+  "selection": "training traffic only (s6_extra_tuning.csv, seeds 1000-1019 seen, infeasible scenarios): guards worst-flow >= 0 pp and in-profile gaming >= -2 pp vs the best fixed design, then most best-effort"
+ },
+ "spec_simple_rule": {
+  "base": "ADM-0|Q1/scaled|O-SP",
+  "threshold": 0.2,
+  "floor": 0.1
+ },
+ "decision": "spec 6.5 applied per stratum (infeasible primary) between RL and each rule: step 1 keep controllers whose mean worst-flow SLA is within 2 pp of the best; step 2 compare best-effort; step 3 starvation. RL is declared NECESSARY in the infeasible stratum iff, on BOTH seen and unseen, (i) the rule is eliminated in step 1 by a worst-flow deficit > 2 pp whose 95 % CI excludes 0, or (ii) RL beats the rule on best-effort by the claim rule (>= 5 %, CI > 0) with worst-flow and in-profile gaming point estimates not below the rule's by more than 2 pp. Otherwise: RL NOT necessary vs that rule.",
+ "tests": [
+  {
+   "id": "H7",
+   "stratum": "infeasible",
+   "rule": "sla_keyed_rule"
+  },
+  {
+   "id": "H8",
+   "stratum": "infeasible",
+   "rule": "spec_simple_rule"
+  },
+  {
+   "id": "H9",
+   "stratum": "feasible",
+   "rule": "spec_simple_rule"
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "fixed_winner": "ADM-0|Q1/scaled|O-SP",
+ "best_fixed_infeasible": "ADM-0|Q2/split|O-SP",
+ "no_starvation_fixed": "ADM-0|Q1/scaled|O-SPF",
+ "rule_threshold": 0.4,
+ "rule_floor": 0.05,
+ "toggle_threshold": 0.4,
+ "rl_checkpoint": "/home/g6/Aly/open5gs-k8s-pcf/scripts/rl/pl_agents/ppo_chooser_s2.zip",
+ "seeds": [
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59
+ ],
+ "splits": [
+  "seen",
+  "unseen"
+ ],
+ "rule": "claim passes iff: better in the stated direction, |relative| >= 5 %, 95 % bootstrap CI of the paired difference excludes 0, worst-flow SLA (mean-delay test) not lower by more than 2 pp (point estimate); a hypothesis is CONFIRMED only if it passes on BOTH the seen and the unseen set",
+ "tests": [
+  {
+   "id": "H1",
+   "stratum": "infeasible",
+   "controller": "RL, model-selected",
+   "baseline": "best fixed infeasible (ADM-0|Q2/split|O-SP)",
+   "metric": "be_delivered",
+   "direction": "higher"
+  },
+  {
+   "id": "H2",
+   "stratum": "infeasible",
+   "controller": "RL, model-selected",
+   "baseline": "best fixed infeasible (ADM-0|Q2/split|O-SP)",
+   "metric": "starvation_rate",
+   "direction": "lower"
+  },
+  {
+   "id": "H3",
+   "stratum": "feasible",
+   "controller": "no-starvation fixed (ADM-0|Q1/scaled|O-SPF)",
+   "baseline": "fixed winner (ADM-0|Q1/scaled|O-SP)",
+   "metric": "starvation_rate",
+   "direction": "lower"
+  },
+  {
+   "id": "H4",
+   "stratum": "feasible",
+   "controller": "simple rule, tuned",
+   "baseline": "fixed winner (ADM-0|Q1/scaled|O-SP)",
+   "metric": "starvation_rate",
+   "direction": "lower"
+  },
+  {
+   "id": "H5",
+   "stratum": "infeasible",
+   "controller": "toggle rule on Q2/full",
+   "baseline": "best fixed infeasible (ADM-0|Q2/split|O-SP)",
+   "metric": "be_delivered",
+   "direction": "higher"
+  },
+  {
+   "id": "H6",
+   "stratum": "all",
+   "controller": "RL, model-selected",
+   "baseline": "fixed winner (ADM-0|Q1/scaled|O-SP)",
+   "metric": "be_delivered",
+   "direction": "higher"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+qdisc htb 1: root refcnt 33 r2q 10 default 0x1 direct_packets_stat 0 direct_qlen 1000
+ Sent 385576409 bytes 644785 pkt (dropped 261662, overlimits 597190 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc prio 2: parent 1:1 bands 4 priomap 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+ Sent 385576409 bytes 644785 pkt (dropped 31982, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc pfifo 21: parent 2:1 limit 128p
+ Sent 977849 bytes 1636 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc pfifo 23: parent 2:3 limit 1500p
+ Sent 26751177 bytes 44738 pkt (dropped 6614, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc pfifo 22: parent 2:2 limit 128p
+ Sent 340076617 bytes 568694 pkt (dropped 4131, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc pfifo 24: parent 2:4 limit 1440p
+ Sent 17770766 bytes 29717 pkt (dropped 21237, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0

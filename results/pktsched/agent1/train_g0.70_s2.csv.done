@@ -1,0 +1,1 @@
+{"model": "g0.70", "seed": 2, "updates": 100, "timesteps": 6400, "final_cid": "4pc.RR-pkt|RR|SP|FIFO|tail|none", "converged": false, "stable_updates": 12, "seconds": 1060.2300674915314}

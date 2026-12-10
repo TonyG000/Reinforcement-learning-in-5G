@@ -1,0 +1,247 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=1.55cm]{geometry}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\setlist{nosep,leftmargin=*}
+\usepackage{caption}
+\captionsetup{font=small,labelfont=bf}
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.12}
+\newcommand{\pp}{\,pp}
+\setlength{\parskip}{2pt}
+\setlength{\abovedisplayskip}{3pt}
+\setlength{\belowdisplayskip}{3pt}
+
+\title{\vspace{-1.2cm}An Agent That Chooses the Queueing and Scheduling Configuration\\of the 5G N3 Link as the Traffic Changes}
+\author{Ali Elaswad \and Tony Gerges}
+\date{14 October 2026}
+
+\begin{document}
+\maketitle
+\vspace{-0.9cm}
+
+\noindent\textbf{Summary}
+\begin{itemize}
+\item Last week we found the best \emph{fixed} scheduler configuration per traffic type. This week an agent in the PCF chooses the configuration itself, every 10\,s, from what the UPF measures. In the simulator it makes last week's per-type choices on its own, and over 12 traffic mixes it is 0.20 percentage points (\pp) of misses above the best configuration chosen per mix in hindsight; the best single fixed configuration is 0.75\pp\ above.
+\item On the real testbed, in three one-hour runs on different random traffic where the traffic mix changes every five minutes, the agent had fewer gaming misses than the best fixed configuration that keeps best-effort alive (7.5 against 9.5\,\%, 8.3 against 10.6\,\%, and 8.1 against 10.0\,\%), with voice always protected and best-effort never starved. Plain strict priority starved best-effort in 5 of the 12 periods; a UPF with no scheduler lost a quarter of all voice packets.
+\item The testbed also taught us two things the simulator could not: the real link adds 0.65\,ms to every packet (which flatters ``drop late'' configurations in the simulator by 1--2\pp), and the agent as first trained changed configuration too often because it was trained on exact rates and run on measured ones. Both were fixed, with the success criteria written down before the confirming runs.
+\end{itemize}
+
+\section{What the agent does}
+\textbf{Action.} One complete scheduler configuration, one option per stage, in the order a packet meets them (Table~\ref{tab:space}). A packet is first put in a queue (one per class, one per flow, or one of four per class chosen by a dispatch rule); among a class's several queues the inner rule picks which sends; among the three classes the outer rule picks which sends; a packet is dropped either when its queue is full or when it has already missed its delay budget; and a token bucket may limit a flow or a class to its guaranteed rate. After last week's results, earliest-deadline-first across classes was removed (it fails voice). There are 528 combinations.
+
+\begin{table}[h]\footnotesize\centering
+\caption{The five stages and their options. Wording as in the 7 October report.}\label{tab:space}
+\begin{tabular}{p{2.3cm}p{3.8cm}p{10.4cm}}\toprule
+stage & option & what it does \\\midrule
+queues per class & 1 queue per class & No dispatch rule and no inner rule exist. \\
+ & 1 queue per flow & Each flow owns a queue; needs an inner rule only. \\
+ & 4 queues per class & Needs a dispatch rule (round robin, or join the shortest queue by packets or by bytes; applied to every packet, or once when a flow starts) and an inner rule. \\
+inner rule & round robin & The class's queues take turns. \\
+ & largest queue first & The queue holding the most sends. \\
+ & oldest head of line & The queue whose first packet has waited longest sends. \\
+outer rule & strict priority & Voice always first, then gaming, then best-effort. \\
+ & WFQ & Weighted fair queueing: each class gets a fixed share of the link when classes compete. Weights from the guaranteed rates, from the 3GPP priority levels, or from the delay budgets. \\
+drop rule & drop when full & A packet arriving at a full queue is dropped. \\
+ & drop late & A packet that has already missed its delay budget is dropped instead of sent. \\
+token bucket & none / per flow / per class & Per flow: one bucket per flow at its guaranteed rate; packets above it are dropped. Per class: one bucket at the sum of its flows' guaranteed rates. \\\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Observation.} Eight numbers from the UPF's own packet counters: the offered rate of voice, gaming and best-effort as a fraction of the link; the number of active calls (a call is one voice session: 50 packets per second, 0.11\,Mbit/s), of active gaming flows and of best-effort flows; the rate of the largest gaming flow; and an indicator that one gaming flow is sending far more than the others.
+
+\textbf{Decision rule.} Every 10\,s the agent proposes a configuration; it is installed only after the same proposal twice in a row, so a single noisy reading cannot cause a switch. When calls or flows are set up or released, the agent is also asked at once, from the numbers the core knows at set-up (how many calls and flows, each at its guaranteed rate), so the new sessions never wait on the old configuration (Section~\ref{sec:fix}).
+
+\textbf{Score and ranking.} A \emph{miss} is a packet lost or delivered after its delay budget (voice 100\,ms, gaming 50\,ms, best-effort 300\,ms). A run \emph{fails the gate} if voice misses exceed 1\,\% or best-effort gets under 5\,\% of the link while it has packets waiting. The agent's reward is the same ranking as last week's report, in words: fewer voice and gaming misses is better; a run that fails the gate gets a fixed penalty that no gain in misses can repay; among equals, more best-effort delivered is better.
+
+\textbf{Training.} The agent is PPO, a standard reinforcement-learning method. It was trained on 48 random traffic mixes (4--16 calls, 2--8 gaming flows, gaming between 0.2 and 1.05 of the link, one flow above its guarantee in a quarter of them), none of them a test mix. For every training mix the simulator scored all 528 configurations, and the agent's reward is its configuration's score minus the best score for that mix, so the only way to score well is to choose per mix. Five independent training runs, each with and without the shield.
+
+\textbf{The shield.} The reward punishes gate failures on average; it does not forbid them, and without the shield the trained agents failed the gate in 20 of 600 simulator runs. The shield is a hard check outside the agent: before a configuration is installed, it verifies with the worst-case delay bound of Section~\ref{sec:theory} that voice can meet its budget, and with a conservation argument that best-effort cannot be starved over the gate's half-second window. An unsafe proposal is replaced by its nearest safe variant. With the shield: 0 gate failures in the simulator and in every testbed hour.
+
+\section{Procedure}
+\begin{enumerate}
+\item \textbf{Simulator, exhaustive.} All 528 configurations on 12 test mixes never used in training (Table~\ref{tab:mixes}), several traffic seeds each. This gives the best configuration per mix in hindsight, the reference every policy is measured against.
+\item \textbf{The references.} (a) \emph{No scheduler}: one shared queue for all traffic, no classes, no priority; what a plain UPF does. (b) \emph{Strict priority}: voice before gaming before best-effort, one queue per class, drop when full; the standard 5G set-up and the reference of every earlier campaign. (c) \emph{Best single safe configuration}: the one fixed configuration that does best over all 12 mixes while never failing the gate, found by the exhaustive sweep: WFQ with delay-budget weights, 1 queue per flow, oldest head of line, drop late, no bucket. (d) \emph{Last week's one setting for all}: WFQ with guaranteed-rate weights, 4 queues per class with each flow sent once to the shortest queue, oldest head of line, drop when full. The fair comparison for the agent is (c), the best a fixed configuration can do; (a) and (b) show what happens with no scheduler and with plain priority.
+\item \textbf{Testbed, confirm campaign (13 Oct).} The simulator's winners, the agent's picks and the references on the real UPF at gaming 0.9 and 1.1 of the link, 3 seeds, 35\,s each.
+\item \textbf{Testbed, live hours (14 Oct).} One uninterrupted hour per policy: the 12 mixes of Table~\ref{tab:mixes} as 12 periods of 5 minutes, calls and flows set up and released at the boundaries, identical packets for every policy. Three repetitions on different random traffic; the third was run after the agent was frozen, on traffic it had never seen. The simulator's prediction for each policy was saved before its run (repetitions 1 and 2).
+\item \textbf{One factor at a time.} Every comparison changes one thing. When a problem was found (Section~\ref{sec:fix}), the fix was isolated, its success criteria were written down before the run, and the earlier results were left as they are.
+\end{enumerate}
+
+\begin{table}[h]\footnotesize\centering
+\caption{The 12 test mixes (link 20\,Mbit/s; best-effort always fills the offered total to 1.1 of the link). A call is 0.11\,Mbit/s; a gaming flow's guaranteed rate is 2.2\,Mbit/s; ``gaming load'' is gaming traffic as a fraction of the link.}\label{tab:mixes}
+\begin{tabular}{p{3.4cm}p{7.6cm}p{3.0cm}p{1.8cm}}\toprule
+traffic type & calls / gaming flows / gaming load & voice + gaming & live periods \\\midrule
+light & 4/8/0.30; 4/8/0.60; 8/2/0.25; 12/6/0.60; 14/4/0.45 & 27--67\,\% of the link & 1, 2, 7, 8, 11 \\
+gaming near capacity & 4/8/0.80; 4/8/0.90; 4/8/0.95; 12/6/0.80 & 82--97\,\% & 3, 4, 9, 12 \\
+overload & 4/8/1.05 & 107\,\% & 5 \\
+one flow above its guarantee & 4/8/0.80 with one flow at $2\times$ its guarantee; 10/8/0.85 with one at $4\times$ & 83--91\,\% & 6, 10 \\\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Results}
+\subsection{Simulator: what the agent chooses per traffic type}
+Table~\ref{tab:pertype} is the counterpart of last week's Table~5. Misses are averaged over the mixes of each type; ``above best'' is the policy's misses minus those of the best configuration per mix in hindsight.
+
+\begin{table}[h]\footnotesize\centering
+\caption{Per traffic type, simulator. The agent is the final one (Section~\ref{sec:fix}), with the shield.}\label{tab:pertype}
+\begin{tabular}{p{2.4cm}p{7.0cm}p{1.7cm}p{2.3cm}p{1.3cm}p{1.4cm}}\toprule
+traffic type & the agent chooses & gaming misses & best-effort got / offered & gate failures & above best \\\midrule
+light & several configurations, all equivalent & 0.00\,\% & 9.62 / 11.49 Mbit/s & none & 0.00\pp \\
+near capacity & WFQ, guaranteed-rate weights, 1 queue per class, drop late (with 4 calls); WFQ, delay-budget weights, 1 queue per class, drop late (with 12 calls) & 5.49\,\% & 2.78 / 3.82 & none & +0.26\pp \\
+overload & WFQ, guaranteed-rate weights, 1 queue per class, drop late & 15.03\,\% & 1.88 / 1.88 & none & +0.05\pp \\
+one flow above its guarantee & 1 queue per flow, oldest head of line, WFQ guaranteed-rate weights, token bucket per flow & 0.00\,\% (the compliant flows) & 4.14 / 4.42 & none & 0.00\pp \\\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h]\footnotesize\centering
+\caption{The references on the same mixes (simulator), by traffic type: near capacity / overload / one flow above its guarantee.}\label{tab:refs}
+\begin{tabular}{p{3.0cm}p{6.4cm}p{2.5cm}p{2.2cm}p{2.3cm}}\toprule
+reference & configuration & gaming misses \% & best-effort Mbit/s & gate failures \\\midrule
+best single safe & WFQ delay-budget weights, 1 queue per flow, oldest head of line, drop late & 7.28 / 15.49 / 0.14 & 3.06 / 1.88 / 3.61 & none \\
+last week's one setting & WFQ guaranteed-rate weights, 4 queues per class, shortest queue per flow, oldest head of line, drop when full & 11.51 / 15.10 / 0.67 & 3.03 / 1.88 / 2.73 & none \\
+strict priority & 1 queue per class, drop when full & 1.58 / 8.50 / 0.86 & 1.87 / 0.32 / 2.27 & 17 of 40 / 10 of 10 / 7 of 20 (best-effort starved) \\
+no scheduler & one shared queue & 76--100 (voice too) & 6.65 & every run \\\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{itemize}
+\item \textbf{The agent reproduces last week's per-type rules on its own:} WFQ with guaranteed-rate weights near capacity and in overload; one queue per flow with a token bucket per flow when one flow misbehaves. It was never told which traffic type it is in.
+\item \textbf{Where it departs, it is better:} near capacity it drops late instead of when full, 6\pp\ fewer misses than last week's setting; with a misbehaving flow it leaves best-effort 4.14 Mbit/s against 2.73.
+\item \textbf{Over the 12 mixes:} agent 0.20\pp\ above the best per mix; best single configuration 0.75\pp; last week's setting 13.6\pp. The last number comes from the two light mixes with only 2 and 4 gaming flows: guaranteed-rate weights then give gaming a share of $2\times2.2=4.4$ Mbit/s while the flows offer 5, best-effort fills the link, and gaming loses the excess (60--74\,\% misses). Last week's mixes all had 8 gaming flows, which hid this. This is a correction to the 7 October report; it is forced by the weights, not a bug.
+\item \textbf{Strict priority's lower gaming misses are a forced trade:} it gets them by starving best-effort (gate failures in 17 of 40 near-capacity runs and every overload run).
+\end{itemize}
+
+\subsection{Last week's own test points}
+Table~\ref{tab:7oct} asks the agent about the 7 October test points, using last week's exhaustive tables, to see whether it makes the same choices.
+
+\begin{table}[h]\footnotesize\centering
+\caption{The agent on the 7 October points (simulator). Gaming misses: last week's choice / the agent.}\label{tab:7oct}
+\begin{tabular}{p{2.6cm}p{4.3cm}p{4.3cm}p{1.0cm}p{4.0cm}}\toprule
+point & last week's choice & the agent's choice & same? & gaming misses \% \\\midrule
+gaming 0.7, and the best-effort-heavy mix & any & WFQ guaranteed-rate weights, 1 queue per class & yes & 0.00 / 0.00 \\
+gaming 0.9 & strict priority, 4 queues per class, round robin per flow, oldest head of line & WFQ guaranteed-rate weights, 1 queue per class, drop late & \textbf{no} & 1.74 / 5.69; last week's choice fails the gate in 4 of 10 seeds (best-effort 1.39 of 3.36 Mbit/s), the agent's in 0 \\
+gaming 1.1 & WFQ guaranteed-rate weights, 4 queues per class, round robin per flow, drop when full & WFQ guaranteed-rate weights, 1 queue per class, drop late & yes & 18.19 / 18.05 \\
+one flow at $2\times$, $4\times$ & 1 queue per flow, round robin, bucket per flow & 1 queue per flow, oldest head of line, bucket per flow & yes & 0.02 / 0.05 and 0.00 / 0.01 \\
+gaming-heavy mix & WFQ guaranteed-rate weights, 4 queues per class & WFQ guaranteed-rate weights, 1 queue per class, drop late & yes & 0.31 / 0.29 \\
+voice-heavy mix (6 Mbit/s link, 24 calls) & WFQ guaranteed-rate weights & WFQ priority-level weights & no & 0.26 / 1.92 \\\bottomrule
+\end{tabular}
+\end{table}
+
+The one disagreement that matters, gaming 0.9, is the gate: last week's strict priority starves best-effort there by the 5\,\% rule, and the agent is built never to do that, so it pays 4\pp\ of gaming for best-effort's share. Forced: at 0.9 someone must lose, and the gate says not best-effort. The voice-heavy miss is a training-range gap (the agent trained on a 20\,Mbit/s link with 4--16 calls), not a scheduler fault.
+
+\subsection{Testbed: live hours of changing traffic}
+\begin{table}[h]\footnotesize\centering
+\caption{Live hours on the real UPF, all packets of the hour, identical traffic within a repetition; switching losses included. ``Gate'' = periods of 12 that fail the gate. The three agent rows are the same agent at three stages of Section~\ref{sec:fix}; the last is the final one.}\label{tab:live}
+\begin{tabular}{p{6.3cm}rrrrrrc}\toprule
+policy & \multicolumn{3}{c}{gaming misses \%} & \multicolumn{3}{c}{best-effort, Mbit/s} & gate \\
+ & rep.\ 1 & rep.\ 2 & rep.\ 3 & rep.\ 1 & rep.\ 2 & rep.\ 3 & rep.\ 1 / 2 / 3 \\\midrule
+agent + shield, as first trained (44 / 59 switches per hour) & 8.36 & 9.29 & -- & 5.58 & 5.67 & -- & 0 / 0 / -- \\
+agent + shield, retrained on measured-style observations (22 / 27 switches) & 7.92 & 8.67 & -- & 5.65 & 5.65 & -- & 0 / 0 / -- \\
+\textbf{the same, plus the session-change rule (20 / 25 / 27 switches): final} & \textbf{7.53} & \textbf{8.34} & \textbf{8.11} & 5.64 & 5.63 & 5.66 & \textbf{0 / 0 / 0} \\
+best single safe configuration & 9.46 & 10.60 & 9.96 & 5.64 & 5.68 & 5.68 & 0 / 0 / 0 \\
+strict priority & 3.81 & 3.91 & 4.08 & 4.90 & 4.86 & 4.90 & 5 / 5 / 5 \\
+no scheduler, one shared queue (voice misses 24.8 / 23.3 / 23.6\,\%) & 39.6 & 35.5 & 38.6 & 6.54 & 6.49 & 6.55 & 11 / 11 / 11 \\\bottomrule
+\end{tabular}
+\end{table}
+
+Voice misses were below 0.01\,\% for every policy except the shared queue. The final agent is ahead of the best fixed configuration by 1.9, 2.3 and 1.9\pp\ in the three repetitions, with 0 gate failures. By traffic type (final agent / best single / strict priority, repetition 1): light 0.00 / 0.00 / 0.00; near capacity 10.55 / 13.49 / 3.85, where strict priority fails the gate in 3 of the 4 periods; overload 21.78 / 23.18 / 14.80, gate failed; one flow above its guarantee 0.34 / 3.67 / 1.13. Repetition 3 gives the same picture: light 0.01 / 0.01 / 0.00; near capacity 12.28 / 15.48 / 5.36; overload 19.80 / 20.40 / 12.25; one flow above its guarantee 0.31 / 2.44 / 0.17. Strict priority's lower gaming misses are the forced trade again: best-effort got 0.5--0.9 Mbit/s in its five failing periods. The shared queue loses a quarter of all voice and 35--40\,\% of gaming because every packet waits in the same queue behind best-effort. Figure~\ref{fig:timeline} shows the agent's hour.
+
+\begin{figure}[h]\centering
+\includegraphics[width=0.62\textwidth]{config_timeline_fix3_r2.png}
+\caption{The final agent, repetition 2. Top: the traffic mix per period. Middle: the configuration the agent runs (blue: WFQ guaranteed-rate weights; green: delay-budget weights; purple: priority-level weights; grey: strict priority; darker: drop late; hatched: token bucket). Bottom: gaming misses per period for the agent, strict priority, the best single configuration and the shared queue. The configuration follows the mix: guaranteed-rate weights with 4 calls, delay-budget weights with 12--14 calls, a token bucket in the two periods with a flow above its guarantee, stable otherwise.}\label{fig:timeline}
+\end{figure}
+
+\subsection{What the testbed taught}\label{sec:fix}
+\textbf{The 0.65\,ms.} Configurations that drop when full matched the simulator within 0.1\pp; those that drop late were 0.5--1.8\pp\ worse on the real link. The simulator stops a packet's clock when transmission starts; the testbed at the phone, 0.65\,ms later. Drop-late configurations keep packets up to the 50-ms budget, so the simulator counts as on time packets that arrive late. Three independent measurements gave 0.60--0.73\,ms. Scoring the simulator with the 0.65\,ms added (an optional switch, off by default so earlier results stand) cuts the largest gap from 1.84 to 0.11\pp\ and makes the simulator rank as the testbed does. An agent retrained with the corrected scoring chooses no better (testbed 9.64 against 9.29\,\%), so the correction changes the simulator's numbers, not the agent's choices.
+
+\textbf{Too many switches, and the cause.} The agent as first trained switched 44 and 59 times per hour, often between 4--6 configurations inside one 5-minute period where the traffic did not change. In training it had seen the exact rates of each mix; live, it saw rates measured over the last 30\,s, and over 30\,s the video traces of ``equal'' gaming flows differ by up to five times. Replaying the recorded counters through the live rule reproduces the 59 switches exactly, so this is the cause and not chance. \textbf{The fix} changes one thing, what the agent observes: live, the controller averages the traffic since the last session change (which the core signals anyway); in training, the agent sees exactly that estimate, computed from simulated 5-minute traffic with the controller's own code. Result on the testbed, criteria written before the run: 22 and 27 switches instead of 44 and 59, 7.92 and 8.67\,\% against 9.46 and 10.60 for the best single configuration, 0 gate failures.
+
+\textbf{The session-change rule.} One loss remained: when a period ended, the old configuration stayed until the first pick of the new period was confirmed, 20\,s later. In period 11 of repetition 2 (2 light gaming flows right after the period with a flow at $4\times$), the old guaranteed-rate weights, which give 2 flows only 4.4\,Mbit/s of share, lost 97\,\% of their packets for those 20\,s; the period lost 8.2\pp. The rule now in the controller: at a session change the agent is asked at once from what the core knows at set-up (counts and guaranteed rates), and its first pick is installed without the confirmation delay. With it the loss is gone (0.01\,\% in that period) and the hours give 7.53 and 8.34\,\%, 20 and 25 switches, 0 gate failures (Table~\ref{tab:live}). \textbf{Limitation, stated plainly:} two hours of one agent on one traffic differed by 0.44\pp, and periods with the same configurations by 1--2\pp. The lead over the best single configuration is about four times the hour-to-hour spread, but per-period differences under 2\pp\ are not yet separable from noise. Because the session-change rule was designed after seeing this loss, a third repetition was run afterwards on traffic the agent had never seen, with the pass criteria written down first: the hour gave 8.11\,\% against 9.96 for the best single configuration, 0 gate failures, and 0.00\,\% in the period that had lost 8.2\pp; the switch count, 27, was two above the limit of 25 we had set, which we report as a narrow miss on that criterion.
+
+\textbf{Cost.} The scheduler adds about 2\,$\mu$s to each packet's send-to-receive time, the same within noise for every configuration; it affects no result.
+
+\section{The PCF actions available in 3GPP, and what they reach}
+3GPP TS\,23.501 (\S5.7) defines the QoS parameters the PCF sets per QoS flow; the SMF pushes them to the UPF over N4 (PFCP, TS\,29.244) as QoS enforcement rules. Table~\ref{tab:pcf} maps them to the agent's stages.
+
+\begin{table}[h]\footnotesize\centering
+\caption{What a standard PCF can set, which stage it reaches, and what stays inside the UPF.}\label{tab:pcf}
+\begin{tabular}{p{2.6cm}p{3.2cm}p{10.8cm}}\toprule
+3GPP parameter & stage reached & what the agent's action maps onto \\\midrule
+5QI & the class, its queue set and delay budget & which class a flow joins: 5QI 1 voice (100\,ms), 5QI 3 gaming (50\,ms), 5QI 9 best-effort (300\,ms). The drop-late rule uses the 5QI's delay budget. \\
+GFBR (guaranteed rate) & outer-rule weights & the WFQ guaranteed-rate weights are the sums of GFBR per class; a GFBR of 0 for best-effort reproduces strict priority. \\
+MFBR (maximum rate) & token bucket & an enforcement rule with MFBR is the per-flow bucket; the agent's bucket at the guaranteed rate is MFBR = GFBR. \\
+ARP (retention priority) & admission, before the queues & which flows are admitted or pre-empted when guarantees exceed the link; not in the agent's actions today. \\\midrule
+\multicolumn{3}{p{16.8cm}}{\emph{Not reachable through PCC rules:} the number of queues per class, the dispatch rule, the inner rule, the drop rule and the weight formula are scheduler internals, set once through the UPF's management interface or exposed as a vendor extension. The part a standard PCF can act on, the weights (GFBR), the per-flow limit (MFBR) and the class (5QI), is exactly the part that decides who loses.} \\\bottomrule
+\end{tabular}
+\end{table}
+
+\section{The theory: why these configurations are the right ones}\label{sec:theory}
+Notation: $C$ is the link rate (20\,Mbit/s); $L$ the largest packet (1514 bytes, so $L/C=0.61$\,ms); $\lambda_v,\lambda_g,\lambda_b$ the offered rates of voice, gaming and best-effort; $s_x$ the delivered rate of class $x$; $b_x(R)$ the burst of class $x$ at drain rate $R$, the largest backlog it would build if drained at constant rate $R$ (its network-calculus arrival curve); $w_x$ the WFQ weight of class $x$ and $R_x = w_x C$ the rate WFQ guarantees it (guaranteed-rate weights: 0.026, 0.880, 0.094). Every bound below was checked on the simulator and the testbed; the checks are quoted after each line.
+
+\textbf{(1) The link conserves work, so in overload someone must lose.}
+\begin{equation*}
+s_g + s_b \;\le\; C - \lambda_v
+\end{equation*}
+Gaming and best-effort share what voice leaves. Checked: never exceeded in the simulator; the testbed within 0.085\,Mbit/s. Consequence, forced: when $\lambda_v+\lambda_g+\lambda_b > C$ a class loses, and only the outer rule decides which.
+
+\textbf{(2) Who loses under each outer rule.}
+\begin{equation*}
+\text{strict priority:}\quad s_g = \min(\lambda_g,\; C-\lambda_v), \qquad s_b = C - \lambda_v - s_g
+\end{equation*}
+Best-effort gets only what gaming leaves: 1.4 of 3.4\,Mbit/s at gaming 0.9 (starved by the 5\,\% rule), 0.2--0.3\,Mbit/s at 1.1.
+\begin{equation*}
+\text{WFQ:}\quad s_b \;\ge\; w_b\,C = 1.88\ \text{Mbit/s}, \qquad s_g = \min\!\big(\lambda_g,\; \max(R_g,\; C-\lambda_v-\lambda_b)\big)
+\end{equation*}
+Best-effort keeps its share whatever gaming sends; gaming loses $\lambda_g - R_g$ when it offers more than its guaranteed share. So strict priority meets both gaming and the gate only while $\lambda_g \le C - \lambda_v - 0.05\,C$; above that line only WFQ keeps the gate. This is the mathematical reason for the agent's move from strict priority to WFQ near capacity and in overload.
+
+\textbf{(3) Worst-case delay bounds: the shield's rule.}
+\begin{equation*}
+\text{strict priority, voice:}\quad D_v \;\le\; \frac{b_v + L}{C}
+\end{equation*}
+\begin{equation*}
+\text{strict priority, gaming:}\quad D_g \;\le\; \frac{b_v + b_g(C-\lambda_v) + L}{C-\lambda_v}
+\end{equation*}
+\begin{equation*}
+\text{WFQ, class } x \text{ (latency-rate server):}\quad D_x \;\le\; \frac{b_x(R_x)}{R_x} + \frac{L}{R_x} + \frac{2L}{C}, \qquad \text{valid when } \lambda_x \le R_x
+\end{equation*}
+Checked: 0 violations in 160 simulator runs; 2 in 28 testbed runs, by 0.12 and 0.26\,ms, both below the 0.65-ms measurement floor; where the bound is under 50\,ms it is tight (measured maximum 0.90--1.03 of the bound). Voice stays at most 0.88 of its bound under strict priority and 0.69 under WFQ, and its bound is under 1\,ms in every live period: this is why the shield can promise voice. Consequence: a rule is certified for gaming when its bound is at most 50\,ms, i.e. strict priority needs $b_g(C-\lambda_v) \le 0.96$\,Mbit and WFQ needs $b_g(0.88\,C) \le 0.87$\,Mbit. On the 12 live periods both rules are certified in 2, strict priority only in 3, neither in 7; in those 7 the bound cannot decide, the configuration decides who loses, and that is where the agent earns its lead. In 36 policy-periods, every certified rule met its budget.
+
+\textbf{(4) Why drop late beats drop when full near capacity.}
+\begin{equation*}
+\text{on-time deliveries (drop late)} \;\ge\; \text{on-time deliveries (drop when full)}
+\end{equation*}
+A gaming packet past 50\,ms is a miss whether sent or dropped; sending it still costs its transmission time $l/C$, which could have served a packet within budget. Dropping late packets therefore only adds on-time deliveries, with equality only when nothing is late. Measured near capacity: 5.49\,\% misses with drop late against 11.51\,\% with the same weights and drop when full.
+
+\textbf{(5) Why a token bucket per flow isolates a misbehaving flow, and one per class does not.}
+\begin{equation*}
+A_i(t) \;\le\; \sigma_i + r_i\,t
+\end{equation*}
+With a bucket of rate $r_i$ and depth $\sigma_i$ on flow $i$ and one queue per flow, its backlog is at most $\sigma_i$ and its excess is dropped before the queue, so the other flows' bound in (3) is unchanged. A bucket per class at $\sum_i r_i$ lets the heavy flow spend the shared tokens, and the compliant flows lose part of the excess (3.17\,\% at $2\times$ in last week's report). Measured with the per-flow bucket: 0.00\,\% misses for the 7 compliant flows at $2\times$ and $4\times$.
+
+\textbf{(6) Best-effort over the gate's window: the shield's second rule.}
+\begin{equation*}
+\sigma_H \;\le\; \tau\,(0.95\,C - \rho_H), \qquad \tau = 0.5\ \text{s}
+\end{equation*}
+Under strict priority with the higher classes limited to total rate $\rho_H$ and depth $\sigma_H$, best-effort keeps 5\,\% of the link in every half-second window exactly when this holds. Under WFQ it holds whenever $w_b \ge 0.05$, true for all three weight rules (0.094, 0.118, 0.10).
+
+\textbf{(7) Light load: the configuration does not matter.}
+\begin{equation*}
+\lambda_v + \lambda_g \;\le\; C - \lambda_b^{\min} \quad\text{and the bursts within (3)}\quad\Rightarrow\quad \text{voice and gaming on time under every rule}
+\end{equation*}
+Measured: 0.00\,\% under every policy except the shared queue, which fails because every packet waits the whole backlog: at an offered load of 1.1 the queue stays full and the wait is about 0.7\,s, longer than every budget.
+
+\textbf{What the theory got wrong, stated as such.} The stationary shares in (2) are right second by second but 30-s averages miss by up to 0.95\,Mbit/s because video traces swing; M/M/1/K loss is wrong below load 1.05 because frames arrive in bursts; Cobham's mean-wait formula for voice sits 3.5--3.7 times below the testbed because of the 0.65\,ms the real link adds; and the claim that a shared queue hurts the 7 compliant flows of a heavy-flow mix is contradicted (0--4 on simulator and testbed).
+
+\section{Open decisions}
+\begin{itemize}
+\item \textbf{The gate at gaming 0.9.} The agent and last week's report disagree there only because the gate forbids starving best-effort. If the operator's objective is gaming first, the gate's best-effort floor is the parameter to change; set to zero, the agent picks strict priority as last week did. 3GPP owes best-effort nothing, so this is the operator's choice; we chose a floor and showed its price (about 4\pp\ of gaming per hour).
+\item \textbf{The 0.65\,ms as the simulator's default.} It makes the simulator rank as the testbed does; it would change every earlier simulator number for drop-late configurations by up to 2\pp.
+\item \textbf{Training range.} The voice-heavy point (6\,Mbit/s link, 24 calls) is outside the pool; adding that range means a retrain.
+\item \textbf{Repetitions.} Three live hours per policy; five on the confirm points before publication.
+\end{itemize}
+\end{document}

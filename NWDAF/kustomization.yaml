@@ -1,0 +1,11 @@
+resources:
+  - nwdaf-database
+  - nwdaf-nbi-events
+  - nwdaf-nbi-gateway
+  - nwdaf-sbi
+  - nwdaf-engine-bot-detection
+  - nwdaf-engine-congestion
+  - MLflow
+
+
+  

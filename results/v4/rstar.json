@@ -1,0 +1,15 @@
+{
+ "rstar": "R2 (strict priority + class policer)",
+ "r4_a": 0.91,
+ "r4_b": 0.0,
+ "training_score": {
+  "strict priority": -26.029460886641285,
+  "shared queue": -109.62136958677685,
+  "R0 (run 1 rule)": -18.01375570247934,
+  "R1 (theta 0.91)": -17.644346671765252,
+  "R2 (strict priority + class policer)": -13.571648985814837,
+  "R3 (theta 0.95, class policer)": -24.41569848994707,
+  "R4 (a 0.91, b 0.0)": -16.91737229159996
+ },
+ "n_mixes": 242
+}

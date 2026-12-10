@@ -1,0 +1,749 @@
+group,policy,distribution,penalty,excess_over_static_oracle,switches_per_ramp,packets_flushed_per_ramp
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed0 best,gaming-heavy,54.434,9.026,91,38676
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed0 best,video-heavy,35.315,2.827,94,41642
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed0 best,balanced,69.063,34.266,104,44133
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed0 best,voice-video,35.619,9.854,105,48486
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed0 best,gen00,42.636,18.419,83,35624
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed0 best,gen01,69.838,20.739,99,40667
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed0 best,gen02,24.652,0.518,77,29900
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed0 best,gen03,62.691,29.603,99,41012
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed0 best,gen04,44.057,9.416,97,42884
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed0 best,gen05,13.837,1.189,108,52064
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed0 best,gen06,49.784,11.323,90,38541
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed0 best,gen07,47.325,14.789,110,44935
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed0 best,gen08,69.229,41.351,105,43573
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed0 best,gen09,29.053,12.743,109,37387
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed0 best,gen10,62.042,12.905,100,40674
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed0 best,gen11,41.752,9.214,96,44032
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed0 best,gen12,44.619,30.277,88,36502
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed0 best,gen13,51.546,30.026,111,45658
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed0 best,gen14,36.034,17.444,107,50866
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed0 best,gen15,39.033,10.976,87,34649
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed0 best,gen16,26.872,16.223,88,35169
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed0 best,gen17,50.390,15.821,107,42453
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed0 best,gen18,59.961,1.786,94,34589
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed0 best,gen19,25.551,1.890,108,51683
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed0 best,gen20,56.716,27.519,94,37108
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed0 best,gen21,19.393,9.782,85,34337
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed0 best,gen22,21.963,-5.120,114,54632
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed0 best,gen23,33.226,18.129,107,49069
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed0 best,gen24,22.661,2.870,83,34798
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed0 best,gen25,51.026,6.716,103,42501
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed0 best,gen26,19.534,1.013,90,38370
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed0 best,gen27,30.966,15.030,80,32521
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed0 best,gen28,21.163,2.206,105,44671
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed0 best,gen29,25.763,9.842,108,48523
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed1 best,gaming-heavy,56.039,10.631,18,8931
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed1 best,video-heavy,35.998,3.510,24,12500
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed1 best,balanced,56.140,21.343,82,34737
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed1 best,voice-video,31.230,5.465,65,33048
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed1 best,gen00,25.003,0.785,109,45794
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed1 best,gen01,57.575,8.476,90,38202
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed1 best,gen02,53.455,29.321,88,39693
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed1 best,gen03,56.940,23.852,87,36129
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed1 best,gen04,46.949,12.308,11,5438
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed1 best,gen05,22.229,9.580,59,29930
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed1 best,gen06,50.644,12.183,19,8730
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed1 best,gen07,41.218,8.682,53,23577
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed1 best,gen08,53.150,25.272,51,18682
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed1 best,gen09,21.236,4.927,40,17517
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed1 best,gen10,64.149,15.012,33,15978
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed1 best,gen11,41.541,9.004,31,16506
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed1 best,gen12,24.985,10.643,62,25965
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed1 best,gen13,57.027,35.507,51,20199
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed1 best,gen14,23.010,4.420,78,39525
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed1 best,gen15,42.160,14.103,29,14800
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed1 best,gen16,15.128,4.479,62,25167
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed1 best,gen17,41.512,6.943,97,37000
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed1 best,gen18,64.303,6.129,63,25015
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed1 best,gen19,30.545,6.884,58,29344
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed1 best,gen20,60.980,31.783,12,4947
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed1 best,gen21,11.962,2.352,44,18195
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed1 best,gen22,26.194,-0.889,49,24398
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed1 best,gen23,17.147,2.050,60,27047
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed1 best,gen24,27.098,7.307,77,34559
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed1 best,gen25,52.670,8.360,39,17995
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed1 best,gen26,23.446,4.926,51,23873
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed1 best,gen27,25.207,9.270,72,28381
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed1 best,gen28,27.216,8.258,73,34986
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed1 best,gen29,21.357,5.435,64,30519
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed2 best,gaming-heavy,54.595,9.187,35,17324
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed2 best,video-heavy,35.105,2.617,43,22742
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed2 best,balanced,71.535,36.738,48,22655
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed2 best,voice-video,36.261,10.496,17,8224
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed2 best,gen00,44.047,19.829,51,24502
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed2 best,gen01,70.572,21.474,52,24262
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed2 best,gen02,27.761,3.628,77,36847
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed2 best,gen03,66.177,33.089,31,13288
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed2 best,gen04,44.117,9.476,32,17087
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed2 best,gen05,13.579,0.931,35,16119
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed2 best,gen06,49.380,10.919,33,16823
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed2 best,gen07,48.605,16.069,62,28981
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed2 best,gen08,71.104,43.227,72,36028
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed2 best,gen09,27.546,11.237,66,26043
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed2 best,gen10,62.174,13.037,45,21022
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed2 best,gen11,40.958,8.421,38,19937
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed2 best,gen12,45.884,31.541,36,14963
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed2 best,gen13,56.918,35.399,48,21994
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed2 best,gen14,35.633,17.043,18,9310
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed2 best,gen15,39.806,11.749,33,11661
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed2 best,gen16,27.074,16.425,47,20362
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed2 best,gen17,58.572,24.003,59,25096
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed2 best,gen18,57.626,-0.549,28,11134
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed2 best,gen19,24.735,1.073,19,10717
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed2 best,gen20,57.849,28.652,31,11408
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed2 best,gen21,20.652,11.041,35,14249
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed2 best,gen22,21.541,-5.542,5,3542
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed2 best,gen23,33.449,18.352,25,11344
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed2 best,gen24,23.117,3.326,61,28243
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed2 best,gen25,51.204,6.893,27,13445
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed2 best,gen26,19.409,0.888,38,16321
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed2 best,gen27,30.755,14.819,50,22015
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed2 best,gen28,21.152,2.195,32,13013
+"PPO RL-UPF (best checkpoints, seeds)",PPO RL-UPF seed2 best,gen29,25.769,9.848,26,11443
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed0 best,gaming-heavy,61.248,15.839,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed0 best,video-heavy,50.506,18.018,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed0 best,balanced,49.914,15.117,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed0 best,voice-video,39.230,13.465,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed0 best,gen00,34.866,10.649,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed0 best,gen01,70.075,20.976,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed0 best,gen02,78.099,53.965,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed0 best,gen03,71.525,38.437,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed0 best,gen04,50.583,15.942,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed0 best,gen05,32.364,19.716,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed0 best,gen06,59.267,20.806,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed0 best,gen07,52.459,19.923,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed0 best,gen08,46.461,18.584,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed0 best,gen09,60.257,43.947,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed0 best,gen10,62.136,12.999,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed0 best,gen11,46.074,13.536,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed0 best,gen12,25.633,11.290,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed0 best,gen13,93.074,71.554,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed0 best,gen14,29.106,10.516,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed0 best,gen15,77.024,48.967,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed0 best,gen16,17.308,6.659,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed0 best,gen17,70.913,36.344,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed0 best,gen18,73.424,15.250,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed0 best,gen19,45.878,22.217,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed0 best,gen20,40.596,11.399,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed0 best,gen21,16.932,7.321,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed0 best,gen22,44.414,17.331,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed0 best,gen23,24.176,9.079,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed0 best,gen24,50.526,30.735,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed0 best,gen25,76.490,32.180,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed0 best,gen26,43.320,24.800,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed0 best,gen27,35.588,19.652,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed0 best,gen28,44.228,25.271,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed0 best,gen29,25.658,9.737,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed1 best,gaming-heavy,71.329,25.921,11,9507
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed1 best,video-heavy,51.559,19.071,5,3944
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed1 best,balanced,80.376,45.579,12,5803
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed1 best,voice-video,44.075,18.310,5,3845
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed1 best,gen00,35.565,11.347,4,2301
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed1 best,gen01,83.861,34.763,13,6742
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed1 best,gen02,58.036,33.903,35,43192
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed1 best,gen03,89.810,56.722,16,7669
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed1 best,gen04,54.327,19.686,11,7030
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed1 best,gen05,33.338,20.689,4,3498
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed1 best,gen06,67.471,29.010,10,7288
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed1 best,gen07,53.396,20.860,16,10295
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed1 best,gen08,77.621,49.743,13,7853
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed1 best,gen09,35.008,18.699,5,2531
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed1 best,gen10,72.216,23.078,14,10995
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed1 best,gen11,60.981,28.444,10,8791
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed1 best,gen12,30.305,15.963,15,5879
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed1 best,gen13,77.924,56.404,54,66696
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed1 best,gen14,30.213,11.623,4,2266
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed1 best,gen15,58.774,30.717,7,7553
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed1 best,gen16,20.641,9.992,12,4520
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed1 best,gen17,72.239,37.671,34,36267
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed1 best,gen18,84.244,26.070,25,13336
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed1 best,gen19,49.035,25.374,5,4330
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed1 best,gen20,56.074,26.877,14,8425
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed1 best,gen21,24.242,14.631,28,9098
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed1 best,gen22,45.758,18.675,5,5183
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed1 best,gen23,25.944,10.847,8,4218
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed1 best,gen24,46.693,26.902,6,5277
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed1 best,gen25,75.508,31.198,34,37232
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed1 best,gen26,39.238,20.717,5,4059
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed1 best,gen27,38.963,23.026,15,5339
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed1 best,gen28,41.200,22.242,7,4282
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed1 best,gen29,28.676,12.755,6,3241
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed2 best,gaming-heavy,63.817,18.408,16,26239
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed2 best,video-heavy,50.506,18.018,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed2 best,balanced,49.914,15.117,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed2 best,voice-video,39.230,13.465,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed2 best,gen00,34.866,10.649,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed2 best,gen01,70.075,20.976,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed2 best,gen02,72.928,48.794,24,32383
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed2 best,gen03,71.525,38.437,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed2 best,gen04,50.583,15.942,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed2 best,gen05,32.364,19.716,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed2 best,gen06,60.252,21.790,6,9858
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed2 best,gen07,52.459,19.923,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed2 best,gen08,46.461,18.584,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed2 best,gen09,60.257,43.947,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed2 best,gen10,63.880,14.742,14,18793
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed2 best,gen11,46.074,13.536,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed2 best,gen12,25.633,11.290,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed2 best,gen13,86.258,64.739,44,57229
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed2 best,gen14,29.106,10.516,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed2 best,gen15,78.810,50.753,12,18478
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed2 best,gen16,17.308,6.659,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed2 best,gen17,71.422,36.854,7,10148
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed2 best,gen18,76.456,18.281,31,37474
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed2 best,gen19,45.878,22.217,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed2 best,gen20,40.596,11.399,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed2 best,gen21,16.932,7.321,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed2 best,gen22,44.414,17.331,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed2 best,gen23,24.176,9.079,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed2 best,gen24,50.526,30.735,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed2 best,gen25,76.541,32.230,23,31345
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed2 best,gen26,43.320,24.800,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed2 best,gen27,35.588,19.652,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed2 best,gen28,44.228,25.271,0,0
+"PPO RL-PCF (best checkpoints, seeds)",PPO RL-PCF seed2 best,gen29,25.658,9.737,0,0
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed0 best,gaming-heavy,59.852,14.444,14,5484
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed0 best,video-heavy,35.928,3.440,3,2241
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed0 best,balanced,77.133,42.336,23,7046
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed0 best,voice-video,37.886,12.121,4,2548
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed0 best,gen00,45.436,21.219,3,843
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed0 best,gen01,76.074,26.975,17,4886
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed0 best,gen02,26.994,2.861,11,4972
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed0 best,gen03,79.545,46.457,25,3747
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed0 best,gen04,51.085,16.444,11,4974
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed0 best,gen05,13.796,1.148,3,1691
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed0 best,gen06,58.331,19.870,9,5185
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed0 best,gen07,54.436,21.900,58,26435
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed0 best,gen08,75.148,47.270,37,14036
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed0 best,gen09,20.672,4.363,4,1461
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed0 best,gen10,68.373,19.236,18,6061
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed0 best,gen11,45.580,13.042,9,3879
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed0 best,gen12,51.602,37.260,21,5629
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed0 best,gen13,71.558,50.038,66,24012
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed0 best,gen14,38.019,19.429,4,2226
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed0 best,gen15,40.768,12.711,14,4093
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed0 best,gen16,32.603,21.954,22,6807
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed0 best,gen17,62.540,27.972,37,11324
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed0 best,gen18,67.599,9.424,57,33228
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed0 best,gen19,29.464,5.803,1,399
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed0 best,gen20,60.182,30.985,22,7318
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed0 best,gen21,22.730,13.119,15,4444
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed0 best,gen22,27.204,0.121,3,1915
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed0 best,gen23,37.395,22.298,4,1502
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed0 best,gen24,22.151,2.360,1,382
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed0 best,gen25,64.629,20.319,36,18900
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed0 best,gen26,18.830,0.310,1,369
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed0 best,gen27,31.578,15.641,8,1656
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed0 best,gen28,20.919,1.962,3,943
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed0 best,gen29,30.128,14.207,5,2052
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed1 best,gaming-heavy,67.706,22.297,36,21002
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed1 best,video-heavy,61.338,28.850,17,6287
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed1 best,balanced,71.248,36.451,22,8046
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed1 best,voice-video,33.483,7.718,60,31141
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed1 best,gen00,52.904,28.687,60,25853
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed1 best,gen01,73.902,24.803,38,12355
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed1 best,gen02,42.906,18.773,36,11850
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed1 best,gen03,67.043,33.955,74,25732
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed1 best,gen04,62.696,28.055,26,10663
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed1 best,gen05,22.695,10.046,63,33982
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed1 best,gen06,61.388,22.927,37,16499
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed1 best,gen07,67.446,34.910,20,7500
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed1 best,gen08,60.318,32.440,29,13141
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed1 best,gen09,24.792,8.482,25,5170
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed1 best,gen10,70.354,21.217,14,6750
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed1 best,gen11,53.310,20.772,37,19716
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed1 best,gen12,42.187,27.845,82,37238
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed1 best,gen13,51.847,30.327,33,11870
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed1 best,gen14,51.587,32.997,44,18583
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed1 best,gen15,62.084,34.027,31,6437
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed1 best,gen16,31.604,20.955,84,36971
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed1 best,gen17,66.864,32.295,36,10773
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed1 best,gen18,68.841,10.666,32,10596
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed1 best,gen19,26.952,3.291,47,22292
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed1 best,gen20,52.224,23.027,57,27858
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed1 best,gen21,26.467,16.856,64,24176
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed1 best,gen22,50.512,23.429,15,8839
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed1 best,gen23,28.493,13.397,81,39925
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed1 best,gen24,32.553,12.761,42,17776
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed1 best,gen25,66.288,21.977,26,7834
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed1 best,gen26,50.601,32.080,35,14372
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed1 best,gen27,35.194,19.257,74,30547
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed1 best,gen28,44.870,25.912,56,28102
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed1 best,gen29,30.601,14.680,67,34379
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed2 best,gaming-heavy,55.661,10.253,0,0
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed2 best,video-heavy,34.681,2.193,0,0
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed2 best,balanced,73.053,38.256,0,0
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed2 best,voice-video,35.778,10.013,1,514
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed2 best,gen00,45.350,21.132,0,0
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed2 best,gen01,71.704,22.606,0,0
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed2 best,gen02,21.708,-2.426,2,1067
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed2 best,gen03,66.375,33.287,0,0
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed2 best,gen04,46.936,12.295,0,0
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed2 best,gen05,12.700,0.052,0,0
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed2 best,gen06,50.112,11.651,5,2522
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed2 best,gen07,50.927,18.391,0,0
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed2 best,gen08,72.555,44.677,0,0
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed2 best,gen09,19.435,3.126,0,0
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed2 best,gen10,63.464,14.326,2,1019
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed2 best,gen11,41.584,9.047,0,0
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed2 best,gen12,49.836,35.494,0,0
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed2 best,gen13,55.410,33.891,0,0
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed2 best,gen14,35.389,16.799,2,1050
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed2 best,gen15,38.072,10.015,2,1075
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed2 best,gen16,29.442,18.794,2,915
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed2 best,gen17,59.556,24.987,0,0
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed2 best,gen18,63.977,5.802,0,0
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed2 best,gen19,24.373,0.712,0,0
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed2 best,gen20,60.911,31.714,0,0
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed2 best,gen21,22.678,13.067,0,0
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed2 best,gen22,21.141,-5.942,0,0
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed2 best,gen23,34.309,19.212,1,521
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed2 best,gen24,22.032,2.240,0,0
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed2 best,gen25,51.786,7.476,0,0
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed2 best,gen26,18.663,0.142,0,0
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed2 best,gen27,31.309,15.372,0,0
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed2 best,gen28,20.796,1.839,0,0
+"DQN RL-UPF (best checkpoints, seeds)",DQN RL-UPF seed2 best,gen29,25.831,9.910,1,525
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed0 best,gaming-heavy,65.437,20.029,54,49769
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed0 best,video-heavy,48.862,16.374,21,27038
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed0 best,balanced,52.146,17.349,12,5285
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed0 best,voice-video,37.288,11.523,7,6650
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed0 best,gen00,38.688,14.471,8,4184
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed0 best,gen01,72.657,23.558,20,11797
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed0 best,gen02,33.871,9.738,1,533
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed0 best,gen03,74.732,41.643,19,8269
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed0 best,gen04,52.992,18.351,40,35671
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed0 best,gen05,25.659,13.011,22,27641
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed0 best,gen06,60.054,21.593,37,41183
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed0 best,gen07,54.291,21.755,9,6743
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed0 best,gen08,49.304,21.426,10,2675
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed0 best,gen09,32.076,15.767,9,4818
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed0 best,gen10,66.579,17.442,45,32229
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed0 best,gen11,48.842,16.305,35,31952
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed0 best,gen12,28.432,14.090,25,11833
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed0 best,gen13,76.175,54.656,24,15610
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed0 best,gen14,27.039,8.449,1,529
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed0 best,gen15,59.167,31.110,23,20048
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed0 best,gen16,19.394,8.746,27,14116
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed0 best,gen17,78.199,43.630,32,36193
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed0 best,gen18,81.684,23.509,52,51743
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed0 best,gen19,40.164,16.503,11,17035
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed0 best,gen20,42.317,13.120,28,21320
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed0 best,gen21,21.714,12.103,49,22022
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed0 best,gen22,40.353,13.270,3,2805
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed0 best,gen23,24.019,8.923,11,6925
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed0 best,gen24,37.967,18.176,1,530
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed0 best,gen25,73.077,28.767,59,42752
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed0 best,gen26,31.307,12.786,20,10485
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed0 best,gen27,42.719,26.782,20,18846
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed0 best,gen28,34.159,15.202,9,5746
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed0 best,gen29,23.946,8.024,24,13839
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed1 best,gaming-heavy,66.352,20.944,49,51653
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed1 best,video-heavy,50.561,18.072,12,14876
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed1 best,balanced,55.623,20.826,32,32922
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed1 best,voice-video,38.612,12.847,24,34958
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed1 best,gen00,37.663,13.446,2,1042
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed1 best,gen01,78.747,29.649,63,68693
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed1 best,gen02,32.887,8.754,0,0
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed1 best,gen03,76.046,42.958,59,58137
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed1 best,gen04,55.706,21.065,31,28389
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed1 best,gen05,25.712,13.064,15,17821
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed1 best,gen06,63.065,24.603,37,41979
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed1 best,gen07,64.437,31.901,39,29905
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed1 best,gen08,45.634,17.757,36,21413
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed1 best,gen09,29.693,13.383,1,517
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed1 best,gen10,65.343,16.206,40,53018
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed1 best,gen11,56.785,24.247,44,64239
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed1 best,gen12,26.311,11.969,10,3092
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed1 best,gen13,72.386,50.867,19,11220
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed1 best,gen14,27.039,8.449,2,1049
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed1 best,gen15,56.648,28.591,6,3754
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed1 best,gen16,17.761,7.113,12,4052
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed1 best,gen17,75.254,40.686,53,38655
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed1 best,gen18,78.678,20.503,57,61277
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed1 best,gen19,40.235,16.574,13,17779
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed1 best,gen20,44.795,15.598,22,16061
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed1 best,gen21,17.494,7.883,9,2902
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed1 best,gen22,40.442,13.359,5,4804
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed1 best,gen23,22.674,7.578,4,1586
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed1 best,gen24,38.381,18.590,5,4126
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed1 best,gen25,74.703,30.392,40,27382
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed1 best,gen26,31.627,13.107,5,4019
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed1 best,gen27,40.076,24.140,20,17986
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed1 best,gen28,34.324,15.367,7,4052
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed1 best,gen29,23.869,7.948,7,4030
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed2 best,gaming-heavy,62.655,17.247,51,42927
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed2 best,video-heavy,48.823,16.335,7,5506
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed2 best,balanced,49.873,15.076,14,5170
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed2 best,voice-video,38.109,12.344,22,11492
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed2 best,gen00,34.690,10.473,4,1810
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed2 best,gen01,70.050,20.952,18,7130
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed2 best,gen02,33.545,9.412,25,13403
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed2 best,gen03,71.625,38.537,25,9254
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed2 best,gen04,56.666,22.025,40,30971
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed2 best,gen05,27.629,14.980,31,30193
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed2 best,gen06,58.973,20.512,18,15475
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed2 best,gen07,62.545,30.009,24,14640
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed2 best,gen08,46.360,18.483,17,8574
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed2 best,gen09,31.065,14.755,37,21291
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed2 best,gen10,66.695,17.557,37,29993
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed2 best,gen11,44.349,11.812,9,6900
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed2 best,gen12,25.662,11.319,26,11446
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed2 best,gen13,75.258,53.739,49,38540
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed2 best,gen14,28.401,9.811,18,9481
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed2 best,gen15,65.364,37.307,42,35453
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed2 best,gen16,17.307,6.658,26,11830
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed2 best,gen17,70.884,36.315,23,13217
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed2 best,gen18,81.165,22.991,60,51639
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed2 best,gen19,37.839,14.178,8,5324
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed2 best,gen20,40.811,11.614,14,6368
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed2 best,gen21,24.679,15.068,26,12001
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed2 best,gen22,40.884,13.801,20,24672
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed2 best,gen23,24.072,8.976,5,2444
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed2 best,gen24,41.100,21.309,59,66746
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed2 best,gen25,70.726,26.415,51,31316
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed2 best,gen26,34.134,15.613,34,43700
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed2 best,gen27,40.021,24.085,40,31595
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed2 best,gen28,41.731,22.773,34,32760
+"DQN RL-PCF (best checkpoints, seeds)",DQN RL-PCF seed2 best,gen29,27.599,11.678,24,12284
+best single safe (fixed),best single safe (fixed),gaming-heavy,54.962,9.554,0,0
+best single safe (fixed),best single safe (fixed),video-heavy,34.684,2.196,0,0
+best single safe (fixed),best single safe (fixed),balanced,72.034,37.237,0,0
+best single safe (fixed),best single safe (fixed),voice-video,35.789,10.024,0,0
+best single safe (fixed),best single safe (fixed),gen00,45.364,21.147,0,0
+best single safe (fixed),best single safe (fixed),gen01,70.551,21.453,0,0
+best single safe (fixed),best single safe (fixed),gen02,21.696,-2.437,0,0
+best single safe (fixed),best single safe (fixed),gen03,66.470,33.382,0,0
+best single safe (fixed),best single safe (fixed),gen04,46.964,12.323,0,0
+best single safe (fixed),best single safe (fixed),gen05,12.703,0.055,0,0
+best single safe (fixed),best single safe (fixed),gen06,49.637,11.176,0,0
+best single safe (fixed),best single safe (fixed),gen07,45.352,12.816,0,0
+best single safe (fixed),best single safe (fixed),gen08,72.152,44.274,0,0
+best single safe (fixed),best single safe (fixed),gen09,19.436,3.127,0,0
+best single safe (fixed),best single safe (fixed),gen10,63.457,14.320,0,0
+best single safe (fixed),best single safe (fixed),gen11,41.606,9.069,0,0
+best single safe (fixed),best single safe (fixed),gen12,49.997,35.655,0,0
+best single safe (fixed),best single safe (fixed),gen13,55.671,34.152,0,0
+best single safe (fixed),best single safe (fixed),gen14,35.568,16.978,0,0
+best single safe (fixed),best single safe (fixed),gen15,38.085,10.028,0,0
+best single safe (fixed),best single safe (fixed),gen16,29.316,18.667,0,0
+best single safe (fixed),best single safe (fixed),gen17,57.468,22.899,0,0
+best single safe (fixed),best single safe (fixed),gen18,64.235,6.060,0,0
+best single safe (fixed),best single safe (fixed),gen19,24.373,0.712,0,0
+best single safe (fixed),best single safe (fixed),gen20,61.568,32.371,0,0
+best single safe (fixed),best single safe (fixed),gen21,22.166,12.556,0,0
+best single safe (fixed),best single safe (fixed),gen22,21.140,-5.943,0,0
+best single safe (fixed),best single safe (fixed),gen23,33.836,18.739,0,0
+best single safe (fixed),best single safe (fixed),gen24,22.031,2.240,0,0
+best single safe (fixed),best single safe (fixed),gen25,51.702,7.392,0,0
+best single safe (fixed),best single safe (fixed),gen26,18.665,0.144,0,0
+best single safe (fixed),best single safe (fixed),gen27,31.486,15.550,0,0
+best single safe (fixed),best single safe (fixed),gen28,20.794,1.836,0,0
+best single safe (fixed),best single safe (fixed),gen29,25.827,9.906,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|none,fixed PCF-reach 1pc|-|SP|FIFO|tail|none,gaming-heavy,61.248,15.839,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|none,fixed PCF-reach 1pc|-|SP|FIFO|tail|none,video-heavy,50.506,18.018,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|none,fixed PCF-reach 1pc|-|SP|FIFO|tail|none,balanced,49.914,15.117,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|none,fixed PCF-reach 1pc|-|SP|FIFO|tail|none,voice-video,39.230,13.465,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|none,fixed PCF-reach 1pc|-|SP|FIFO|tail|none,gen00,34.866,10.649,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|none,fixed PCF-reach 1pc|-|SP|FIFO|tail|none,gen01,70.075,20.976,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|none,fixed PCF-reach 1pc|-|SP|FIFO|tail|none,gen02,78.099,53.965,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|none,fixed PCF-reach 1pc|-|SP|FIFO|tail|none,gen03,71.525,38.437,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|none,fixed PCF-reach 1pc|-|SP|FIFO|tail|none,gen04,50.583,15.942,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|none,fixed PCF-reach 1pc|-|SP|FIFO|tail|none,gen05,32.364,19.716,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|none,fixed PCF-reach 1pc|-|SP|FIFO|tail|none,gen06,59.267,20.806,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|none,fixed PCF-reach 1pc|-|SP|FIFO|tail|none,gen07,52.459,19.923,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|none,fixed PCF-reach 1pc|-|SP|FIFO|tail|none,gen08,46.461,18.584,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|none,fixed PCF-reach 1pc|-|SP|FIFO|tail|none,gen09,60.257,43.947,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|none,fixed PCF-reach 1pc|-|SP|FIFO|tail|none,gen10,62.136,12.999,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|none,fixed PCF-reach 1pc|-|SP|FIFO|tail|none,gen11,46.074,13.536,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|none,fixed PCF-reach 1pc|-|SP|FIFO|tail|none,gen12,25.633,11.290,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|none,fixed PCF-reach 1pc|-|SP|FIFO|tail|none,gen13,93.074,71.554,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|none,fixed PCF-reach 1pc|-|SP|FIFO|tail|none,gen14,29.106,10.516,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|none,fixed PCF-reach 1pc|-|SP|FIFO|tail|none,gen15,77.024,48.967,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|none,fixed PCF-reach 1pc|-|SP|FIFO|tail|none,gen16,17.308,6.659,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|none,fixed PCF-reach 1pc|-|SP|FIFO|tail|none,gen17,70.913,36.344,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|none,fixed PCF-reach 1pc|-|SP|FIFO|tail|none,gen18,73.424,15.250,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|none,fixed PCF-reach 1pc|-|SP|FIFO|tail|none,gen19,45.878,22.217,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|none,fixed PCF-reach 1pc|-|SP|FIFO|tail|none,gen20,40.596,11.399,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|none,fixed PCF-reach 1pc|-|SP|FIFO|tail|none,gen21,16.932,7.321,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|none,fixed PCF-reach 1pc|-|SP|FIFO|tail|none,gen22,44.414,17.331,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|none,fixed PCF-reach 1pc|-|SP|FIFO|tail|none,gen23,24.176,9.079,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|none,fixed PCF-reach 1pc|-|SP|FIFO|tail|none,gen24,50.526,30.735,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|none,fixed PCF-reach 1pc|-|SP|FIFO|tail|none,gen25,76.490,32.180,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|none,fixed PCF-reach 1pc|-|SP|FIFO|tail|none,gen26,43.320,24.800,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|none,fixed PCF-reach 1pc|-|SP|FIFO|tail|none,gen27,35.588,19.652,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|none,fixed PCF-reach 1pc|-|SP|FIFO|tail|none,gen28,44.228,25.271,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|none,fixed PCF-reach 1pc|-|SP|FIFO|tail|none,gen29,25.658,9.737,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,gaming-heavy,75.947,30.539,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,video-heavy,85.246,52.758,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,balanced,78.285,43.488,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,voice-video,71.561,45.796,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,gen00,74.286,50.069,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,gen01,82.468,33.370,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,gen02,80.875,56.741,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,gen03,69.660,36.571,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,gen04,77.737,43.096,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,gen05,82.527,69.879,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,gen06,79.709,41.247,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,gen07,93.928,61.393,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,gen08,71.386,43.508,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,gen09,94.860,78.551,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,gen10,81.525,32.388,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,gen11,82.122,49.585,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,gen12,79.300,64.957,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,gen13,66.971,45.452,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,gen14,72.803,54.213,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,gen15,95.171,67.114,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,gen16,77.497,66.848,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,gen17,80.368,45.799,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,gen18,78.355,20.181,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,gen19,76.931,53.270,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,gen20,75.236,46.039,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,gen21,67.398,57.787,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,gen22,84.384,57.301,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,gen23,69.297,54.201,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,gen24,91.435,71.644,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,gen25,84.646,40.336,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,gen26,93.691,75.170,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,gen27,70.959,55.022,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,gen28,83.737,64.779,0,0
+fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,fixed PCF-reach 1pc|-|SP|FIFO|tail|flow,gen29,72.874,56.953,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,gaming-heavy,119.539,74.131,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,video-heavy,117.774,85.286,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,balanced,137.883,103.086,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,voice-video,118.991,93.226,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,gen00,149.651,125.434,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,gen01,131.426,82.328,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,gen02,134.015,109.881,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,gen03,142.036,108.948,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,gen04,102.348,67.707,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,gen05,63.119,50.471,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,gen06,101.474,63.012,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,gen07,121.320,88.784,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,gen08,150.434,122.556,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,gen09,110.017,93.708,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,gen10,106.759,57.622,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,gen11,99.387,66.850,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,gen12,91.914,77.571,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,gen13,137.749,116.230,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,gen14,113.404,94.814,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,gen15,123.871,95.814,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,gen16,82.139,71.491,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,gen17,151.028,116.459,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,gen18,102.502,44.327,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,gen19,114.216,90.555,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,gen20,115.570,86.373,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,gen21,53.027,43.417,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,gen22,99.964,72.881,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,gen23,102.924,87.828,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,gen24,120.495,100.704,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,gen25,122.512,78.202,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,gen26,104.690,86.170,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,gen27,154.052,138.116,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,gen28,128.093,109.135,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|none,gen29,115.212,99.290,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,gaming-heavy,101.177,55.769,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,video-heavy,99.661,67.173,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,balanced,111.173,76.376,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,voice-video,99.360,73.595,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,gen00,120.216,95.999,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,gen01,100.743,51.645,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,gen02,114.517,90.384,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,gen03,89.692,56.604,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,gen04,87.478,52.837,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,gen05,73.498,60.849,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,gen06,86.128,47.667,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,gen07,89.290,56.754,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,gen08,112.914,85.036,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,gen09,94.518,78.209,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,gen10,92.568,43.431,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,gen11,84.173,51.635,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,gen12,84.814,70.472,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,gen13,84.473,62.954,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,gen14,95.904,77.314,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,gen15,107.245,79.188,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,gen16,88.537,77.888,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,gen17,116.316,81.748,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,gen18,88.214,30.039,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,gen19,98.077,74.416,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,gen20,97.107,67.910,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,gen21,78.391,68.780,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,gen22,83.171,56.088,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,gen23,87.223,72.127,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,gen24,95.052,75.261,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,gen25,109.580,65.269,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,gen26,89.629,71.108,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,gen27,110.837,94.900,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,gen28,114.613,95.656,0,0
+fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-gbr|FIFO|tail|flow,gen29,99.024,83.102,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,gaming-heavy,95.085,49.677,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,video-heavy,83.515,51.027,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,balanced,131.605,96.808,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,voice-video,80.919,55.154,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,gen00,101.531,77.314,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,gen01,127.041,77.942,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,gen02,41.332,17.199,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,gen03,149.758,116.670,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,gen04,88.465,53.824,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,gen05,31.282,18.633,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,gen06,96.645,58.184,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,gen07,92.977,60.441,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,gen08,128.141,100.264,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,gen09,34.654,18.345,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,gen10,116.992,67.855,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,gen11,81.483,48.945,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,gen12,78.505,64.162,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,gen13,132.468,110.949,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,gen14,83.465,64.875,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,gen15,81.569,53.512,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,gen16,40.117,29.468,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,gen17,114.585,80.017,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,gen18,109.107,50.933,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,gen19,58.227,34.566,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,gen20,90.966,61.769,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,gen21,27.708,18.097,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,gen22,61.347,34.264,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,gen23,65.139,50.043,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,gen24,49.995,30.204,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,gen25,81.408,37.097,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,gen26,41.255,22.734,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,gen27,57.338,41.402,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,gen28,64.775,45.818,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|none,gen29,64.431,48.510,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,gaming-heavy,85.704,40.296,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,video-heavy,93.678,61.190,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,balanced,121.905,87.108,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,voice-video,97.484,71.719,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,gen00,117.352,93.135,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,gen01,105.470,56.372,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,gen02,75.543,51.409,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,gen03,103.752,70.664,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,gen04,100.879,66.238,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,gen05,71.850,59.202,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,gen06,94.024,55.562,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,gen07,88.358,55.822,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,gen08,116.993,89.116,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,gen09,83.581,67.271,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,gen10,111.461,62.324,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,gen11,94.378,61.841,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,gen12,84.389,70.046,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,gen13,88.531,67.012,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,gen14,107.134,88.544,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,gen15,87.154,59.097,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,gen16,83.707,73.058,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,gen17,102.477,67.909,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,gen18,103.880,45.706,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,gen19,78.348,54.687,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,gen20,96.778,67.581,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,gen21,76.939,67.328,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,gen22,87.320,60.237,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,gen23,85.714,70.618,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,gen24,87.393,67.601,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,gen25,88.137,43.827,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,gen26,92.513,73.992,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,gen27,88.960,73.024,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,gen28,96.091,77.133,0,0
+fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-prio|FIFO|tail|flow,gen29,100.024,84.102,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,gaming-heavy,76.939,31.531,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,video-heavy,52.612,20.124,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,balanced,112.248,77.451,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,voice-video,55.965,30.200,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,gen00,75.185,50.968,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,gen01,105.131,56.032,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,gen02,32.887,8.754,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,gen03,108.601,75.513,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,gen04,61.060,26.419,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,gen05,27.003,14.354,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,gen06,68.499,30.037,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,gen07,78.167,45.631,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,gen08,113.171,85.293,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,gen09,29.692,13.383,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,gen10,89.375,40.238,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,gen11,68.211,35.673,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,gen12,76.624,62.282,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,gen13,112.037,90.518,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,gen14,62.223,43.633,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,gen15,56.431,28.374,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,gen16,52.671,42.022,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,gen17,96.539,61.970,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,gen18,85.720,27.545,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,gen19,41.681,18.020,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,gen20,90.997,61.800,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,gen21,38.483,28.872,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,gen22,40.226,13.143,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,gen23,60.811,45.715,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,gen24,37.966,18.175,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,gen25,73.119,28.808,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,gen26,31.306,12.785,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,gen27,53.253,37.317,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,gen28,34.137,15.179,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|none,gen29,46.002,30.081,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,gaming-heavy,74.509,29.101,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,video-heavy,78.722,46.234,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,balanced,94.154,59.357,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,voice-video,78.980,53.215,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,gen00,88.238,64.020,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,gen01,90.522,41.424,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,gen02,66.477,42.344,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,gen03,79.299,46.211,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,gen04,74.583,39.942,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,gen05,67.106,54.458,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,gen06,73.391,34.930,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,gen07,81.368,48.832,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,gen08,98.167,70.289,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,gen09,77.933,61.624,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,gen10,85.758,36.621,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,gen11,80.656,48.118,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,gen12,88.403,74.061,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,gen13,67.954,46.434,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,gen14,83.980,65.390,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,gen15,83.431,55.374,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,gen16,88.324,77.676,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,gen17,88.264,53.695,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,gen18,79.911,21.736,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,gen19,65.245,41.584,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,gen20,91.037,61.840,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,gen21,69.131,59.520,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,gen22,75.290,48.206,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,gen23,79.299,64.202,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,gen24,78.917,59.126,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,gen25,73.070,28.759,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,gen26,82.199,63.678,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,gen27,82.057,66.121,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,gen28,80.367,61.409,0,0
+fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,fixed PCF-reach 1pc|-|WFQ-pdb|FIFO|tail|flow,gen29,78.570,62.649,0,0
+threshold rule,threshold rule,gaming-heavy,57.045,11.637,12,6225
+threshold rule,threshold rule,video-heavy,34.712,2.223,5,2270
+threshold rule,threshold rule,balanced,61.318,26.521,15,7476
+threshold rule,threshold rule,voice-video,36.371,10.606,9,4707
+threshold rule,threshold rule,gen00,45.373,21.156,12,5953
+threshold rule,threshold rule,gen01,62.056,12.958,16,6701
+threshold rule,threshold rule,gen02,21.749,-2.384,5,1376
+threshold rule,threshold rule,gen03,51.738,18.650,20,8975
+threshold rule,threshold rule,gen04,46.909,12.268,13,6284
+threshold rule,threshold rule,gen05,13.590,0.942,1,572
+threshold rule,threshold rule,gen06,52.072,13.611,10,4192
+threshold rule,threshold rule,gen07,38.418,5.882,15,6652
+threshold rule,threshold rule,gen08,58.951,31.073,13,5760
+threshold rule,threshold rule,gen09,19.429,3.120,4,121
+threshold rule,threshold rule,gen10,63.514,14.376,11,4807
+threshold rule,threshold rule,gen11,42.366,9.828,8,3824
+threshold rule,threshold rule,gen12,51.427,37.085,22,9678
+threshold rule,threshold rule,gen13,39.047,17.528,20,7518
+threshold rule,threshold rule,gen14,36.410,17.820,7,3783
+threshold rule,threshold rule,gen15,38.978,10.921,1,545
+threshold rule,threshold rule,gen16,29.658,19.009,16,7020
+threshold rule,threshold rule,gen17,40.787,6.219,16,6010
+threshold rule,threshold rule,gen18,64.231,6.056,18,6058
+threshold rule,threshold rule,gen19,24.902,1.241,5,2698
+threshold rule,threshold rule,gen20,61.436,32.239,20,8702
+threshold rule,threshold rule,gen21,22.417,12.806,20,7022
+threshold rule,threshold rule,gen22,26.665,-0.418,5,2594
+threshold rule,threshold rule,gen23,36.089,20.993,6,3220
+threshold rule,threshold rule,gen24,22.029,2.238,11,4549
+threshold rule,threshold rule,gen25,51.916,7.606,11,5181
+threshold rule,threshold rule,gen26,18.654,0.133,5,1504
+threshold rule,threshold rule,gen27,31.481,15.544,11,4409
+threshold rule,threshold rule,gen28,20.809,1.851,9,3687
+threshold rule,threshold rule,gen29,27.615,11.694,8,3989

@@ -1,0 +1,27 @@
+{
+ "balanced|0.8": {
+  "cid": "4pc.JSQB-flow|RR|WFQ-pdb|FIFO|late|none",
+  "penalty": 9.497177763703288,
+  "n_seeds": 5
+ },
+ "balanced|1.2": {
+  "cid": "1pf|OHOL|SP|FIFO|late|none",
+  "penalty": 61.76659442142834,
+  "n_seeds": 5
+ },
+ "gaming-heavy|1.2": {
+  "cid": "4pc.RR-pkt|RR|SP|FIFO|late|none",
+  "penalty": 84.50706721096758,
+  "n_seeds": 5
+ },
+ "video-heavy|1.2": {
+  "cid": "4pc.JSQB-pkt|RR|WFQ-pdb|FIFO|late|none",
+  "penalty": 63.484907551929304,
+  "n_seeds": 5
+ },
+ "voice-video|0.8": {
+  "cid": "1pc|-|WFQ-pdb|FIFO|late|none",
+  "penalty": 0.03721008098111014,
+  "n_seeds": 5
+ }
+}

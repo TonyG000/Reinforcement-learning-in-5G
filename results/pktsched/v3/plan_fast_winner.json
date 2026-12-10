@@ -1,0 +1,22 @@
+{
+ "winner": "1pf|LQF|SP|FIFO|tail|none",
+ "best_1pc": "1pc|-|WFQ-gbr|FIFO|tail|none",
+ "ranking": [
+  "1pf|LQF|SP|FIFO|tail|none",
+  "4pc.JSQB-flow|OHOL|SP|FIFO|tail|none",
+  "4pc.JSQB-flow|LQF|SP|FIFO|tail|none",
+  "1pf|OHOL|WFQ-gbr|FIFO|tail|none",
+  "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|tail|none",
+  "1pf|RR|WFQ-gbr|FIFO|tail|none",
+  "1pc|-|WFQ-gbr|FIFO|tail|none",
+  "4pc.JSQB-pkt|OHOL|WFQ-gbr|FIFO|tail|none",
+  "4pc.JSQB-flow|RR|WFQ-gbr|FIFO|tail|none",
+  "1pf|OHOL|WFQ-pdb|FIFO|tail|none",
+  "1pf|LQF|WFQ-gbr|FIFO|tail|none",
+  "1pf|RR|WFQ-pdb|FIFO|tail|none",
+  "4pc.JSQB-flow|OHOL|WFQ-pdb|FIFO|tail|none",
+  "4pc.JSQB-flow|RR|EDF|FIFO|tail|none",
+  "4pc.JSQB-flow|RR|WFQ-pdb|FIFO|tail|none"
+ ],
+ "robust_winner": "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|tail|none"
+}

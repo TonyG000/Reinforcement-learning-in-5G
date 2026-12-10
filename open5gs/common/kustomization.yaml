@@ -1,0 +1,11 @@
+resources:
+- amf
+- ausf
+- nrf
+- scp
+- nssf
+- pcf
+- udr
+- udm
+- bsf
+- rl-policy-server

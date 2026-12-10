@@ -1,0 +1,21 @@
+distribution,method,n_windows,mean,ci_lo,ci_hi
+balanced,Best fixed,110,74.37,69.06,79.90
+balanced,Threshold rule,110,61.83,57.46,66.80
+balanced,RL-PCF,110,51.17,47.58,55.34
+balanced,RL-UPF,110,38.18,35.65,40.31
+gaming-heavy,Best fixed,110,54.89,51.72,56.64
+gaming-heavy,Threshold rule,110,56.10,53.57,57.65
+gaming-heavy,RL-PCF,110,63.07,56.52,68.21
+gaming-heavy,RL-UPF,110,46.16,40.46,49.71
+video-heavy,Best fixed,110,35.40,33.47,37.26
+video-heavy,Threshold rule,110,35.32,33.47,37.20
+video-heavy,RL-PCF,110,59.53,54.97,64.39
+video-heavy,RL-UPF,110,41.64,40.04,43.34
+voice-video,Best fixed,110,36.77,34.67,38.53
+voice-video,Threshold rule,110,37.14,35.21,38.79
+voice-video,RL-PCF,110,37.98,36.03,39.74
+voice-video,RL-UPF,110,30.69,29.42,31.95
+average,Best fixed,440,50.36,48.62,51.83
+average,Threshold rule,440,47.60,46.14,49.00
+average,RL-PCF,440,52.94,50.65,54.97
+average,RL-UPF,440,39.17,37.45,40.23

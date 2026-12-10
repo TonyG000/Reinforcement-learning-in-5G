@@ -1,0 +1,758 @@
+{
+ "config": {
+  "traffic_models": {
+   "balanced, smooth": {
+    "flows": [
+     5,
+     9
+    ],
+    "dirichlet_mix": [
+     1,
+     2,
+     2
+    ],
+    "dirichlet_concentration": 10.0,
+    "load_rho": [
+     1.1,
+     1.4
+    ],
+    "best_effort_shapes": [
+     "constant"
+    ],
+    "gaming_shapes": [
+     "constant"
+    ],
+    "heavy_hitter": null
+   },
+   "balanced, bursty": {
+    "flows": [
+     5,
+     9
+    ],
+    "dirichlet_mix": [
+     1,
+     2,
+     2
+    ],
+    "dirichlet_concentration": 10.0,
+    "load_rho": [
+     1.1,
+     1.4
+    ],
+    "best_effort_shapes": [
+     "onoff",
+     "pareto"
+    ],
+    "gaming_shapes": [
+     "onoff",
+     "trace"
+    ],
+    "heavy_hitter": null
+   },
+   "gaming-heavy, smooth": {
+    "flows": [
+     5,
+     9
+    ],
+    "dirichlet_mix": [
+     1,
+     6,
+     1
+    ],
+    "dirichlet_concentration": 10.0,
+    "load_rho": [
+     1.1,
+     1.4
+    ],
+    "best_effort_shapes": [
+     "constant"
+    ],
+    "gaming_shapes": [
+     "constant"
+    ],
+    "heavy_hitter": null
+   },
+   "gaming-heavy, bursty": {
+    "flows": [
+     5,
+     9
+    ],
+    "dirichlet_mix": [
+     1,
+     6,
+     1
+    ],
+    "dirichlet_concentration": 10.0,
+    "load_rho": [
+     1.1,
+     1.4
+    ],
+    "best_effort_shapes": [
+     "onoff",
+     "trace_netflix"
+    ],
+    "gaming_shapes": [
+     "trace",
+     "onoff"
+    ],
+    "heavy_hitter": null
+   },
+   "best-effort-heavy, streaming": {
+    "flows": [
+     5,
+     9
+    ],
+    "dirichlet_mix": [
+     1,
+     1,
+     6
+    ],
+    "dirichlet_concentration": 10.0,
+    "load_rho": [
+     1.1,
+     1.4
+    ],
+    "best_effort_shapes": [
+     "trace_netflix",
+     "trace_amazon"
+    ],
+    "gaming_shapes": [
+     "constant",
+     "trace"
+    ],
+    "heavy_hitter": null
+   },
+   "best-effort-heavy, downloads": {
+    "flows": [
+     5,
+     9
+    ],
+    "dirichlet_mix": [
+     1,
+     1,
+     6
+    ],
+    "dirichlet_concentration": 10.0,
+    "load_rho": [
+     1.1,
+     1.4
+    ],
+    "best_effort_shapes": [
+     "trace_download",
+     "constant"
+    ],
+    "gaming_shapes": [
+     "constant"
+    ],
+    "heavy_hitter": null
+   },
+   "voice-heavy": {
+    "flows": [
+     8,
+     14
+    ],
+    "dirichlet_mix": [
+     6,
+     1,
+     1
+    ],
+    "dirichlet_concentration": 10.0,
+    "load_rho": [
+     1.0,
+     1.3
+    ],
+    "best_effort_shapes": [
+     "onoff",
+     "constant"
+    ],
+    "gaming_shapes": [
+     "constant",
+     "onoff"
+    ],
+    "heavy_hitter": null
+   },
+   "gaming heavy hitter": {
+    "flows": [
+     6,
+     10
+    ],
+    "dirichlet_mix": [
+     1,
+     3,
+     2
+    ],
+    "dirichlet_concentration": 10.0,
+    "load_rho": [
+     1.0,
+     1.3
+    ],
+    "best_effort_shapes": [
+     "onoff",
+     "constant"
+    ],
+    "gaming_shapes": [
+     "constant",
+     "trace"
+    ],
+    "heavy_hitter": {
+     "gaming": [
+      2.0,
+      4.0
+     ]
+    }
+   },
+   "best-effort heavy hitter": {
+    "flows": [
+     6,
+     10
+    ],
+    "dirichlet_mix": [
+     1,
+     2,
+     3
+    ],
+    "dirichlet_concentration": 10.0,
+    "load_rho": [
+     1.1,
+     1.4
+    ],
+    "best_effort_shapes": [
+     "constant",
+     "trace_download"
+    ],
+    "gaming_shapes": [
+     "constant",
+     "onoff"
+    ],
+    "heavy_hitter": {
+     "nongbr": [
+      3.0,
+      6.0
+     ]
+    }
+   },
+   "light load, bursty": {
+    "flows": [
+     5,
+     9
+    ],
+    "dirichlet_mix": [
+     1,
+     2,
+     2
+    ],
+    "dirichlet_concentration": 10.0,
+    "load_rho": [
+     0.8,
+     1.05
+    ],
+    "best_effort_shapes": [
+     "onoff",
+     "pareto",
+     "trace_netflix"
+    ],
+    "gaming_shapes": [
+     "onoff",
+     "trace"
+    ],
+    "heavy_hitter": null
+   }
+  },
+  "flow_rates_mbps": {
+   "voice": 0.12,
+   "gaming": 12.0,
+   "best_effort": 20.0
+  },
+  "flows_per_device": 1,
+  "held_out_shapes": [
+   "pareto",
+   "trace_amazon"
+  ],
+  "regimes": {
+   "light": [
+    "light load, bursty"
+   ],
+   "near-capacity": [
+    "voice-heavy",
+    "gaming heavy hitter"
+   ],
+   "overload": [
+    "balanced, smooth",
+    "balanced, bursty",
+    "gaming-heavy, smooth",
+    "gaming-heavy, bursty",
+    "best-effort-heavy, streaming",
+    "best-effort-heavy, downloads",
+    "best-effort heavy hitter"
+   ]
+  },
+  "sla": {
+   "voice": {
+    "guaranteed_rate_mbps": 0.064,
+    "delay_budget_ms": 100.0,
+    "loss_tolerance": 0.02
+   },
+   "gaming": {
+    "guaranteed_rate_mbps": 10.0,
+    "delay_budget_ms": 50.0,
+    "loss_tolerance": 0.1
+   }
+  },
+  "sla_rate_slack": 0.01,
+  "sla_delay_statistic": "mean",
+  "mbr_mbps": {
+   "voice": 0.128,
+   "gaming": 20.0
+  },
+  "starvation_threshold": 0.1,
+  "oracle_epsilon": 0.02,
+  "improvement_rule": {
+   "min_relative": 0.05,
+   "ci": 0.95
+  },
+  "seeds": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ],
+  "run_seconds": 65,
+  "warmup_seconds": 5,
+  "step_ms": 10,
+  "decision_period_s": 5,
+  "bootstrap_resamples": 2000,
+  "link": "capacity = mean offered traffic of the scenario / rho (wire rate; payload 512 B in 576 B packets)",
+  "class_buffer_packets": {
+   "voice": 128,
+   "gaming": 128,
+   "be": 1500
+  },
+  "packet_bytes": 576.0,
+  "propagation_floor_ms": 1.5
+ },
+ "extra": {
+  "script": "pl_gaps.py designs",
+  "designs": [
+   [
+    "A queue budget",
+    "ADM-0|Q1|O-SP"
+   ],
+   [
+    "A queue budget",
+    "ADM-0|K2/split|O-SP"
+   ],
+   [
+    "A queue budget",
+    "ADM-0|K2/full|O-SP"
+   ],
+   [
+    "A queue budget",
+    "ADM-0|K3/split|O-SP"
+   ],
+   [
+    "A queue budget",
+    "ADM-0|K3/full|O-SP"
+   ],
+   [
+    "A queue budget",
+    "ADM-0|K4/split|O-SP"
+   ],
+   [
+    "A queue budget",
+    "ADM-0|K4/full|O-SP"
+   ],
+   [
+    "A queue budget",
+    "ADM-0|Q2/split|O-SP"
+   ],
+   [
+    "A queue budget",
+    "ADM-0|Q2/full|O-SP"
+   ],
+   [
+    "B yellow queue",
+    "LEGACY-OVF@0.5|Q1|O-SP"
+   ],
+   [
+    "B yellow queue (control: excess dropped)",
+    "ADM-2P@0.5|Q1|O-SP"
+   ],
+   [
+    "B yellow queue",
+    "LEGACY-OVF@0.5|Q1|O-SPF"
+   ],
+   [
+    "B yellow queue (control: excess dropped)",
+    "ADM-2P@0.5|Q1|O-SPF"
+   ],
+   [
+    "B yellow queue",
+    "LEGACY-OVF@0.5|K3/split|O-SP"
+   ],
+   [
+    "B yellow queue (control: excess dropped)",
+    "ADM-2P@0.5|K3/split|O-SP"
+   ],
+   [
+    "B yellow queue",
+    "LEGACY-OVF@0.5|K3/split|O-SPF"
+   ],
+   [
+    "B yellow queue (control: excess dropped)",
+    "ADM-2P@0.5|K3/split|O-SPF"
+   ],
+   [
+    "B yellow queue",
+    "LEGACY-OVF@0.5|Q2/split|O-SP"
+   ],
+   [
+    "B yellow queue (control: excess dropped)",
+    "ADM-2P@0.5|Q2/split|O-SP"
+   ],
+   [
+    "B yellow queue",
+    "LEGACY-OVF@0.5|Q2/split|O-SPF"
+   ],
+   [
+    "B yellow queue (control: excess dropped)",
+    "ADM-2P@0.5|Q2/split|O-SPF"
+   ],
+   [
+    "B yellow queue",
+    "LEGACY-OVF@0.5|Q2/full|O-SP"
+   ],
+   [
+    "B yellow queue (control: excess dropped)",
+    "ADM-2P@0.5|Q2/full|O-SP"
+   ],
+   [
+    "B yellow queue",
+    "LEGACY-OVF@0.5|Q2/full|O-SPF"
+   ],
+   [
+    "B yellow queue (control: excess dropped)",
+    "ADM-2P@0.5|Q2/full|O-SPF"
+   ],
+   [
+    "C inner x outer",
+    "ADM-0|Q1|O-SP"
+   ],
+   [
+    "C inner x outer",
+    "ADM-0|Q2/split|O-SP"
+   ],
+   [
+    "C inner x outer",
+    "ADM-0|Q2/split|O-SP/inner-pq"
+   ],
+   [
+    "C inner x outer",
+    "ADM-0|Q2/full|O-SP"
+   ],
+   [
+    "C inner x outer",
+    "ADM-0|Q2/full|O-SP/inner-pq"
+   ],
+   [
+    "C inner x outer",
+    "ADM-0|K3/split|O-SP"
+   ],
+   [
+    "C inner x outer",
+    "ADM-0|Q1|O-SPF"
+   ],
+   [
+    "C inner x outer",
+    "ADM-0|Q2/split|O-SPF"
+   ],
+   [
+    "C inner x outer",
+    "ADM-0|Q2/split|O-SPF/inner-pq"
+   ],
+   [
+    "C inner x outer",
+    "ADM-0|Q2/full|O-SPF"
+   ],
+   [
+    "C inner x outer",
+    "ADM-0|Q2/full|O-SPF/inner-pq"
+   ],
+   [
+    "C inner x outer",
+    "ADM-0|K3/split|O-SPF"
+   ],
+   [
+    "C inner x outer",
+    "ADM-0|Q1|O-WRR"
+   ],
+   [
+    "C inner x outer",
+    "ADM-0|Q2/split|O-WRR"
+   ],
+   [
+    "C inner x outer",
+    "ADM-0|Q2/split|O-WRR/inner-pq"
+   ],
+   [
+    "C inner x outer",
+    "ADM-0|Q2/full|O-WRR"
+   ],
+   [
+    "C inner x outer",
+    "ADM-0|Q2/full|O-WRR/inner-pq"
+   ],
+   [
+    "C inner x outer",
+    "ADM-0|K3/split|O-WRR"
+   ],
+   [
+    "C inner x outer",
+    "ADM-0|Q1|O-FIFO"
+   ],
+   [
+    "C inner x outer",
+    "ADM-0|Q2/split|O-FIFO"
+   ],
+   [
+    "C inner x outer",
+    "ADM-0|Q2/split|O-FIFO/inner-pq"
+   ],
+   [
+    "C inner x outer",
+    "ADM-0|Q2/full|O-FIFO"
+   ],
+   [
+    "C inner x outer",
+    "ADM-0|Q2/full|O-FIFO/inner-pq"
+   ],
+   [
+    "C inner x outer",
+    "ADM-0|K3/split|O-FIFO"
+   ],
+   [
+    "C inner x outer",
+    "ADM-2P@1|Q1|O-SP"
+   ],
+   [
+    "C inner x outer",
+    "ADM-2P@1|Q2/split|O-SP"
+   ],
+   [
+    "C inner x outer",
+    "ADM-2P@1|Q2/split|O-SP/inner-pq"
+   ],
+   [
+    "C inner x outer",
+    "ADM-2P@1|Q2/full|O-SP"
+   ],
+   [
+    "C inner x outer",
+    "ADM-2P@1|Q2/full|O-SP/inner-pq"
+   ],
+   [
+    "C inner x outer",
+    "ADM-2P@1|K3/split|O-SP"
+   ],
+   [
+    "C inner x outer",
+    "ADM-2P@1|Q1|O-SPF"
+   ],
+   [
+    "C inner x outer",
+    "ADM-2P@1|Q2/split|O-SPF"
+   ],
+   [
+    "C inner x outer",
+    "ADM-2P@1|Q2/split|O-SPF/inner-pq"
+   ],
+   [
+    "C inner x outer",
+    "ADM-2P@1|Q2/full|O-SPF"
+   ],
+   [
+    "C inner x outer",
+    "ADM-2P@1|Q2/full|O-SPF/inner-pq"
+   ],
+   [
+    "C inner x outer",
+    "ADM-2P@1|K3/split|O-SPF"
+   ],
+   [
+    "C inner x outer",
+    "ADM-2P@1|Q1|O-WRR"
+   ],
+   [
+    "C inner x outer",
+    "ADM-2P@1|Q2/split|O-WRR"
+   ],
+   [
+    "C inner x outer",
+    "ADM-2P@1|Q2/split|O-WRR/inner-pq"
+   ],
+   [
+    "C inner x outer",
+    "ADM-2P@1|Q2/full|O-WRR"
+   ],
+   [
+    "C inner x outer",
+    "ADM-2P@1|Q2/full|O-WRR/inner-pq"
+   ],
+   [
+    "C inner x outer",
+    "ADM-2P@1|K3/split|O-WRR"
+   ],
+   [
+    "C inner x outer",
+    "ADM-2P@1|Q1|O-FIFO"
+   ],
+   [
+    "C inner x outer",
+    "ADM-2P@1|Q2/split|O-FIFO"
+   ],
+   [
+    "C inner x outer",
+    "ADM-2P@1|Q2/split|O-FIFO/inner-pq"
+   ],
+   [
+    "C inner x outer",
+    "ADM-2P@1|Q2/full|O-FIFO"
+   ],
+   [
+    "C inner x outer",
+    "ADM-2P@1|Q2/full|O-FIFO/inner-pq"
+   ],
+   [
+    "C inner x outer",
+    "ADM-2P@1|K3/split|O-FIFO"
+   ],
+   [
+    "D weight sweep",
+    "ADM-0|Q1|O-WRR/wBE=0.02"
+   ],
+   [
+    "D weight sweep",
+    "ADM-0|Q1|O-WRR/wBE=0.05"
+   ],
+   [
+    "D weight sweep",
+    "ADM-0|Q1|O-WRR/wBE=0.1"
+   ],
+   [
+    "D weight sweep",
+    "ADM-0|Q1|O-WRR/wBE=0.15"
+   ],
+   [
+    "D weight sweep",
+    "ADM-0|Q1|O-WRR/wBE=0.2"
+   ],
+   [
+    "D weight sweep",
+    "ADM-0|Q1|O-WRR/wBE=0.3"
+   ],
+   [
+    "D weight sweep",
+    "ADM-0|Q1|O-WRR/wBE=0.4"
+   ],
+   [
+    "D weight sweep",
+    "ADM-0|Q2/split|O-WRR/wBE=0.02"
+   ],
+   [
+    "D weight sweep",
+    "ADM-0|Q2/split|O-WRR/wBE=0.05"
+   ],
+   [
+    "D weight sweep",
+    "ADM-0|Q2/split|O-WRR/wBE=0.1"
+   ],
+   [
+    "D weight sweep",
+    "ADM-0|Q2/split|O-WRR/wBE=0.15"
+   ],
+   [
+    "D weight sweep",
+    "ADM-0|Q2/split|O-WRR/wBE=0.2"
+   ],
+   [
+    "D weight sweep",
+    "ADM-0|Q2/split|O-WRR/wBE=0.3"
+   ],
+   [
+    "D weight sweep",
+    "ADM-0|Q2/split|O-WRR/wBE=0.4"
+   ]
+  ],
+  "be_weights": [
+   0.02,
+   0.05,
+   0.1,
+   0.15,
+   0.2,
+   0.3,
+   0.4
+  ],
+  "seeds": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ],
+  "models": [
+   "balanced, smooth",
+   "balanced, bursty",
+   "gaming-heavy, smooth",
+   "gaming-heavy, bursty",
+   "best-effort-heavy, streaming",
+   "best-effort-heavy, downloads",
+   "voice-heavy",
+   "gaming heavy hitter",
+   "best-effort heavy hitter",
+   "light load, bursty"
+  ],
+  "assumptions": {
+   "queue_budget": "K shared FIFO queues per class; flow i -> queue i mod K; split = class buffer / K per queue, full = the class buffer per queue; round robin across the K queues",
+   "yellow_queue": "LEGACY-OVF: two-colour token bucket per best-effort flow (CIR 0.5 x residual / n_BE, CBS 0.01 s); excess goes to a yellow queue served only after every other class (weight 1e-3 under WRR); control ADM-2P with the same CIR/CBS drops the excess",
+   "inner_pq": "strict priority across the per-flow queues of a class, lowest flow index first (an unfair reference for the inner rule)",
+   "weight_sweep": "w_voice = min(0.5, 1.5 x voice mean demand share), w_BE swept, w_gaming = 1 - w_voice - w_BE",
+   "wfq": "omitted: identical to WRR in the fluid model"
+  }
+ },
+ "config_hash": "dff8fd4b6ee2",
+ "code_version": {
+  "git_commit": "7503f8172543efc5c6f3a217dedac272d3107cb7",
+  "git_dirty": true,
+  "source_hash": "c3220b3b6080"
+ }
+}

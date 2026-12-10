@@ -1,0 +1,1365 @@
+<!doctype html><html><head><meta charset='utf-8'><title>Packet scheduler study</title><style>
+@page { size: A4 landscape; margin: 14mm 12mm; }
+body { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 9.5pt; line-height: 1.4; color: #1d2330; }
+h1 { font-size: 17pt; margin: 0 0 6pt; } h2 { font-size: 13pt; margin: 16pt 0 5pt; border-bottom: 1px solid #c9d1de; padding-bottom: 2pt; }
+h3 { font-size: 11pt; margin: 10pt 0 4pt; }
+p, li { max-width: 190mm; }
+table { border-collapse: collapse; margin: 4pt 0 10pt; font-size: 7.8pt; width: 100%; table-layout: auto; }
+th, td { border: 1px solid #c9d1de; padding: 2pt 4pt; vertical-align: top; word-break: break-word; }
+th { background: #eef2f7; text-align: left; }
+tr:nth-child(even) td { background: #f8fafc; }
+code { font-size: 8.5pt; background: #f1f3f7; padding: 0 2pt; }
+img { max-width: 100%; } table { font-size: 7.6pt; } td, th { padding: 2pt 4pt; }
+                   h1 { font-size: 18pt; } h2 { page-break-after: avoid; } h3 { page-break-after: avoid; }</style></head><body><h1>Packet scheduler study on the 5G testbed</h1>
+<p><em>Waterloo 5G testbed, UPF2 N3 interface. Campaign completed 2026-10-05: 465 valid runs. Every number in this document is read from the run files by <code>scripts/rl/ps_report.py</code>.</em></p>
+<h2>1. What was asked, and the answer in one page</h2>
+<p>The professor's task: build a downlink packet scheduler for K traffic classes with N queues per class. Each packet is <strong>classified</strong> into a class, passes a <strong>token bucket</strong>, is <strong>dispatched</strong> to one of its class's queues and <strong>ordered</strong> inside that queue. Each time the link is free, an <strong>outer rule</strong> picks a class and an <strong>inner rule</strong> picks one of that class's queues. Then compare the options for each stage (Tasks 1–7), measuring latency, throughput, drops, deadline misses and reordering per class.</p>
+<p><strong>Status: done, on the real testbed.</strong> The whole scheduler runs inside the Linux kernel of the UPF (the 5G user-plane function) on its N3 interface, the link towards the base station. 465 measured runs: 31 configurations × 3 load levels × 5 repetitions with identical traffic. A simulator implementing the same specification is used as a second, independent check. One item is built but not yet exercised on hardware: changing a bucket's rate live in the middle of a run (the PCF interface, §9).</p>
+<p><strong>Main findings (testbed):</strong></p>
+<ul>
+<li>
+<p><strong>Nothing below the outer rule matters for voice and gaming while their traffic fits the link.</strong> Voice and gaming together stay below the link rate in the light and overload regimes, so under strict priority every within-class option gives the same voice and gaming delay, to within 1 ms. The exception is reordering. The options only matter when the gaming class itself is overloaded (regime <em>gbr-overload</em>).</p>
+</li>
+<li>
+<p><strong>Dispatch (Task 2) cannot change a class's average delay</strong>, because all queues of a class share one link (conservation law). It changes fairness between flows and packet order. Per-packet JSQ and LEW reorder 33–46 % of a gaming flow's packets, and per-flow dispatch reorders none.</p>
+</li>
+<li>
+<p><strong>Dropping late packets is what saves gaming when it is overloaded (Task 3).</strong> Deadline misses (late or lost) are 51 % with plain FIFO. With the add-ons they are 7.8 % with EDF-drop, 11 % with RED and 29 % with CoDel. EDF on the 3GPP delay budget is identical to FIFO inside one class.</p>
+</li>
+<li>
+<p><strong>Token buckets belong per class, not per flow or per link (Task 6).</strong> At equal total rate, per-flow buckets drop 7.8 % of gaming even in light load, and per-class buckets 1.4 %. A single link bucket drops 2.9 % of voice and 27 % of gaming in overload.</p>
+</li>
+<li>
+<p><strong>Strict priority is the right outer rule here (Task 7).</strong> WFQ with any 3GPP-derived weights raises gaming misses in gbr-overload (51 % → 66–93 %). EDF across classes collapses in overload: voice misses 96 % of its deadlines while best-effort loses 0 %.</p>
+</li>
+</ul>
+<h2>2. Words used in this document</h2>
+<table>
+<thead>
+<tr>
+<th>term</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>flow</td>
+<td>the downlink packet stream of one user device (UE); one UE = one flow</td>
+</tr>
+<tr>
+<td>class</td>
+<td>voice, gaming or best-effort; the class decides a flow's priority and delay budget</td>
+</tr>
+<tr>
+<td>queue</td>
+<td>a waiting line of packets inside the scheduler; a class has N ≥ 1 queues</td>
+</tr>
+<tr>
+<td>N3</td>
+<td>the link from the UPF (core network) to the base station (gNB); the scheduler controls it</td>
+</tr>
+<tr>
+<td>QFI / 5QI</td>
+<td>QoS flow identifier on the 5G tunnel / the 3GPP code of a flow's QoS class (1 voice, 3 gaming, 9 best-effort)</td>
+</tr>
+<tr>
+<td>PDB</td>
+<td>Packet Delay Budget (3GPP TS 23.501 Table 5.7.4-1): the delay a class may see — voice 100 ms, gaming 50 ms, best-effort 300 ms</td>
+</tr>
+<tr>
+<td>deadline miss</td>
+<td>a voice or gaming packet that arrives later than its PDB, or never arrives; reported as % of packets sent</td>
+</tr>
+<tr>
+<td>token bucket</td>
+<td>a policer: tokens fill at rate CIR up to a depth CBS; a packet passes if enough tokens, else it is dropped (two colours: pass / drop)</td>
+</tr>
+<tr>
+<td>CIR / CBS / GFBR</td>
+<td>committed rate (bit/s) / committed burst (bytes) of a bucket / the guaranteed rate 3GPP gives a GBR flow</td>
+</tr>
+<tr>
+<td>dispatch</td>
+<td>choosing which of a class's queues an arriving packet joins (RR, JSQ-p, JSQ-b, LEW; per packet or once per flow)</td>
+</tr>
+<tr>
+<td>RR / JSQ-p / JSQ-b / LEW</td>
+<td>round robin / join the queue with fewest packets / fewest bytes / least expected wait (bytes ÷ measured service rate)</td>
+</tr>
+<tr>
+<td>ordering</td>
+<td>which packet of a queue leaves first: FIFO (arrival order), EDF (earliest deadline), EDF-VC (deadline = virtual clock at the GFBR), SPF (shortest packet)</td>
+</tr>
+<tr>
+<td>EDF-drop / RED / CoDel</td>
+<td>add-ons that drop packets: drop a head packet already past its deadline / random early drop as the average queue grows (Floyd–Jacobson) / drop when packets have waited &gt; 5 ms for 100 ms (RFC 8289)</td>
+</tr>
+<tr>
+<td>inner rule</td>
+<td>which of a class's queues sends next: RR, LQF (longest queue), OHOL (oldest head packet), WRR (weighted round robin)</td>
+</tr>
+<tr>
+<td>outer rule</td>
+<td>which class sends next: SP (strict priority voice &gt; gaming &gt; best-effort), WFQ (weighted fair queueing), EDF across classes</td>
+</tr>
+<tr>
+<td>W-GBR / W-PRIO / W-PDB</td>
+<td>three ways to derive WFQ weights from 3GPP parameters: share of guaranteed rate / 1 ÷ priority level / 1 ÷ PDB</td>
+</tr>
+<tr>
+<td>ρ (load)</td>
+<td>offered traffic ÷ link rate; ρ &gt; 1 means more traffic than the link can carry</td>
+</tr>
+<tr>
+<td>reordering</td>
+<td>packets of one flow arriving out of sending order (RFC 4737); reported for the worst flow</td>
+</tr>
+<tr>
+<td>BPF qdisc</td>
+<td>a Linux packet scheduler written as an eBPF program and loaded into the running kernel</td>
+</tr>
+<tr>
+<td>rep</td>
+<td>one repetition: one 30-second traffic pattern; the same 5 patterns are replayed for every configuration</td>
+</tr>
+</tbody>
+</table>
+<h2>3. What was built</h2>
+<p><img alt="pipeline" src="figures/pipeline.png" /></p>
+<p>The diagram is the per-packet pipeline (Task 1 = step 1, Task 5 = step 2, Task 2 = step 3, Task 3 = step 4, Task 7 = step 5, Task 4 = step 6). With N = 1 for a class, steps 3 and 6 do not exist.</p>
+<table>
+<thead>
+<tr>
+<th>piece</th>
+<th>what it is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>scheduler (testbed)</td>
+<td><code>scripts/rl/bpfsched/pktsched.bpf.c</code>: all seven steps in one BPF qdisc at the root of UPF2's N3. Every option is picked at run time from a configuration map (no reload)</td>
+</tr>
+<tr>
+<td>classification</td>
+<td>a stock Linux filter writes each UE's flow number into the packet (matching the UE address inside the GTP tunnel); unmatched packets (ARP, tunnel echo) go to a separate control queue served first</td>
+</tr>
+<tr>
+<td>link</td>
+<td>the scheduler paces the link itself at C = 20 Mbit/s (it cannot sit under another rate limiter)</td>
+</tr>
+<tr>
+<td>control tool</td>
+<td><code>psctl</code>: writes the configuration, flows and buckets; reads counters; records every scheduling decision (audit mode)</td>
+</tr>
+<tr>
+<td>PCF interface</td>
+<td><code>set_bucket(placement, target, CIR, CBS)</code>: changes one bucket in place, effective from the next packet</td>
+</tr>
+<tr>
+<td>traffic</td>
+<td>a sender per flow on PC2 replays a fixed packet schedule; a receiver per flow on the UE records every packet's kernel arrival time. Per packet: delivered or lost, one-way delay, order</td>
+</tr>
+<tr>
+<td>checker</td>
+<td><code>ps_audit_check.py</code>: replays the kernel's decision log with its own model of every queue and recomputes every decision</td>
+</tr>
+<tr>
+<td>simulator</td>
+<td><code>scripts/rl/pktsched/</code>: discrete-event simulator of the same specification, 15 tests against queueing theory (M/M/1, M/D/1, priority queues, WFQ bounds, EDF optimality, CoDel vs RFC)</td>
+</tr>
+</tbody>
+</table>
+<h2>4. How we know the scheduler does what it should</h2>
+<p><strong>Controlled tests on the testbed</strong> (traffic with a known right answer):</p>
+<table>
+<thead>
+<tr>
+<th>check</th>
+<th>measured</th>
+<th>expected</th>
+<th>tolerance</th>
+<th>unit</th>
+<th>result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>V1 pacing: delivered wire rate</td>
+<td>20.0</td>
+<td>20.0</td>
+<td>0.04</td>
+<td>Mbit/s</td>
+<td>pass</td>
+</tr>
+<tr>
+<td>V2 bucket: green bytes</td>
+<td>16592163</td>
+<td>16592545</td>
+<td>2011</td>
+<td>B</td>
+<td>pass</td>
+</tr>
+<tr>
+<td>V3 SP: gaming delivered</td>
+<td>14.7814</td>
+<td>15.0</td>
+<td>0.1</td>
+<td>Mbit/s</td>
+<td>fail</td>
+</tr>
+<tr>
+<td>V3 SP: best-effort = C - gaming - voice</td>
+<td>5.1055</td>
+<td>4.8856</td>
+<td>0.1</td>
+<td>Mbit/s</td>
+<td>fail</td>
+</tr>
+<tr>
+<td>V3 SP: voice queueing delay p99</td>
+<td>1.25</td>
+<td>&lt;= 1.21 + radio jitter</td>
+<td>—</td>
+<td>ms</td>
+<td>pass</td>
+</tr>
+<tr>
+<td>V4 WFQ eq: gaming share</td>
+<td>0.5</td>
+<td>0.5</td>
+<td>0.005</td>
+<td>of link</td>
+<td>pass</td>
+</tr>
+<tr>
+<td>V4 WFQ eq: total</td>
+<td>20.0</td>
+<td>20.0</td>
+<td>0.04</td>
+<td>Mbit/s</td>
+<td>pass</td>
+</tr>
+<tr>
+<td>V4 WFQ 1to2: gaming share</td>
+<td>0.3333</td>
+<td>0.3333</td>
+<td>0.005</td>
+<td>of link</td>
+<td>pass</td>
+</tr>
+<tr>
+<td>V4 WFQ 1to2: total</td>
+<td>20.0</td>
+<td>20.0</td>
+<td>0.04</td>
+<td>Mbit/s</td>
+<td>pass</td>
+</tr>
+<tr>
+<td>V5 inner RR: one flow per queue</td>
+<td>[0, 1, 2, 3]</td>
+<td>a permutation of 0..3</td>
+<td>—</td>
+<td></td>
+<td>pass</td>
+</tr>
+<tr>
+<td>V5 inner RR: flow 0 (queue 0)</td>
+<td>4.999</td>
+<td>5.0</td>
+<td>0.1</td>
+<td>Mbit/s</td>
+<td>pass</td>
+</tr>
+<tr>
+<td>V5 inner RR: flow 1 (queue 1)</td>
+<td>4.999</td>
+<td>5.0</td>
+<td>0.1</td>
+<td>Mbit/s</td>
+<td>pass</td>
+</tr>
+<tr>
+<td>V5 inner RR: flow 2 (queue 2)</td>
+<td>4.9985</td>
+<td>5.0</td>
+<td>0.1</td>
+<td>Mbit/s</td>
+<td>pass</td>
+</tr>
+<tr>
+<td>V5 inner RR: flow 3 (queue 3)</td>
+<td>4.999</td>
+<td>5.0</td>
+<td>0.1</td>
+<td>Mbit/s</td>
+<td>pass</td>
+</tr>
+<tr>
+<td>V5 inner WRR: one flow per queue</td>
+<td>[0, 1, 2, 3]</td>
+<td>a permutation of 0..3</td>
+<td>—</td>
+<td></td>
+<td>pass</td>
+</tr>
+<tr>
+<td>V5 inner WRR: flow 0 (queue 0)</td>
+<td>1.9997</td>
+<td>2.0</td>
+<td>0.1</td>
+<td>Mbit/s</td>
+<td>pass</td>
+</tr>
+<tr>
+<td>V5 inner WRR: flow 1 (queue 1)</td>
+<td>4.0</td>
+<td>4.0</td>
+<td>0.1</td>
+<td>Mbit/s</td>
+<td>pass</td>
+</tr>
+<tr>
+<td>V5 inner WRR: flow 2 (queue 2)</td>
+<td>6.0008</td>
+<td>6.0</td>
+<td>0.1</td>
+<td>Mbit/s</td>
+<td>pass</td>
+</tr>
+<tr>
+<td>V5 inner WRR: flow 3 (queue 3)</td>
+<td>7.9994</td>
+<td>8.0</td>
+<td>0.1</td>
+<td>Mbit/s</td>
+<td>pass</td>
+</tr>
+</tbody>
+</table>
+<p>The two V3 failures are explained by a 1.000 s blackout of every flow inside those runs. Its cause was found later (§8, ARP fault) and fixed. Measured over the stretch of each re-run without the blackout, strict priority is exact:</p>
+<table>
+<thead>
+<tr>
+<th>window (s)</th>
+<th>gaming Mbit/s</th>
+<th>best-effort Mbit/s</th>
+<th>expected gaming / best-effort</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>5.0–14.5</td>
+<td>15.000</td>
+<td>4.886</td>
+<td>15.000 / 4.886</td>
+</tr>
+<tr>
+<td>5.0–23.7</td>
+<td>15.000</td>
+<td>4.885</td>
+<td>15.000 / 4.886</td>
+</tr>
+<tr>
+<td>5.0–19.0</td>
+<td>15.001</td>
+<td>4.885</td>
+<td>15.000 / 4.886</td>
+</tr>
+<tr>
+<td>5.0–14.2</td>
+<td>15.001</td>
+<td>4.885</td>
+<td>15.000 / 4.886</td>
+</tr>
+<tr>
+<td>12.9–25.0</td>
+<td>15.000</td>
+<td>4.886</td>
+<td>15.000 / 4.886</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Decision audit.</strong> The kernel logged every enqueue, dequeue and drop decision: 1,534,119 events in all 31 configurations under overload traffic. The independent checker recomputed each one from its own model, giving 0 mismatches in the 30 non-CoDel configurations. The CoDel mismatches came from an off-by-one table in the checker, and later from a real deviation of the first CoDel version from RFC 8289 (§8). On the final scheduler:</p>
+<table>
+<thead>
+<tr>
+<th>configuration</th>
+<th>decisions logged</th>
+<th>mismatches</th>
+<th>records lost</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FIFO · SP · no bucket</td>
+<td>49,630</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>FIFO + CoDel</td>
+<td>54,651</td>
+<td>0</td>
+<td>0</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Offline tests</strong>: simulator 15/15 analytic tests; checker 0 mismatches on emulated logs of all 31 configurations, and every deliberate corruption detected; the testbed analysis code and the simulator's metric code (written separately) give identical numbers on identical packet data.</p>
+<p><strong>Every run is checked before it counts.</strong> A run is rejected if any of these fails:</p>
+<ul>
+<li>
+<p>packet conservation in the scheduler (in = out + dropped + still queued);</p>
+</li>
+<li>
+<p>no packet loss outside the scheduler (at most 0.5 %, and 0 voice packets lost before it);</p>
+</li>
+<li>
+<p>link rate never above C + 1 %;</p>
+</li>
+<li>
+<p>no restart of the UPF;</p>
+</li>
+<li>
+<p>no packet drops in the UPF's socket;</p>
+</li>
+<li>
+<p>free disk and no pod evictions on the node.</p>
+</li>
+</ul>
+<p>Rejected runs were repeated: 532 runs were made for the 465 kept.</p>
+<h2>5. Experiment design</h2>
+<table>
+<thead>
+<tr>
+<th>item</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>link</td>
+<td>C = 20 Mbit/s of N3 frames (payload + 86 B of headers)</td>
+</tr>
+<tr>
+<td>flows</td>
+<td>4 voice (50 packets/s × 200 B), 4 gaming (60 frames/s sized from a real cloud-gaming trace, ≤ 1300 B fragments), 6 best-effort (random arrivals, 1300 B, one flow 3× heavier)</td>
+</tr>
+<tr>
+<td>load regimes</td>
+<td>light: ρ = 0.70 · overload: ρ = 1.25, the excess is best-effort · gbr-overload: ρ = 1.25 with gaming alone at 0.89 C and bursts above C</td>
+</tr>
+<tr>
+<td>queues</td>
+<td>N = 1 per class, or N = 4 for gaming and best-effort (voice keeps 1); buffers 128 / 128 / 1500 packets per class, split over the class's queues</td>
+</tr>
+<tr>
+<td>GFBR</td>
+<td>voice 128 kbit/s, gaming 3.2 Mbit/s (1.2 × its mean rate)</td>
+</tr>
+<tr>
+<td>bucket rates (Task 6)</td>
+<td>per flow = GFBR (best-effort shares the rest); per class = sum; link = C; depth CBS = 50 ms of the rate — equal total rate in every placement</td>
+</tr>
+<tr>
+<td>WFQ weights</td>
+<td>W-GBR (256, 6400, 3344), W-PRIO 9 : 6 : 2, W-PDB 3 : 6 : 1 (voice : gaming : best-effort)</td>
+</tr>
+<tr>
+<td>run</td>
+<td>3 s near-idle start (gives each flow's minimum delay), 2 s warm-up, 30 s measured; a packet not delivered within 5 s counts as lost</td>
+</tr>
+<tr>
+<td>repetitions</td>
+<td>5 traffic patterns per regime, the same patterns for every configuration (paired comparison), configurations in random order</td>
+</tr>
+<tr>
+<td>verdict rule</td>
+<td>a configuration differs from its task's reference only if the difference has the same sign in all 5 reps and is ≥ 0.5 percentage points / ≥ 1 ms / ≥ 0.1 Mbit/s in each</td>
+</tr>
+</tbody>
+</table>
+<p>In the tables below a value is the mean over the 5 reps; <strong>bold ✓</strong> = better than the task's reference by the verdict rule, ✗ = worse, no mark = no difference shown. Delays are queueing delays in ms; 'miss' = deadline miss %. 'worst-flow ratio' = the lowest delivered ÷ offered among best-effort flows (1 = nothing lost).</p>
+<h2>6. Results per task (testbed)</h2>
+<h3>Task 2 — dispatch (N = 4, inner RR, SP, FIFO)</h3>
+<table>
+<thead>
+<tr>
+<th>configuration</th>
+<th>overload<br>gaming mean delay</th>
+<th>overload<br>gaming reordered %</th>
+<th>gbr-overload<br>gaming miss %</th>
+<th>overload<br>best-effort mean delay</th>
+<th>overload<br>best-effort worst-flow ratio</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RR / packet (reference)</td>
+<td>2.44</td>
+<td>0.0</td>
+<td>50.9</td>
+<td>1765</td>
+<td>0.644</td>
+</tr>
+<tr>
+<td>RR / flow</td>
+<td>2.51</td>
+<td>0.0</td>
+<td><strong>38.4</strong> ↓ ✓</td>
+<td><strong>1175</strong> ↓ ✓</td>
+<td>0.440 ✗</td>
+</tr>
+<tr>
+<td>JSQ-p / packet</td>
+<td>2.44</td>
+<td>33.2 ✗</td>
+<td>51.0</td>
+<td>1765</td>
+<td>0.644</td>
+</tr>
+<tr>
+<td>JSQ-p / flow</td>
+<td>2.50</td>
+<td>0.0</td>
+<td><strong>38.5</strong> ↓ ✓</td>
+<td><strong>1174</strong> ↓ ✓</td>
+<td>0.440 ✗</td>
+</tr>
+<tr>
+<td>JSQ-b / packet</td>
+<td>2.43</td>
+<td>33.3 ✗</td>
+<td>50.3</td>
+<td>1765</td>
+<td>0.645</td>
+</tr>
+<tr>
+<td>JSQ-b / flow</td>
+<td>2.51</td>
+<td>0.0</td>
+<td><strong>38.5</strong> ↓ ✓</td>
+<td><strong>1159</strong> ↓ ✓</td>
+<td>0.439 ✗</td>
+</tr>
+<tr>
+<td>LEW / packet</td>
+<td>2.45</td>
+<td>37.4 ✗</td>
+<td>50.2</td>
+<td><strong>1758</strong> ↓ ✓</td>
+<td>0.642</td>
+</tr>
+<tr>
+<td>LEW / flow</td>
+<td>2.51</td>
+<td>0.0</td>
+<td><strong>38.4</strong> ↓ ✓</td>
+<td><strong>1174</strong> ↓ ✓</td>
+<td>0.439 ✗</td>
+</tr>
+</tbody>
+</table>
+<p>Reading: per-packet rules leave the class mean unchanged and scramble packet order. Per-flow placement gives each gaming flow its own queue: no reordering, and fewer gaming deadline misses when gaming is overloaded, because one flow's burst no longer delays the others. The cost is a lower share for the heaviest best-effort flow. With flows that start together on an idle link, every per-flow rule makes the same placement.</p>
+<p><img alt="t2" src="figures/t2.png" /></p>
+<p>Under unequal queue service (inner WRR 1:2:3:4), the case LEW is designed for:</p>
+<table>
+<thead>
+<tr>
+<th>configuration</th>
+<th>gbr-overload<br>gaming mean delay</th>
+<th>gbr-overload<br>gaming p99 delay</th>
+<th>gbr-overload<br>gaming miss %</th>
+<th>overload<br>best-effort p99 delay</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RR (WRR inner) (reference)</td>
+<td>15.0</td>
+<td>130</td>
+<td>15.6</td>
+<td>4347</td>
+</tr>
+<tr>
+<td>JSQ-b (WRR inner)</td>
+<td>35.3 ✗</td>
+<td>167 ✗</td>
+<td>30.4 ✗</td>
+<td>4373</td>
+</tr>
+<tr>
+<td>LEW (WRR inner)</td>
+<td>23.0 ✗</td>
+<td><strong>48</strong> ↓ ✓</td>
+<td><strong>5.9</strong> ↓ ✓</td>
+<td><strong>1918</strong> ↓ ✓</td>
+</tr>
+</tbody>
+</table>
+<h3>Task 3 — ordering inside a queue and drop add-ons (N = 1, SP)</h3>
+<table>
+<thead>
+<tr>
+<th>configuration</th>
+<th>gbr-overload<br>gaming mean delay</th>
+<th>gbr-overload<br>gaming miss %</th>
+<th>gbr-overload<br>gaming loss %</th>
+<th>overload<br>gaming reordered %</th>
+<th>overload<br>best-effort mean delay</th>
+<th>overload<br>best-effort loss %</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FIFO · SP · no bucket (reference)</td>
+<td>36.3</td>
+<td>51.0</td>
+<td>5.7</td>
+<td>0.0</td>
+<td>1765</td>
+<td>34.7</td>
+</tr>
+<tr>
+<td>EDF (PDB)</td>
+<td>36.3</td>
+<td>51.0</td>
+<td>5.7</td>
+<td>0.0</td>
+<td>1765</td>
+<td>34.7</td>
+</tr>
+<tr>
+<td>EDF-VC</td>
+<td>36.4</td>
+<td><strong>23.1</strong> ↓ ✓</td>
+<td>5.7</td>
+<td>0.0</td>
+<td>1765</td>
+<td>34.7</td>
+</tr>
+<tr>
+<td>SPF</td>
+<td>36.2</td>
+<td>48.5</td>
+<td>5.7</td>
+<td>75.1 ✗</td>
+<td>1765</td>
+<td>34.7</td>
+</tr>
+<tr>
+<td>FIFO + EDF-drop</td>
+<td><strong>26.0</strong> ↓ ✓</td>
+<td><strong>7.8</strong> ↓ ✓</td>
+<td>5.8</td>
+<td>0.0</td>
+<td>1765</td>
+<td>34.7</td>
+</tr>
+<tr>
+<td>FIFO + RED</td>
+<td><strong>20.6</strong> ↓ ✓</td>
+<td><strong>11.0</strong> ↓ ✓</td>
+<td>5.6</td>
+<td>0.0</td>
+<td><strong>1320</strong> ↓ ✓</td>
+<td>35.9 ✗</td>
+</tr>
+<tr>
+<td>FIFO + CoDel</td>
+<td><strong>25.5</strong> ↓ ✓</td>
+<td><strong>29.2</strong> ↓ ✓</td>
+<td>5.6</td>
+<td>0.0</td>
+<td><strong>692</strong> ↓ ✓</td>
+<td>36.4</td>
+</tr>
+</tbody>
+</table>
+<p>Reading:</p>
+<ul>
+<li>
+<p><strong>EDF on the PDB</strong> equals FIFO, because inside one class every packet gets the same budget.</p>
+</li>
+<li>
+<p><strong>SPF</strong> reorders frames: a frame's small last fragment overtakes the earlier fragments.</p>
+</li>
+<li>
+<p><strong>EDF-VC</strong> spreads gaming's misses differently: fewer misses, but a long tail.</p>
+</li>
+<li>
+<p><strong>The drop add-ons</strong> cut gaming deadline misses sharply, because dropping late or excess packets keeps the queue short for the packets behind them; EDF-drop does this most directly.</p>
+</li>
+<li>
+<p><strong>For best-effort in overload</strong>, CoDel and RED trade about 1 percentage point of loss for 0.4–1 s less delay.</p>
+</li>
+</ul>
+<p><img alt="t3" src="figures/t3.png" /></p>
+<h3>Task 4 — inner rule × dispatch (N = 4, SP, FIFO)</h3>
+<table>
+<thead>
+<tr>
+<th>configuration</th>
+<th>gbr-overload<br>gaming miss %</th>
+<th>gbr-overload<br>gaming loss %</th>
+<th>overload<br>gaming reordered %</th>
+<th>overload<br>best-effort p99 delay</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RR / packet (reference)</td>
+<td>50.9</td>
+<td>5.7</td>
+<td>0.0</td>
+<td>2794</td>
+</tr>
+<tr>
+<td>JSQ-b / packet</td>
+<td>50.3</td>
+<td>5.7</td>
+<td>33.3 ✗</td>
+<td>2793</td>
+</tr>
+<tr>
+<td>LEW / packet</td>
+<td>50.2</td>
+<td>5.7</td>
+<td>37.4 ✗</td>
+<td><strong>2780</strong> ↓ ✓</td>
+</tr>
+<tr>
+<td>LQF × RR</td>
+<td>50.4</td>
+<td>5.6</td>
+<td>15.3 ✗</td>
+<td>4201 ✗</td>
+</tr>
+<tr>
+<td>LQF × JSQ-b</td>
+<td>50.3</td>
+<td>5.7</td>
+<td>26.9 ✗</td>
+<td>4726 ✗</td>
+</tr>
+<tr>
+<td>LQF × LEW</td>
+<td><strong>6.2</strong> ↓ ✓</td>
+<td>6.2</td>
+<td>32.1 ✗</td>
+<td><strong>761</strong> ↓ ✓</td>
+</tr>
+<tr>
+<td>OHOL × RR</td>
+<td>50.8</td>
+<td>5.7</td>
+<td>0.0</td>
+<td>2790</td>
+</tr>
+<tr>
+<td>OHOL × JSQ-b</td>
+<td>50.3</td>
+<td>5.7</td>
+<td>0.0</td>
+<td>2791</td>
+</tr>
+<tr>
+<td>OHOL × LEW</td>
+<td>48.2</td>
+<td>5.6</td>
+<td>0.0</td>
+<td>2760</td>
+</tr>
+</tbody>
+</table>
+<p>Reading:</p>
+<ul>
+<li>
+<p><strong>OHOL (oldest head first)</strong> across FIFO queues is global first-come-first-served: it keeps packet order with any dispatch.</p>
+</li>
+<li>
+<p><strong>LQF × LEW</strong> looks best for gaming misses, but the mechanism is a feedback loop, not smart scheduling. LQF serves the queue LEW sees as fastest, so LEW keeps sending to it, and traffic collapses into one queue. That queue holds only a quarter of the class buffer, so delay drops and loss rises. It is a buffer-size effect (open question 2).</p>
+</li>
+<li>
+<p><strong>LQF × JSQ-b</strong> starves short queues, which shows up in best-effort's p99 delay.</p>
+</li>
+</ul>
+<p><img alt="t4" src="figures/t4.png" /></p>
+<h3>Task 6 — where the token bucket sits (equal total rate; N = 1, SP, FIFO)</h3>
+<table>
+<thead>
+<tr>
+<th>configuration</th>
+<th>light<br>gaming loss %</th>
+<th>overload<br>voice loss %</th>
+<th>overload<br>gaming loss %</th>
+<th>overload<br>best-effort Mbit/s</th>
+<th>overload<br>best-effort mean delay</th>
+<th>overload<br>best-effort worst-flow ratio</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FIFO · SP · no bucket (reference)</td>
+<td>0.0</td>
+<td>0.0</td>
+<td>0.0</td>
+<td>8.33</td>
+<td>1765</td>
+<td>0.645</td>
+</tr>
+<tr>
+<td>per-flow buckets</td>
+<td>7.8 ✗</td>
+<td>0.0</td>
+<td>7.8 ✗</td>
+<td>6.23 ✗</td>
+<td><strong>3</strong> ↓ ✓</td>
+<td>0.217 ✗</td>
+</tr>
+<tr>
+<td>per-class buckets</td>
+<td>1.4</td>
+<td>0.0</td>
+<td>1.4</td>
+<td>6.27 ✗</td>
+<td><strong>12</strong> ↓ ✓</td>
+<td>0.481 ✗</td>
+</tr>
+<tr>
+<td>one link bucket</td>
+<td>0.0</td>
+<td>2.9</td>
+<td>26.7 ✗</td>
+<td><strong>10.90</strong> ↑ ✓</td>
+<td><strong>77</strong> ↓ ✓</td>
+<td><strong>0.850</strong> ↑ ✓</td>
+</tr>
+</tbody>
+</table>
+<p>Reading:</p>
+<ul>
+<li>
+<p><strong>Per-flow buckets</strong> police each gaming flow at its guaranteed rate, and the trace's frames are burstier than a 50 ms burst allowance, so gaming loses packets even in light load.</p>
+</li>
+<li>
+<p><strong>Per-class buckets</strong> let gaming flows share the allowance (statistical multiplexing): about 5× less gaming loss.</p>
+</li>
+<li>
+<p><strong>One link bucket</strong> cannot tell classes apart. In overload it drops voice and gaming along with best-effort, ahead of the strict-priority scheduler that should have protected them.</p>
+</li>
+<li>
+<p><strong>All buckets</strong> cut best-effort's delay from seconds to milliseconds, because they drop the excess instead of queueing it.</p>
+</li>
+</ul>
+<p><img alt="t6" src="figures/t6.png" /></p>
+<h3>Task 7 — outer rule across classes (N = 1, FIFO, no bucket)</h3>
+<table>
+<thead>
+<tr>
+<th>configuration</th>
+<th>light<br>voice p99 delay</th>
+<th>overload<br>voice miss %</th>
+<th>overload<br>gaming miss %</th>
+<th>gbr-overload<br>gaming miss %</th>
+<th>overload<br>best-effort loss %</th>
+<th>gbr-overload<br>best-effort loss %</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FIFO · SP · no bucket (reference)</td>
+<td>1.57</td>
+<td>0.0</td>
+<td>0.0</td>
+<td>51.0</td>
+<td>34.7</td>
+<td>69.9</td>
+</tr>
+<tr>
+<td>WFQ W-GBR</td>
+<td>4.65 ✗</td>
+<td>0.0</td>
+<td>22.1</td>
+<td>93.2 ✗</td>
+<td>33.7</td>
+<td><strong>0.6</strong> ↓ ✓</td>
+</tr>
+<tr>
+<td>WFQ W-PRIO</td>
+<td>1.66</td>
+<td>0.0</td>
+<td>0.0</td>
+<td>87.2 ✗</td>
+<td>34.7</td>
+<td><strong>16.4</strong> ↓ ✓</td>
+</tr>
+<tr>
+<td>WFQ W-PDB</td>
+<td>1.63</td>
+<td>0.0</td>
+<td>0.0</td>
+<td>65.8 ✗</td>
+<td>34.7</td>
+<td><strong>60.8</strong> ↓ ✓</td>
+</tr>
+<tr>
+<td>EDF across classes</td>
+<td>7.41 ✗</td>
+<td>95.9 ✗</td>
+<td>97.3 ✗</td>
+<td>91.7 ✗</td>
+<td><strong>0.0</strong> ↓ ✓</td>
+<td><strong>0.0</strong> ↓ ✓</td>
+</tr>
+</tbody>
+</table>
+<p>Reading:</p>
+<ul>
+<li>
+<p><strong>WFQ weights from 3GPP parameters</strong> take service from gaming exactly when gaming needs more than its weight. W-GBR gives gaming the smallest effective share and does worst.</p>
+</li>
+<li>
+<p><strong>WFQ</strong> does protect best-effort from starvation.</p>
+</li>
+<li>
+<p><strong>EDF across classes</strong> serves the oldest deadline first. In overload, old best-effort packets (300 ms budget) go ahead of new voice and gaming packets, so every class misses. Classic EDF overload collapse.</p>
+</li>
+</ul>
+<p><img alt="t7" src="figures/t7.png" /></p>
+<h2>7. Testbed vs simulator</h2>
+<p>The simulator ran the same configurations on the same traffic patterns (and 25 more patterns). Of 1,350 paired verdicts (configuration × regime × class × metric):</p>
+<ul>
+<li>
+<p>1,222 agree;</p>
+</li>
+<li>
+<p>124 are differences only the simulator resolves (30 reps against 5);</p>
+</li>
+<li>
+<p>3 are testbed-only;</p>
+</li>
+<li>
+<p>1 points the opposite way.</p>
+</li>
+</ul>
+<p>Delays on the testbed are higher by a near-constant 0.6–1 ms: the radio emulator and host timing, which the simulator does not model. Loss and throughput match to the packet in most cells. The largest remaining gap is the link bucket: on the testbed, packets arrive in sub-millisecond clumps, and that changes which packet finds a token.</p>
+<h2>8. Problems found on the hardware, and what was done</h2>
+<table>
+<thead>
+<tr>
+<th>problem</th>
+<th>how it showed</th>
+<th>fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>kernel verifier rejected the scheduler</td>
+<td>load failed: unbounded array index</td>
+<td>index masks made opaque to the compiler</td>
+</tr>
+<tr>
+<td>UPF evicted by the node (disk at 95 %)</td>
+<td>eviction storm, 0.8 s stalls, UPF pod killed</td>
+<td>space freed (approved deletions); runs gate on free disk and recent evictions</td>
+</tr>
+<tr>
+<td>the UPF's own ARP probes went through the scheduler as best-effort</td>
+<td>every flow lost exactly 1.000 s of packets, invisible to all counters, in up to 59 % of runs under heavy load</td>
+<td>control queue for unmatched traffic, served first; 0 of 7 repeats failed afterwards</td>
+</tr>
+<tr>
+<td>first CoDel version deviated from RFC 8289 (drop rate capped at ~160/s)</td>
+<td>testbed vs simulator: best-effort CoDel drops 4,990 vs 13,576</td>
+<td>RFC 8289 state machine; 15 CoDel runs repeated; audit 0 mismatches</td>
+</tr>
+<tr>
+<td>dropped packets were also counted as 'uncounted'</td>
+<td>validity check flagged every run with drops</td>
+<td>counter fixed (packet handling was already correct)</td>
+</tr>
+<tr>
+<td>validity rule diluted outages by gaming's volume</td>
+<td>32 runs with an outage passed as valid</td>
+<td>rule tightened (0 voice packets lost before the scheduler); the 32 repeated</td>
+</tr>
+<tr>
+<td>simulator tie-breaking for 'oldest head'</td>
+<td>simulator 55 % reordering vs testbed 0 %</td>
+<td>ties by arrival order (as the testbed does at ns resolution)</td>
+</tr>
+<tr>
+<td>all flows joined queue 0 under per-flow dispatch</td>
+<td>simulator: identical numbers for every per-flow rule</td>
+<td>ties go to the queue with fewest flows (before any testbed result)</td>
+</tr>
+</tbody>
+</table>
+<p>Every change to the frozen specification is recorded with its date and reason in SPEC.md §11.</p>
+<h2>9. What is not done</h2>
+<ul>
+<li>
+<p><strong>Live bucket changes (Task 5's PCF interface).</strong> <code>set_bucket</code> works and is what configured every bucket run, but changing CIR/CBS in the middle of a running experiment has not yet been measured on the testbed.</p>
+</li>
+<li>
+<p><strong>Reordering threshold.</strong> Whether a given amount of reordering is acceptable for gaming is an open question below; the numbers are reported but not judged.</p>
+</li>
+</ul>
+<h2>10. Open questions for the professor</h2>
+<ol>
+<li>
+<p><strong>What should dispatch optimise (Task 2)?</strong> All of a class's queues share one link, so by the conservation law no dispatch rule can change the class's mean delay. RR, JSQ-p and JSQ-b agree within 0.05 % (simulator test 7; on the testbed the class means differ by &lt; 0.1 ms in light and overload). Dispatch changes only three things:</p>
+<ul>
+<li>per-flow fairness and isolation;</li>
+<li>how the split buffer is used;</li>
+<li>reordering: per-packet JSQ / LEW reorder 33–46 % of a gaming flow's packets on the testbed; per-flow dispatch reorders none.</li>
+</ul>
+<p>If reordering is unacceptable for gaming, per-packet dispatch is ruled out for latency classes, and dispatch is a per-flow placement question. Which objective is intended?</p>
+</li>
+<li>
+<p><strong>Part of the delay gains in Tasks 2 and 4 are buffer effects.</strong> Rules that concentrate traffic into one queue (LQF × LEW collapses into a single queue) or isolate flows (per-flow dispatch) shorten the effective buffer from B_c to B_c / N. Delay and deadline misses then fall, and loss rises: in gbr-overload, LQF × LEW gives 6.2 % gaming misses vs 50.9 %, with loss 6.2 % vs 5.7 %. Should buffers be per queue (B_c / N, as specified) or shared per class?</p>
+</li>
+<li>
+<p><strong>EDF across classes collapses in overload.</strong> With every class backlogged, EDF serves the oldest deadline first, so old best-effort packets go ahead of new gaming packets. In overload, voice misses 96 % and gaming 97 %, while best-effort loses 0.0 %. EDF across classes is only safe with admission control or deadline-drop. Should it be evaluated only together with one of those?</p>
+</li>
+<li>
+<p><strong>Bucket rates (Task 6).</strong> We used GFBR rates that sum to C, because MFBR rates would make class and link buckets inert (A5). With GFBR, a per-flow bucket drops 7.8 % of gaming packets even in light load, since the trace's frames are burstier than a 50 ms CBS. Is GFBR the intended rate, or should CBS scale with the frame size?</p>
+</li>
+<li>
+<p><strong>WFQ weights from 3GPP.</strong> W-GBR gives gaming the smallest effective share once voice's unused share is redistributed, so it does worst for gaming in every overload regime. Is a mapping that ignores redistribution what is wanted, or should weights be renormalised to the active classes?</p>
+</li>
+<li>
+<p><strong>Is gbr-overload in scope?</strong> Admission control should keep admitted GBR load below its share, which makes this regime "admission failed". It is the only regime where within-class ordering and add-ons matter for the latency classes.</p>
+</li>
+</ol>
+<h2>Appendix A — the 31 configurations</h2>
+<table>
+<thead>
+<tr>
+<th>name</th>
+<th>queues v/g/b</th>
+<th>dispatch</th>
+<th>ordering</th>
+<th>inner</th>
+<th>outer</th>
+<th>bucket</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RR / packet</td>
+<td>1/4/4</td>
+<td>RR/pkt</td>
+<td>FIFO</td>
+<td>RR</td>
+<td>SP</td>
+<td>none</td>
+</tr>
+<tr>
+<td>RR / flow</td>
+<td>1/4/4</td>
+<td>RR/flow</td>
+<td>FIFO</td>
+<td>RR</td>
+<td>SP</td>
+<td>none</td>
+</tr>
+<tr>
+<td>JSQ-p / packet</td>
+<td>1/4/4</td>
+<td>JSQP/pkt</td>
+<td>FIFO</td>
+<td>RR</td>
+<td>SP</td>
+<td>none</td>
+</tr>
+<tr>
+<td>JSQ-p / flow</td>
+<td>1/4/4</td>
+<td>JSQP/flow</td>
+<td>FIFO</td>
+<td>RR</td>
+<td>SP</td>
+<td>none</td>
+</tr>
+<tr>
+<td>JSQ-b / packet</td>
+<td>1/4/4</td>
+<td>JSQB/pkt</td>
+<td>FIFO</td>
+<td>RR</td>
+<td>SP</td>
+<td>none</td>
+</tr>
+<tr>
+<td>JSQ-b / flow</td>
+<td>1/4/4</td>
+<td>JSQB/flow</td>
+<td>FIFO</td>
+<td>RR</td>
+<td>SP</td>
+<td>none</td>
+</tr>
+<tr>
+<td>LEW / packet</td>
+<td>1/4/4</td>
+<td>LEW/pkt</td>
+<td>FIFO</td>
+<td>RR</td>
+<td>SP</td>
+<td>none</td>
+</tr>
+<tr>
+<td>LEW / flow</td>
+<td>1/4/4</td>
+<td>LEW/flow</td>
+<td>FIFO</td>
+<td>RR</td>
+<td>SP</td>
+<td>none</td>
+</tr>
+<tr>
+<td>RR (WRR inner)</td>
+<td>1/4/4</td>
+<td>RR/pkt</td>
+<td>FIFO</td>
+<td>WRR</td>
+<td>SP</td>
+<td>none</td>
+</tr>
+<tr>
+<td>JSQ-b (WRR inner)</td>
+<td>1/4/4</td>
+<td>JSQB/pkt</td>
+<td>FIFO</td>
+<td>WRR</td>
+<td>SP</td>
+<td>none</td>
+</tr>
+<tr>
+<td>LEW (WRR inner)</td>
+<td>1/4/4</td>
+<td>LEW/pkt</td>
+<td>FIFO</td>
+<td>WRR</td>
+<td>SP</td>
+<td>none</td>
+</tr>
+<tr>
+<td>FIFO · SP · no bucket</td>
+<td>1/1/1</td>
+<td>RR</td>
+<td>FIFO</td>
+<td>—</td>
+<td>SP</td>
+<td>none</td>
+</tr>
+<tr>
+<td>EDF (PDB)</td>
+<td>1/1/1</td>
+<td>RR</td>
+<td>EDF</td>
+<td>—</td>
+<td>SP</td>
+<td>none</td>
+</tr>
+<tr>
+<td>EDF-VC</td>
+<td>1/1/1</td>
+<td>RR</td>
+<td>EDFVC</td>
+<td>—</td>
+<td>SP</td>
+<td>none</td>
+</tr>
+<tr>
+<td>SPF</td>
+<td>1/1/1</td>
+<td>RR</td>
+<td>SPF</td>
+<td>—</td>
+<td>SP</td>
+<td>none</td>
+</tr>
+<tr>
+<td>FIFO + EDF-drop</td>
+<td>1/1/1</td>
+<td>RR</td>
+<td>FIFO+EDFDROP</td>
+<td>—</td>
+<td>SP</td>
+<td>none</td>
+</tr>
+<tr>
+<td>FIFO + RED</td>
+<td>1/1/1</td>
+<td>RR</td>
+<td>FIFO+RED</td>
+<td>—</td>
+<td>SP</td>
+<td>none</td>
+</tr>
+<tr>
+<td>FIFO + CoDel</td>
+<td>1/1/1</td>
+<td>RR</td>
+<td>FIFO+CODEL</td>
+<td>—</td>
+<td>SP</td>
+<td>none</td>
+</tr>
+<tr>
+<td>LQF × RR</td>
+<td>1/4/4</td>
+<td>RR/pkt</td>
+<td>FIFO</td>
+<td>LQF</td>
+<td>SP</td>
+<td>none</td>
+</tr>
+<tr>
+<td>LQF × JSQ-b</td>
+<td>1/4/4</td>
+<td>JSQB/pkt</td>
+<td>FIFO</td>
+<td>LQF</td>
+<td>SP</td>
+<td>none</td>
+</tr>
+<tr>
+<td>LQF × LEW</td>
+<td>1/4/4</td>
+<td>LEW/pkt</td>
+<td>FIFO</td>
+<td>LQF</td>
+<td>SP</td>
+<td>none</td>
+</tr>
+<tr>
+<td>OHOL × RR</td>
+<td>1/4/4</td>
+<td>RR/pkt</td>
+<td>FIFO</td>
+<td>OHOL</td>
+<td>SP</td>
+<td>none</td>
+</tr>
+<tr>
+<td>OHOL × JSQ-b</td>
+<td>1/4/4</td>
+<td>JSQB/pkt</td>
+<td>FIFO</td>
+<td>OHOL</td>
+<td>SP</td>
+<td>none</td>
+</tr>
+<tr>
+<td>OHOL × LEW</td>
+<td>1/4/4</td>
+<td>LEW/pkt</td>
+<td>FIFO</td>
+<td>OHOL</td>
+<td>SP</td>
+<td>none</td>
+</tr>
+<tr>
+<td>per-flow buckets</td>
+<td>1/1/1</td>
+<td>RR</td>
+<td>FIFO</td>
+<td>—</td>
+<td>SP</td>
+<td>flow</td>
+</tr>
+<tr>
+<td>per-class buckets</td>
+<td>1/1/1</td>
+<td>RR</td>
+<td>FIFO</td>
+<td>—</td>
+<td>SP</td>
+<td>class</td>
+</tr>
+<tr>
+<td>one link bucket</td>
+<td>1/1/1</td>
+<td>RR</td>
+<td>FIFO</td>
+<td>—</td>
+<td>SP</td>
+<td>link</td>
+</tr>
+<tr>
+<td>WFQ W-GBR</td>
+<td>1/1/1</td>
+<td>RR</td>
+<td>FIFO</td>
+<td>—</td>
+<td>WFQ-gbr</td>
+<td>none</td>
+</tr>
+<tr>
+<td>WFQ W-PRIO</td>
+<td>1/1/1</td>
+<td>RR</td>
+<td>FIFO</td>
+<td>—</td>
+<td>WFQ-prio</td>
+<td>none</td>
+</tr>
+<tr>
+<td>WFQ W-PDB</td>
+<td>1/1/1</td>
+<td>RR</td>
+<td>FIFO</td>
+<td>—</td>
+<td>WFQ-pdb</td>
+<td>none</td>
+</tr>
+<tr>
+<td>EDF across classes</td>
+<td>1/1/1</td>
+<td>RR</td>
+<td>FIFO</td>
+<td>—</td>
+<td>EDF</td>
+<td>none</td>
+</tr>
+</tbody>
+</table>
+<h2>Appendix B — files</h2>
+<table>
+<thead>
+<tr>
+<th>file</th>
+<th>content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>results/pktsched/SPEC.md</td>
+<td>the frozen specification and every dated change</td>
+</tr>
+<tr>
+<td>results/pktsched/testbed_runs.csv</td>
+<td>one row per run and class (valid and rejected runs, with the reason)</td>
+</tr>
+<tr>
+<td>results/pktsched/sim_runs.csv</td>
+<td>the simulator's runs, same columns</td>
+</tr>
+<tr>
+<td>results/pktsched/RESULTS.md</td>
+<td>every table with paired verdicts, both sources</td>
+</tr>
+<tr>
+<td>results/raw/pktsched/<run>/</td>
+<td>per run: every packet's send / receive time (meter.npz), scheduler counters, configuration</td>
+</tr>
+<tr>
+<td>scripts/rl/ps_testbed.py, ps_verify.py, ps_audit_check.py, ps_sim.py, ps_analyze.py, ps_report.py</td>
+<td>driver, verification, checker, simulator bridge, tables, this report</td>
+</tr>
+</tbody>
+</table></body></html>

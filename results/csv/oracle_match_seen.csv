@@ -1,0 +1,469 @@
+traffic_model,pipeline,match_rate,n,config_hash
+"balanced, bursty",ADM-0|K3/full|O-SP,45.0,20,6f0d91c060bb
+"balanced, bursty",ADM-0|K3/split|O-SP,25.0,20,6f0d91c060bb
+"balanced, bursty",ADM-0|Q1/scaled|O-SP,80.0,20,6f0d91c060bb
+"balanced, bursty",ADM-0|Q1/x2|O-SP,60.0,20,6f0d91c060bb
+"balanced, bursty",ADM-0|Q1|O-FIFO,0.0,20,6f0d91c060bb
+"balanced, bursty",ADM-0|Q1|O-SP,25.0,20,6f0d91c060bb
+"balanced, bursty",ADM-0|Q1|O-SP-G,25.0,20,6f0d91c060bb
+"balanced, bursty",ADM-0|Q1|O-SPF,25.0,20,6f0d91c060bb
+"balanced, bursty",ADM-0|Q1|O-WFQ,5.0,20,6f0d91c060bb
+"balanced, bursty",ADM-0|Q1|O-WFQ-D,0.0,20,6f0d91c060bb
+"balanced, bursty",ADM-0|Q1|O-WFQ-g1.5,5.0,20,6f0d91c060bb
+"balanced, bursty",ADM-0|Q1|O-WRR,5.0,20,6f0d91c060bb
+"balanced, bursty",ADM-0|Q2/full|O-SP,65.0,20,6f0d91c060bb
+"balanced, bursty",ADM-0|Q2/split|O-FIFO,0.0,20,6f0d91c060bb
+"balanced, bursty",ADM-0|Q2/split|O-SP,30.0,20,6f0d91c060bb
+"balanced, bursty",ADM-0|Q2/split|O-SPF,25.0,20,6f0d91c060bb
+"balanced, bursty",ADM-0|Q2/split|O-WFQ,5.0,20,6f0d91c060bb
+"balanced, bursty",ADM-0|Q2/split|O-WFQ-D,0.0,20,6f0d91c060bb
+"balanced, bursty",ADM-0|Q2/split|O-WRR,5.0,20,6f0d91c060bb
+"balanced, bursty",ADM-0|Q2/x2|O-SP,50.0,20,6f0d91c060bb
+"balanced, bursty",ADM-2P@1|K3/full|O-SP,0.0,20,6f0d91c060bb
+"balanced, bursty",ADM-2P@1|K3/split|O-SP,0.0,20,6f0d91c060bb
+"balanced, bursty",ADM-2P@1|Q1/scaled|O-SP,0.0,20,6f0d91c060bb
+"balanced, bursty",ADM-2P@1|Q1|O-FIFO,0.0,20,6f0d91c060bb
+"balanced, bursty",ADM-2P@1|Q1|O-SP,0.0,20,6f0d91c060bb
+"balanced, bursty",ADM-2P@1|Q1|O-SP-G,0.0,20,6f0d91c060bb
+"balanced, bursty",ADM-2P@1|Q1|O-SPF,0.0,20,6f0d91c060bb
+"balanced, bursty",ADM-2P@1|Q1|O-WFQ,0.0,20,6f0d91c060bb
+"balanced, bursty",ADM-2P@1|Q1|O-WRR,0.0,20,6f0d91c060bb
+"balanced, bursty",ADM-2P@1|Q2/full|O-SP,5.0,20,6f0d91c060bb
+"balanced, bursty",ADM-2P@1|Q2/split|O-FIFO,0.0,20,6f0d91c060bb
+"balanced, bursty",ADM-2P@1|Q2/split|O-SP,5.0,20,6f0d91c060bb
+"balanced, bursty",ADM-2P@1|Q2/split|O-SPF,0.0,20,6f0d91c060bb
+"balanced, bursty",ADM-2P@1|Q2/split|O-WFQ,0.0,20,6f0d91c060bb
+"balanced, bursty",ADM-2P@1|Q2/split|O-WRR,0.0,20,6f0d91c060bb
+"balanced, bursty",LEGACY-OVF@0.5|Q1|O-SP,70.0,20,6f0d91c060bb
+"balanced, smooth",ADM-0|K3/full|O-SP,80.0,20,6f0d91c060bb
+"balanced, smooth",ADM-0|K3/split|O-SP,80.0,20,6f0d91c060bb
+"balanced, smooth",ADM-0|Q1/scaled|O-SP,85.0,20,6f0d91c060bb
+"balanced, smooth",ADM-0|Q1/x2|O-SP,85.0,20,6f0d91c060bb
+"balanced, smooth",ADM-0|Q1|O-FIFO,0.0,20,6f0d91c060bb
+"balanced, smooth",ADM-0|Q1|O-SP,85.0,20,6f0d91c060bb
+"balanced, smooth",ADM-0|Q1|O-SP-G,80.0,20,6f0d91c060bb
+"balanced, smooth",ADM-0|Q1|O-SPF,95.0,20,6f0d91c060bb
+"balanced, smooth",ADM-0|Q1|O-WFQ,0.0,20,6f0d91c060bb
+"balanced, smooth",ADM-0|Q1|O-WFQ-D,80.0,20,6f0d91c060bb
+"balanced, smooth",ADM-0|Q1|O-WFQ-g1.5,0.0,20,6f0d91c060bb
+"balanced, smooth",ADM-0|Q1|O-WRR,0.0,20,6f0d91c060bb
+"balanced, smooth",ADM-0|Q2/full|O-SP,85.0,20,6f0d91c060bb
+"balanced, smooth",ADM-0|Q2/split|O-FIFO,0.0,20,6f0d91c060bb
+"balanced, smooth",ADM-0|Q2/split|O-SP,85.0,20,6f0d91c060bb
+"balanced, smooth",ADM-0|Q2/split|O-SPF,95.0,20,6f0d91c060bb
+"balanced, smooth",ADM-0|Q2/split|O-WFQ,0.0,20,6f0d91c060bb
+"balanced, smooth",ADM-0|Q2/split|O-WFQ-D,80.0,20,6f0d91c060bb
+"balanced, smooth",ADM-0|Q2/split|O-WRR,0.0,20,6f0d91c060bb
+"balanced, smooth",ADM-0|Q2/x2|O-SP,85.0,20,6f0d91c060bb
+"balanced, smooth",ADM-2P@1|K3/full|O-SP,80.0,20,6f0d91c060bb
+"balanced, smooth",ADM-2P@1|K3/split|O-SP,80.0,20,6f0d91c060bb
+"balanced, smooth",ADM-2P@1|Q1/scaled|O-SP,85.0,20,6f0d91c060bb
+"balanced, smooth",ADM-2P@1|Q1|O-FIFO,80.0,20,6f0d91c060bb
+"balanced, smooth",ADM-2P@1|Q1|O-SP,85.0,20,6f0d91c060bb
+"balanced, smooth",ADM-2P@1|Q1|O-SP-G,80.0,20,6f0d91c060bb
+"balanced, smooth",ADM-2P@1|Q1|O-SPF,85.0,20,6f0d91c060bb
+"balanced, smooth",ADM-2P@1|Q1|O-WFQ,0.0,20,6f0d91c060bb
+"balanced, smooth",ADM-2P@1|Q1|O-WRR,0.0,20,6f0d91c060bb
+"balanced, smooth",ADM-2P@1|Q2/full|O-SP,85.0,20,6f0d91c060bb
+"balanced, smooth",ADM-2P@1|Q2/split|O-FIFO,85.0,20,6f0d91c060bb
+"balanced, smooth",ADM-2P@1|Q2/split|O-SP,85.0,20,6f0d91c060bb
+"balanced, smooth",ADM-2P@1|Q2/split|O-SPF,85.0,20,6f0d91c060bb
+"balanced, smooth",ADM-2P@1|Q2/split|O-WFQ,0.0,20,6f0d91c060bb
+"balanced, smooth",ADM-2P@1|Q2/split|O-WRR,0.0,20,6f0d91c060bb
+"balanced, smooth",LEGACY-OVF@0.5|Q1|O-SP,85.0,20,6f0d91c060bb
+best-effort heavy hitter,ADM-0|K3/full|O-SP,100.0,20,6f0d91c060bb
+best-effort heavy hitter,ADM-0|K3/split|O-SP,100.0,20,6f0d91c060bb
+best-effort heavy hitter,ADM-0|Q1/scaled|O-SP,100.0,20,6f0d91c060bb
+best-effort heavy hitter,ADM-0|Q1/x2|O-SP,100.0,20,6f0d91c060bb
+best-effort heavy hitter,ADM-0|Q1|O-FIFO,0.0,20,6f0d91c060bb
+best-effort heavy hitter,ADM-0|Q1|O-SP,100.0,20,6f0d91c060bb
+best-effort heavy hitter,ADM-0|Q1|O-SP-G,100.0,20,6f0d91c060bb
+best-effort heavy hitter,ADM-0|Q1|O-SPF,100.0,20,6f0d91c060bb
+best-effort heavy hitter,ADM-0|Q1|O-WFQ,0.0,20,6f0d91c060bb
+best-effort heavy hitter,ADM-0|Q1|O-WFQ-D,45.0,20,6f0d91c060bb
+best-effort heavy hitter,ADM-0|Q1|O-WFQ-g1.5,0.0,20,6f0d91c060bb
+best-effort heavy hitter,ADM-0|Q1|O-WRR,0.0,20,6f0d91c060bb
+best-effort heavy hitter,ADM-0|Q2/full|O-SP,100.0,20,6f0d91c060bb
+best-effort heavy hitter,ADM-0|Q2/split|O-FIFO,20.0,20,6f0d91c060bb
+best-effort heavy hitter,ADM-0|Q2/split|O-SP,100.0,20,6f0d91c060bb
+best-effort heavy hitter,ADM-0|Q2/split|O-SPF,100.0,20,6f0d91c060bb
+best-effort heavy hitter,ADM-0|Q2/split|O-WFQ,0.0,20,6f0d91c060bb
+best-effort heavy hitter,ADM-0|Q2/split|O-WFQ-D,45.0,20,6f0d91c060bb
+best-effort heavy hitter,ADM-0|Q2/split|O-WRR,0.0,20,6f0d91c060bb
+best-effort heavy hitter,ADM-0|Q2/x2|O-SP,100.0,20,6f0d91c060bb
+best-effort heavy hitter,ADM-2P@1|K3/full|O-SP,20.0,20,6f0d91c060bb
+best-effort heavy hitter,ADM-2P@1|K3/split|O-SP,20.0,20,6f0d91c060bb
+best-effort heavy hitter,ADM-2P@1|Q1/scaled|O-SP,20.0,20,6f0d91c060bb
+best-effort heavy hitter,ADM-2P@1|Q1|O-FIFO,20.0,20,6f0d91c060bb
+best-effort heavy hitter,ADM-2P@1|Q1|O-SP,20.0,20,6f0d91c060bb
+best-effort heavy hitter,ADM-2P@1|Q1|O-SP-G,20.0,20,6f0d91c060bb
+best-effort heavy hitter,ADM-2P@1|Q1|O-SPF,20.0,20,6f0d91c060bb
+best-effort heavy hitter,ADM-2P@1|Q1|O-WFQ,15.0,20,6f0d91c060bb
+best-effort heavy hitter,ADM-2P@1|Q1|O-WRR,15.0,20,6f0d91c060bb
+best-effort heavy hitter,ADM-2P@1|Q2/full|O-SP,20.0,20,6f0d91c060bb
+best-effort heavy hitter,ADM-2P@1|Q2/split|O-FIFO,20.0,20,6f0d91c060bb
+best-effort heavy hitter,ADM-2P@1|Q2/split|O-SP,20.0,20,6f0d91c060bb
+best-effort heavy hitter,ADM-2P@1|Q2/split|O-SPF,20.0,20,6f0d91c060bb
+best-effort heavy hitter,ADM-2P@1|Q2/split|O-WFQ,15.0,20,6f0d91c060bb
+best-effort heavy hitter,ADM-2P@1|Q2/split|O-WRR,15.0,20,6f0d91c060bb
+best-effort heavy hitter,LEGACY-OVF@0.5|Q1|O-SP,100.0,20,6f0d91c060bb
+"best-effort-heavy, downloads",ADM-0|K3/full|O-SP,100.0,20,6f0d91c060bb
+"best-effort-heavy, downloads",ADM-0|K3/split|O-SP,100.0,20,6f0d91c060bb
+"best-effort-heavy, downloads",ADM-0|Q1/scaled|O-SP,100.0,20,6f0d91c060bb
+"best-effort-heavy, downloads",ADM-0|Q1/x2|O-SP,100.0,20,6f0d91c060bb
+"best-effort-heavy, downloads",ADM-0|Q1|O-FIFO,0.0,20,6f0d91c060bb
+"best-effort-heavy, downloads",ADM-0|Q1|O-SP,100.0,20,6f0d91c060bb
+"best-effort-heavy, downloads",ADM-0|Q1|O-SP-G,100.0,20,6f0d91c060bb
+"best-effort-heavy, downloads",ADM-0|Q1|O-SPF,100.0,20,6f0d91c060bb
+"best-effort-heavy, downloads",ADM-0|Q1|O-WFQ,0.0,20,6f0d91c060bb
+"best-effort-heavy, downloads",ADM-0|Q1|O-WFQ-D,100.0,20,6f0d91c060bb
+"best-effort-heavy, downloads",ADM-0|Q1|O-WFQ-g1.5,0.0,20,6f0d91c060bb
+"best-effort-heavy, downloads",ADM-0|Q1|O-WRR,0.0,20,6f0d91c060bb
+"best-effort-heavy, downloads",ADM-0|Q2/full|O-SP,100.0,20,6f0d91c060bb
+"best-effort-heavy, downloads",ADM-0|Q2/split|O-FIFO,5.0,20,6f0d91c060bb
+"best-effort-heavy, downloads",ADM-0|Q2/split|O-SP,100.0,20,6f0d91c060bb
+"best-effort-heavy, downloads",ADM-0|Q2/split|O-SPF,100.0,20,6f0d91c060bb
+"best-effort-heavy, downloads",ADM-0|Q2/split|O-WFQ,0.0,20,6f0d91c060bb
+"best-effort-heavy, downloads",ADM-0|Q2/split|O-WFQ-D,100.0,20,6f0d91c060bb
+"best-effort-heavy, downloads",ADM-0|Q2/split|O-WRR,0.0,20,6f0d91c060bb
+"best-effort-heavy, downloads",ADM-0|Q2/x2|O-SP,100.0,20,6f0d91c060bb
+"best-effort-heavy, downloads",ADM-2P@1|K3/full|O-SP,55.00000000000001,20,6f0d91c060bb
+"best-effort-heavy, downloads",ADM-2P@1|K3/split|O-SP,55.00000000000001,20,6f0d91c060bb
+"best-effort-heavy, downloads",ADM-2P@1|Q1/scaled|O-SP,55.00000000000001,20,6f0d91c060bb
+"best-effort-heavy, downloads",ADM-2P@1|Q1|O-FIFO,55.00000000000001,20,6f0d91c060bb
+"best-effort-heavy, downloads",ADM-2P@1|Q1|O-SP,55.00000000000001,20,6f0d91c060bb
+"best-effort-heavy, downloads",ADM-2P@1|Q1|O-SP-G,55.00000000000001,20,6f0d91c060bb
+"best-effort-heavy, downloads",ADM-2P@1|Q1|O-SPF,55.00000000000001,20,6f0d91c060bb
+"best-effort-heavy, downloads",ADM-2P@1|Q1|O-WFQ,0.0,20,6f0d91c060bb
+"best-effort-heavy, downloads",ADM-2P@1|Q1|O-WRR,0.0,20,6f0d91c060bb
+"best-effort-heavy, downloads",ADM-2P@1|Q2/full|O-SP,55.00000000000001,20,6f0d91c060bb
+"best-effort-heavy, downloads",ADM-2P@1|Q2/split|O-FIFO,55.00000000000001,20,6f0d91c060bb
+"best-effort-heavy, downloads",ADM-2P@1|Q2/split|O-SP,55.00000000000001,20,6f0d91c060bb
+"best-effort-heavy, downloads",ADM-2P@1|Q2/split|O-SPF,55.00000000000001,20,6f0d91c060bb
+"best-effort-heavy, downloads",ADM-2P@1|Q2/split|O-WFQ,0.0,20,6f0d91c060bb
+"best-effort-heavy, downloads",ADM-2P@1|Q2/split|O-WRR,0.0,20,6f0d91c060bb
+"best-effort-heavy, downloads",LEGACY-OVF@0.5|Q1|O-SP,100.0,20,6f0d91c060bb
+"best-effort-heavy, streaming",ADM-0|K3/full|O-SP,45.0,20,6f0d91c060bb
+"best-effort-heavy, streaming",ADM-0|K3/split|O-SP,30.0,20,6f0d91c060bb
+"best-effort-heavy, streaming",ADM-0|Q1/scaled|O-SP,100.0,20,6f0d91c060bb
+"best-effort-heavy, streaming",ADM-0|Q1/x2|O-SP,55.00000000000001,20,6f0d91c060bb
+"best-effort-heavy, streaming",ADM-0|Q1|O-FIFO,0.0,20,6f0d91c060bb
+"best-effort-heavy, streaming",ADM-0|Q1|O-SP,40.0,20,6f0d91c060bb
+"best-effort-heavy, streaming",ADM-0|Q1|O-SP-G,40.0,20,6f0d91c060bb
+"best-effort-heavy, streaming",ADM-0|Q1|O-SPF,40.0,20,6f0d91c060bb
+"best-effort-heavy, streaming",ADM-0|Q1|O-WFQ,0.0,20,6f0d91c060bb
+"best-effort-heavy, streaming",ADM-0|Q1|O-WFQ-D,25.0,20,6f0d91c060bb
+"best-effort-heavy, streaming",ADM-0|Q1|O-WFQ-g1.5,0.0,20,6f0d91c060bb
+"best-effort-heavy, streaming",ADM-0|Q1|O-WRR,0.0,20,6f0d91c060bb
+"best-effort-heavy, streaming",ADM-0|Q2/full|O-SP,45.0,20,6f0d91c060bb
+"best-effort-heavy, streaming",ADM-0|Q2/split|O-FIFO,0.0,20,6f0d91c060bb
+"best-effort-heavy, streaming",ADM-0|Q2/split|O-SP,25.0,20,6f0d91c060bb
+"best-effort-heavy, streaming",ADM-0|Q2/split|O-SPF,25.0,20,6f0d91c060bb
+"best-effort-heavy, streaming",ADM-0|Q2/split|O-WFQ,0.0,20,6f0d91c060bb
+"best-effort-heavy, streaming",ADM-0|Q2/split|O-WFQ-D,15.0,20,6f0d91c060bb
+"best-effort-heavy, streaming",ADM-0|Q2/split|O-WRR,0.0,20,6f0d91c060bb
+"best-effort-heavy, streaming",ADM-0|Q2/x2|O-SP,25.0,20,6f0d91c060bb
+"best-effort-heavy, streaming",ADM-2P@1|K3/full|O-SP,0.0,20,6f0d91c060bb
+"best-effort-heavy, streaming",ADM-2P@1|K3/split|O-SP,0.0,20,6f0d91c060bb
+"best-effort-heavy, streaming",ADM-2P@1|Q1/scaled|O-SP,0.0,20,6f0d91c060bb
+"best-effort-heavy, streaming",ADM-2P@1|Q1|O-FIFO,0.0,20,6f0d91c060bb
+"best-effort-heavy, streaming",ADM-2P@1|Q1|O-SP,0.0,20,6f0d91c060bb
+"best-effort-heavy, streaming",ADM-2P@1|Q1|O-SP-G,0.0,20,6f0d91c060bb
+"best-effort-heavy, streaming",ADM-2P@1|Q1|O-SPF,0.0,20,6f0d91c060bb
+"best-effort-heavy, streaming",ADM-2P@1|Q1|O-WFQ,0.0,20,6f0d91c060bb
+"best-effort-heavy, streaming",ADM-2P@1|Q1|O-WRR,0.0,20,6f0d91c060bb
+"best-effort-heavy, streaming",ADM-2P@1|Q2/full|O-SP,0.0,20,6f0d91c060bb
+"best-effort-heavy, streaming",ADM-2P@1|Q2/split|O-FIFO,0.0,20,6f0d91c060bb
+"best-effort-heavy, streaming",ADM-2P@1|Q2/split|O-SP,0.0,20,6f0d91c060bb
+"best-effort-heavy, streaming",ADM-2P@1|Q2/split|O-SPF,0.0,20,6f0d91c060bb
+"best-effort-heavy, streaming",ADM-2P@1|Q2/split|O-WFQ,0.0,20,6f0d91c060bb
+"best-effort-heavy, streaming",ADM-2P@1|Q2/split|O-WRR,0.0,20,6f0d91c060bb
+"best-effort-heavy, streaming",LEGACY-OVF@0.5|Q1|O-SP,100.0,20,6f0d91c060bb
+gaming heavy hitter,ADM-0|K3/full|O-SP,60.0,20,6f0d91c060bb
+gaming heavy hitter,ADM-0|K3/split|O-SP,50.0,20,6f0d91c060bb
+gaming heavy hitter,ADM-0|Q1/scaled|O-SP,80.0,20,6f0d91c060bb
+gaming heavy hitter,ADM-0|Q1/x2|O-SP,80.0,20,6f0d91c060bb
+gaming heavy hitter,ADM-0|Q1|O-FIFO,10.0,20,6f0d91c060bb
+gaming heavy hitter,ADM-0|Q1|O-SP,60.0,20,6f0d91c060bb
+gaming heavy hitter,ADM-0|Q1|O-SP-G,55.00000000000001,20,6f0d91c060bb
+gaming heavy hitter,ADM-0|Q1|O-SPF,60.0,20,6f0d91c060bb
+gaming heavy hitter,ADM-0|Q1|O-WFQ,10.0,20,6f0d91c060bb
+gaming heavy hitter,ADM-0|Q1|O-WFQ-D,55.00000000000001,20,6f0d91c060bb
+gaming heavy hitter,ADM-0|Q1|O-WFQ-g1.5,10.0,20,6f0d91c060bb
+gaming heavy hitter,ADM-0|Q1|O-WRR,10.0,20,6f0d91c060bb
+gaming heavy hitter,ADM-0|Q2/full|O-SP,60.0,20,6f0d91c060bb
+gaming heavy hitter,ADM-0|Q2/split|O-FIFO,10.0,20,6f0d91c060bb
+gaming heavy hitter,ADM-0|Q2/split|O-SP,45.0,20,6f0d91c060bb
+gaming heavy hitter,ADM-0|Q2/split|O-SPF,40.0,20,6f0d91c060bb
+gaming heavy hitter,ADM-0|Q2/split|O-WFQ,10.0,20,6f0d91c060bb
+gaming heavy hitter,ADM-0|Q2/split|O-WFQ-D,40.0,20,6f0d91c060bb
+gaming heavy hitter,ADM-0|Q2/split|O-WRR,10.0,20,6f0d91c060bb
+gaming heavy hitter,ADM-0|Q2/x2|O-SP,70.0,20,6f0d91c060bb
+gaming heavy hitter,ADM-2P@1|K3/full|O-SP,0.0,20,6f0d91c060bb
+gaming heavy hitter,ADM-2P@1|K3/split|O-SP,0.0,20,6f0d91c060bb
+gaming heavy hitter,ADM-2P@1|Q1/scaled|O-SP,0.0,20,6f0d91c060bb
+gaming heavy hitter,ADM-2P@1|Q1|O-FIFO,0.0,20,6f0d91c060bb
+gaming heavy hitter,ADM-2P@1|Q1|O-SP,0.0,20,6f0d91c060bb
+gaming heavy hitter,ADM-2P@1|Q1|O-SP-G,0.0,20,6f0d91c060bb
+gaming heavy hitter,ADM-2P@1|Q1|O-SPF,0.0,20,6f0d91c060bb
+gaming heavy hitter,ADM-2P@1|Q1|O-WFQ,0.0,20,6f0d91c060bb
+gaming heavy hitter,ADM-2P@1|Q1|O-WRR,0.0,20,6f0d91c060bb
+gaming heavy hitter,ADM-2P@1|Q2/full|O-SP,0.0,20,6f0d91c060bb
+gaming heavy hitter,ADM-2P@1|Q2/split|O-FIFO,0.0,20,6f0d91c060bb
+gaming heavy hitter,ADM-2P@1|Q2/split|O-SP,0.0,20,6f0d91c060bb
+gaming heavy hitter,ADM-2P@1|Q2/split|O-SPF,0.0,20,6f0d91c060bb
+gaming heavy hitter,ADM-2P@1|Q2/split|O-WFQ,0.0,20,6f0d91c060bb
+gaming heavy hitter,ADM-2P@1|Q2/split|O-WRR,0.0,20,6f0d91c060bb
+gaming heavy hitter,LEGACY-OVF@0.5|Q1|O-SP,55.00000000000001,20,6f0d91c060bb
+"gaming-heavy, bursty",ADM-0|K3/full|O-SP,15.0,20,6f0d91c060bb
+"gaming-heavy, bursty",ADM-0|K3/split|O-SP,10.0,20,6f0d91c060bb
+"gaming-heavy, bursty",ADM-0|Q1/scaled|O-SP,15.0,20,6f0d91c060bb
+"gaming-heavy, bursty",ADM-0|Q1/x2|O-SP,15.0,20,6f0d91c060bb
+"gaming-heavy, bursty",ADM-0|Q1|O-FIFO,0.0,20,6f0d91c060bb
+"gaming-heavy, bursty",ADM-0|Q1|O-SP,0.0,20,6f0d91c060bb
+"gaming-heavy, bursty",ADM-0|Q1|O-SP-G,0.0,20,6f0d91c060bb
+"gaming-heavy, bursty",ADM-0|Q1|O-SPF,0.0,20,6f0d91c060bb
+"gaming-heavy, bursty",ADM-0|Q1|O-WFQ,0.0,20,6f0d91c060bb
+"gaming-heavy, bursty",ADM-0|Q1|O-WFQ-D,0.0,20,6f0d91c060bb
+"gaming-heavy, bursty",ADM-0|Q1|O-WFQ-g1.5,0.0,20,6f0d91c060bb
+"gaming-heavy, bursty",ADM-0|Q1|O-WRR,0.0,20,6f0d91c060bb
+"gaming-heavy, bursty",ADM-0|Q2/full|O-SP,40.0,20,6f0d91c060bb
+"gaming-heavy, bursty",ADM-0|Q2/split|O-FIFO,15.0,20,6f0d91c060bb
+"gaming-heavy, bursty",ADM-0|Q2/split|O-SP,20.0,20,6f0d91c060bb
+"gaming-heavy, bursty",ADM-0|Q2/split|O-SPF,5.0,20,6f0d91c060bb
+"gaming-heavy, bursty",ADM-0|Q2/split|O-WFQ,0.0,20,6f0d91c060bb
+"gaming-heavy, bursty",ADM-0|Q2/split|O-WFQ-D,0.0,20,6f0d91c060bb
+"gaming-heavy, bursty",ADM-0|Q2/split|O-WRR,0.0,20,6f0d91c060bb
+"gaming-heavy, bursty",ADM-0|Q2/x2|O-SP,30.0,20,6f0d91c060bb
+"gaming-heavy, bursty",ADM-2P@1|K3/full|O-SP,5.0,20,6f0d91c060bb
+"gaming-heavy, bursty",ADM-2P@1|K3/split|O-SP,5.0,20,6f0d91c060bb
+"gaming-heavy, bursty",ADM-2P@1|Q1/scaled|O-SP,0.0,20,6f0d91c060bb
+"gaming-heavy, bursty",ADM-2P@1|Q1|O-FIFO,0.0,20,6f0d91c060bb
+"gaming-heavy, bursty",ADM-2P@1|Q1|O-SP,0.0,20,6f0d91c060bb
+"gaming-heavy, bursty",ADM-2P@1|Q1|O-SP-G,0.0,20,6f0d91c060bb
+"gaming-heavy, bursty",ADM-2P@1|Q1|O-SPF,0.0,20,6f0d91c060bb
+"gaming-heavy, bursty",ADM-2P@1|Q1|O-WFQ,0.0,20,6f0d91c060bb
+"gaming-heavy, bursty",ADM-2P@1|Q1|O-WRR,0.0,20,6f0d91c060bb
+"gaming-heavy, bursty",ADM-2P@1|Q2/full|O-SP,5.0,20,6f0d91c060bb
+"gaming-heavy, bursty",ADM-2P@1|Q2/split|O-FIFO,5.0,20,6f0d91c060bb
+"gaming-heavy, bursty",ADM-2P@1|Q2/split|O-SP,5.0,20,6f0d91c060bb
+"gaming-heavy, bursty",ADM-2P@1|Q2/split|O-SPF,5.0,20,6f0d91c060bb
+"gaming-heavy, bursty",ADM-2P@1|Q2/split|O-WFQ,0.0,20,6f0d91c060bb
+"gaming-heavy, bursty",ADM-2P@1|Q2/split|O-WRR,0.0,20,6f0d91c060bb
+"gaming-heavy, bursty",LEGACY-OVF@0.5|Q1|O-SP,0.0,20,6f0d91c060bb
+"gaming-heavy, smooth",ADM-0|K3/full|O-SP,20.0,20,6f0d91c060bb
+"gaming-heavy, smooth",ADM-0|K3/split|O-SP,20.0,20,6f0d91c060bb
+"gaming-heavy, smooth",ADM-0|Q1/scaled|O-SP,35.0,20,6f0d91c060bb
+"gaming-heavy, smooth",ADM-0|Q1/x2|O-SP,35.0,20,6f0d91c060bb
+"gaming-heavy, smooth",ADM-0|Q1|O-FIFO,0.0,20,6f0d91c060bb
+"gaming-heavy, smooth",ADM-0|Q1|O-SP,35.0,20,6f0d91c060bb
+"gaming-heavy, smooth",ADM-0|Q1|O-SP-G,0.0,20,6f0d91c060bb
+"gaming-heavy, smooth",ADM-0|Q1|O-SPF,10.0,20,6f0d91c060bb
+"gaming-heavy, smooth",ADM-0|Q1|O-WFQ,0.0,20,6f0d91c060bb
+"gaming-heavy, smooth",ADM-0|Q1|O-WFQ-D,0.0,20,6f0d91c060bb
+"gaming-heavy, smooth",ADM-0|Q1|O-WFQ-g1.5,0.0,20,6f0d91c060bb
+"gaming-heavy, smooth",ADM-0|Q1|O-WRR,0.0,20,6f0d91c060bb
+"gaming-heavy, smooth",ADM-0|Q2/full|O-SP,35.0,20,6f0d91c060bb
+"gaming-heavy, smooth",ADM-0|Q2/split|O-FIFO,55.00000000000001,20,6f0d91c060bb
+"gaming-heavy, smooth",ADM-0|Q2/split|O-SP,35.0,20,6f0d91c060bb
+"gaming-heavy, smooth",ADM-0|Q2/split|O-SPF,10.0,20,6f0d91c060bb
+"gaming-heavy, smooth",ADM-0|Q2/split|O-WFQ,0.0,20,6f0d91c060bb
+"gaming-heavy, smooth",ADM-0|Q2/split|O-WFQ-D,0.0,20,6f0d91c060bb
+"gaming-heavy, smooth",ADM-0|Q2/split|O-WRR,0.0,20,6f0d91c060bb
+"gaming-heavy, smooth",ADM-0|Q2/x2|O-SP,35.0,20,6f0d91c060bb
+"gaming-heavy, smooth",ADM-2P@1|K3/full|O-SP,20.0,20,6f0d91c060bb
+"gaming-heavy, smooth",ADM-2P@1|K3/split|O-SP,20.0,20,6f0d91c060bb
+"gaming-heavy, smooth",ADM-2P@1|Q1/scaled|O-SP,35.0,20,6f0d91c060bb
+"gaming-heavy, smooth",ADM-2P@1|Q1|O-FIFO,0.0,20,6f0d91c060bb
+"gaming-heavy, smooth",ADM-2P@1|Q1|O-SP,35.0,20,6f0d91c060bb
+"gaming-heavy, smooth",ADM-2P@1|Q1|O-SP-G,0.0,20,6f0d91c060bb
+"gaming-heavy, smooth",ADM-2P@1|Q1|O-SPF,35.0,20,6f0d91c060bb
+"gaming-heavy, smooth",ADM-2P@1|Q1|O-WFQ,0.0,20,6f0d91c060bb
+"gaming-heavy, smooth",ADM-2P@1|Q1|O-WRR,0.0,20,6f0d91c060bb
+"gaming-heavy, smooth",ADM-2P@1|Q2/full|O-SP,35.0,20,6f0d91c060bb
+"gaming-heavy, smooth",ADM-2P@1|Q2/split|O-FIFO,35.0,20,6f0d91c060bb
+"gaming-heavy, smooth",ADM-2P@1|Q2/split|O-SP,35.0,20,6f0d91c060bb
+"gaming-heavy, smooth",ADM-2P@1|Q2/split|O-SPF,35.0,20,6f0d91c060bb
+"gaming-heavy, smooth",ADM-2P@1|Q2/split|O-WFQ,0.0,20,6f0d91c060bb
+"gaming-heavy, smooth",ADM-2P@1|Q2/split|O-WRR,0.0,20,6f0d91c060bb
+"gaming-heavy, smooth",LEGACY-OVF@0.5|Q1|O-SP,35.0,20,6f0d91c060bb
+"light load, bursty",ADM-0|K3/full|O-SP,30.0,20,6f0d91c060bb
+"light load, bursty",ADM-0|K3/split|O-SP,10.0,20,6f0d91c060bb
+"light load, bursty",ADM-0|Q1/scaled|O-SP,75.0,20,6f0d91c060bb
+"light load, bursty",ADM-0|Q1/x2|O-SP,80.0,20,6f0d91c060bb
+"light load, bursty",ADM-0|Q1|O-FIFO,0.0,20,6f0d91c060bb
+"light load, bursty",ADM-0|Q1|O-SP,20.0,20,6f0d91c060bb
+"light load, bursty",ADM-0|Q1|O-SP-G,20.0,20,6f0d91c060bb
+"light load, bursty",ADM-0|Q1|O-SPF,20.0,20,6f0d91c060bb
+"light load, bursty",ADM-0|Q1|O-WFQ,5.0,20,6f0d91c060bb
+"light load, bursty",ADM-0|Q1|O-WFQ-D,0.0,20,6f0d91c060bb
+"light load, bursty",ADM-0|Q1|O-WFQ-g1.5,5.0,20,6f0d91c060bb
+"light load, bursty",ADM-0|Q1|O-WRR,5.0,20,6f0d91c060bb
+"light load, bursty",ADM-0|Q2/full|O-SP,30.0,20,6f0d91c060bb
+"light load, bursty",ADM-0|Q2/split|O-FIFO,0.0,20,6f0d91c060bb
+"light load, bursty",ADM-0|Q2/split|O-SP,10.0,20,6f0d91c060bb
+"light load, bursty",ADM-0|Q2/split|O-SPF,10.0,20,6f0d91c060bb
+"light load, bursty",ADM-0|Q2/split|O-WFQ,0.0,20,6f0d91c060bb
+"light load, bursty",ADM-0|Q2/split|O-WFQ-D,0.0,20,6f0d91c060bb
+"light load, bursty",ADM-0|Q2/split|O-WRR,0.0,20,6f0d91c060bb
+"light load, bursty",ADM-0|Q2/x2|O-SP,45.0,20,6f0d91c060bb
+"light load, bursty",ADM-2P@1|K3/full|O-SP,0.0,20,6f0d91c060bb
+"light load, bursty",ADM-2P@1|K3/split|O-SP,0.0,20,6f0d91c060bb
+"light load, bursty",ADM-2P@1|Q1/scaled|O-SP,0.0,20,6f0d91c060bb
+"light load, bursty",ADM-2P@1|Q1|O-FIFO,0.0,20,6f0d91c060bb
+"light load, bursty",ADM-2P@1|Q1|O-SP,0.0,20,6f0d91c060bb
+"light load, bursty",ADM-2P@1|Q1|O-SP-G,0.0,20,6f0d91c060bb
+"light load, bursty",ADM-2P@1|Q1|O-SPF,0.0,20,6f0d91c060bb
+"light load, bursty",ADM-2P@1|Q1|O-WFQ,0.0,20,6f0d91c060bb
+"light load, bursty",ADM-2P@1|Q1|O-WRR,0.0,20,6f0d91c060bb
+"light load, bursty",ADM-2P@1|Q2/full|O-SP,0.0,20,6f0d91c060bb
+"light load, bursty",ADM-2P@1|Q2/split|O-FIFO,0.0,20,6f0d91c060bb
+"light load, bursty",ADM-2P@1|Q2/split|O-SP,0.0,20,6f0d91c060bb
+"light load, bursty",ADM-2P@1|Q2/split|O-SPF,0.0,20,6f0d91c060bb
+"light load, bursty",ADM-2P@1|Q2/split|O-WFQ,0.0,20,6f0d91c060bb
+"light load, bursty",ADM-2P@1|Q2/split|O-WRR,0.0,20,6f0d91c060bb
+"light load, bursty",LEGACY-OVF@0.5|Q1|O-SP,75.0,20,6f0d91c060bb
+voice-heavy,ADM-0|K3/full|O-SP,35.0,20,6f0d91c060bb
+voice-heavy,ADM-0|K3/split|O-SP,35.0,20,6f0d91c060bb
+voice-heavy,ADM-0|Q1/scaled|O-SP,40.0,20,6f0d91c060bb
+voice-heavy,ADM-0|Q1/x2|O-SP,100.0,20,6f0d91c060bb
+voice-heavy,ADM-0|Q1|O-FIFO,0.0,20,6f0d91c060bb
+voice-heavy,ADM-0|Q1|O-SP,35.0,20,6f0d91c060bb
+voice-heavy,ADM-0|Q1|O-SP-G,35.0,20,6f0d91c060bb
+voice-heavy,ADM-0|Q1|O-SPF,35.0,20,6f0d91c060bb
+voice-heavy,ADM-0|Q1|O-WFQ,5.0,20,6f0d91c060bb
+voice-heavy,ADM-0|Q1|O-WFQ-D,15.0,20,6f0d91c060bb
+voice-heavy,ADM-0|Q1|O-WFQ-g1.5,5.0,20,6f0d91c060bb
+voice-heavy,ADM-0|Q1|O-WRR,5.0,20,6f0d91c060bb
+voice-heavy,ADM-0|Q2/full|O-SP,35.0,20,6f0d91c060bb
+voice-heavy,ADM-0|Q2/split|O-FIFO,0.0,20,6f0d91c060bb
+voice-heavy,ADM-0|Q2/split|O-SP,35.0,20,6f0d91c060bb
+voice-heavy,ADM-0|Q2/split|O-SPF,35.0,20,6f0d91c060bb
+voice-heavy,ADM-0|Q2/split|O-WFQ,5.0,20,6f0d91c060bb
+voice-heavy,ADM-0|Q2/split|O-WFQ-D,15.0,20,6f0d91c060bb
+voice-heavy,ADM-0|Q2/split|O-WRR,5.0,20,6f0d91c060bb
+voice-heavy,ADM-0|Q2/x2|O-SP,95.0,20,6f0d91c060bb
+voice-heavy,ADM-2P@1|K3/full|O-SP,30.0,20,6f0d91c060bb
+voice-heavy,ADM-2P@1|K3/split|O-SP,30.0,20,6f0d91c060bb
+voice-heavy,ADM-2P@1|Q1/scaled|O-SP,30.0,20,6f0d91c060bb
+voice-heavy,ADM-2P@1|Q1|O-FIFO,15.0,20,6f0d91c060bb
+voice-heavy,ADM-2P@1|Q1|O-SP,30.0,20,6f0d91c060bb
+voice-heavy,ADM-2P@1|Q1|O-SP-G,30.0,20,6f0d91c060bb
+voice-heavy,ADM-2P@1|Q1|O-SPF,30.0,20,6f0d91c060bb
+voice-heavy,ADM-2P@1|Q1|O-WFQ,0.0,20,6f0d91c060bb
+voice-heavy,ADM-2P@1|Q1|O-WRR,0.0,20,6f0d91c060bb
+voice-heavy,ADM-2P@1|Q2/full|O-SP,30.0,20,6f0d91c060bb
+voice-heavy,ADM-2P@1|Q2/split|O-FIFO,15.0,20,6f0d91c060bb
+voice-heavy,ADM-2P@1|Q2/split|O-SP,30.0,20,6f0d91c060bb
+voice-heavy,ADM-2P@1|Q2/split|O-SPF,30.0,20,6f0d91c060bb
+voice-heavy,ADM-2P@1|Q2/split|O-WFQ,0.0,20,6f0d91c060bb
+voice-heavy,ADM-2P@1|Q2/split|O-WRR,0.0,20,6f0d91c060bb
+voice-heavy,LEGACY-OVF@0.5|Q1|O-SP,40.0,20,6f0d91c060bb
+ALL,ADM-0|K3/full|O-SP,53.0,200,6f0d91c060bb
+ALL,ADM-0|K3/split|O-SP,46.0,200,6f0d91c060bb
+ALL,ADM-0|Q1/scaled|O-SP,71.0,200,6f0d91c060bb
+ALL,ADM-0|Q1/x2|O-SP,71.0,200,6f0d91c060bb
+ALL,ADM-0|Q1|O-FIFO,1.0,200,6f0d91c060bb
+ALL,ADM-0|Q1|O-SP,50.0,200,6f0d91c060bb
+ALL,ADM-0|Q1|O-SP-G,45.5,200,6f0d91c060bb
+ALL,ADM-0|Q1|O-SPF,48.5,200,6f0d91c060bb
+ALL,ADM-0|Q1|O-WFQ,2.5,200,6f0d91c060bb
+ALL,ADM-0|Q1|O-WFQ-D,32.0,200,6f0d91c060bb
+ALL,ADM-0|Q1|O-WFQ-g1.5,2.5,200,6f0d91c060bb
+ALL,ADM-0|Q1|O-WRR,2.5,200,6f0d91c060bb
+ALL,ADM-0|Q2/full|O-SP,59.5,200,6f0d91c060bb
+ALL,ADM-0|Q2/split|O-FIFO,10.5,200,6f0d91c060bb
+ALL,ADM-0|Q2/split|O-SP,48.5,200,6f0d91c060bb
+ALL,ADM-0|Q2/split|O-SPF,44.5,200,6f0d91c060bb
+ALL,ADM-0|Q2/split|O-WFQ,2.0,200,6f0d91c060bb
+ALL,ADM-0|Q2/split|O-WFQ-D,29.5,200,6f0d91c060bb
+ALL,ADM-0|Q2/split|O-WRR,2.0,200,6f0d91c060bb
+ALL,ADM-0|Q2/x2|O-SP,63.5,200,6f0d91c060bb
+ALL,ADM-2P@1|K3/full|O-SP,21.0,200,6f0d91c060bb
+ALL,ADM-2P@1|K3/split|O-SP,21.0,200,6f0d91c060bb
+ALL,ADM-2P@1|Q1/scaled|O-SP,22.5,200,6f0d91c060bb
+ALL,ADM-2P@1|Q1|O-FIFO,17.0,200,6f0d91c060bb
+ALL,ADM-2P@1|Q1|O-SP,22.5,200,6f0d91c060bb
+ALL,ADM-2P@1|Q1|O-SP-G,18.5,200,6f0d91c060bb
+ALL,ADM-2P@1|Q1|O-SPF,22.5,200,6f0d91c060bb
+ALL,ADM-2P@1|Q1|O-WFQ,1.5,200,6f0d91c060bb
+ALL,ADM-2P@1|Q1|O-WRR,1.5,200,6f0d91c060bb
+ALL,ADM-2P@1|Q2/full|O-SP,23.5,200,6f0d91c060bb
+ALL,ADM-2P@1|Q2/split|O-FIFO,21.5,200,6f0d91c060bb
+ALL,ADM-2P@1|Q2/split|O-SP,23.5,200,6f0d91c060bb
+ALL,ADM-2P@1|Q2/split|O-SPF,23.0,200,6f0d91c060bb
+ALL,ADM-2P@1|Q2/split|O-WFQ,1.5,200,6f0d91c060bb
+ALL,ADM-2P@1|Q2/split|O-WRR,1.5,200,6f0d91c060bb
+ALL,LEGACY-OVF@0.5|Q1|O-SP,66.0,200,6f0d91c060bb
+ALL feasible,ADM-0|K3/full|O-SP,61.49068322981367,161,6f0d91c060bb
+ALL feasible,ADM-0|K3/split|O-SP,53.41614906832298,161,6f0d91c060bb
+ALL feasible,ADM-0|Q1/scaled|O-SP,81.36645962732919,161,6f0d91c060bb
+ALL feasible,ADM-0|Q1/x2|O-SP,81.98757763975155,161,6f0d91c060bb
+ALL feasible,ADM-0|Q1|O-FIFO,1.2422360248447204,161,6f0d91c060bb
+ALL feasible,ADM-0|Q1|O-SP,56.52173913043478,161,6f0d91c060bb
+ALL feasible,ADM-0|Q1|O-SP-G,56.52173913043478,161,6f0d91c060bb
+ALL feasible,ADM-0|Q1|O-SPF,59.62732919254658,161,6f0d91c060bb
+ALL feasible,ADM-0|Q1|O-WFQ,3.1055900621118013,161,6f0d91c060bb
+ALL feasible,ADM-0|Q1|O-WFQ-D,39.75155279503105,161,6f0d91c060bb
+ALL feasible,ADM-0|Q1|O-WFQ-g1.5,3.1055900621118013,161,6f0d91c060bb
+ALL feasible,ADM-0|Q1|O-WRR,3.1055900621118013,161,6f0d91c060bb
+ALL feasible,ADM-0|Q2/full|O-SP,65.83850931677019,161,6f0d91c060bb
+ALL feasible,ADM-0|Q2/split|O-FIFO,4.3478260869565215,161,6f0d91c060bb
+ALL feasible,ADM-0|Q2/split|O-SP,52.17391304347826,161,6f0d91c060bb
+ALL feasible,ADM-0|Q2/split|O-SPF,54.6583850931677,161,6f0d91c060bb
+ALL feasible,ADM-0|Q2/split|O-WFQ,2.484472049689441,161,6f0d91c060bb
+ALL feasible,ADM-0|Q2/split|O-WFQ-D,36.64596273291926,161,6f0d91c060bb
+ALL feasible,ADM-0|Q2/split|O-WRR,2.484472049689441,161,6f0d91c060bb
+ALL feasible,ADM-0|Q2/x2|O-SP,68.32298136645963,161,6f0d91c060bb
+ALL feasible,ADM-2P@1|K3/full|O-SP,22.981366459627328,161,6f0d91c060bb
+ALL feasible,ADM-2P@1|K3/split|O-SP,22.981366459627328,161,6f0d91c060bb
+ALL feasible,ADM-2P@1|Q1/scaled|O-SP,22.981366459627328,161,6f0d91c060bb
+ALL feasible,ADM-2P@1|Q1|O-FIFO,21.11801242236025,161,6f0d91c060bb
+ALL feasible,ADM-2P@1|Q1|O-SP,22.981366459627328,161,6f0d91c060bb
+ALL feasible,ADM-2P@1|Q1|O-SP-G,22.981366459627328,161,6f0d91c060bb
+ALL feasible,ADM-2P@1|Q1|O-SPF,22.981366459627328,161,6f0d91c060bb
+ALL feasible,ADM-2P@1|Q1|O-WFQ,1.8633540372670807,161,6f0d91c060bb
+ALL feasible,ADM-2P@1|Q1|O-WRR,1.8633540372670807,161,6f0d91c060bb
+ALL feasible,ADM-2P@1|Q2/full|O-SP,23.60248447204969,161,6f0d91c060bb
+ALL feasible,ADM-2P@1|Q2/split|O-FIFO,21.11801242236025,161,6f0d91c060bb
+ALL feasible,ADM-2P@1|Q2/split|O-SP,23.60248447204969,161,6f0d91c060bb
+ALL feasible,ADM-2P@1|Q2/split|O-SPF,22.981366459627328,161,6f0d91c060bb
+ALL feasible,ADM-2P@1|Q2/split|O-WFQ,1.8633540372670807,161,6f0d91c060bb
+ALL feasible,ADM-2P@1|Q2/split|O-WRR,1.8633540372670807,161,6f0d91c060bb
+ALL feasible,LEGACY-OVF@0.5|Q1|O-SP,76.3975155279503,161,6f0d91c060bb
+ALL infeasible,ADM-0|K3/full|O-SP,17.94871794871795,39,6f0d91c060bb
+ALL infeasible,ADM-0|K3/split|O-SP,15.384615384615385,39,6f0d91c060bb
+ALL infeasible,ADM-0|Q1/scaled|O-SP,28.205128205128204,39,6f0d91c060bb
+ALL infeasible,ADM-0|Q1/x2|O-SP,25.64102564102564,39,6f0d91c060bb
+ALL infeasible,ADM-0|Q1|O-FIFO,0.0,39,6f0d91c060bb
+ALL infeasible,ADM-0|Q1|O-SP,23.076923076923077,39,6f0d91c060bb
+ALL infeasible,ADM-0|Q1|O-SP-G,0.0,39,6f0d91c060bb
+ALL infeasible,ADM-0|Q1|O-SPF,2.564102564102564,39,6f0d91c060bb
+ALL infeasible,ADM-0|Q1|O-WFQ,0.0,39,6f0d91c060bb
+ALL infeasible,ADM-0|Q1|O-WFQ-D,0.0,39,6f0d91c060bb
+ALL infeasible,ADM-0|Q1|O-WFQ-g1.5,0.0,39,6f0d91c060bb
+ALL infeasible,ADM-0|Q1|O-WRR,0.0,39,6f0d91c060bb
+ALL infeasible,ADM-0|Q2/full|O-SP,33.33333333333333,39,6f0d91c060bb
+ALL infeasible,ADM-0|Q2/split|O-FIFO,35.8974358974359,39,6f0d91c060bb
+ALL infeasible,ADM-0|Q2/split|O-SP,33.33333333333333,39,6f0d91c060bb
+ALL infeasible,ADM-0|Q2/split|O-SPF,2.564102564102564,39,6f0d91c060bb
+ALL infeasible,ADM-0|Q2/split|O-WFQ,0.0,39,6f0d91c060bb
+ALL infeasible,ADM-0|Q2/split|O-WFQ-D,0.0,39,6f0d91c060bb
+ALL infeasible,ADM-0|Q2/split|O-WRR,0.0,39,6f0d91c060bb
+ALL infeasible,ADM-0|Q2/x2|O-SP,43.58974358974359,39,6f0d91c060bb
+ALL infeasible,ADM-2P@1|K3/full|O-SP,12.82051282051282,39,6f0d91c060bb
+ALL infeasible,ADM-2P@1|K3/split|O-SP,12.82051282051282,39,6f0d91c060bb
+ALL infeasible,ADM-2P@1|Q1/scaled|O-SP,20.51282051282051,39,6f0d91c060bb
+ALL infeasible,ADM-2P@1|Q1|O-FIFO,0.0,39,6f0d91c060bb
+ALL infeasible,ADM-2P@1|Q1|O-SP,20.51282051282051,39,6f0d91c060bb
+ALL infeasible,ADM-2P@1|Q1|O-SP-G,0.0,39,6f0d91c060bb
+ALL infeasible,ADM-2P@1|Q1|O-SPF,20.51282051282051,39,6f0d91c060bb
+ALL infeasible,ADM-2P@1|Q1|O-WFQ,0.0,39,6f0d91c060bb
+ALL infeasible,ADM-2P@1|Q1|O-WRR,0.0,39,6f0d91c060bb
+ALL infeasible,ADM-2P@1|Q2/full|O-SP,23.076923076923077,39,6f0d91c060bb
+ALL infeasible,ADM-2P@1|Q2/split|O-FIFO,23.076923076923077,39,6f0d91c060bb
+ALL infeasible,ADM-2P@1|Q2/split|O-SP,23.076923076923077,39,6f0d91c060bb
+ALL infeasible,ADM-2P@1|Q2/split|O-SPF,23.076923076923077,39,6f0d91c060bb
+ALL infeasible,ADM-2P@1|Q2/split|O-WFQ,0.0,39,6f0d91c060bb
+ALL infeasible,ADM-2P@1|Q2/split|O-WRR,0.0,39,6f0d91c060bb
+ALL infeasible,LEGACY-OVF@0.5|Q1|O-SP,23.076923076923077,39,6f0d91c060bb

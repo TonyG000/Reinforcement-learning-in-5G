@@ -1,0 +1,9 @@
+{"event": "start", "tag": "smoke6", "arm": "upf", "eps": [[3, 2, 0.2007, null, 0.2034]], "epoch_s": 180.0, "decide_s": 10.0, "confirm": 2, "t": "2026-10-20 23:03:53"}
+{"event": "FAILED", "tag": "smoke6", "error": "ValueError('too many values to unpack (expected 4)')", "t": "2026-10-20 23:03:57"}
+{"event": "start", "tag": "smoke6", "arm": "upf", "eps": [[3, 2, 0.2007, null, 0.2034]], "epoch_s": 180.0, "decide_s": 10.0, "confirm": 2, "t": "2026-10-20 23:04:02"}
+{"event": "start", "tag": "smoke6", "arm": "upf", "eps": [[3, 2, 0.2007, null, 0.2034]], "epoch_s": 180.0, "decide_s": 10.0, "confirm": 2, "t": "2026-10-20 23:04:02"}
+{"event": "FAILED", "tag": "smoke6", "error": "ValueError('too many values to unpack (expected 4)')", "t": "2026-10-20 23:04:06"}
+{"event": "upf restart", "age_h": 200.22685833533606, "pod": "open5gs-upf2-7857cd87dc-lm2zg", "t": "2026-10-20 23:04:06"}
+{"event": "FAILED", "tag": "smoke6", "error": "ValueError('too many values to unpack (expected 4)')", "t": "2026-10-20 23:04:06"}
+{"event": "skip", "tag": "smoke6", "why": "tunnels 6 (< 24)", "t": "2026-10-20 23:04:47"}
+{"event": "skip", "tag": "p1v_light_1pc_-_SP_FIFO_late_class", "why": "tunnels 6 (< 24)", "t": "2026-10-20 23:04:51"}

@@ -1,0 +1,12 @@
+class htb 1:1 root prio 0 rate 20Mbit ceil 20Mbit burst 15Kb cburst 1600b 
+ Sent 52681445 bytes 88479 pkt (dropped 0, overlimits 30 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 88479 borrowed: 0 giants: 0
+ tokens: 95737 ctokens: 9737
+
+class htb 1:1 root prio 0 rate 20Mbit ceil 20Mbit burst 15Kb cburst 1600b 
+ Sent 52681445 bytes 88479 pkt (dropped 0, overlimits 30 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 88479 borrowed: 0 giants: 0
+ tokens: 95737 ctokens: 9737
+

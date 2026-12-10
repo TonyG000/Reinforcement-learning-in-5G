@@ -1,0 +1,412 @@
+{
+ "agent": "upf",
+ "seed": 0,
+ "curve": [
+  {
+   "rollout": 10,
+   "steps": 240,
+   "excess": 12.840733880516408,
+   "per_dist": [
+    {
+     "dist": "gaming-heavy",
+     "excess": 11.520191894724247,
+     "switches": 23,
+     "flushed": 11117
+    },
+    {
+     "dist": "video-heavy",
+     "excess": 10.175951090676769,
+     "switches": 35,
+     "flushed": 18873
+    },
+    {
+     "dist": "balanced",
+     "excess": 16.826058656148206,
+     "switches": 29,
+     "flushed": 21452
+    }
+   ],
+   "fit_s": 7.8827056884765625,
+   "eval_s": 128.40331292152405
+  },
+  {
+   "rollout": 20,
+   "steps": 480,
+   "excess": 31.68901583379967,
+   "per_dist": [
+    {
+     "dist": "gaming-heavy",
+     "excess": 16.75478356423613,
+     "switches": 21,
+     "flushed": 9655
+    },
+    {
+     "dist": "video-heavy",
+     "excess": 48.692013103195464,
+     "switches": 15,
+     "flushed": 7149
+    },
+    {
+     "dist": "balanced",
+     "excess": 29.6202508339674,
+     "switches": 14,
+     "flushed": 5401
+    }
+   ],
+   "fit_s": 6.78106427192688,
+   "eval_s": 77.13940525054932
+  },
+  {
+   "rollout": 30,
+   "steps": 720,
+   "excess": 39.89683060588792,
+   "per_dist": [
+    {
+     "dist": "gaming-heavy",
+     "excess": 12.83155885006184,
+     "switches": 32,
+     "flushed": 14489
+    },
+    {
+     "dist": "video-heavy",
+     "excess": 71.86287905159423,
+     "switches": 19,
+     "flushed": 9231
+    },
+    {
+     "dist": "balanced",
+     "excess": 34.9960539160077,
+     "switches": 17,
+     "flushed": 6899
+    }
+   ],
+   "fit_s": 10.806670665740967,
+   "eval_s": 99.61792731285095
+  },
+  {
+   "rollout": 40,
+   "steps": 960,
+   "excess": 31.691871909153765,
+   "per_dist": [
+    {
+     "dist": "gaming-heavy",
+     "excess": 13.606609769545827,
+     "switches": 13,
+     "flushed": 5699
+    },
+    {
+     "dist": "video-heavy",
+     "excess": 70.66451119629409,
+     "switches": 11,
+     "flushed": 5527
+    },
+    {
+     "dist": "balanced",
+     "excess": 10.804494761621388,
+     "switches": 15,
+     "flushed": 6608
+    }
+   ],
+   "fit_s": 11.199218511581421,
+   "eval_s": 82.02856159210205
+  },
+  {
+   "rollout": 50,
+   "steps": 1200,
+   "excess": 22.12215968920437,
+   "per_dist": [
+    {
+     "dist": "gaming-heavy",
+     "excess": 17.43072739678435,
+     "switches": 13,
+     "flushed": 5807
+    },
+    {
+     "dist": "video-heavy",
+     "excess": 12.671960003912504,
+     "switches": 18,
+     "flushed": 7844
+    },
+    {
+     "dist": "balanced",
+     "excess": 36.263791666916255,
+     "switches": 6,
+     "flushed": 1757
+    }
+   ],
+   "fit_s": 14.676350355148315,
+   "eval_s": 62.945921897888184
+  },
+  {
+   "rollout": 60,
+   "steps": 1440,
+   "excess": 15.752032916129066,
+   "per_dist": [
+    {
+     "dist": "gaming-heavy",
+     "excess": 11.263275317918813,
+     "switches": 43,
+     "flushed": 15311
+    },
+    {
+     "dist": "video-heavy",
+     "excess": 25.66190142596753,
+     "switches": 8,
+     "flushed": 3726
+    },
+    {
+     "dist": "balanced",
+     "excess": 10.33092200450085,
+     "switches": 9,
+     "flushed": 4383
+    }
+   ],
+   "fit_s": 22.06295156478882,
+   "eval_s": 114.19287538528442
+  },
+  {
+   "rollout": 70,
+   "steps": 1680,
+   "excess": 13.922841032342662,
+   "per_dist": [
+    {
+     "dist": "gaming-heavy",
+     "excess": 15.45954319502413,
+     "switches": 21,
+     "flushed": 9189
+    },
+    {
+     "dist": "video-heavy",
+     "excess": 16.814443596312593,
+     "switches": 10,
+     "flushed": 4874
+    },
+    {
+     "dist": "balanced",
+     "excess": 9.49453630569126,
+     "switches": 31,
+     "flushed": 16660
+    }
+   ],
+   "fit_s": 26.27832007408142,
+   "eval_s": 89.38006687164307
+  },
+  {
+   "rollout": 80,
+   "steps": 1920,
+   "excess": 29.786999345203302,
+   "per_dist": [
+    {
+     "dist": "gaming-heavy",
+     "excess": 11.80552209230766,
+     "switches": 53,
+     "flushed": 24918
+    },
+    {
+     "dist": "video-heavy",
+     "excess": 43.65692715179031,
+     "switches": 10,
+     "flushed": 5069
+    },
+    {
+     "dist": "balanced",
+     "excess": 33.898548791511935,
+     "switches": 27,
+     "flushed": 10886
+    }
+   ],
+   "fit_s": 26.17489767074585,
+   "eval_s": 96.81863284111023
+  },
+  {
+   "rollout": 90,
+   "steps": 2160,
+   "excess": 39.67150369175336,
+   "per_dist": [
+    {
+     "dist": "gaming-heavy",
+     "excess": 39.701214151249545,
+     "switches": 39,
+     "flushed": 17309
+    },
+    {
+     "dist": "video-heavy",
+     "excess": 47.34399901652963,
+     "switches": 10,
+     "flushed": 5001
+    },
+    {
+     "dist": "balanced",
+     "excess": 31.96929790748091,
+     "switches": 19,
+     "flushed": 7829
+    }
+   ],
+   "fit_s": 22.577168226242065,
+   "eval_s": 123.96110272407532
+  },
+  {
+   "rollout": 100,
+   "steps": 2400,
+   "excess": 28.351582876032072,
+   "per_dist": [
+    {
+     "dist": "gaming-heavy",
+     "excess": 8.511824405609563,
+     "switches": 35,
+     "flushed": 17804
+    },
+    {
+     "dist": "video-heavy",
+     "excess": 62.43767957385118,
+     "switches": 21,
+     "flushed": 10423
+    },
+    {
+     "dist": "balanced",
+     "excess": 14.105244648635475,
+     "switches": 28,
+     "flushed": 11616
+    }
+   ],
+   "fit_s": 23.715458869934082,
+   "eval_s": 105.68269324302673
+  },
+  {
+   "rollout": 120,
+   "steps": 2880,
+   "excess": 23.77612573392079,
+   "per_dist": [
+    {
+     "dist": "gaming-heavy",
+     "excess": 8.042639918434325,
+     "switches": 24,
+     "flushed": 9702
+    },
+    {
+     "dist": "video-heavy",
+     "excess": 46.66429587983193,
+     "switches": 14,
+     "flushed": 6478
+    },
+    {
+     "dist": "balanced",
+     "excess": 16.62144140349611,
+     "switches": 34,
+     "flushed": 21642
+    }
+   ],
+   "fit_s": 38.33241319656372,
+   "eval_s": 122.01523923873901
+  },
+  {
+   "rollout": 140,
+   "steps": 3360,
+   "excess": 25.139587173039917,
+   "per_dist": [
+    {
+     "dist": "gaming-heavy",
+     "excess": 7.281105696334047,
+     "switches": 28,
+     "flushed": 10495
+    },
+    {
+     "dist": "video-heavy",
+     "excess": 48.225757509933665,
+     "switches": 7,
+     "flushed": 2857
+    },
+    {
+     "dist": "balanced",
+     "excess": 19.911898312852042,
+     "switches": 27,
+     "flushed": 12212
+    }
+   ],
+   "fit_s": 39.230854511260986,
+   "eval_s": 114.70349860191345
+  },
+  {
+   "rollout": 160,
+   "steps": 3840,
+   "excess": 26.400107705544958,
+   "per_dist": [
+    {
+     "dist": "gaming-heavy",
+     "excess": 24.72771540836289,
+     "switches": 21,
+     "flushed": 9187
+    },
+    {
+     "dist": "video-heavy",
+     "excess": 31.731046678551003,
+     "switches": 15,
+     "flushed": 7306
+    },
+    {
+     "dist": "balanced",
+     "excess": 22.74156102972099,
+     "switches": 10,
+     "flushed": 4208
+    }
+   ],
+   "fit_s": 43.060728788375854,
+   "eval_s": 83.8785719871521
+  },
+  {
+   "rollout": 180,
+   "steps": 4320,
+   "excess": 33.39277021429481,
+   "per_dist": [
+    {
+     "dist": "gaming-heavy",
+     "excess": 19.298589024712953,
+     "switches": 25,
+     "flushed": 12229
+    },
+    {
+     "dist": "video-heavy",
+     "excess": 47.10190486225583,
+     "switches": 14,
+     "flushed": 7239
+    },
+    {
+     "dist": "balanced",
+     "excess": 33.77781675591566,
+     "switches": 8,
+     "flushed": 3692
+    }
+   ],
+   "fit_s": 48.4964759349823,
+   "eval_s": 92.96675992012024
+  },
+  {
+   "rollout": 200,
+   "steps": 4800,
+   "excess": 41.54975502774845,
+   "per_dist": [
+    {
+     "dist": "gaming-heavy",
+     "excess": 18.996291282952743,
+     "switches": 9,
+     "flushed": 3738
+    },
+    {
+     "dist": "video-heavy",
+     "excess": 46.30614132627162,
+     "switches": 2,
+     "flushed": 1016
+    },
+    {
+     "dist": "balanced",
+     "excess": 59.346832474021,
+     "switches": 2,
+     "flushed": 422
+    }
+   ],
+   "fit_s": 54.16652846336365,
+   "eval_s": 98.64654517173767
+  }
+ ],
+ "cap": 600
+}

@@ -1,0 +1,55 @@
+m4x_s0: update 10, 640 runs, greedy 1pf|RR|WFQ-pdb|EDFSEND|tail|flow, entropy 7.53, stable 3, 164 s
+m4x_s0: update 20, 1280 runs, greedy 1pf|RR|WFQ-gbr|EDFSEND|tail|flow, entropy 5.51, stable 2, 1609 s
+m4x_s0: update 30, 1920 runs, greedy 1pf|RR|WFQ-gbr|FIFO|tail|flow, entropy 3.66, stable 8, 1693 s
+m4x_s0: update 40, 2560 runs, greedy 1pf|RR|WFQ-gbr|FIFO|late|flow, entropy 3.88, stable 6, 1782 s
+m4x_s0: update 50, 3200 runs, greedy 1pf|RR|SP|EDFSEND|late|flow, entropy 3.11, stable 5, 1869 s
+m4x_s0: update 60, 3840 runs, greedy 1pf|OHOL|SP|EDFSEND|late|flow, entropy 2.85, stable 3, 1950 s
+m4x_s0: update 70, 4480 runs, greedy 1pf|OHOL|SP|EDFSEND|late|flow, entropy 2.98, stable 2, 2030 s
+m4x_s0: update 80, 5120 runs, greedy 1pf|OHOL|SP|FIFO|late|flow, entropy 2.77, stable 4, 2107 s
+m4x_s0: update 90, 5760 runs, greedy 1pf|OHOL|SP|FIFO|late|flow, entropy 2.45, stable 14, 2189 s
+m4x_s0: update 100, 6400 runs, greedy 1pf|OHOL|SP|FIFO|tail|flow, entropy 3.63, stable 1, 2273 s
+m4x_s0: finished after 100 updates, final 1pf|OHOL|SP|FIFO|tail|flow, converged=False
+m4x_s1: update 10, 640 runs, greedy 1pf|RR|WFQ-pdb|EDFSEND|late|flow, entropy 7.23, stable 2, 143 s
+m4x_s1: update 20, 1280 runs, greedy 1pf|RR|WFQ-gbr|EDFSEND|tail|flow, entropy 5.02, stable 5, 234 s
+m4x_s1: update 30, 1920 runs, greedy 1pf|RR|WFQ-gbr|EDFSEND|tail|flow, entropy 3.73, stable 1, 315 s
+m4x_s1: update 40, 2560 runs, greedy 1pf|OHOL|WFQ-gbr|EDFSEND|tail|flow, entropy 2.68, stable 0, 396 s
+m4x_s1: update 50, 3200 runs, greedy 1pf|OHOL|WFQ-gbr|EDFSEND|tail|flow, entropy 2.00, stable 10, 478 s
+m4x_s1: update 60, 3840 runs, greedy 1pf|OHOL|WFQ-gbr|EDFSEND|late|flow, entropy 1.43, stable 7, 559 s
+m4x_s1: update 70, 4480 runs, greedy 1pf|OHOL|WFQ-gbr|FIFO|tail|flow, entropy 1.71, stable 0, 651 s
+m4x_s1: update 80, 5120 runs, greedy 1pf|OHOL|WFQ-gbr|FIFO|tail|flow, entropy 1.77, stable 10, 754 s
+m4x_s1: update 90, 5760 runs, greedy 1pf|OHOL|WFQ-gbr|FIFO|tail|flow, entropy 1.90, stable 20, 874 s
+m4x_s1: update 100, 6400 runs, greedy 1pf|OHOL|WFQ-gbr|FIFO|tail|flow, entropy 1.76, stable 2, 993 s
+m4x_s1: finished after 100 updates, final 1pf|OHOL|WFQ-gbr|FIFO|tail|flow, converged=False
+m4x_s2: update 10, 640 runs, greedy 1pf|RR|WFQ-gbr|FIFO|tail|flow, entropy 7.09, stable 2, 163 s
+m4x_s2: update 20, 1280 runs, greedy 1pf|RR|WFQ-gbr|FIFO|tail|flow, entropy 5.27, stable 0, 269 s
+m4x_s2: update 30, 1920 runs, greedy 1pf|RR|SP|FIFO|tail|flow, entropy 3.76, stable 2, 373 s
+m4x_s2: update 40, 2560 runs, greedy 1pf|RR|SP|FIFO|tail|flow, entropy 3.86, stable 3, 475 s
+m4x_s2: update 50, 3200 runs, greedy 1pf|RR|SP|EDFSEND|tail|flow, entropy 3.46, stable 3, 595 s
+m4x_s2: update 60, 3840 runs, greedy 1pf|RR|SP|FIFO|tail|flow, entropy 3.41, stable 1, 711 s
+m4x_s2: update 70, 4480 runs, greedy 1pf|RR|SP|FIFO|tail|flow, entropy 3.63, stable 6, 821 s
+m4x_s2: update 80, 5120 runs, greedy 1pf|RR|SP|FIFO|tail|flow, entropy 3.09, stable 16, 916 s
+m4x_s2: update 90, 5760 runs, greedy 1pf|OHOL|SP|EDFSEND|tail|flow, entropy 3.49, stable 0, 1014 s
+m4x_s2: update 100, 6400 runs, greedy 1pf|RR|WFQ-gbr|FIFO|tail|flow, entropy 3.89, stable 2, 1120 s
+m4x_s2: finished after 100 updates, final 1pf|RR|WFQ-gbr|FIFO|tail|flow, converged=False
+m4x_s3: update 10, 640 runs, greedy 4pc.JSQB-pkt|OHOL|WFQ-pdb|EDFSEND|tail|flow, entropy 7.21, stable 0, 157 s
+m4x_s3: update 20, 1280 runs, greedy 4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|tail|flow, entropy 5.53, stable 0, 272 s
+m4x_s3: update 30, 1920 runs, greedy 1pf|OHOL|WFQ-gbr|FIFO|tail|flow, entropy 3.80, stable 3, 378 s
+m4x_s3: update 40, 2560 runs, greedy 1pf|OHOL|WFQ-gbr|FIFO|tail|flow, entropy 2.62, stable 13, 482 s
+m4x_s3: update 50, 3200 runs, greedy 1pf|OHOL|WFQ-gbr|FIFO|tail|flow, entropy 2.24, stable 23, 584 s
+m4x_s3: update 60, 3840 runs, greedy 1pf|OHOL|WFQ-gbr|FIFO|tail|flow, entropy 2.95, stable 33, 684 s
+m4x_s3: update 70, 4480 runs, greedy 1pf|OHOL|WFQ-gbr|EDFSEND|tail|flow, entropy 2.56, stable 1, 785 s
+m4x_s3: update 80, 5120 runs, greedy 1pf|OHOL|SP|EDFSEND|tail|flow, entropy 2.24, stable 5, 882 s
+m4x_s3: update 90, 5760 runs, greedy 1pf|OHOL|SP|EDFSEND|tail|flow, entropy 2.02, stable 15, 992 s
+m4x_s3: update 100, 6400 runs, greedy 1pf|OHOL|WFQ-gbr|EDFSEND|tail|flow, entropy 2.10, stable 8, 1103 s
+m4x_s3: finished after 100 updates, final 1pf|OHOL|WFQ-gbr|EDFSEND|tail|flow, converged=False
+m4x_s4: update 10, 640 runs, greedy 1pf|OHOL|WFQ-prio|EDFSEND|late|flow, entropy 7.30, stable 1, 158 s
+m4x_s4: update 20, 1280 runs, greedy 1pf|RR|WFQ-gbr|EDFSEND|tail|flow, entropy 5.89, stable 4, 261 s
+m4x_s4: update 30, 1920 runs, greedy 1pf|RR|WFQ-gbr|EDFSEND|tail|flow, entropy 4.26, stable 14, 356 s
+m4x_s4: update 40, 2560 runs, greedy 1pf|OHOL|WFQ-gbr|FIFO|tail|flow, entropy 3.13, stable 2, 452 s
+m4x_s4: update 50, 3200 runs, greedy 1pf|OHOL|WFQ-gbr|FIFO|tail|flow, entropy 2.57, stable 0, 552 s
+m4x_s4: update 60, 3840 runs, greedy 1pf|OHOL|SP|FIFO|tail|flow, entropy 2.28, stable 2, 659 s
+m4x_s4: update 70, 4480 runs, greedy 1pf|RR|SP|EDFVC|tail|flow, entropy 3.05, stable 3, 764 s
+m4x_s4: update 80, 5120 runs, greedy 1pf|OHOL|WFQ-gbr|EDFVC|tail|flow, entropy 2.61, stable 1, 864 s
+m4x_s4: update 90, 5760 runs, greedy 1pf|OHOL|WFQ-gbr|EDFVC|tail|flow, entropy 1.98, stable 11, 960 s
+m4x_s4: update 100, 6400 runs, greedy 1pf|OHOL|WFQ-gbr|EDFVC|tail|flow, entropy 1.94, stable 21, 1064 s
+m4x_s4: finished after 100 updates, final 1pf|OHOL|WFQ-gbr|EDFVC|tail|flow, converged=False

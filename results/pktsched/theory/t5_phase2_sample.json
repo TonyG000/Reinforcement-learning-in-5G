@@ -1,0 +1,23 @@
+{
+ "n": 960,
+ "by_status": {
+  "safe": {
+   "runs": 424,
+   "failing": 0,
+   "reasons": {}
+  },
+  "shielded": {
+   "runs": 536,
+   "failing": 0,
+   "reasons": {}
+  },
+  "infeasible": {
+   "runs": 0,
+   "failing": 0,
+   "reasons": {}
+  }
+ },
+ "raw_unshielded_failures": 97,
+ "raw_unsafe_failures": 97,
+ "raw_unsafe": 536
+}

@@ -1,0 +1,13 @@
+s1_shield: update 25, reward -16.94, fail 0.00, entropy 4.04, 429 s
+s1_shield: update 50, reward -6.55, fail 0.00, entropy 2.22, 848 s
+s1_shield: update 75, reward -5.92, fail 0.00, entropy 1.65, 1257 s
+s1_shield: update 100, reward -6.30, fail 0.00, entropy 0.58, 1672 s
+s1_shield: update 125, reward -6.33, fail 0.00, entropy 0.50, 2092 s
+s1_shield: update 150, reward -5.92, fail 0.00, entropy 0.82, 2505 s
+s1_shield: update 175, reward -8.51, fail 0.00, entropy 0.70, 2910 s
+s1_shield: update 200, reward -5.19, fail 0.00, entropy 0.44, 3306 s
+s1_shield: update 225, reward -9.27, fail 0.00, entropy 0.36, 3645 s
+s1_shield: update 250, reward -9.79, fail 0.00, entropy 0.95, 3989 s
+s1_shield: update 275, reward -8.96, fail 0.00, entropy 0.40, 4347 s
+s1_shield: update 300, reward -6.34, fail 0.00, entropy 0.45, 4670 s
+s1_shield: done

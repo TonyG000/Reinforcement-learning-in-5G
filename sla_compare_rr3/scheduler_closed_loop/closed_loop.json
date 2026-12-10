@@ -1,0 +1,1592 @@
+{
+ "balanced_bursty__d05|agent": {
+  "cell": "balanced_bursty__d05",
+  "model": "balanced, bursty",
+  "controller": "agent",
+  "reps": [
+   {
+    "cell": "balanced_bursty__d05",
+    "controller": "agent",
+    "rep": 0,
+    "decisions": [
+     {
+      "pipeline": "none|wrr1-1-1/wrr",
+      "gbr_window": 0.0,
+      "be_frac": 0.8226667137738114,
+      "be_starve": 0.7820673069842505,
+      "gaming_loss": 0.3941638623074592
+     },
+     {
+      "pipeline": "none|pq-vgb-floor/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.3599921533288153,
+      "be_starve": 0.2163232106377756,
+      "gaming_loss": 0.0030969104605296665
+     },
+     {
+      "pipeline": "none|pq-vgb-floor/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.40805749955748893,
+      "be_starve": 0.23206925162499759,
+      "gaming_loss": 0.09500379121135774
+     },
+     {
+      "pipeline": "none|pq-vgb-floor/fifo",
+      "gbr_window": 0.342384285434962,
+      "be_frac": 1.0,
+      "be_starve": 0.19808708784293985,
+      "gaming_loss": 0.1657615714565038
+     },
+     {
+      "pipeline": "none|pq-vgb-floor/fifo",
+      "gbr_window": 0.0,
+      "be_frac": 0.2626060389752962,
+      "be_starve": 0.18033200342773334,
+      "gaming_loss": 0.36848045730643797
+     },
+     {
+      "pipeline": "none|pq-vgb-floor/fifo",
+      "gbr_window": 0.0,
+      "be_frac": 0.2615649260622825,
+      "be_starve": 0.17978483569842474,
+      "gaming_loss": 0.4046071471734886
+     },
+     {
+      "pipeline": "none|pq-vgb-floor/fifo",
+      "gbr_window": 0.0,
+      "be_frac": 0.2695879489073525,
+      "be_starve": 0.1803283734913218,
+      "gaming_loss": 0.32705496621290936
+     },
+     {
+      "pipeline": "none|pq-vgb-floor/fifo",
+      "gbr_window": 0.0,
+      "be_frac": 0.26908506148880773,
+      "be_starve": 0.18294695714969364,
+      "gaming_loss": 0.2861246064411783
+     },
+     {
+      "pipeline": "none|pq-vgb-floor/fifo",
+      "gbr_window": 0.5990092544362124,
+      "be_frac": 0.28022776567649804,
+      "be_starve": 0.18265464075365392,
+      "gaming_loss": 0.14009907455637877
+     }
+    ],
+    "ues": [
+     {
+      "cls": "voice",
+      "thr": 0.10000091842023782,
+      "sent": 0.1,
+      "loss": 0.0
+     },
+     {
+      "cls": "gaming",
+      "thr": 8.53120433898305,
+      "sent": 12.522791050847458,
+      "loss": 0.31874577285981975
+     },
+     {
+      "cls": "gaming",
+      "thr": 9.630737355932203,
+      "sent": 12.490925559322035,
+      "loss": 0.22898128643919902
+     },
+     {
+      "cls": "gaming",
+      "thr": 8.306132610169492,
+      "sent": 11.957681898305085,
+      "loss": 0.3053726733317077
+     },
+     {
+      "cls": "gaming",
+      "thr": 9.244394305084747,
+      "sent": 11.623267796610168,
+      "loss": 0.20466477527251004
+     },
+     {
+      "cls": "gaming",
+      "thr": 9.829705762711864,
+      "sent": 12.500714305084745,
+      "loss": 0.21366847343166873
+     },
+     {
+      "cls": "be",
+      "thr": 7.021029966101695,
+      "sent": 20.338930983050847,
+      "loss": 0.6547984762840993
+     }
+    ],
+    "rtt": {
+     "voice": 1.417,
+     "gaming": 8.079,
+     "be": 572.017
+    },
+    "gbr_worst_ue": 0.0,
+    "be_frac": 0.34520152371590074,
+    "be_starve": 0.17978483569842474,
+    "reward": 0.08630038092897518,
+    "gaming_thr": 9.108434874576272,
+    "gaming_loss": 0.254286596266981
+   },
+   {
+    "cell": "balanced_bursty__d05",
+    "controller": "agent",
+    "rep": 1,
+    "decisions": [
+     {
+      "pipeline": "none|wrr1-1-1/wrr",
+      "gbr_window": 0.0,
+      "be_frac": 0.8155913194033555,
+      "be_starve": 0.7706494569662835,
+      "gaming_loss": 0.28057145185074217
+     },
+     {
+      "pipeline": "none|pq-vgb-floor/fifo",
+      "gbr_window": 0.5361110985164127,
+      "be_frac": 0.35119643211809093,
+      "be_starve": 0.21800331729264183,
+      "gaming_loss": 0.14638889014835874
+     },
+     {
+      "pipeline": "none|pq-vgb-floor/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.26983663559132837,
+      "be_starve": 0.1791853843842224,
+      "gaming_loss": 0.0
+     },
+     {
+      "pipeline": "none|pq-vgb-floor/fifo",
+      "gbr_window": 0.9201965018022638,
+      "be_frac": 0.3330580470685434,
+      "be_starve": 0.19852126192857722,
+      "gaming_loss": 0.10798034981977363
+     },
+     {
+      "pipeline": "none|pq-vgb-floor/fifo",
+      "gbr_window": 0.21771666635783582,
+      "be_frac": 0.2646932929227199,
+      "be_starve": 0.20229164188664692,
+      "gaming_loss": 0.17822833336421642
+     },
+     {
+      "pipeline": "none|pq-vgb-floor/fifo",
+      "gbr_window": 0.0,
+      "be_frac": 0.2977349380494742,
+      "be_starve": 0.22183416495983785,
+      "gaming_loss": 0.20165296375110403
+     },
+     {
+      "pipeline": "none|pq-vgb-floor/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.3082707333480386,
+      "be_starve": 0.22511403033465022,
+      "gaming_loss": 0.03946358693796688
+     },
+     {
+      "pipeline": "none|pq-vgb-floor/fifo",
+      "gbr_window": 0.0,
+      "be_frac": 0.27354310575888346,
+      "be_starve": 0.17936183580384174,
+      "gaming_loss": 0.2245789684869157
+     },
+     {
+      "pipeline": "none|pq-vgb-floor/fifo",
+      "gbr_window": 0.0,
+      "be_frac": 0.2682793521977574,
+      "be_starve": 0.1808882511795572,
+      "gaming_loss": 0.4015236503214659
+     }
+    ],
+    "ues": [
+     {
+      "cls": "voice",
+      "thr": 0.10000066458381177,
+      "sent": 0.1,
+      "loss": 0.0
+     },
+     {
+      "cls": "gaming",
+      "thr": 9.780553762711865,
+      "sent": 11.957543050847457,
+      "loss": 0.18205991639572694
+     },
+     {
+      "cls": "gaming",
+      "thr": 8.436440949152543,
+      "sent": 11.777319050847456,
+      "loss": 0.28367051000919574
+     },
+     {
+      "cls": "gaming",
+      "thr": 8.587715254237288,
+      "sent": 11.777180203389829,
+      "loss": 0.2708173683403874
+     },
+     {
+      "cls": "gaming",
+      "thr": 9.509454101694914,
+      "sent": 11.63145979661017,
+      "loss": 0.18243674758121797
+     },
+     {
+      "cls": "gaming",
+      "thr": 8.992733288135595,
+      "sent": 11.956293423728813,
+      "loss": 0.2478661262788726
+     },
+     {
+      "cls": "be",
+      "thr": 7.002840949152542,
+      "sent": 20.338930983050847,
+      "loss": 0.6556927719068294
+     }
+    ],
+    "rtt": {
+     "voice": 1.494,
+     "gaming": 7.843,
+     "be": 518.583
+    },
+    "gbr_worst_ue": 0.0,
+    "be_frac": 0.3443072280931706,
+    "be_starve": 0.1791853843842224,
+    "reward": 0.08607680702329265,
+    "gaming_thr": 9.061379471186441,
+    "gaming_loss": 0.23337013372108012
+   }
+  ],
+  "mean": {
+   "reward": 0.08618859397613392,
+   "gbr_worst_ue": 0.0,
+   "be_frac": 0.34475437590453567,
+   "be_starve": 0.17948511004132356,
+   "gaming_thr": 9.084907172881357,
+   "gaming_loss": 0.24382836499403057
+  }
+ },
+ "balanced_bursty__d05|lookup": {
+  "cell": "balanced_bursty__d05",
+  "model": "balanced, bursty",
+  "controller": "lookup",
+  "reps": [
+   {
+    "cell": "balanced_bursty__d05",
+    "controller": "lookup",
+    "rep": 0,
+    "decisions": [
+     {
+      "pipeline": "none|pq-vgb-floor/fifo",
+      "gbr_window": 0.3000608280153372,
+      "be_frac": 0.27777643076235986,
+      "be_starve": 0.18083883977438792,
+      "gaming_loss": 0.1699939171984663
+     },
+     {
+      "pipeline": "none|pq-vgb-floor/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.3660804787724603,
+      "be_starve": 0.2384853161726178,
+      "gaming_loss": 0.005634524369317897
+     },
+     {
+      "pipeline": "none|pq-vgb-floor/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.41008090781308926,
+      "be_starve": 0.2722021845328286,
+      "gaming_loss": 0.0882839427773355
+     },
+     {
+      "pipeline": "none|pq-vgb-floor/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.27171677882173806,
+      "be_starve": 0.1842855127229897,
+      "gaming_loss": 0.0
+     },
+     {
+      "pipeline": "none|pq-vgb-floor/fifo",
+      "gbr_window": 0.0,
+      "be_frac": 0.26007121219787843,
+      "be_starve": 0.18302354842992904,
+      "gaming_loss": 0.36535660423337163
+     },
+     {
+      "pipeline": "none|pq-vgb-floor/fifo",
+      "gbr_window": 0.0,
+      "be_frac": 0.26213848804085876,
+      "be_starve": 0.18057020916411842,
+      "gaming_loss": 0.404406437005856
+     },
+     {
+      "pipeline": "none|pq-vgb-floor/fifo",
+      "gbr_window": 0.0,
+      "be_frac": 0.26694086130588635,
+      "be_starve": 0.18018220908368304,
+      "gaming_loss": 0.32667619024131017
+     },
+     {
+      "pipeline": "none|pq-vgb-floor/fifo",
+      "gbr_window": 0.0,
+      "be_frac": 0.26848349308212976,
+      "be_starve": 0.18574117537703622,
+      "gaming_loss": 0.29386586729207675
+     },
+     {
+      "pipeline": "none|pq-vgb-floor/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.2777134227557145,
+      "be_starve": 0.21523986899953554,
+      "gaming_loss": 0.0
+     }
+    ],
+    "ues": [
+     {
+      "cls": "voice",
+      "thr": 0.10000083073114495,
+      "sent": 0.1,
+      "loss": 0.0
+     },
+     {
+      "cls": "gaming",
+      "thr": 9.681069559322033,
+      "sent": 12.52286047457627,
+      "loss": 0.22692825820615026
+     },
+     {
+      "cls": "gaming",
+      "thr": 8.998078915254238,
+      "sent": 12.490717288135594,
+      "loss": 0.27961871943085814
+     },
+     {
+      "cls": "gaming",
+      "thr": 8.912548881355931,
+      "sent": 11.957473627118643,
+      "loss": 0.25464616027728915
+     },
+     {
+      "cls": "gaming",
+      "thr": 8.514056677966101,
+      "sent": 11.623267796610168,
+      "loss": 0.2674988800955652
+     },
+     {
+      "cls": "gaming",
+      "thr": 10.575872,
+      "sent": 12.500158915254238,
+      "loss": 0.15394099613453593
+     },
+     {
+      "cls": "be",
+      "thr": 5.960999050847457,
+      "sent": 20.338930983050847,
+      "loss": 0.7069167963736653
+     }
+    ],
+    "rtt": {
+     "voice": 1.558,
+     "gaming": 8.627,
+     "be": 590.521
+    },
+    "gbr_worst_ue": 0.0,
+    "be_frac": 0.2930832036263346,
+    "be_starve": 0.18018220908368304,
+    "reward": 0.07327080090658365,
+    "gaming_thr": 9.336325206779662,
+    "gaming_loss": 0.23652660282887977
+   },
+   {
+    "cell": "balanced_bursty__d05",
+    "controller": "lookup",
+    "rep": 1,
+    "decisions": [
+     {
+      "pipeline": "none|pq-vgb-floor/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.3521293226654149,
+      "be_starve": 0.25079719802943534,
+      "gaming_loss": 0.02047181422977452
+     },
+     {
+      "pipeline": "none|pq-vgb-floor/fifo",
+      "gbr_window": 0.5561965579095237,
+      "be_frac": 0.3774993673930438,
+      "be_starve": 0.22365405259951354,
+      "gaming_loss": 0.14438034420904763
+     },
+     {
+      "pipeline": "none|pq-vgb-floor/fifo",
+      "gbr_window": 0.08889843206138026,
+      "be_frac": 0.27167282516344576,
+      "be_starve": 0.18256217124668175,
+      "gaming_loss": 0.19111015679386198
+     },
+     {
+      "pipeline": "none|pq-vgb-floor/fifo",
+      "gbr_window": 0.9291177366129845,
+      "be_frac": 0.33784515869555837,
+      "be_starve": 0.19864118518632995,
+      "gaming_loss": 0.10708822633870156
+     },
+     {
+      "pipeline": "none|pq-vgb-floor/fifo",
+      "gbr_window": 0.0,
+      "be_frac": 0.2687830257348134,
+      "be_starve": 0.18140856955345563,
+      "gaming_loss": 0.24268167436701954
+     },
+     {
+      "pipeline": "none|pq-vgb-floor/fifo",
+      "gbr_window": 0.0,
+      "be_frac": 0.29169627842625423,
+      "be_starve": 0.23831889664909237,
+      "gaming_loss": 0.2018335389161909
+     },
+     {
+      "pipeline": "none|pq-vgb-floor/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.30661585022358456,
+      "be_starve": 0.21292607535048308,
+      "gaming_loss": 0.05210291229919399
+     },
+     {
+      "pipeline": "none|pq-vgb-floor/fifo",
+      "gbr_window": 0.0,
+      "be_frac": 0.2728664015993459,
+      "be_starve": 0.17929539497695768,
+      "gaming_loss": 0.22237118356815821
+     },
+     {
+      "pipeline": "none|pq-vgb-floor/fifo",
+      "gbr_window": 0.0,
+      "be_frac": 0.26954870826122457,
+      "be_starve": 0.18406171195661278,
+      "gaming_loss": 0.39242140202577996
+     }
+    ],
+    "ues": [
+     {
+      "cls": "voice",
+      "thr": 0.1000010384160878,
+      "sent": 0.1,
+      "loss": 0.0
+     },
+     {
+      "cls": "gaming",
+      "thr": 10.541784949152543,
+      "sent": 11.95761247457627,
+      "loss": 0.11840386435285444
+     },
+     {
+      "cls": "gaming",
+      "thr": 9.008839593220339,
+      "sent": 11.777457898305084,
+      "loss": 0.23507775013852372
+     },
+     {
+      "cls": "gaming",
+      "thr": 8.628814101694916,
+      "sent": 11.777666169491525,
+      "loss": 0.2673578977771752
+     },
+     {
+      "cls": "gaming",
+      "thr": 9.297642305084745,
+      "sent": 11.630487864406781,
+      "loss": 0.20058019805526206
+     },
+     {
+      "cls": "gaming",
+      "thr": 8.86784,
+      "sent": 11.957334779661018,
+      "loss": 0.25837653930340165
+     },
+     {
+      "cls": "be",
+      "thr": 6.121437288135594,
+      "sent": 20.338930983050847,
+      "loss": 0.6990285628464542
+     }
+    ],
+    "rtt": {
+     "voice": 1.528,
+     "gaming": 8.255,
+     "be": 562.545
+    },
+    "gbr_worst_ue": 0.0,
+    "be_frac": 0.3009714371535458,
+    "be_starve": 0.17929539497695768,
+    "reward": 0.07524285928838645,
+    "gaming_thr": 9.268984189830508,
+    "gaming_loss": 0.2159592499254434
+   }
+  ],
+  "mean": {
+   "reward": 0.07425683009748504,
+   "gbr_worst_ue": 0.0,
+   "be_frac": 0.2970273203899402,
+   "be_starve": 0.17973880203032036,
+   "gaming_thr": 9.302654698305085,
+   "gaming_loss": 0.2262429263771616
+  }
+ },
+ "balanced_bursty__d05|fixed": {
+  "cell": "balanced_bursty__d05",
+  "model": "balanced, bursty",
+  "controller": "fixed",
+  "reps": [
+   {
+    "cell": "balanced_bursty__d05",
+    "controller": "fixed",
+    "rep": 0,
+    "decisions": [
+     {
+      "pipeline": "yellow|pq-vgb/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.032124439017778894,
+      "be_starve": 0.0,
+      "gaming_loss": 0.09310481248824296
+     },
+     {
+      "pipeline": "yellow|pq-vgb/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.18125214162703493,
+      "be_starve": 0.11079841611721866,
+      "gaming_loss": 0.0
+     },
+     {
+      "pipeline": "yellow|pq-vgb/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.17410290520642233,
+      "be_starve": 0.0,
+      "gaming_loss": 0.03857244388456275
+     },
+     {
+      "pipeline": "yellow|pq-vgb/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.024923511171773657,
+      "be_starve": 0.0,
+      "gaming_loss": 0.0933703045156513
+     },
+     {
+      "pipeline": "yellow|pq-vgb/fifo",
+      "gbr_window": 0.0,
+      "be_frac": 0.0,
+      "be_starve": 0.0,
+      "gaming_loss": 0.2936666329588087
+     },
+     {
+      "pipeline": "yellow|pq-vgb/fifo",
+      "gbr_window": 0.0,
+      "be_frac": 0.0005585733039121532,
+      "be_starve": 0.0,
+      "gaming_loss": 0.3368379834471334
+     },
+     {
+      "pipeline": "yellow|pq-vgb/fifo",
+      "gbr_window": 0.0,
+      "be_frac": 0.0,
+      "be_starve": 0.0,
+      "gaming_loss": 0.253581939832748
+     },
+     {
+      "pipeline": "yellow|pq-vgb/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.0,
+      "be_starve": 0.0,
+      "gaming_loss": 0.0
+     },
+     {
+      "pipeline": "yellow|pq-vgb/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.032820849202148776,
+      "be_starve": 0.0,
+      "gaming_loss": 0.06541159938633088
+     }
+    ],
+    "ues": [
+     {
+      "cls": "voice",
+      "thr": 0.09993826563082644,
+      "sent": 0.1,
+      "loss": 0.0006301197227473219
+     },
+     {
+      "cls": "gaming",
+      "thr": 11.104672542372882,
+      "sent": 12.523277016949152,
+      "loss": 0.11327741713740858
+     },
+     {
+      "cls": "gaming",
+      "thr": 10.097611932203389,
+      "sent": 12.491203254237288,
+      "loss": 0.19162215787513825
+     },
+     {
+      "cls": "gaming",
+      "thr": 10.842181423728814,
+      "sent": 11.95740420338983,
+      "loss": 0.09326629431368227
+     },
+     {
+      "cls": "gaming",
+      "thr": 8.660540745762711,
+      "sent": 11.62347606779661,
+      "loss": 0.2549095730702152
+     },
+     {
+      "cls": "gaming",
+      "thr": 9.883786847457626,
+      "sent": 12.500644881355932,
+      "loss": 0.20933784286610801
+     },
+     {
+      "cls": "be",
+      "thr": 0.9777637966101694,
+      "sent": 20.338930983050847,
+      "loss": 0.9519264902651484
+     }
+    ],
+    "rtt": {
+     "voice": 1.508,
+     "gaming": 6.671,
+     "be": 2031.841
+    },
+    "gbr_worst_ue": 0.0,
+    "be_frac": 0.04807350973485158,
+    "be_starve": 0.0,
+    "reward": -0.9879816225662871,
+    "gaming_thr": 10.117758698305085,
+    "gaming_loss": 0.17248265705251048
+   },
+   {
+    "cell": "balanced_bursty__d05",
+    "controller": "fixed",
+    "rep": 1,
+    "decisions": [
+     {
+      "pipeline": "yellow|pq-vgb/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.18365373772053825,
+      "be_starve": 0.10638841661943972,
+      "gaming_loss": 0.0
+     },
+     {
+      "pipeline": "yellow|pq-vgb/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.11994545438588025,
+      "be_starve": 0.0,
+      "gaming_loss": 0.07900096513296066
+     },
+     {
+      "pipeline": "yellow|pq-vgb/fifo",
+      "gbr_window": 0.9712877617706602,
+      "be_frac": 0.0,
+      "be_starve": 0.0,
+      "gaming_loss": 0.10287122382293398
+     },
+     {
+      "pipeline": "yellow|pq-vgb/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.11030093867547619,
+      "be_starve": 8.649101403885723e-05,
+      "gaming_loss": 0.0726546007655041
+     },
+     {
+      "pipeline": "yellow|pq-vgb/fifo",
+      "gbr_window": 0.38392926682810824,
+      "be_frac": 0.005292216956675693,
+      "be_starve": 0.0,
+      "gaming_loss": 0.16160707331718918
+     },
+     {
+      "pipeline": "yellow|pq-vgb/fifo",
+      "gbr_window": 0.650093546037559,
+      "be_frac": 0.03802037388095673,
+      "be_starve": 0.0,
+      "gaming_loss": 0.1349906453962441
+     },
+     {
+      "pipeline": "yellow|pq-vgb/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.13874202506210107,
+      "be_starve": 0.11107661048202518,
+      "gaming_loss": 0.0
+     },
+     {
+      "pipeline": "yellow|pq-vgb/fifo",
+      "gbr_window": 0.5904875686377646,
+      "be_frac": 0.011717858553482011,
+      "be_starve": 0.0,
+      "gaming_loss": 0.14095124313622354
+     },
+     {
+      "pipeline": "yellow|pq-vgb/fifo",
+      "gbr_window": 0.0,
+      "be_frac": 0.0003489545997439087,
+      "be_starve": 0.0,
+      "gaming_loss": 0.3229293309611184
+     }
+    ],
+    "ues": [
+     {
+      "cls": "voice",
+      "thr": 0.10000081688551275,
+      "sent": 0.1,
+      "loss": 0.0
+     },
+     {
+      "cls": "gaming",
+      "thr": 10.117744813559323,
+      "sent": 11.957543050847457,
+      "loss": 0.15386089177891316
+     },
+     {
+      "cls": "gaming",
+      "thr": 9.809434033898306,
+      "sent": 11.776347118644068,
+      "loss": 0.1670223427459765
+     },
+     {
+      "cls": "gaming",
+      "thr": 9.950780745762712,
+      "sent": 11.776485966101696,
+      "loss": 0.15502971137521226
+     },
+     {
+      "cls": "gaming",
+      "thr": 10.052208813559323,
+      "sent": 11.630487864406781,
+      "loss": 0.13570187848074067
+     },
+     {
+      "cls": "gaming",
+      "thr": 10.124687186440678,
+      "sent": 11.957681898305085,
+      "loss": 0.1532901382937959
+     },
+     {
+      "cls": "be",
+      "thr": 1.2265090169491524,
+      "sent": 20.338930983050847,
+      "loss": 0.9396964856230032
+     }
+    ],
+    "rtt": {
+     "voice": 1.506,
+     "gaming": 6.467,
+     "be": 1012.982
+    },
+    "gbr_worst_ue": 0.3297765725402352,
+    "be_frac": 0.0603035143769968,
+    "be_starve": 0.0,
+    "reward": -0.6551475488655156,
+    "gaming_thr": 10.010971118644068,
+    "gaming_loss": 0.1529809925349277
+   }
+  ],
+  "mean": {
+   "reward": -0.8215645857159013,
+   "gbr_worst_ue": 0.1648882862701176,
+   "be_frac": 0.05418851205592419,
+   "be_starve": 0.0,
+   "gaming_thr": 10.064364908474577,
+   "gaming_loss": 0.1627318247937191
+  }
+ },
+ "light-load_bursty__d06|agent": {
+  "cell": "light-load_bursty__d06",
+  "model": "light load, bursty",
+  "controller": "agent",
+  "reps": [
+   {
+    "cell": "light-load_bursty__d06",
+    "controller": "agent",
+    "rep": 0,
+    "decisions": [
+     {
+      "pipeline": "none|wrr1-1-1/wrr",
+      "gbr_window": 0.4136701748084639,
+      "be_frac": 1.0,
+      "be_starve": 1.0,
+      "gaming_loss": 0.15863298251915361
+     },
+     {
+      "pipeline": "none|pq-vgb-floor/wrr",
+      "gbr_window": 1.0,
+      "be_frac": 1.0,
+      "be_starve": 1.0,
+      "gaming_loss": 0.0
+     },
+     {
+      "pipeline": "none|wrr1-4-1/wrr",
+      "gbr_window": 1.0,
+      "be_frac": 0.9133497008987762,
+      "be_starve": 0.7005128237565644,
+      "gaming_loss": 0.0008825906565017692
+     },
+     {
+      "pipeline": "none|pq-gvb-floor/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.759550782244691,
+      "be_starve": 0.41672600397229703,
+      "gaming_loss": 0.0006160533616083504
+     },
+     {
+      "pipeline": "none|pq-vgb-floor/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.3974038698827753,
+      "be_starve": 0.24973083636040985,
+      "gaming_loss": 0.056709352232795336
+     },
+     {
+      "pipeline": "none|pq-vgb-floor/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.36080787952524673,
+      "be_starve": 0.27926055419801615,
+      "gaming_loss": 0.09000654574589165
+     },
+     {
+      "pipeline": "none|pq-vgb-floor/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.4601530523366924,
+      "be_starve": 0.3085407529324444,
+      "gaming_loss": 0.044156982234781234
+     },
+     {
+      "pipeline": "none|pq-vgb-floor/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.5308217920429533,
+      "be_starve": 0.25598694808837796,
+      "gaming_loss": 0.017609612161176673
+     },
+     {
+      "pipeline": "none|pq-vgb-floor/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.7641558689470727,
+      "be_starve": 0.5221981988576692,
+      "gaming_loss": 0.0
+     }
+    ],
+    "ues": [
+     {
+      "cls": "voice",
+      "thr": 0.09981220015194751,
+      "sent": 0.1,
+      "loss": 0.001890359168241966
+     },
+     {
+      "cls": "gaming",
+      "thr": 11.752743050847457,
+      "sent": 12.522929898305083,
+      "loss": 0.06150212879191064
+     },
+     {
+      "cls": "gaming",
+      "thr": 12.056541288135593,
+      "sent": 12.490509016949153,
+      "loss": 0.034743798529321857
+     },
+     {
+      "cls": "gaming",
+      "thr": 11.838134237288136,
+      "sent": 11.957543050847457,
+      "loss": 0.009986065954482148
+     },
+     {
+      "cls": "gaming",
+      "thr": 10.98741586440678,
+      "sent": 11.62347606779661,
+      "loss": 0.05472202976801965
+     },
+     {
+      "cls": "gaming",
+      "thr": 11.818417898305084,
+      "sent": 12.500158915254238,
+      "loss": 0.05453858799484601
+     },
+     {
+      "cls": "be",
+      "thr": 14.093086372881356,
+      "sent": 20.338930983050847,
+      "loss": 0.30708814614565416
+     }
+    ],
+    "rtt": {
+     "voice": 2.54,
+     "gaming": 2.993,
+     "be": 126.559
+    },
+    "gbr_worst_ue": 1.0,
+    "be_frac": 0.6929118538543458,
+    "be_starve": 0.24973083636040985,
+    "reward": 1.1732279634635865,
+    "gaming_thr": 11.69065046779661,
+    "gaming_loss": 0.04309852220771606
+   },
+   {
+    "cell": "light-load_bursty__d06",
+    "controller": "agent",
+    "rep": 1,
+    "decisions": [
+     {
+      "pipeline": "none|wrr1-1-1/wrr",
+      "gbr_window": 1.0,
+      "be_frac": 1.0,
+      "be_starve": 1.0,
+      "gaming_loss": 0.06815651771066139
+     },
+     {
+      "pipeline": "yellow|wrr1-2-1/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.9498366407673593,
+      "be_starve": 0.853970606386771,
+      "gaming_loss": 0.0
+     },
+     {
+      "pipeline": "yellow|wrr1-2-1/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.8296602732083702,
+      "be_starve": 0.6926181224023115,
+      "gaming_loss": 0.0
+     },
+     {
+      "pipeline": "yellow|wrr1-2-1/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.9251309958371637,
+      "be_starve": 0.698140420901903,
+      "gaming_loss": 0.0052903031433367284
+     },
+     {
+      "pipeline": "none|pq-vgb-floor/wrr",
+      "gbr_window": 1.0,
+      "be_frac": 0.6013831220666919,
+      "be_starve": 0.45110513024624027,
+      "gaming_loss": 0.0007329502517324217
+     },
+     {
+      "pipeline": "none|pq-gvb-floor/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.6135515029696474,
+      "be_starve": 0.33322335169204165,
+      "gaming_loss": 0.00018247386467815517
+     },
+     {
+      "pipeline": "none|pq-vgb-floor/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.9867860735575809,
+      "be_starve": 0.9627395714920954,
+      "gaming_loss": 0.0
+     },
+     {
+      "pipeline": "yellow|wrr2-4-1/wrr",
+      "gbr_window": 1.0,
+      "be_frac": 0.8377243394872792,
+      "be_starve": 0.6400111872852164,
+      "gaming_loss": 0.006910988806875513
+     },
+     {
+      "pipeline": "yellow|wrr1-2-1/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.42602359269456397,
+      "be_starve": 0.2915527901169566,
+      "gaming_loss": 0.0
+     }
+    ],
+    "ues": [
+     {
+      "cls": "voice",
+      "thr": 0.0998119176192434,
+      "sent": 0.1,
+      "loss": 0.001890359168241966
+     },
+     {
+      "cls": "gaming",
+      "thr": 11.72587606779661,
+      "sent": 11.957890169491526,
+      "loss": 0.019402595140642687
+     },
+     {
+      "cls": "gaming",
+      "thr": 11.431311186440679,
+      "sent": 11.777457898305084,
+      "loss": 0.02939061339495186
+     },
+     {
+      "cls": "gaming",
+      "thr": 11.282883254237289,
+      "sent": 11.777666169491525,
+      "loss": 0.04201026825975984
+     },
+     {
+      "cls": "gaming",
+      "thr": 11.072390508474577,
+      "sent": 11.631182101694915,
+      "loss": 0.048042545317806606
+     },
+     {
+      "cls": "gaming",
+      "thr": 11.66249220338983,
+      "sent": 11.958029016949153,
+      "loss": 0.024714508815828484
+     },
+     {
+      "cls": "be",
+      "thr": 15.33111972881356,
+      "sent": 20.338930983050847,
+      "loss": 0.24621801698479018
+     }
+    ],
+    "rtt": {
+     "voice": 3.547,
+     "gaming": 2.652,
+     "be": 32.041
+    },
+    "gbr_worst_ue": 1.0,
+    "be_frac": 0.7537819830152099,
+    "be_starve": 0.2915527901169566,
+    "reward": 1.1884454957538024,
+    "gaming_thr": 11.434990644067797,
+    "gaming_loss": 0.032712106185797896
+   }
+  ],
+  "mean": {
+   "reward": 1.1808367296086946,
+   "gbr_worst_ue": 1.0,
+   "be_frac": 0.7233469184347778,
+   "be_starve": 0.27064181323868325,
+   "gaming_thr": 11.562820555932204,
+   "gaming_loss": 0.03790531419675698
+  }
+ },
+ "light-load_bursty__d06|lookup": {
+  "cell": "light-load_bursty__d06",
+  "model": "light load, bursty",
+  "controller": "lookup",
+  "reps": [
+   {
+    "cell": "light-load_bursty__d06",
+    "controller": "lookup",
+    "rep": 0,
+    "decisions": [
+     {
+      "pipeline": "yellow|fifo/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.831825158996995,
+      "be_starve": 0.46544943005221645,
+      "gaming_loss": 0.0
+     },
+     {
+      "pipeline": "yellow|fifo/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 1.0,
+      "be_starve": 1.0,
+      "gaming_loss": 0.0
+     },
+     {
+      "pipeline": "yellow|fifo/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.9367231310792582,
+      "be_starve": 0.7574387079936751,
+      "gaming_loss": 0.0
+     },
+     {
+      "pipeline": "yellow|fifo/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.8635883094330072,
+      "be_starve": 0.6524074120010914,
+      "gaming_loss": 0.0
+     },
+     {
+      "pipeline": "yellow|fifo/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.10602604773373661,
+      "be_starve": 0.0,
+      "gaming_loss": 0.0
+     },
+     {
+      "pipeline": "yellow|fifo/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.0,
+      "be_starve": 0.0,
+      "gaming_loss": 0.0
+     },
+     {
+      "pipeline": "yellow|fifo/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.33030744329383277,
+      "be_starve": 0.0,
+      "gaming_loss": 0.0
+     },
+     {
+      "pipeline": "yellow|fifo/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.45788577847112993,
+      "be_starve": 0.0,
+      "gaming_loss": 0.0
+     },
+     {
+      "pipeline": "yellow|fifo/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.8126327093373454,
+      "be_starve": 0.2459676234685783,
+      "gaming_loss": 0.0
+     }
+    ],
+    "ues": [
+     {
+      "cls": "voice",
+      "thr": 0.09943359742500735,
+      "sent": 0.1,
+      "loss": 0.005671077504725897
+     },
+     {
+      "cls": "gaming",
+      "thr": 12.441912406779661,
+      "sent": 12.523138169491524,
+      "loss": 0.006486054981789113
+     },
+     {
+      "cls": "gaming",
+      "thr": 12.16630020338983,
+      "sent": 12.490786711864407,
+      "loss": 0.025978068152133438
+     },
+     {
+      "cls": "gaming",
+      "thr": 11.568214779661018,
+      "sent": 11.957126508474577,
+      "loss": 0.03252551760976341
+     },
+     {
+      "cls": "gaming",
+      "thr": 11.50233166101695,
+      "sent": 11.623267796610168,
+      "loss": 0.010404658802448896
+     },
+     {
+      "cls": "gaming",
+      "thr": 12.340970305084745,
+      "sent": 12.500367186440677,
+      "loss": 0.012751375937887
+     },
+     {
+      "cls": "be",
+      "thr": 14.503866576271186,
+      "sent": 20.338930983050847,
+      "loss": 0.2868914011086535
+     }
+    ],
+    "rtt": {
+     "voice": 18.862,
+     "gaming": 18.852,
+     "be": 32.675
+    },
+    "gbr_worst_ue": 1.0,
+    "be_frac": 0.7131085988913465,
+    "be_starve": 0.0,
+    "reward": 0.1782771497228366,
+    "gaming_thr": 12.003945871186442,
+    "gaming_loss": 0.01762913509680437
+   },
+   {
+    "cell": "light-load_bursty__d06",
+    "controller": "lookup",
+    "rep": 1,
+    "decisions": [
+     {
+      "pipeline": "yellow|fifo/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 1.0,
+      "be_starve": 1.0,
+      "gaming_loss": 0.0
+     },
+     {
+      "pipeline": "yellow|fifo/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.9285149514342538,
+      "be_starve": 0.803961336701156,
+      "gaming_loss": 0.0
+     },
+     {
+      "pipeline": "yellow|fifo/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.7600811132730898,
+      "be_starve": 0.5361955669954541,
+      "gaming_loss": 0.0
+     },
+     {
+      "pipeline": "yellow|fifo/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.8713143085282175,
+      "be_starve": 0.19226315901165786,
+      "gaming_loss": 0.0
+     },
+     {
+      "pipeline": "yellow|fifo/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.5796744793984949,
+      "be_starve": 0.49564085814510733,
+      "gaming_loss": 0.0
+     },
+     {
+      "pipeline": "yellow|fifo/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.6663399893038049,
+      "be_starve": 0.4754685695316106,
+      "gaming_loss": 0.0
+     },
+     {
+      "pipeline": "yellow|fifo/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.9881291774506744,
+      "be_starve": 0.9319887896776206,
+      "gaming_loss": 0.0
+     },
+     {
+      "pipeline": "yellow|fifo/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.7275347676038831,
+      "be_starve": 0.43358559910783484,
+      "gaming_loss": 0.0
+     },
+     {
+      "pipeline": "yellow|fifo/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.12406015212844164,
+      "be_starve": 0.0,
+      "gaming_loss": 0.0
+     }
+    ],
+    "ues": [
+     {
+      "cls": "voice",
+      "thr": 0.09930782313618494,
+      "sent": 0.1,
+      "loss": 0.006931316950220542
+     },
+     {
+      "cls": "gaming",
+      "thr": 11.910959728813559,
+      "sent": 11.95719593220339,
+      "loss": 0.0038668098818475105
+     },
+     {
+      "cls": "gaming",
+      "thr": 11.224567322033899,
+      "sent": 11.776624813559323,
+      "loss": 0.04687739486187914
+     },
+     {
+      "cls": "gaming",
+      "thr": 11.579739118644069,
+      "sent": 11.777457898305084,
+      "loss": 0.016787899508388104
+     },
+     {
+      "cls": "gaming",
+      "thr": 11.266360406779661,
+      "sent": 11.631182101694915,
+      "loss": 0.031365831239293485
+     },
+     {
+      "cls": "gaming",
+      "thr": 11.889993762711864,
+      "sent": 11.957265355932204,
+      "loss": 0.005626001532780589
+     },
+     {
+      "cls": "be",
+      "thr": 15.879289491525423,
+      "sent": 20.338930983050847,
+      "loss": 0.21926626798831272
+     }
+    ],
+    "rtt": {
+     "voice": 10.779,
+     "gaming": 9.796,
+     "be": 14.325
+    },
+    "gbr_worst_ue": 1.0,
+    "be_frac": 0.7807337320116873,
+    "be_starve": 0.0,
+    "reward": 0.19518343300292185,
+    "gaming_thr": 11.57432406779661,
+    "gaming_loss": 0.020904787404837765
+   }
+  ],
+  "mean": {
+   "reward": 0.18673029136287922,
+   "gbr_worst_ue": 1.0,
+   "be_frac": 0.7469211654515169,
+   "be_starve": 0.0,
+   "gaming_thr": 11.789134969491526,
+   "gaming_loss": 0.019266961250821068
+  }
+ },
+ "light-load_bursty__d06|fixed": {
+  "cell": "light-load_bursty__d06",
+  "model": "light load, bursty",
+  "controller": "fixed",
+  "reps": [
+   {
+    "cell": "light-load_bursty__d06",
+    "controller": "fixed",
+    "rep": 0,
+    "decisions": [
+     {
+      "pipeline": "yellow|pq-vgb/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.8876521883360556,
+      "be_starve": 0.6309436819154293,
+      "gaming_loss": 0.0
+     },
+     {
+      "pipeline": "yellow|pq-vgb/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 1.0,
+      "be_starve": 1.0,
+      "gaming_loss": 0.0
+     },
+     {
+      "pipeline": "yellow|pq-vgb/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.9569063946955506,
+      "be_starve": 0.8123720675462895,
+      "gaming_loss": 0.0
+     },
+     {
+      "pipeline": "yellow|pq-vgb/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.9015822405114177,
+      "be_starve": 0.8003601837818699,
+      "gaming_loss": 0.0
+     },
+     {
+      "pipeline": "yellow|pq-vgb/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.27502492053137206,
+      "be_starve": 0.0,
+      "gaming_loss": 0.005067599471519842
+     },
+     {
+      "pipeline": "yellow|pq-vgb/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.05652287343324785,
+      "be_starve": 0.0021627255903989696,
+      "gaming_loss": 0.012848321291123956
+     },
+     {
+      "pipeline": "yellow|pq-vgb/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.4553280362369004,
+      "be_starve": 0.0,
+      "gaming_loss": 0.01037422693172245
+     },
+     {
+      "pipeline": "yellow|pq-vgb/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.5546443021900312,
+      "be_starve": 0.03132757613116408,
+      "gaming_loss": 0.003264525948278989
+     },
+     {
+      "pipeline": "yellow|pq-vgb/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.8648051249673181,
+      "be_starve": 0.5664353635775787,
+      "gaming_loss": 0.0
+     }
+    ],
+    "ues": [
+     {
+      "cls": "voice",
+      "thr": 0.10000099380221249,
+      "sent": 0.1,
+      "loss": 0.0
+     },
+     {
+      "cls": "gaming",
+      "thr": 12.492175186440678,
+      "sent": 12.521957966101695,
+      "loss": 0.0023784443089205354
+     },
+     {
+      "cls": "gaming",
+      "thr": 12.458226983050848,
+      "sent": 12.490994983050847,
+      "loss": 0.002623329850381273
+     },
+     {
+      "cls": "gaming",
+      "thr": 11.830705898305085,
+      "sent": 11.957890169491526,
+      "loss": 0.010636012656390581
+     },
+     {
+      "cls": "gaming",
+      "thr": 11.595984271186442,
+      "sent": 11.62368433898305,
+      "loss": 0.002383071235314893
+     },
+     {
+      "cls": "gaming",
+      "thr": 12.469126508474575,
+      "sent": 12.500158915254238,
+      "loss": 0.00248256098102817
+     },
+     {
+      "cls": "be",
+      "thr": 13.665089084745764,
+      "sent": 20.338930983050847,
+      "loss": 0.3281314000163841
+     }
+    ],
+    "rtt": {
+     "voice": 1.459,
+     "gaming": 2.46,
+     "be": 356.938
+    },
+    "gbr_worst_ue": 1.0,
+    "be_frac": 0.671868599983616,
+    "be_starve": 0.0,
+    "reward": 0.16796714999590412,
+    "gaming_thr": 12.169243769491525,
+    "gaming_loss": 0.00410068380640709
+   },
+   {
+    "cell": "light-load_bursty__d06",
+    "controller": "fixed",
+    "rep": 1,
+    "decisions": [
+     {
+      "pipeline": "yellow|pq-vgb/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 1.0,
+      "be_starve": 1.0,
+      "gaming_loss": 0.0
+     },
+     {
+      "pipeline": "yellow|pq-vgb/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.9514191021075863,
+      "be_starve": 0.9567272485187405,
+      "gaming_loss": 0.0
+     },
+     {
+      "pipeline": "yellow|pq-vgb/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.829118423116284,
+      "be_starve": 0.6898259673869346,
+      "gaming_loss": 0.0
+     },
+     {
+      "pipeline": "yellow|pq-vgb/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.9138629746740791,
+      "be_starve": 0.6133072019466335,
+      "gaming_loss": 0.0
+     },
+     {
+      "pipeline": "yellow|pq-vgb/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.5680015343149443,
+      "be_starve": 0.6255023637244771,
+      "gaming_loss": 0.0
+     },
+     {
+      "pipeline": "yellow|pq-vgb/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.8064242992343658,
+      "be_starve": 0.6073517785835422,
+      "gaming_loss": 0.0
+     },
+     {
+      "pipeline": "yellow|pq-vgb/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 1.0,
+      "be_starve": 1.0,
+      "gaming_loss": 0.0
+     },
+     {
+      "pipeline": "yellow|pq-vgb/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.8247045772440071,
+      "be_starve": 0.6146431166973962,
+      "gaming_loss": 0.0035301236349711686
+     },
+     {
+      "pipeline": "yellow|pq-vgb/fifo",
+      "gbr_window": 1.0,
+      "be_frac": 0.21788582276353027,
+      "be_starve": 0.0,
+      "gaming_loss": 0.03367949427308378
+     }
+    ],
+    "ues": [
+     {
+      "cls": "voice",
+      "thr": 0.10000127225498182,
+      "sent": 0.1,
+      "loss": 0.0
+     },
+     {
+      "cls": "gaming",
+      "thr": 11.893326101694916,
+      "sent": 11.95795959322034,
+      "loss": 0.005405060204591083
+     },
+     {
+      "cls": "gaming",
+      "thr": 11.66853206779661,
+      "sent": 11.776138847457627,
+      "loss": 0.009137696239395865
+     },
+     {
+      "cls": "gaming",
+      "thr": 11.648885152542373,
+      "sent": 11.776416542372882,
+      "loss": 0.010829388496206516
+     },
+     {
+      "cls": "gaming",
+      "thr": 11.400695322033899,
+      "sent": 11.630834983050846,
+      "loss": 0.01978702830470236
+     },
+     {
+      "cls": "gaming",
+      "thr": 11.799326372881357,
+      "sent": 11.95719593220339,
+      "loss": 0.013202891398380157
+     },
+     {
+      "cls": "be",
+      "thr": 15.324732745762711,
+      "sent": 20.338930983050847,
+      "loss": 0.24653204445536714
+     }
+    ],
+    "rtt": {
+     "voice": 1.519,
+     "gaming": 2.198,
+     "be": 161.537
+    },
+    "gbr_worst_ue": 1.0,
+    "be_frac": 0.7534679555446329,
+    "be_starve": 0.0,
+    "reward": 0.1883669888861581,
+    "gaming_thr": 11.682153003389832,
+    "gaming_loss": 0.011672412928655196
+   }
+  ],
+  "mean": {
+   "reward": 0.1781670694410311,
+   "gbr_worst_ue": 1.0,
+   "be_frac": 0.7126682777641244,
+   "be_starve": 0.0,
+   "gaming_thr": 11.92569838644068,
+   "gaming_loss": 0.007886548367531143
+  }
+ }
+}

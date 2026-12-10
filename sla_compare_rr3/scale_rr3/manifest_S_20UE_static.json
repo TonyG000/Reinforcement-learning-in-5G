@@ -1,0 +1,299 @@
+{
+  "label": "S_20UE",
+  "policy": "static",
+  "policy_def": "PCF never acts: best-effort reduction 1.0 (provisioned MBR)",
+  "model": null,
+  "mix": {
+    "voice": 4,
+    "gaming": 8,
+    "nongbr": 8
+  },
+  "tx_per_ue_mbps": {
+    "voice": 0.03,
+    "gaming": 3.0,
+    "nongbr": 5.0
+  },
+  "capacity_mbps": 53.43,
+  "rho": 1.2,
+  "gbr_share": 1.501983780411728,
+  "nominal_rho": 1.2,
+  "sweep": "S",
+  "value": 20,
+  "plan_section": "stress",
+  "point": {
+    "sweep": "S",
+    "value": 20,
+    "mix": [
+      4,
+      8,
+      8
+    ],
+    "tx": {
+      "voice": 0.03,
+      "gaming": 3.0,
+      "nongbr": 5.0
+    },
+    "capacity_mbps": 53.43333333333334,
+    "rho": 1.2,
+    "gbr_share": 1.501983780411728,
+    "label": "S_20UE",
+    "plan_section": "stress",
+    "duty": {
+      "voice": 1.0,
+      "gaming": 1.0,
+      "nongbr": 1.0
+    },
+    "bursty_gaming_flows": 0,
+    "on_rate": {},
+    "note": "system scale: per-UE rate shrinks with N so rho stays at the anchor; GBR flows are judged against min(tx, GBR)",
+    "aggregate_tx_mbps": 64.12,
+    "gbr_sum_mbps": 80.256,
+    "feasible": false,
+    "mbr_mbps": {
+      "voice": 0.128,
+      "gaming": 20.0,
+      "nongbr": 5.0
+    },
+    "heuristic_can_bind": true,
+    "baseline_mix": [
+      1,
+      2,
+      2
+    ],
+    "gbr_mbps": {
+      "voice": 0.064,
+      "gaming": 10.0,
+      "nongbr": 0.0
+    },
+    "tx_baseline_mbps": {
+      "voice": 0.12,
+      "gaming": 12.0,
+      "nongbr": 20.0
+    },
+    "pdb_ms": {
+      "voice": 100.0,
+      "gaming": 50.0
+    },
+    "fiveqi": {
+      "voice": 1,
+      "gaming": 3,
+      "nongbr": 9
+    },
+    "anchor_rho": 1.2,
+    "anchor_capacity_mbps": 53.433
+  },
+  "dur_s": 60,
+  "tail_s": 0,
+  "reps_good": 5,
+  "reps_attempted": 5,
+  "tc_verified": true,
+  "tunnels": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "qfi_map": {
+    "1": "default",
+    "2": "voice",
+    "3": "gaming",
+    "4": "nongbr"
+  },
+  "images": {
+    "mlflow": "fatemehshafieiardestani/my-fastapi-mlflow-app:latest",
+    "nwdaf-database": "mongo:latest",
+    "nwdaf-engine-bot-detection": "fatemehshafieiardestani/nwdaf-engine-bot-detection:latest",
+    "nwdaf-engine-congestion": "fatemehshafieiardestani/nwdaf-engine-congestion:latest",
+    "nwdaf-nbi-events": "fatemehshafieiardestani/oai-nwdaf-nbi-events:latest",
+    "nwdaf-sbi": "fatemehshafieiardestani/oai-nwdaf-sbi:upf_qos_1",
+    "oai-nwdaf-nbi-gateway": "kong:latest",
+    "open5gs-amf": "ghcr.io/niloysh/open5gs:v2.7.0",
+    "open5gs-ausf": "ghcr.io/niloysh/open5gs:v2.7.0",
+    "open5gs-bsf": "ghcr.io/niloysh/open5gs:v2.7.0",
+    "open5gs-nrf": "ghcr.io/niloysh/open5gs:v2.7.0",
+    "open5gs-nssf": "ghcr.io/niloysh/open5gs:v2.7.0",
+    "open5gs-pcf": "ghcr.io/alyelaswad/open5gs:pcf_policy_rl_v15",
+    "open5gs-scp": "ghcr.io/niloysh/open5gs:v2.7.0",
+    "open5gs-smf2": "ghcr.io/alyelaswad/open5gs:pcf_policy_rl_v14",
+    "open5gs-udm": "ghcr.io/niloysh/open5gs:v2.7.0",
+    "open5gs-udr": "ghcr.io/niloysh/open5gs:v2.7.0",
+    "open5gs-upf2": "ghcr.io/alyelaswad/open5gs:pcf_policy_rl_v14",
+    "postgresql": "postgres:13",
+    "rl-policy-server": "ghcr.io/alyelaswad/rl-policy-server:v2",
+    "ueransim-gnb": "ghcr.io/niloysh/ueransim:v3.2.6",
+    "ueransim-ue1": "ghcr.io/fatemeshafiee/ueransim:v3.2.6",
+    "upf-subscriber": "fatemehshafieiardestani/test_upf:qos_flow_3"
+  },
+  "git_rev": "7503f81",
+  "pdb_ms": {
+    "voice": 100.0,
+    "gaming": 50.0
+  },
+  "gbr_mbps": {
+    "voice": 0.064,
+    "gaming": 10.0
+  },
+  "be_mbr_mbps": 5.0,
+  "queue": {
+    "design": "rr3",
+    "weights": {
+      "voice": 1.0,
+      "gaming": 1.0,
+      "be": 1.0
+    },
+    "limits_total_pkts": {
+      "voice": 128,
+      "gaming": 128,
+      "be": 1500
+    },
+    "flows": {
+      "voice": 4,
+      "gaming": 8,
+      "be": 8
+    }
+  },
+  "tx_per_ue_list_mbps": {
+    "voice": [
+      0.03,
+      0.03,
+      0.03,
+      0.03
+    ],
+    "gaming": [
+      3.0,
+      3.0,
+      3.0,
+      3.0,
+      3.0,
+      3.0,
+      3.0,
+      3.0
+    ],
+    "nongbr": [
+      5.0,
+      5.0,
+      5.0,
+      5.0,
+      5.0,
+      5.0,
+      5.0,
+      5.0
+    ]
+  },
+  "heuristic_can_bind": true,
+  "nwdaf_inputs": {
+    "cong_mean": {
+      "mean": 2.9,
+      "std": 0.8944271909999159,
+      "ci95": 1.1103999999999998,
+      "n": 5
+    },
+    "conf_mean": {
+      "mean": 99.6,
+      "std": 0.8944271909999159,
+      "ci95": 1.1103999999999998,
+      "n": 5
+    },
+    "frac_conf_gt40": {
+      "mean": 1.0,
+      "std": 0.0,
+      "ci95": 0.0,
+      "n": 5
+    },
+    "per_rep": [
+      {
+        "cong": {
+          "mean": 3.5,
+          "std": 0.5477225575051661,
+          "ci95": 0.574893077015196,
+          "n": 6
+        },
+        "conf": {
+          "mean": 98.0,
+          "std": 2.1908902300206643,
+          "ci95": 2.299572308060784,
+          "n": 6
+        },
+        "frac_conf_gt40": 1.0
+      },
+      {
+        "cong": {
+          "mean": 2.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 3
+        },
+        "conf": {
+          "mean": 100.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 3
+        },
+        "frac_conf_gt40": 1.0
+      },
+      {
+        "cong": {
+          "mean": 3.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 2
+        },
+        "conf": {
+          "mean": 100.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 2
+        },
+        "frac_conf_gt40": 1.0
+      },
+      {
+        "cong": {
+          "mean": 2.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 3
+        },
+        "conf": {
+          "mean": 100.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 3
+        },
+        "frac_conf_gt40": 1.0
+      },
+      {
+        "cong": {
+          "mean": 4.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 3
+        },
+        "conf": {
+          "mean": 100.0,
+          "std": 0.0,
+          "ci95": 0.0,
+          "n": 3
+        },
+        "frac_conf_gt40": 1.0
+      }
+    ]
+  },
+  "margin": "delivered / min(transmission rate, target) (plan \u00a73.3); *_old = delivered / target",
+  "timestamp_utc": "2026-09-17T13:25:42Z"
+}

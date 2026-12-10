@@ -1,0 +1,3325 @@
+{
+ "criteria": {
+  "W": {
+   "size": 294,
+   "prevalence_TA": 0.9266666666666666,
+   "members": [
+    [
+     "ta",
+     "ta001"
+    ],
+    [
+     "ta",
+     "ta002"
+    ],
+    [
+     "ta",
+     "ta003"
+    ],
+    [
+     "ta",
+     "ta004"
+    ],
+    [
+     "ta",
+     "ta005"
+    ],
+    [
+     "ta",
+     "ta006"
+    ],
+    [
+     "ta",
+     "ta007"
+    ],
+    [
+     "ta",
+     "ta008"
+    ],
+    [
+     "ta",
+     "ta009"
+    ],
+    [
+     "ta",
+     "ta010"
+    ],
+    [
+     "ta",
+     "ta011"
+    ],
+    [
+     "ta",
+     "ta013"
+    ],
+    [
+     "ta",
+     "ta014"
+    ],
+    [
+     "ta",
+     "ta015"
+    ],
+    [
+     "ta",
+     "ta016"
+    ],
+    [
+     "ta",
+     "ta017"
+    ],
+    [
+     "ta",
+     "ta018"
+    ],
+    [
+     "ta",
+     "ta019"
+    ],
+    [
+     "ta",
+     "ta020"
+    ],
+    [
+     "ta",
+     "ta022"
+    ],
+    [
+     "ta",
+     "ta023"
+    ],
+    [
+     "ta",
+     "ta024"
+    ],
+    [
+     "ta",
+     "ta025"
+    ],
+    [
+     "ta",
+     "ta027"
+    ],
+    [
+     "ta",
+     "ta028"
+    ],
+    [
+     "ta",
+     "ta029"
+    ],
+    [
+     "ta",
+     "ta030"
+    ],
+    [
+     "ta",
+     "ta031"
+    ],
+    [
+     "ta",
+     "ta032"
+    ],
+    [
+     "ta",
+     "ta033"
+    ],
+    [
+     "ta",
+     "ta034"
+    ],
+    [
+     "ta",
+     "ta035"
+    ],
+    [
+     "ta",
+     "ta036"
+    ],
+    [
+     "ta",
+     "ta037"
+    ],
+    [
+     "ta",
+     "ta038"
+    ],
+    [
+     "ta",
+     "ta039"
+    ],
+    [
+     "ta",
+     "ta040"
+    ],
+    [
+     "ta",
+     "ta041"
+    ],
+    [
+     "ta",
+     "ta042"
+    ],
+    [
+     "ta",
+     "ta043"
+    ],
+    [
+     "ta",
+     "ta044"
+    ],
+    [
+     "ta",
+     "ta045"
+    ],
+    [
+     "ta",
+     "ta046"
+    ],
+    [
+     "ta",
+     "ta047"
+    ],
+    [
+     "ta",
+     "ta048"
+    ],
+    [
+     "ta",
+     "ta049"
+    ],
+    [
+     "ta",
+     "ta050"
+    ],
+    [
+     "ta",
+     "ta051"
+    ],
+    [
+     "ta",
+     "ta052"
+    ],
+    [
+     "ta",
+     "ta053"
+    ],
+    [
+     "ta",
+     "ta054"
+    ],
+    [
+     "ta",
+     "ta055"
+    ],
+    [
+     "ta",
+     "ta056"
+    ],
+    [
+     "ta",
+     "ta057"
+    ],
+    [
+     "ta",
+     "ta058"
+    ],
+    [
+     "ta",
+     "ta059"
+    ],
+    [
+     "ta",
+     "ta061"
+    ],
+    [
+     "ta",
+     "ta062"
+    ],
+    [
+     "ta",
+     "ta063"
+    ],
+    [
+     "ta",
+     "ta064"
+    ],
+    [
+     "ta",
+     "ta065"
+    ],
+    [
+     "ta",
+     "ta066"
+    ],
+    [
+     "ta",
+     "ta067"
+    ],
+    [
+     "ta",
+     "ta068"
+    ],
+    [
+     "ta",
+     "ta069"
+    ],
+    [
+     "ta",
+     "ta070"
+    ],
+    [
+     "ta",
+     "ta071"
+    ],
+    [
+     "ta",
+     "ta072"
+    ],
+    [
+     "ta",
+     "ta073"
+    ],
+    [
+     "ta",
+     "ta074"
+    ],
+    [
+     "ta",
+     "ta075"
+    ],
+    [
+     "ta",
+     "ta076"
+    ],
+    [
+     "ta",
+     "ta077"
+    ],
+    [
+     "ta",
+     "ta078"
+    ],
+    [
+     "ta",
+     "ta079"
+    ],
+    [
+     "ta",
+     "ta080"
+    ],
+    [
+     "ta",
+     "ta081"
+    ],
+    [
+     "ta",
+     "ta082"
+    ],
+    [
+     "ta",
+     "ta083"
+    ],
+    [
+     "ta",
+     "ta084"
+    ],
+    [
+     "ta",
+     "ta085"
+    ],
+    [
+     "ta",
+     "ta086"
+    ],
+    [
+     "ta",
+     "ta088"
+    ],
+    [
+     "ta",
+     "ta089"
+    ],
+    [
+     "ta",
+     "ta090"
+    ],
+    [
+     "ta",
+     "ta091"
+    ],
+    [
+     "ta",
+     "ta092"
+    ],
+    [
+     "ta",
+     "ta093"
+    ],
+    [
+     "ta",
+     "ta094"
+    ],
+    [
+     "ta",
+     "ta095"
+    ],
+    [
+     "ta",
+     "ta096"
+    ],
+    [
+     "ta",
+     "ta097"
+    ],
+    [
+     "ta",
+     "ta098"
+    ],
+    [
+     "ta",
+     "ta099"
+    ],
+    [
+     "ta",
+     "ta100"
+    ],
+    [
+     "ta",
+     "ta101"
+    ],
+    [
+     "ta",
+     "ta102"
+    ],
+    [
+     "ta",
+     "ta104"
+    ],
+    [
+     "ta",
+     "ta105"
+    ],
+    [
+     "ta",
+     "ta106"
+    ],
+    [
+     "ta",
+     "ta107"
+    ],
+    [
+     "ta",
+     "ta108"
+    ],
+    [
+     "ta",
+     "ta109"
+    ],
+    [
+     "ta",
+     "ta110"
+    ],
+    [
+     "ta",
+     "ta111"
+    ],
+    [
+     "ta",
+     "ta112"
+    ],
+    [
+     "ta",
+     "ta114"
+    ],
+    [
+     "ta",
+     "ta115"
+    ],
+    [
+     "ta",
+     "ta116"
+    ],
+    [
+     "ta",
+     "ta117"
+    ],
+    [
+     "ta",
+     "ta118"
+    ],
+    [
+     "ta",
+     "ta119"
+    ],
+    [
+     "ta",
+     "ta120"
+    ],
+    [
+     "ta",
+     "ta121"
+    ],
+    [
+     "ta",
+     "ta122"
+    ],
+    [
+     "ta",
+     "ta123"
+    ],
+    [
+     "ta",
+     "ta124"
+    ],
+    [
+     "ta",
+     "ta125"
+    ],
+    [
+     "ta",
+     "ta126"
+    ],
+    [
+     "ta",
+     "ta127"
+    ],
+    [
+     "ta",
+     "ta128"
+    ],
+    [
+     "ta",
+     "ta129"
+    ],
+    [
+     "ta",
+     "ta130"
+    ],
+    [
+     "ta",
+     "ta131"
+    ],
+    [
+     "ta",
+     "ta132"
+    ],
+    [
+     "ta",
+     "ta133"
+    ],
+    [
+     "ta",
+     "ta134"
+    ],
+    [
+     "ta",
+     "ta135"
+    ],
+    [
+     "ta",
+     "ta136"
+    ],
+    [
+     "ta",
+     "ta137"
+    ],
+    [
+     "ta",
+     "ta138"
+    ],
+    [
+     "ta",
+     "ta140"
+    ],
+    [
+     "ta",
+     "ta141"
+    ],
+    [
+     "ta",
+     "ta142"
+    ],
+    [
+     "ta",
+     "ta143"
+    ],
+    [
+     "ta",
+     "ta144"
+    ],
+    [
+     "ta",
+     "ta146"
+    ],
+    [
+     "ta",
+     "ta147"
+    ],
+    [
+     "ta",
+     "ta148"
+    ],
+    [
+     "tw",
+     "tw000"
+    ],
+    [
+     "tw",
+     "tw001"
+    ],
+    [
+     "tw",
+     "tw002"
+    ],
+    [
+     "tw",
+     "tw003"
+    ],
+    [
+     "tw",
+     "tw004"
+    ],
+    [
+     "tw",
+     "tw005"
+    ],
+    [
+     "tw",
+     "tw006"
+    ],
+    [
+     "tw",
+     "tw007"
+    ],
+    [
+     "tw",
+     "tw008"
+    ],
+    [
+     "tw",
+     "tw009"
+    ],
+    [
+     "tw",
+     "tw010"
+    ],
+    [
+     "tw",
+     "tw011"
+    ],
+    [
+     "tw",
+     "tw012"
+    ],
+    [
+     "tw",
+     "tw013"
+    ],
+    [
+     "tw",
+     "tw014"
+    ],
+    [
+     "tw",
+     "tw015"
+    ],
+    [
+     "tw",
+     "tw016"
+    ],
+    [
+     "tw",
+     "tw017"
+    ],
+    [
+     "tw",
+     "tw018"
+    ],
+    [
+     "tw",
+     "tw019"
+    ],
+    [
+     "tw",
+     "tw020"
+    ],
+    [
+     "tw",
+     "tw021"
+    ],
+    [
+     "tw",
+     "tw022"
+    ],
+    [
+     "tw",
+     "tw023"
+    ],
+    [
+     "tw",
+     "tw024"
+    ],
+    [
+     "tw",
+     "tw025"
+    ],
+    [
+     "tw",
+     "tw026"
+    ],
+    [
+     "tw",
+     "tw027"
+    ],
+    [
+     "tw",
+     "tw028"
+    ],
+    [
+     "tw",
+     "tw029"
+    ],
+    [
+     "tw",
+     "tw030"
+    ],
+    [
+     "tw",
+     "tw031"
+    ],
+    [
+     "tw",
+     "tw032"
+    ],
+    [
+     "tw",
+     "tw033"
+    ],
+    [
+     "tw",
+     "tw034"
+    ],
+    [
+     "tw",
+     "tw035"
+    ],
+    [
+     "tw",
+     "tw036"
+    ],
+    [
+     "tw",
+     "tw037"
+    ],
+    [
+     "tw",
+     "tw038"
+    ],
+    [
+     "tw",
+     "tw039"
+    ],
+    [
+     "tw",
+     "tw040"
+    ],
+    [
+     "tw",
+     "tw041"
+    ],
+    [
+     "tw",
+     "tw042"
+    ],
+    [
+     "tw",
+     "tw043"
+    ],
+    [
+     "tw",
+     "tw044"
+    ],
+    [
+     "tw",
+     "tw045"
+    ],
+    [
+     "tw",
+     "tw046"
+    ],
+    [
+     "tw",
+     "tw047"
+    ],
+    [
+     "tw",
+     "tw048"
+    ],
+    [
+     "tw",
+     "tw049"
+    ],
+    [
+     "tw",
+     "tw050"
+    ],
+    [
+     "tw",
+     "tw051"
+    ],
+    [
+     "tw",
+     "tw052"
+    ],
+    [
+     "tw",
+     "tw053"
+    ],
+    [
+     "tw",
+     "tw054"
+    ],
+    [
+     "tw",
+     "tw055"
+    ],
+    [
+     "tw",
+     "tw056"
+    ],
+    [
+     "tw",
+     "tw057"
+    ],
+    [
+     "tw",
+     "tw058"
+    ],
+    [
+     "tw",
+     "tw059"
+    ],
+    [
+     "tw",
+     "tw060"
+    ],
+    [
+     "tw",
+     "tw061"
+    ],
+    [
+     "tw",
+     "tw062"
+    ],
+    [
+     "tw",
+     "tw063"
+    ],
+    [
+     "tw",
+     "tw064"
+    ],
+    [
+     "tw",
+     "tw065"
+    ],
+    [
+     "tw",
+     "tw066"
+    ],
+    [
+     "tw",
+     "tw067"
+    ],
+    [
+     "tw",
+     "tw068"
+    ],
+    [
+     "tw",
+     "tw069"
+    ],
+    [
+     "tw",
+     "tw070"
+    ],
+    [
+     "tw",
+     "tw071"
+    ],
+    [
+     "tw",
+     "tw072"
+    ],
+    [
+     "tw",
+     "tw073"
+    ],
+    [
+     "tw",
+     "tw074"
+    ],
+    [
+     "tw",
+     "tw075"
+    ],
+    [
+     "tw",
+     "tw076"
+    ],
+    [
+     "tw",
+     "tw078"
+    ],
+    [
+     "tw",
+     "tw079"
+    ],
+    [
+     "tw",
+     "tw080"
+    ],
+    [
+     "tw",
+     "tw081"
+    ],
+    [
+     "tw",
+     "tw082"
+    ],
+    [
+     "tw",
+     "tw083"
+    ],
+    [
+     "tw",
+     "tw084"
+    ],
+    [
+     "tw",
+     "tw085"
+    ],
+    [
+     "tw",
+     "tw086"
+    ],
+    [
+     "tw",
+     "tw087"
+    ],
+    [
+     "tw",
+     "tw088"
+    ],
+    [
+     "tw",
+     "tw089"
+    ],
+    [
+     "tw",
+     "tw090"
+    ],
+    [
+     "tw",
+     "tw091"
+    ],
+    [
+     "tw",
+     "tw092"
+    ],
+    [
+     "tw",
+     "tw093"
+    ],
+    [
+     "tw",
+     "tw094"
+    ],
+    [
+     "tw",
+     "tw095"
+    ],
+    [
+     "tw",
+     "tw096"
+    ],
+    [
+     "tw",
+     "tw097"
+    ],
+    [
+     "tw",
+     "tw099"
+    ],
+    [
+     "tb",
+     "tb000"
+    ],
+    [
+     "tb",
+     "tb001"
+    ],
+    [
+     "tb",
+     "tb002"
+    ],
+    [
+     "tb",
+     "tb003"
+    ],
+    [
+     "tb",
+     "tb004"
+    ],
+    [
+     "tb",
+     "tb005"
+    ],
+    [
+     "tb",
+     "tb006"
+    ],
+    [
+     "tb",
+     "tb007"
+    ],
+    [
+     "tb",
+     "tb008"
+    ],
+    [
+     "tb",
+     "tb009"
+    ],
+    [
+     "tb",
+     "tb010"
+    ],
+    [
+     "tb",
+     "tb011"
+    ],
+    [
+     "tb",
+     "tb012"
+    ],
+    [
+     "tb",
+     "tb013"
+    ],
+    [
+     "tb",
+     "tb014"
+    ],
+    [
+     "tb",
+     "tb015"
+    ],
+    [
+     "tb",
+     "tb016"
+    ],
+    [
+     "tb",
+     "tb017"
+    ],
+    [
+     "tb",
+     "tb018"
+    ],
+    [
+     "tb",
+     "tb019"
+    ],
+    [
+     "tb",
+     "tb020"
+    ],
+    [
+     "tb",
+     "tb021"
+    ],
+    [
+     "tb",
+     "tb022"
+    ],
+    [
+     "tb",
+     "tb023"
+    ],
+    [
+     "tb",
+     "tb024"
+    ],
+    [
+     "tb",
+     "tb025"
+    ],
+    [
+     "tb",
+     "tb026"
+    ],
+    [
+     "tb",
+     "tb027"
+    ],
+    [
+     "tb",
+     "tb028"
+    ],
+    [
+     "tb",
+     "tb029"
+    ],
+    [
+     "tb",
+     "tb030"
+    ],
+    [
+     "tb",
+     "tb031"
+    ],
+    [
+     "tb",
+     "tb033"
+    ],
+    [
+     "tb",
+     "tb034"
+    ],
+    [
+     "tb",
+     "tb035"
+    ],
+    [
+     "tb",
+     "tb036"
+    ],
+    [
+     "tb",
+     "tb037"
+    ],
+    [
+     "tb",
+     "tb038"
+    ],
+    [
+     "tb",
+     "tb039"
+    ],
+    [
+     "tb",
+     "tb040"
+    ],
+    [
+     "tb",
+     "tb041"
+    ],
+    [
+     "tb",
+     "tb042"
+    ],
+    [
+     "tb",
+     "tb043"
+    ],
+    [
+     "tb",
+     "tb044"
+    ],
+    [
+     "tb",
+     "tb045"
+    ],
+    [
+     "tb",
+     "tb047"
+    ],
+    [
+     "tb",
+     "tb048"
+    ],
+    [
+     "tb",
+     "tb049"
+    ],
+    [
+     "tb",
+     "tb050"
+    ],
+    [
+     "tb",
+     "tb051"
+    ],
+    [
+     "tb",
+     "tb052"
+    ],
+    [
+     "tb",
+     "tb053"
+    ],
+    [
+     "tb",
+     "tb054"
+    ],
+    [
+     "tb",
+     "tb055"
+    ],
+    [
+     "tb",
+     "tb057"
+    ],
+    [
+     "tb",
+     "tb058"
+    ],
+    [
+     "tb",
+     "tb059"
+    ]
+   ]
+  },
+  "hardness_ta": {
+   "H1": 4.449585185185184,
+   "H2": 9.653373173246507,
+   "H3": 3.3693846913580248,
+   "H4": 2,
+   "H4_structures": {
+    "SP|tail|none|1pc": 0.12345679012345678,
+    "WFQ-pdb|late|none|1pf": 0.1728395061728395,
+    "SP|tail|none|1pf": 0.09876543209876543,
+    "WFQ-gbr|tail|flow|1pf": 0.012345679012345678,
+    "WFQ-pdb|late|class|1pf": 0.08641975308641975,
+    "SP|late|none|1pf": 0.024691358024691357,
+    "WFQ-pdb|late|flow|1pc": 0.012345679012345678,
+    "WFQ-gbr|late|class|4pc.RR-flow": 0.024691358024691357,
+    "WFQ-gbr|late|none|1pc": 0.07407407407407407,
+    "WFQ-pdb|late|class|1pc": 0.012345679012345678,
+    "SP|late|flow|1pc": 0.024691358024691357,
+    "SP|late|none|1pc": 0.09876543209876543,
+    "WFQ-gbr|tail|none|1pf": 0.012345679012345678,
+    "WFQ-gbr|late|none|1pf": 0.07407407407407407,
+    "WFQ-prio|late|none|1pf": 0.012345679012345678,
+    "WFQ-gbr|late|class|1pc": 0.012345679012345678,
+    "WFQ-gbr|late|none|4pc.RR-flow": 0.012345679012345678,
+    "WFQ-gbr|late|class|1pf": 0.037037037037037035,
+    "SP|tail|flow|1pc": 0.012345679012345678,
+    "SP|tail|flow|1pf": 0.037037037037037035,
+    "WFQ-gbr|late|flow|1pf": 0.012345679012345678,
+    "SP|late|flow|1pf": 0.012345679012345678
+   },
+   "n_hard": 81,
+   "H1_pass": true,
+   "H2_pass": true,
+   "H3_pass": true,
+   "H4_pass": false,
+   "HARD": false
+  },
+  "hardness_tw": {
+   "H1": 3.23551028755408,
+   "H2": 15.016420799999999,
+   "H3": 2.3728462875540797,
+   "H4": 4,
+   "H4_structures": {
+    "WFQ-gbr|late|class|4pc.RR-flow": 0.08,
+    "WFQ-pdb|late|class|1pf": 0.04,
+    "WFQ-gbr|late|class|1pf": 0.12,
+    "WFQ-pdb|late|none|1pf": 0.04,
+    "WFQ-pdb|late|class|1pc": 0.04,
+    "SP|tail|none|1pf": 0.16,
+    "WFQ-pdb|late|class|4pc.RR-flow": 0.06,
+    "WFQ-gbr|late|none|1pf": 0.12,
+    "WFQ-gbr|tail|none|1pf": 0.06,
+    "WFQ-pdb|late|flow|4pc.RR-flow": 0.04,
+    "WFQ-gbr|late|flow|4pc.RR-flow": 0.02,
+    "WFQ-pdb|late|none|4pc.RR-flow": 0.02,
+    "SP|late|flow|1pf": 0.02,
+    "SP|tail|none|1pc": 0.04,
+    "SP|late|none|1pc": 0.1,
+    "WFQ-gbr|late|class|1pc": 0.02,
+    "SP|late|none|4pc.JSQB-pkt": 0.02
+   },
+   "n_hard": 50,
+   "H1_pass": true,
+   "H2_pass": true,
+   "H3_pass": true,
+   "H4_pass": true,
+   "HARD": true
+  },
+  "hardness_tb": {
+   "H1": 5.143996774193548,
+   "H2": 18.87045612903226,
+   "H3": 5.735627741935484,
+   "H4": 1,
+   "H4_structures": {
+    "SP|late|none|1pf": 0.4838709677419355,
+    "WFQ-gbr|late|none|1pf": 0.0967741935483871,
+    "WFQ-pdb|late|none|1pf": 0.03225806451612903,
+    "SP|late|flow|1pf": 0.03225806451612903,
+    "SP|tail|none|1pf": 0.0967741935483871,
+    "SP|late|class|4pc.JSQB-pkt": 0.03225806451612903,
+    "SP|tail|none|1pc": 0.0967741935483871,
+    "WFQ-gbr|late|none|4pc.RR-flow": 0.03225806451612903,
+    "SP|late|none|4pc.JSQP-pkt": 0.03225806451612903,
+    "SP|late|none|1pc": 0.06451612903225806
+   },
+   "n_hard": 31,
+   "H1_pass": true,
+   "H2_pass": true,
+   "H3_pass": true,
+   "H4_pass": false,
+   "HARD": false
+  },
+  "W1": {
+   "best_nonlearned": "PCF-reach generous, drop-late (best of set on training)",
+   "best_learned": "route 4 direct method (DM) (eps 0.05, N 10k)",
+   "nl_gap": 3.3693846913580248,
+   "ln_gap": 1.4538908980599645,
+   "diff": 1.91549379329806,
+   "ci": [
+    1.4283404142328042,
+    2.42815959521164
+   ],
+   "passed": false,
+   "hard_set": false
+  },
+  "W1W": {
+   "n": 294,
+   "nl_gap": 1.8103729064192857,
+   "ln_gap": 0.9575267162243798,
+   "diff": 0.8528461901949057,
+   "ci": [
+    0.6140538076919188,
+    1.0934086057712644
+   ],
+   "passed": true
+  },
+  "HG": {
+   "knn": {
+    "W_uniform": 2.599815853464803,
+    "W_curr": 1.4643236753485944,
+    "TA_hard_uniform": 5.828534382267766,
+    "TA_hard_curr": 2.7178158743931613,
+    "passed": true
+   },
+   "rf_cls": {
+    "W_uniform": 3.996047879761385,
+    "W_curr": 1.9011238756797517,
+    "TA_hard_uniform": 11.864040662899804,
+    "TA_hard_curr": 3.8082308382084453,
+    "passed": true
+   },
+   "hgb_cls": {
+    "W_uniform": 5.3902847370316564,
+    "W_curr": 5.11853529809863,
+    "TA_hard_uniform": 13.018069676250764,
+    "TA_hard_curr": 6.203833597333071,
+    "passed": true
+   },
+   "hgb_reg": {
+    "W_uniform": 1.7152246535892437,
+    "W_curr": 1.3738339011804928,
+    "TA_hard_uniform": 4.095755400108084,
+    "TA_hard_curr": 2.206464770981636,
+    "passed": true
+   },
+   "mlp_reg": {
+    "W_uniform": 2.969925429572247,
+    "W_curr": 1.7766917865349996,
+    "TA_hard_uniform": 6.188056240476011,
+    "TA_hard_curr": 2.725353488888889,
+    "passed": true
+   },
+   "ppo": {
+    "W_uniform": 2.9873525355436974,
+    "W_curr": 1.0234381055804138,
+    "TA_hard_uniform": 7.000797954257828,
+    "TA_hard_curr": 1.5893037863565938,
+    "passed": true
+   }
+  },
+  "W2": {
+   "policy": "route 4 direct method (DM) (eps 0.05, N 10k)",
+   "policy_hard_gap": 1.4538908980599645,
+   "trees": {
+    "3": {
+     "hard_gap": 5.188996135802468,
+     "leaves": 8,
+     "n_distinct_setups": 12
+    },
+    "4": {
+     "hard_gap": 13.179100743209878,
+     "leaves": 16,
+     "n_distinct_setups": 12
+    },
+    "5": {
+     "hard_gap": 10.303393328395062,
+     "leaves": 32,
+     "n_distinct_setups": 12
+    }
+   },
+   "passed": false
+  },
+  "surrogate_tw": {
+   "spearman": 0.5161617468754113,
+   "n": 100,
+   "mean_pred": 14.751545528278092,
+   "mean_actual": 18.4824916
+  }
+ },
+ "rows": {
+  "ta": {
+   "best single safe setup": {
+    "regimes": {
+     "light": -0.011847898967636387,
+     "near capacity": 2.31612243902439,
+     "overload": 6.6363845,
+     "hard": 4.449585185185184,
+     "all": 2.3973259664748876
+    },
+    "n": {
+     "light": 69,
+     "near capacity": 41,
+     "overload": 40,
+     "hard": 81,
+     "all": 150
+    },
+    "hard_ci": [
+     3.376610858024691,
+     5.658269413580246
+    ],
+    "gaming_gap_hard": 4.628390123456789,
+    "viol_hard": 0.0,
+    "starved_hard": 1.0,
+    "unkept": 0.3466666666666667
+   },
+   "strict priority": {
+    "regimes": {
+     "light": 0.0,
+     "near capacity": 9.598027397436198,
+     "overload": 78.82227900000001,
+     "hard": 43.782843003640544,
+     "all": 23.642735221965896
+    },
+    "n": {
+     "light": 69,
+     "near capacity": 41,
+     "overload": 40,
+     "hard": 81,
+     "all": 150
+    },
+    "hard_ci": [
+     35.69260165595113,
+     51.80848450160497
+    ],
+    "gaming_gap_hard": 33.99583382716049,
+    "viol_hard": 0.0,
+    "starved_hard": 55.0,
+    "unkept": 0.0
+   },
+   "shared queue": {
+    "regimes": {
+     "light": 25.020783188405797,
+     "near capacity": 165.3710187563212,
+     "overload": 188.3429105,
+     "hard": 176.7151628272737,
+     "all": 106.93574819339446
+    },
+    "n": {
+     "light": 69,
+     "near capacity": 41,
+     "overload": 40,
+     "hard": 81,
+     "all": 150
+    },
+    "hard_ci": [
+     167.39464199378284,
+     184.81195534167685
+    ],
+    "gaming_gap_hard": 81.0767575308642,
+    "viol_hard": 80.0,
+    "starved_hard": 2.0,
+    "unkept": 0.0
+   },
+   "R0 (run 1 rule)": {
+    "regimes": {
+     "light": 1.058191811177291,
+     "near capacity": 0.7285972447065131,
+     "overload": 25.430187500000006,
+     "hard": 12.926913420160089,
+     "all": 7.4673014800279995
+    },
+    "n": {
+     "light": 69,
+     "near capacity": 41,
+     "overload": 40,
+     "hard": 81,
+     "all": 150
+    },
+    "hard_ci": [
+     6.709209045787546,
+     20.121886562542397
+    ],
+    "gaming_gap_hard": 0.09425950617283958,
+    "viol_hard": 10.0,
+    "starved_hard": 22.0,
+    "unkept": 0.0
+   },
+   "R1 (theta 0.91)": {
+    "regimes": {
+     "light": 0.0,
+     "near capacity": 4.003532275484978,
+     "overload": 27.480497500000002,
+     "hard": 15.597095349319556,
+     "all": 8.422431488632558
+    },
+    "n": {
+     "light": 69,
+     "near capacity": 41,
+     "overload": 40,
+     "hard": 81,
+     "all": 150
+    },
+    "hard_ci": [
+     8.90741776534237,
+     23.16940770987654
+    ],
+    "gaming_gap_hard": 1.3667281481481481,
+    "viol_hard": 11.0,
+    "starved_hard": 27.0,
+    "unkept": 0.0
+   },
+   "R2 (strict priority + class policer)": {
+    "regimes": {
+     "light": 9.744287753206278,
+     "near capacity": 10.47420017153578,
+     "overload": 8.812025499999999,
+     "hard": 9.653373173246507,
+     "all": 9.695193880028
+    },
+    "n": {
+     "light": 69,
+     "near capacity": 41,
+     "overload": 40,
+     "hard": 81,
+     "all": 150
+    },
+    "hard_ci": [
+     8.199669576244744,
+     11.118046461945461
+    ],
+    "gaming_gap_hard": 5.871267407407407,
+    "viol_hard": 0.0,
+    "starved_hard": 20.0,
+    "unkept": 0.0
+   },
+   "R3 (theta 0.95, class policer)": {
+    "regimes": {
+     "light": 9.744287753206278,
+     "near capacity": 10.47420017153578,
+     "overload": 28.16464,
+     "hard": 19.210219839913172,
+     "all": 14.855891080028002
+    },
+    "n": {
+     "light": 69,
+     "near capacity": 41,
+     "overload": 40,
+     "hard": 81,
+     "all": 150
+    },
+    "hard_ci": [
+     12.91176149382716,
+     26.20427124155474
+    ],
+    "gaming_gap_hard": 6.412795555555556,
+    "viol_hard": 10.0,
+    "starved_hard": 20.0,
+    "unkept": 0.0
+   },
+   "R4 (a 0.91, b 0.0)": {
+    "regimes": {
+     "light": 0.050898767699030276,
+     "near capacity": 3.357860519967837,
+     "overload": 25.3077315,
+     "hard": 14.197302979242977,
+     "all": 7.689957041932764
+    },
+    "n": {
+     "light": 69,
+     "near capacity": 41,
+     "overload": 40,
+     "hard": 81,
+     "all": 150
+    },
+    "hard_ci": [
+     7.288699760141093,
+     21.85405766666665
+    ],
+    "gaming_gap_hard": 0.17235135802469145,
+    "viol_hard": 11.0,
+    "starved_hard": 21.0,
+    "unkept": 0.0
+   },
+   "PCF-reach strict, drop-when-full (best of set on training)": {
+    "regimes": {
+     "light": 1.058191811177291,
+     "near capacity": 3.6639548056821227,
+     "overload": 47.748461500000005,
+     "hard": 25.43408156830823,
+     "all": 14.221172280028002
+    },
+    "n": {
+     "light": 69,
+     "near capacity": 41,
+     "overload": 40,
+     "hard": 81,
+     "all": 150
+    },
+    "hard_ci": [
+     18.49258422873423,
+     33.15855846513362
+    ],
+    "gaming_gap_hard": 20.007985679012346,
+    "viol_hard": 0.0,
+    "starved_hard": 33.0,
+    "unkept": 0.0
+   },
+   "PCF-reach strict, drop-late (best of set on training)": {
+    "regimes": {
+     "light": 1.058191811177291,
+     "near capacity": 0.7285972447065131,
+     "overload": 7.0384590000000005,
+     "hard": 3.844578358431692,
+     "all": 2.5628405466946673
+    },
+    "n": {
+     "light": 69,
+     "near capacity": 41,
+     "overload": 40,
+     "hard": 81,
+     "all": 150
+    },
+    "hard_ci": [
+     2.7966535991724326,
+     5.0227996013431015
+    ],
+    "gaming_gap_hard": -1.2001644444444446,
+    "viol_hard": 0.0,
+    "starved_hard": 32.0,
+    "unkept": 0.0
+   },
+   "PCF-reach generous, drop-when-full (best of set on training)": {
+    "regimes": {
+     "light": 1.058191811177291,
+     "near capacity": 3.6639548056821227,
+     "overload": 47.748461500000005,
+     "hard": 25.43408156830823,
+     "all": 14.221172280028002
+    },
+    "n": {
+     "light": 69,
+     "near capacity": 41,
+     "overload": 40,
+     "hard": 81,
+     "all": 150
+    },
+    "hard_ci": [
+     18.49258422873423,
+     33.15855846513362
+    ],
+    "gaming_gap_hard": 20.007985679012346,
+    "viol_hard": 0.0,
+    "starved_hard": 33.0,
+    "unkept": 0.0
+   },
+   "PCF-reach generous, drop-late (best of set on training)": {
+    "regimes": {
+     "light": -0.011847898967636387,
+     "near capacity": 2.2451556097560976,
+     "overload": 4.521719500000001,
+     "hard": 3.3693846913580248,
+     "all": 1.8140176998082203
+    },
+    "n": {
+     "light": 69,
+     "near capacity": 41,
+     "overload": 40,
+     "hard": 81,
+     "all": 150
+    },
+    "hard_ci": [
+     2.7462557283950617,
+     4.044826580246913
+    ],
+    "gaming_gap_hard": 3.5569303703703703,
+    "viol_hard": 0.0,
+    "starved_hard": 0.0,
+    "unkept": 0.0
+   },
+   "knn [uniform]": {
+    "regimes": {
+     "light": 0.0,
+     "near capacity": 6.1354173015533915,
+     "overload": 5.513979389999999,
+     "hard": 5.828534382267766,
+     "all": 3.147408566424594
+    },
+    "n": {
+     "light": 69,
+     "near capacity": 41,
+     "overload": 40,
+     "hard": 81,
+     "all": 150
+    },
+    "hard_ci": [
+     3.6737574611427637,
+     8.23949523264082
+    ],
+    "gaming_gap_hard": 4.1151765753086424,
+    "viol_hard": 0.68,
+    "starved_hard": 17.199999999999996,
+    "unkept": 0.04473333333333334
+   },
+   "rf_cls [uniform]": {
+    "regimes": {
+     "light": 0.0,
+     "near capacity": 8.361139324265466,
+     "overload": 15.454514534999998,
+     "hard": 11.864040662899804,
+     "all": 6.406581957965894
+    },
+    "n": {
+     "light": 69,
+     "near capacity": 41,
+     "overload": 40,
+     "hard": 81,
+     "all": 150
+    },
+    "hard_ci": [
+     6.89228584961229,
+     17.207207016313934
+    ],
+    "gaming_gap_hard": 7.532386943209877,
+    "viol_hard": 1.7,
+    "starved_hard": 28.6,
+    "unkept": 0.03253333333333333
+   },
+   "hgb_cls [uniform]": {
+    "regimes": {
+     "light": 0.0,
+     "near capacity": 6.531067355519803,
+     "overload": 19.667247055,
+     "hard": 13.018069676250764,
+     "all": 7.029757625175413
+    },
+    "n": {
+     "light": 69,
+     "near capacity": 41,
+     "overload": 40,
+     "hard": 81,
+     "all": 150
+    },
+    "hard_ci": [
+     8.258981653630359,
+     18.54858184680791
+    ],
+    "gaming_gap_hard": 6.6231423728395065,
+    "viol_hard": 2.7,
+    "starved_hard": 29.72,
+    "unkept": 0.07246666666666668
+   },
+   "hgb_reg [uniform]": {
+    "regimes": {
+     "light": -0.011998043895172616,
+     "near capacity": 0.7691795172867031,
+     "overload": 7.50549568,
+     "hard": 4.095755400108084,
+     "all": 2.206188815866586
+    },
+    "n": {
+     "light": 69,
+     "near capacity": 41,
+     "overload": 40,
+     "hard": 81,
+     "all": 150
+    },
+    "hard_ci": [
+     2.664809874925601,
+     5.68679518283271
+    ],
+    "gaming_gap_hard": 2.179620733333333,
+    "viol_hard": 0.0,
+    "starved_hard": 22.41,
+    "unkept": 0.34540000000000004
+   },
+   "mlp_reg [uniform]": {
+    "regimes": {
+     "light": -0.005787616350602498,
+     "near capacity": 4.5354945043550465,
+     "overload": 7.881932019999999,
+     "hard": 6.188056240476011,
+     "all": 3.3388880663357696
+    },
+    "n": {
+     "light": 69,
+     "near capacity": 41,
+     "overload": 40,
+     "hard": 81,
+     "all": 150
+    },
+    "hard_ci": [
+     3.628635050665271,
+     9.416637850961182
+    ],
+    "gaming_gap_hard": 4.927981286419753,
+    "viol_hard": 0.0,
+    "starved_hard": 18.150000000000002,
+    "unkept": 0.3212
+   },
+   "ppo [uniform]": {
+    "regimes": {
+     "light": 0.0,
+     "near capacity": 5.059837255972782,
+     "overload": 8.99028267,
+     "hard": 7.000797954257828,
+     "all": 3.780430895299227
+    },
+    "n": {
+     "light": 69,
+     "near capacity": 41,
+     "overload": 40,
+     "hard": 81,
+     "all": 150
+    },
+    "hard_ci": [
+     4.138561694494566,
+     10.092004184992653
+    ],
+    "gaming_gap_hard": 4.606492086419753,
+    "viol_hard": 0.0,
+    "starved_hard": 25.9,
+    "unkept": 0.15586666666666665
+   },
+   "knn [curr]": {
+    "regimes": {
+     "light": -0.008878552482427738,
+     "near capacity": 2.1275481616060015,
+     "overload": 3.32284028,
+     "hard": 2.7178158743931613,
+     "all": 1.4635364380303904
+    },
+    "n": {
+     "light": 69,
+     "near capacity": 41,
+     "overload": 40,
+     "hard": 81,
+     "all": 150
+    },
+    "hard_ci": [
+     1.4943036749636407,
+     4.264651058179867
+    ],
+    "gaming_gap_hard": 1.4222743530864197,
+    "viol_hard": 0.74,
+    "starved_hard": 11.5,
+    "unkept": 0.0462
+   },
+   "rf_cls [curr]": {
+    "regimes": {
+     "light": 0.0,
+     "near capacity": 3.864727446216686,
+     "overload": 3.7503218150000004,
+     "hard": 3.8082308382084453,
+     "all": 2.0564446526325604
+    },
+    "n": {
+     "light": 69,
+     "near capacity": 41,
+     "overload": 40,
+     "hard": 81,
+     "all": 150
+    },
+    "hard_ci": [
+     2.096214397463561,
+     5.863616180157299
+    ],
+    "gaming_gap_hard": 2.644633414814815,
+    "viol_hard": 0.39,
+    "starved_hard": 15.940000000000001,
+    "unkept": 0.023533333333333333
+   },
+   "hgb_cls [curr]": {
+    "regimes": {
+     "light": 0.010227617391304346,
+     "near capacity": 3.009852126438504,
+     "overload": 9.477664605000001,
+     "hard": 6.203833597333071,
+     "all": 3.3547748465598577
+    },
+    "n": {
+     "light": 69,
+     "near capacity": 41,
+     "overload": 40,
+     "hard": 81,
+     "all": 150
+    },
+    "hard_ci": [
+     3.3619075410652632,
+     9.893695840398859
+    ],
+    "gaming_gap_hard": 3.0545255555555557,
+    "viol_hard": 1.7100000000000002,
+    "starved_hard": 16.27,
+    "unkept": 0.08646666666666668
+   },
+   "hgb_reg [curr]": {
+    "regimes": {
+     "light": -0.00805952856521514,
+     "near capacity": 0.825267523158842,
+     "overload": 3.62219195,
+     "hard": 2.206464770981636,
+     "all": 1.1877835931900844
+    },
+    "n": {
+     "light": 69,
+     "near capacity": 41,
+     "overload": 40,
+     "hard": 81,
+     "all": 150
+    },
+    "hard_ci": [
+     1.2043112883262783,
+     3.4580863534330466
+    ],
+    "gaming_gap_hard": 1.4918462740740743,
+    "viol_hard": 0.0,
+    "starved_hard": 13.33,
+    "unkept": 0.3184666666666666
+   },
+   "mlp_reg [curr]": {
+    "regimes": {
+     "light": 0.01612062149732162,
+     "near capacity": 0.8800522439024387,
+     "overload": 4.616787265000001,
+     "hard": 2.725353488888889,
+     "all": 1.4791063698887679
+    },
+    "n": {
+     "light": 69,
+     "near capacity": 41,
+     "overload": 40,
+     "hard": 81,
+     "all": 150
+    },
+    "hard_ci": [
+     1.4159601725925925,
+     4.410379922160492
+    ],
+    "gaming_gap_hard": 2.321674279012346,
+    "viol_hard": 0.0,
+    "starved_hard": 9.540000000000001,
+    "unkept": 0.23286666666666667
+   },
+   "ppo [curr]": {
+    "regimes": {
+     "light": -0.003839374046455238,
+     "near capacity": 1.4772578949971733,
+     "overload": 1.704150825,
+     "hard": 1.5893037863565938,
+     "all": 0.8564579325711912
+    },
+    "n": {
+     "light": 69,
+     "near capacity": 41,
+     "overload": 40,
+     "hard": 81,
+     "all": 150
+    },
+    "hard_ci": [
+     0.9834969632406352,
+     2.30329537902429
+    ],
+    "gaming_gap_hard": 1.1663012271604936,
+    "viol_hard": 0.0,
+    "starved_hard": 14.1,
+    "unkept": 0.06946666666666666
+   },
+   "route 4 filtered BC (eps 0.05, N 10k)": {
+    "regimes": {
+     "light": 0.10295051920250417,
+     "near capacity": 3.8800101498656336,
+     "overload": 12.840904455,
+     "hard": 8.305143140055444,
+     "all": 4.532134534463092
+    },
+    "n": {
+     "light": 69,
+     "near capacity": 41,
+     "overload": 40,
+     "hard": 81,
+     "all": 150
+    },
+    "hard_ci": [
+     6.232389116434139,
+     11.103162575556224
+    ],
+    "gaming_gap_hard": 2.5851411975308642,
+    "viol_hard": 1.08,
+    "starved_hard": 26.13,
+    "unkept": 0.11126666666666665
+   },
+   "route 4 direct method (DM) (eps 0.05, N 10k)": {
+    "regimes": {
+     "light": -0.010119490271984211,
+     "near capacity": 1.0169865108013938,
+     "overload": 1.9017178949999995,
+     "hard": 1.4538908980599645,
+     "all": 0.7804461194272682
+    },
+    "n": {
+     "light": 69,
+     "near capacity": 41,
+     "overload": 40,
+     "hard": 81,
+     "all": 150
+    },
+    "hard_ci": [
+     0.9788730832363314,
+     1.9338476202910044
+    ],
+    "gaming_gap_hard": 1.1783641679012344,
+    "viol_hard": 0.0,
+    "starved_hard": 11.16,
+    "unkept": 0.0178
+   },
+   "route 4 doubly robust (DR) (eps 0.05, N 10k)": {
+    "regimes": {
+     "light": -0.011212409112563921,
+     "near capacity": 1.3460662096462255,
+     "overload": 2.3856076299999995,
+     "hard": 1.8594199974752499,
+     "all": 0.9989290904448554
+    },
+    "n": {
+     "light": 69,
+     "near capacity": 41,
+     "overload": 40,
+     "hard": 81,
+     "all": 150
+    },
+    "hard_ci": [
+     1.3310111469325487,
+     2.4270573259069077
+    ],
+    "gaming_gap_hard": 1.4418945308641977,
+    "viol_hard": 0.0,
+    "starved_hard": 11.86,
+    "unkept": 0.0082
+   }
+  },
+  "tw": {
+   "best single safe setup": {
+    "regimes": {
+     "light": -0.021694297233343082,
+     "near capacity": 1.5630557188851997,
+     "overload": 4.35048,
+     "hard": 3.23551028755408,
+     "all": 1.6069079951603686
+    },
+    "n": {
+     "light": 50,
+     "near capacity": 20,
+     "overload": 30,
+     "hard": 50,
+     "all": 100
+    },
+    "hard_ci": [
+     2.181485160365228,
+     4.351587724377704
+    ],
+    "gaming_gap_hard": 3.8882760000000003,
+    "viol_hard": 0.0,
+    "starved_hard": 1.0,
+    "unkept": 0.34
+   },
+   "strict priority": {
+    "regimes": {
+     "light": 0.011932878630990457,
+     "near capacity": 5.401953621983916,
+     "overload": 91.089486,
+     "hard": 56.81447304879357,
+     "all": 28.413202963712283
+    },
+    "n": {
+     "light": 50,
+     "near capacity": 20,
+     "overload": 30,
+     "hard": 50,
+     "all": 100
+    },
+    "hard_ci": [
+     44.796271566380696,
+     68.62004967
+    ],
+    "gaming_gap_hard": 45.526770400000004,
+    "viol_hard": 0.0,
+    "starved_hard": 35.0,
+    "unkept": 0.0
+   },
+   "shared queue": {
+    "regimes": {
+     "light": 11.504065563489764,
+     "near capacity": 109.596237,
+     "overload": 182.99446866666668,
+     "hard": 153.635176,
+     "all": 82.56962078174489
+    },
+    "n": {
+     "light": 50,
+     "near capacity": 20,
+     "overload": 30,
+     "hard": 50,
+     "all": 100
+    },
+    "hard_ci": [
+     136.81478841,
+     168.53043869
+    ],
+    "gaming_gap_hard": 65.90012,
+    "viol_hard": 49.0,
+    "starved_hard": 0.0,
+    "unkept": 0.0
+   },
+   "R0 (run 1 rule)": {
+    "regimes": {
+     "light": 0.7529097324179062,
+     "near capacity": 1.2194730000000003,
+     "overload": 34.42456266666667,
+     "hard": 21.142526800000006,
+     "all": 10.947718266208954
+    },
+    "n": {
+     "light": 50,
+     "near capacity": 20,
+     "overload": 30,
+     "hard": 50,
+     "all": 100
+    },
+    "hard_ci": [
+     11.319301529999999,
+     32.025373599999995
+    ],
+    "gaming_gap_hard": -0.7171691999999998,
+    "viol_hard": 11.0,
+    "starved_hard": 30.0,
+    "unkept": 0.0
+   },
+   "R1 (theta 0.91)": {
+    "regimes": {
+     "light": -0.01850352136900955,
+     "near capacity": 0.5348573941018767,
+     "overload": 36.644694,
+     "hard": 22.200759357640745,
+     "all": 11.091127918135872
+    },
+    "n": {
+     "light": 50,
+     "near capacity": 20,
+     "overload": 30,
+     "hard": 50,
+     "all": 100
+    },
+    "hard_ci": [
+     12.196774825522787,
+     33.82884143369973
+    ],
+    "gaming_gap_hard": -0.5902651999999997,
+    "viol_hard": 11.0,
+    "starved_hard": 34.0,
+    "unkept": 0.0
+   },
+   "R2 (strict priority + class policer)": {
+    "regimes": {
+     "light": 21.915159334458536,
+     "near capacity": 16.594946,
+     "overload": 13.964070666666663,
+     "hard": 15.016420799999999,
+     "all": 18.46579006722927
+    },
+    "n": {
+     "light": 50,
+     "near capacity": 20,
+     "overload": 30,
+     "hard": 50,
+     "all": 100
+    },
+    "hard_ci": [
+     12.768709290000004,
+     17.443505029999997
+    ],
+    "gaming_gap_hard": 4.2774448000000005,
+    "viol_hard": 0.0,
+    "starved_hard": 31.0,
+    "unkept": 0.0
+   },
+   "R3 (theta 0.95, class policer)": {
+    "regimes": {
+     "light": 21.915159334458536,
+     "near capacity": 16.594946,
+     "overload": 36.63331133333334,
+     "hard": 28.617965200000004,
+     "all": 25.26656226722927
+    },
+    "n": {
+     "light": 50,
+     "near capacity": 20,
+     "overload": 30,
+     "hard": 50,
+     "all": 100
+    },
+    "hard_ci": [
+     18.39839637,
+     39.39728814
+    ],
+    "gaming_gap_hard": 5.889341200000001,
+    "viol_hard": 11.0,
+    "starved_hard": 31.0,
+    "unkept": 0.0
+   },
+   "R4 (a 0.91, b 0.0)": {
+    "regimes": {
+     "light": 0.44666973241790603,
+     "near capacity": 1.3535179999999998,
+     "overload": 34.97214466666667,
+     "hard": 21.524694,
+     "all": 10.985681866208951
+    },
+    "n": {
+     "light": 50,
+     "near capacity": 20,
+     "overload": 30,
+     "hard": 50,
+     "all": 100
+    },
+    "hard_ci": [
+     11.530840379999999,
+     32.787194959999994
+    ],
+    "gaming_gap_hard": -0.7893059999999998,
+    "viol_hard": 11.0,
+    "starved_hard": 31.0,
+    "unkept": 0.0
+   },
+   "PCF-reach strict, drop-when-full (best of set on training)": {
+    "regimes": {
+     "light": 0.7529097324179062,
+     "near capacity": 3.9694500000000006,
+     "overload": 79.82026066666667,
+     "hard": 49.4799364,
+     "all": 25.116423066208952
+    },
+    "n": {
+     "light": 50,
+     "near capacity": 20,
+     "overload": 30,
+     "hard": 50,
+     "all": 100
+    },
+    "hard_ci": [
+     38.69274133999999,
+     60.40437154000001
+    ],
+    "gaming_gap_hard": 39.076560400000005,
+    "viol_hard": 0.0,
+    "starved_hard": 30.0,
+    "unkept": 0.0
+   },
+   "PCF-reach strict, drop-late (best of set on training)": {
+    "regimes": {
+     "light": 0.7529097324179062,
+     "near capacity": 1.2194730000000003,
+     "overload": 12.243257999999997,
+     "hard": 7.833743999999999,
+     "all": 4.293326866208954
+    },
+    "n": {
+     "light": 50,
+     "near capacity": 20,
+     "overload": 30,
+     "hard": 50,
+     "all": 100
+    },
+    "hard_ci": [
+     6.194572530000001,
+     9.479805089999997
+    ],
+    "gaming_gap_hard": -2.3318879999999997,
+    "viol_hard": 0.0,
+    "starved_hard": 30.0,
+    "unkept": 0.0
+   },
+   "PCF-reach generous, drop-when-full (best of set on training)": {
+    "regimes": {
+     "light": 0.7529097324179062,
+     "near capacity": 3.9694500000000006,
+     "overload": 79.82026066666667,
+     "hard": 49.4799364,
+     "all": 25.116423066208952
+    },
+    "n": {
+     "light": 50,
+     "near capacity": 20,
+     "overload": 30,
+     "hard": 50,
+     "all": 100
+    },
+    "hard_ci": [
+     38.69274133999999,
+     60.40437154000001
+    ],
+    "gaming_gap_hard": 39.076560400000005,
+    "viol_hard": 0.0,
+    "starved_hard": 30.0,
+    "unkept": 0.0
+   },
+   "PCF-reach generous, drop-late (best of set on training)": {
+    "regimes": {
+     "light": -0.015965497233343076,
+     "near capacity": 1.4579817188851998,
+     "overload": 2.982756,
+     "hard": 2.3728462875540797,
+     "all": 1.1784403951603686
+    },
+    "n": {
+     "light": 50,
+     "near capacity": 20,
+     "overload": 30,
+     "hard": 50,
+     "all": 100
+    },
+    "hard_ci": [
+     1.6918202582845354,
+     3.0550188019317837
+    ],
+    "gaming_gap_hard": 3.0256120000000006,
+    "viol_hard": 0.0,
+    "starved_hard": 1.0,
+    "unkept": 0.0
+   },
+   "knn [uniform]": {
+    "regimes": {
+     "light": 0.011932878630990457,
+     "near capacity": 1.024178581983914,
+     "overload": 5.105120426666669,
+     "hard": 3.4727436887935665,
+     "all": 1.7423382837122785
+    },
+    "n": {
+     "light": 50,
+     "near capacity": 20,
+     "overload": 30,
+     "hard": 50,
+     "all": 100
+    },
+    "hard_ci": [
+     2.3058713607211794,
+     4.786099548193565
+    ],
+    "gaming_gap_hard": 3.7573388000000008,
+    "viol_hard": 0.09,
+    "starved_hard": 8.89,
+    "unkept": 0.0834
+   },
+   "rf_cls [uniform]": {
+    "regimes": {
+     "light": 0.011932878630990457,
+     "near capacity": 1.2151548219839143,
+     "overload": 2.5634542400000004,
+     "hard": 2.024134472793566,
+     "all": 1.0180336757122783
+    },
+    "n": {
+     "light": 50,
+     "near capacity": 20,
+     "overload": 30,
+     "hard": 50,
+     "all": 100
+    },
+    "hard_ci": [
+     1.0307348093396786,
+     3.3813517044935626
+    ],
+    "gaming_gap_hard": 1.663883824,
+    "viol_hard": 0.17,
+    "starved_hard": 21.27,
+    "unkept": 0.0383
+   },
+   "hgb_cls [uniform]": {
+    "regimes": {
+     "light": 0.011932878630990457,
+     "near capacity": 1.1089728897855227,
+     "overload": 9.6968714,
+     "hard": 6.26171199591421,
+     "all": 3.1368224372726004
+    },
+    "n": {
+     "light": 50,
+     "near capacity": 20,
+     "overload": 30,
+     "hard": 50,
+     "all": 100
+    },
+    "hard_ci": [
+     2.661554080497856,
+     11.369493677197855
+    ],
+    "gaming_gap_hard": 0.975600092,
+    "viol_hard": 1.9700000000000002,
+    "starved_hard": 23.5,
+    "unkept": 0.0726
+   },
+   "hgb_reg [uniform]": {
+    "regimes": {
+     "light": -0.021838539654963247,
+     "near capacity": 0.12660550871313672,
+     "overload": 2.434832246666667,
+     "hard": 1.5115415514852548,
+     "all": 0.7448515059151458
+    },
+    "n": {
+     "light": 50,
+     "near capacity": 20,
+     "overload": 30,
+     "hard": 50,
+     "all": 100
+    },
+    "hard_ci": [
+     0.6490525033871318,
+     2.538020036596246
+    ],
+    "gaming_gap_hard": 1.5953896479999998,
+    "viol_hard": 0.0,
+    "starved_hard": 18.09,
+    "unkept": 0.19820000000000002
+   },
+   "mlp_reg [uniform]": {
+    "regimes": {
+     "light": 0.1688662045335279,
+     "near capacity": 2.887735019168901,
+     "overload": 4.192450740000001,
+     "hard": 3.6705644516675604,
+     "all": 1.919715328100544
+    },
+    "n": {
+     "light": 50,
+     "near capacity": 20,
+     "overload": 30,
+     "hard": 50,
+     "all": 100
+    },
+    "hard_ci": [
+     1.8518893124758715,
+     6.29945444725174
+    ],
+    "gaming_gap_hard": 3.9856110639999995,
+    "viol_hard": 0.0,
+    "starved_hard": 12.620000000000001,
+    "unkept": 0.18600000000000003
+   },
+   "ppo [uniform]": {
+    "regimes": {
+     "light": 0.011932878630990457,
+     "near capacity": 0.5660357519839143,
+     "overload": 2.6832100000000003,
+     "hard": 1.836340300793566,
+     "all": 0.9241365897122782
+    },
+    "n": {
+     "light": 50,
+     "near capacity": 20,
+     "overload": 30,
+     "hard": 50,
+     "all": 100
+    },
+    "hard_ci": [
+     0.997150072419839,
+     2.84591881091984
+    ],
+    "gaming_gap_hard": 1.9832162120000003,
+    "viol_hard": 0.0,
+    "starved_hard": 17.96,
+    "unkept": 0.07010000000000001
+   },
+   "knn [curr]": {
+    "regimes": {
+     "light": -0.018502418648712306,
+     "near capacity": 0.49317643444589737,
+     "overload": 4.353594766666666,
+     "hard": 2.8094274337783594,
+     "all": 1.3954625075648233
+    },
+    "n": {
+     "light": 50,
+     "near capacity": 20,
+     "overload": 30,
+     "hard": 50,
+     "all": 100
+    },
+    "hard_ci": [
+     1.187861935708847,
+     5.571039427231978
+    ],
+    "gaming_gap_hard": 1.5301473199999995,
+    "viol_hard": 0.73,
+    "starved_hard": 12.77,
+    "unkept": 0.04699999999999999
+   },
+   "rf_cls [curr]": {
+    "regimes": {
+     "light": 0.0038076786309904566,
+     "near capacity": 0.9812453619839145,
+     "overload": 4.5347194333333345,
+     "hard": 3.1133298047935667,
+     "all": 1.5585687417122784
+    },
+    "n": {
+     "light": 50,
+     "near capacity": 20,
+     "overload": 30,
+     "hard": 50,
+     "all": 100
+    },
+    "hard_ci": [
+     1.5102746529737265,
+     5.4764255516672895
+    ],
+    "gaming_gap_hard": 0.9546365960000003,
+    "viol_hard": 0.8899999999999999,
+    "starved_hard": 21.14,
+    "unkept": 0.0379
+   },
+   "hgb_cls [curr]": {
+    "regimes": {
+     "light": 0.16805659882759585,
+     "near capacity": 1.8829245765951739,
+     "overload": 28.890482293333335,
+     "hard": 18.08745920663807,
+     "all": 9.127757902732831
+    },
+    "n": {
+     "light": 50,
+     "near capacity": 20,
+     "overload": 30,
+     "hard": 50,
+     "all": 100
+    },
+    "hard_ci": [
+     9.767675886769974,
+     27.613070926738054
+    ],
+    "gaming_gap_hard": 4.803379132,
+    "viol_hard": 6.23,
+    "starved_hard": 23.86,
+    "unkept": 0.09639999999999999
+   },
+   "hgb_reg [curr]": {
+    "regimes": {
+     "light": 0.12591224445389493,
+     "near capacity": 1.2723413572922255,
+     "overload": 2.7229580600000007,
+     "hard": 2.14271137891689,
+     "all": 1.1343118116853923
+    },
+    "n": {
+     "light": 50,
+     "near capacity": 20,
+     "overload": 30,
+     "hard": 50,
+     "all": 100
+    },
+    "hard_ci": [
+     1.433885474743968,
+     2.9569484815439666
+    ],
+    "gaming_gap_hard": 1.8570525920000003,
+    "viol_hard": 0.0,
+    "starved_hard": 15.3,
+    "unkept": 0.44470000000000004
+   },
+   "mlp_reg [curr]": {
+    "regimes": {
+     "light": 0.029287171339011424,
+     "near capacity": 0.76409383,
+     "overload": 4.5921707666666665,
+     "hard": 3.0609399919999998,
+     "all": 1.5451135816695054
+    },
+    "n": {
+     "light": 50,
+     "near capacity": 20,
+     "overload": 30,
+     "hard": 50,
+     "all": 100
+    },
+    "hard_ci": [
+     1.3760684917999992,
+     5.239157463199999
+    ],
+    "gaming_gap_hard": 0.992770072,
+    "viol_hard": 0.8500000000000001,
+    "starved_hard": 17.93,
+    "unkept": 0.2548
+   },
+   "ppo [curr]": {
+    "regimes": {
+     "light": 0.011932878630990457,
+     "near capacity": 0.6412293519839142,
+     "overload": 1.3114562800000005,
+     "hard": 1.043365508793566,
+     "all": 0.5276491937122781
+    },
+    "n": {
+     "light": 50,
+     "near capacity": 20,
+     "overload": 30,
+     "hard": 50,
+     "all": 100
+    },
+    "hard_ci": [
+     0.5840238617000001,
+     1.5766278494069705
+    ],
+    "gaming_gap_hard": 1.21412206,
+    "viol_hard": 0.0,
+    "starved_hard": 17.55,
+    "unkept": 0.035699999999999996
+   },
+   "route 4 filtered BC (eps 0.05, N 10k)": {
+    "regimes": {
+     "light": 0.20232452632580875,
+     "near capacity": 2.313973621773302,
+     "overload": 17.388643560000002,
+     "hard": 11.358775584709322,
+     "all": 5.780550055517564
+    },
+    "n": {
+     "light": 50,
+     "near capacity": 20,
+     "overload": 30,
+     "hard": 50,
+     "all": 100
+    },
+    "hard_ci": [
+     7.892359757424259,
+     15.865458273591585
+    ],
+    "gaming_gap_hard": -0.29595113199999984,
+    "viol_hard": 2.4299999999999997,
+    "starved_hard": 30.15,
+    "unkept": 0.0861
+   },
+   "route 4 direct method (DM) (eps 0.05, N 10k)": {
+    "regimes": {
+     "light": -0.025279203011236987,
+     "near capacity": 0.292291800321964,
+     "overload": 0.7870396466666671,
+     "hard": 0.5891405081287858,
+     "all": 0.28193065255877436
+    },
+    "n": {
+     "light": 50,
+     "near capacity": 20,
+     "overload": 30,
+     "hard": 50,
+     "all": 100
+    },
+    "hard_ci": [
+     0.26723088117669797,
+     0.988859495951132
+    ],
+    "gaming_gap_hard": 0.41871858800000017,
+    "viol_hard": 0.0,
+    "starved_hard": 20.119999999999997,
+    "unkept": 0.0084
+   },
+   "route 4 doubly robust (DR) (eps 0.05, N 10k)": {
+    "regimes": {
+     "light": -0.021394127278809502,
+     "near capacity": 0.6845856485632358,
+     "overload": 1.6885217733333338,
+     "hard": 1.2869473234252944,
+     "all": 0.6327765980732424
+    },
+    "n": {
+     "light": 50,
+     "near capacity": 20,
+     "overload": 30,
+     "hard": 50,
+     "all": 100
+    },
+    "hard_ci": [
+     0.684529285685633,
+     1.9766298574396615
+    ],
+    "gaming_gap_hard": 0.3618623160000001,
+    "viol_hard": 0.0,
+    "starved_hard": 18.590000000000003,
+    "unkept": 0.027800000000000002
+   }
+  },
+  "tb": {
+   "best single safe setup": {
+    "regimes": {
+     "light": -0.004471724137931031,
+     "near capacity": 4.697292380952382,
+     "overload": 6.082076000000002,
+     "hard": 5.143996774193548,
+     "all": 2.655570333333334
+    },
+    "n": {
+     "light": 29,
+     "near capacity": 21,
+     "overload": 10,
+     "hard": 31,
+     "all": 60
+    },
+    "hard_ci": [
+     3.3422611935483877,
+     7.423665596774189
+    ],
+    "gaming_gap_hard": 5.466345161290322,
+    "viol_hard": 0.0,
+    "starved_hard": 0.0,
+    "unkept": 0.4
+   },
+   "strict priority": {
+    "regimes": {
+     "light": 0.09887459254259168,
+     "near capacity": 5.646815238095239,
+     "overload": 50.95402599999999,
+     "hard": 20.262044516129023,
+     "all": 10.516512386395586
+    },
+    "n": {
+     "light": 29,
+     "near capacity": 21,
+     "overload": 10,
+     "hard": 31,
+     "all": 60
+    },
+    "hard_ci": [
+     11.871379887096772,
+     29.888199774193538
+    ],
+    "gaming_gap_hard": 16.538302580645162,
+    "viol_hard": 0.0,
+    "starved_hard": 13.0,
+    "unkept": 0.0
+   },
+   "shared queue": {
+    "regimes": {
+     "light": 24.466824247715003,
+     "near capacity": 164.61954190476192,
+     "overload": 182.75116599999998,
+     "hard": 170.4684529032258,
+     "all": 99.90099905306224
+    },
+    "n": {
+     "light": 29,
+     "near capacity": 21,
+     "overload": 10,
+     "hard": 31,
+     "all": 60
+    },
+    "hard_ci": [
+     154.1884243870968,
+     184.37555672580643
+    ],
+    "gaming_gap_hard": 76.5972529032258,
+    "viol_hard": 31.0,
+    "starved_hard": 0.0,
+    "unkept": 0.0
+   },
+   "R0 (run 1 rule)": {
+    "regimes": {
+     "light": 5.389604137931037,
+     "near capacity": 4.700825714285714,
+     "overload": 3.414002000000001,
+     "hard": 4.28572129032258,
+     "all": 4.819264666666667
+    },
+    "n": {
+     "light": 29,
+     "near capacity": 21,
+     "overload": 10,
+     "hard": 31,
+     "all": 60
+    },
+    "hard_ci": [
+     2.9888851129032252,
+     5.549453048387096
+    ],
+    "gaming_gap_hard": 4.596095483870967,
+    "viol_hard": 0.0,
+    "starved_hard": 2.0,
+    "unkept": 0.0
+   },
+   "R1 (theta 0.91)": {
+    "regimes": {
+     "light": 0.07654286840466064,
+     "near capacity": 1.773567619047619,
+     "overload": 2.9598500000000003,
+     "hard": 2.1562393548387093,
+     "all": 1.1510527197289193
+    },
+    "n": {
+     "light": 29,
+     "near capacity": 21,
+     "overload": 10,
+     "hard": 31,
+     "all": 60
+    },
+    "hard_ci": [
+     0.7330162096774193,
+     3.895423887096774
+    ],
+    "gaming_gap_hard": 2.3536587096774193,
+    "viol_hard": 0.0,
+    "starved_hard": 4.0,
+    "unkept": 0.0
+   },
+   "R2 (strict priority + class policer)": {
+    "regimes": {
+     "light": 15.58280206896552,
+     "near capacity": 21.00219142857143,
+     "overload": 14.393812000000002,
+     "hard": 18.87045612903226,
+     "all": 17.281423333333333
+    },
+    "n": {
+     "light": 29,
+     "near capacity": 21,
+     "overload": 10,
+     "hard": 31,
+     "all": 60
+    },
+    "hard_ci": [
+     13.90410169354839,
+     24.06992383870967
+    ],
+    "gaming_gap_hard": 18.90586258064516,
+    "viol_hard": 0.0,
+    "starved_hard": 1.0,
+    "unkept": 0.0
+   },
+   "R3 (theta 0.95, class policer)": {
+    "regimes": {
+     "light": 15.58280206896552,
+     "near capacity": 21.00219142857143,
+     "overload": 13.767112000000003,
+     "hard": 18.668294838709677,
+     "all": 17.176973333333333
+    },
+    "n": {
+     "light": 29,
+     "near capacity": 21,
+     "overload": 10,
+     "hard": 31,
+     "all": 60
+    },
+    "hard_ci": [
+     13.629099403225807,
+     23.974451435483864
+    ],
+    "gaming_gap_hard": 18.97580451612903,
+    "viol_hard": 0.0,
+    "starved_hard": 1.0,
+    "unkept": 0.0
+   },
+   "R4 (a 0.91, b 0.0)": {
+    "regimes": {
+     "light": 0.11567310344827587,
+     "near capacity": 1.4354790476190473,
+     "overload": 2.3110679999999997,
+     "hard": 1.717927096774194,
+     "all": 0.9435043333333333
+    },
+    "n": {
+     "light": 29,
+     "near capacity": 21,
+     "overload": 10,
+     "hard": 31,
+     "all": 60
+    },
+    "hard_ci": [
+     0.6794198870967743,
+     2.8047266451612884
+    ],
+    "gaming_gap_hard": 1.9153464516129033,
+    "viol_hard": 0.0,
+    "starved_hard": 4.0,
+    "unkept": 0.0
+   },
+   "PCF-reach strict, drop-when-full (best of set on training)": {
+    "regimes": {
+     "light": 5.389582758620691,
+     "near capacity": 5.684601904761905,
+     "overload": 19.729481999999997,
+     "hard": 10.215208387096775,
+     "all": 7.882822666666668
+    },
+    "n": {
+     "light": 29,
+     "near capacity": 21,
+     "overload": 10,
+     "hard": 31,
+     "all": 60
+    },
+    "hard_ci": [
+     6.558382806451613,
+     14.602230532258053
+    ],
+    "gaming_gap_hard": 9.25071806451613,
+    "viol_hard": 0.0,
+    "starved_hard": 4.0,
+    "unkept": 0.0
+   },
+   "PCF-reach strict, drop-late (best of set on training)": {
+    "regimes": {
+     "light": 5.389604137931037,
+     "near capacity": 4.700825714285714,
+     "overload": 1.281446000000001,
+     "hard": 3.5978,
+     "all": 4.463838666666667
+    },
+    "n": {
+     "light": 29,
+     "near capacity": 21,
+     "overload": 10,
+     "hard": 31,
+     "all": 60
+    },
+    "hard_ci": [
+     2.4174322741935494,
+     4.8247839193548385
+    ],
+    "gaming_gap_hard": 3.8449483870967742,
+    "viol_hard": 0.0,
+    "starved_hard": 2.0,
+    "unkept": 0.0
+   },
+   "PCF-reach generous, drop-when-full (best of set on training)": {
+    "regimes": {
+     "light": 5.389582758620691,
+     "near capacity": 5.684601904761905,
+     "overload": 19.729481999999997,
+     "hard": 10.215208387096775,
+     "all": 7.882822666666668
+    },
+    "n": {
+     "light": 29,
+     "near capacity": 21,
+     "overload": 10,
+     "hard": 31,
+     "all": 60
+    },
+    "hard_ci": [
+     6.558382806451613,
+     14.602230532258053
+    ],
+    "gaming_gap_hard": 9.25071806451613,
+    "viol_hard": 0.0,
+    "starved_hard": 4.0,
+    "unkept": 0.0
+   },
+   "PCF-reach generous, drop-late (best of set on training)": {
+    "regimes": {
+     "light": 0.1452331034482759,
+     "near capacity": 5.339726666666666,
+     "overload": 6.567020000000002,
+     "hard": 5.735627741935484,
+     "all": 3.033603666666667
+    },
+    "n": {
+     "light": 29,
+     "near capacity": 21,
+     "overload": 10,
+     "hard": 31,
+     "all": 60
+    },
+    "hard_ci": [
+     3.8868388870967747,
+     8.020861532258063
+    ],
+    "gaming_gap_hard": 6.057976129032258,
+    "viol_hard": 0.0,
+    "starved_hard": 0.0,
+    "unkept": 0.0
+   },
+   "knn [uniform]": {
+    "regimes": {
+     "light": 0.09887459254259168,
+     "near capacity": 3.4554535999999993,
+     "overload": 9.11103684,
+     "hard": 5.2798352903225805,
+     "all": 2.7757042863955856
+    },
+    "n": {
+     "light": 29,
+     "near capacity": 21,
+     "overload": 10,
+     "hard": 31,
+     "all": 60
+    },
+    "hard_ci": [
+     2.5650258551612906,
+     8.221308668064514
+    ],
+    "gaming_gap_hard": 5.493096451612902,
+    "viol_hard": 0.0,
+    "starved_hard": 1.24,
+    "unkept": 0.06866666666666667
+   },
+   "rf_cls [uniform]": {
+    "regimes": {
+     "light": 0.09887459254259168,
+     "near capacity": 5.105488457142857,
+     "overload": 10.28758442,
+     "hard": 6.777132316129033,
+     "all": 3.549307749728919
+    },
+    "n": {
+     "light": 29,
+     "near capacity": 21,
+     "overload": 10,
+     "hard": 31,
+     "all": 60
+    },
+    "hard_ci": [
+     3.3567706066129026,
+     10.541483042741932
+    ],
+    "gaming_gap_hard": 6.915558122580646,
+    "viol_hard": 0.0,
+    "starved_hard": 2.0,
+    "unkept": 0.03333333333333333
+   },
+   "hgb_cls [uniform]": {
+    "regimes": {
+     "light": 0.09887459254259168,
+     "near capacity": 4.4912241333333345,
+     "overload": 12.057427659999998,
+     "hard": 6.931934948387097,
+     "all": 3.629289109728919
+    },
+    "n": {
+     "light": 29,
+     "near capacity": 21,
+     "overload": 10,
+     "hard": 31,
+     "all": 60
+    },
+    "hard_ci": [
+     3.1896490403225806,
+     11.177723587580646
+    ],
+    "gaming_gap_hard": 6.541118948387097,
+    "viol_hard": 0.0,
+    "starved_hard": 3.67,
+    "unkept": 0.04016666666666667
+   },
+   "hgb_reg [uniform]": {
+    "regimes": {
+     "light": 0.02825865461155719,
+     "near capacity": 1.7653820476190472,
+     "overload": 6.71521162,
+     "hard": 3.3621012645161295,
+     "all": 1.7507440030622528
+    },
+    "n": {
+     "light": 29,
+     "near capacity": 21,
+     "overload": 10,
+     "hard": 31,
+     "all": 60
+    },
+    "hard_ci": [
+     1.2457545266129035,
+     5.989277193548386
+    ],
+    "gaming_gap_hard": 3.629418683870968,
+    "viol_hard": 0.0,
+    "starved_hard": 1.0,
+    "unkept": 0.18916666666666668
+   },
+   "mlp_reg [uniform]": {
+    "regimes": {
+     "light": 0.18373164599382208,
+     "near capacity": 4.938640876190475,
+     "overload": 7.726046100000002,
+     "hard": 5.837803851612904,
+     "all": 3.105002285563681
+    },
+    "n": {
+     "light": 29,
+     "near capacity": 21,
+     "overload": 10,
+     "hard": 31,
+     "all": 60
+    },
+    "hard_ci": [
+     3.1754069717741946,
+     8.854445010967742
+    ],
+    "gaming_gap_hard": 6.125718948387097,
+    "viol_hard": 0.0,
+    "starved_hard": 0.33,
+    "unkept": 0.3335
+   },
+   "ppo [uniform]": {
+    "regimes": {
+     "light": 0.09887459254259168,
+     "near capacity": 4.3946285523809525,
+     "overload": 12.64466294,
+     "hard": 7.055929967741936,
+     "all": 3.6933532030622525
+    },
+    "n": {
+     "light": 29,
+     "near capacity": 21,
+     "overload": 10,
+     "hard": 31,
+     "all": 60
+    },
+    "hard_ci": [
+     3.6187184716129046,
+     10.925425474354837
+    ],
+    "gaming_gap_hard": 6.770555774193549,
+    "viol_hard": 0.0,
+    "starved_hard": 2.8,
+    "unkept": 0.09749999999999999
+   },
+   "knn [curr]": {
+    "regimes": {
+     "light": 0.03557048591192568,
+     "near capacity": 3.0345443142857143,
+     "overload": 5.1521128,
+     "hard": 3.7176309225806454,
+     "all": 1.9379683781907642
+    },
+    "n": {
+     "light": 29,
+     "near capacity": 21,
+     "overload": 10,
+     "hard": 31,
+     "all": 60
+    },
+    "hard_ci": [
+     1.9421530179032258,
+     5.624760800806451
+    ],
+    "gaming_gap_hard": 3.9558871806451616,
+    "viol_hard": 0.0,
+    "starved_hard": 0.9199999999999999,
+    "unkept": 0.10216666666666667
+   },
+   "rf_cls [curr]": {
+    "regimes": {
+     "light": 0.09887459254259168,
+     "near capacity": 3.3131549333333328,
+     "overload": 6.8974886600000005,
+     "hard": 4.469391619354838,
+     "all": 2.3569750563955854
+    },
+    "n": {
+     "light": 29,
+     "near capacity": 21,
+     "overload": 10,
+     "hard": 31,
+     "all": 60
+    },
+    "hard_ci": [
+     2.177049166129032,
+     7.063589363870969
+    ],
+    "gaming_gap_hard": 4.639749296774194,
+    "viol_hard": 0.0,
+    "starved_hard": 1.6,
+    "unkept": 0.04533333333333333
+   },
+   "hgb_cls [curr]": {
+    "regimes": {
+     "light": 0.12052653737017789,
+     "near capacity": 4.036809457142856,
+     "overload": 5.56359328,
+     "hard": 4.529320367741935,
+     "all": 2.3984033497289188
+    },
+    "n": {
+     "light": 29,
+     "near capacity": 21,
+     "overload": 10,
+     "hard": 31,
+     "all": 60
+    },
+    "hard_ci": [
+     2.810590614838711,
+     6.575509234999995
+    ],
+    "gaming_gap_hard": 4.622132238709677,
+    "viol_hard": 0.0,
+    "starved_hard": 2.5300000000000002,
+    "unkept": 0.09966666666666667
+   },
+   "hgb_reg [curr]": {
+    "regimes": {
+     "light": 0.1903634896556199,
+     "near capacity": 3.6651021333333347,
+     "overload": 3.5952931400000003,
+     "hard": 3.642583103225807,
+     "all": 1.9740102900002165
+    },
+    "n": {
+     "light": 29,
+     "near capacity": 21,
+     "overload": 10,
+     "hard": 31,
+     "all": 60
+    },
+    "hard_ci": [
+     2.24350717983871,
+     5.3405470625806455
+    ],
+    "gaming_gap_hard": 3.9166979419354844,
+    "viol_hard": 0.0,
+    "starved_hard": 0.5,
+    "unkept": 0.3045
+   },
+   "mlp_reg [curr]": {
+    "regimes": {
+     "light": 0.5626802203801418,
+     "near capacity": 5.459740599999999,
+     "overload": 2.334256760000001,
+     "hard": 4.451520006451613,
+     "all": 2.571914109850402
+    },
+    "n": {
+     "light": 29,
+     "near capacity": 21,
+     "overload": 10,
+     "hard": 31,
+     "all": 60
+    },
+    "hard_ci": [
+     2.7250389454838717,
+     6.57319197516129
+    ],
+    "gaming_gap_hard": 4.745691361290323,
+    "viol_hard": 0.0,
+    "starved_hard": 1.25,
+    "unkept": 0.3608333333333333
+   },
+   "ppo [curr]": {
+    "regimes": {
+     "light": 0.03907486840466065,
+     "near capacity": 1.9143988190476193,
+     "overload": 8.30162684,
+     "hard": 3.9747949548387096,
+     "all": 2.0725302463955857
+    },
+    "n": {
+     "light": 29,
+     "near capacity": 21,
+     "overload": 10,
+     "hard": 31,
+     "all": 60
+    },
+    "hard_ci": [
+     1.732094443064516,
+     6.666320316774191
+    ],
+    "gaming_gap_hard": 4.2532556,
+    "viol_hard": 0.0,
+    "starved_hard": 1.34,
+    "unkept": 0.06433333333333333
+   },
+   "route 4 filtered BC (eps 0.05, N 10k)": {
+    "regimes": {
+     "light": 1.433925824152474,
+     "near capacity": 7.037346580952382,
+     "overload": 8.167868660000002,
+     "hard": 7.402031122580646,
+     "all": 4.51744689500703
+    },
+    "n": {
+     "light": 29,
+     "near capacity": 21,
+     "overload": 10,
+     "hard": 31,
+     "all": 60
+    },
+    "hard_ci": [
+     4.605041729838709,
+     10.477131256774193
+    ],
+    "gaming_gap_hard": 7.297203509677421,
+    "viol_hard": 0.0,
+    "starved_hard": 3.38,
+    "unkept": 0.09716666666666667
+   },
+   "route 4 direct method (DM) (eps 0.05, N 10k)": {
+    "regimes": {
+     "light": 0.25253192413793096,
+     "near capacity": 5.158046152380952,
+     "overload": 3.2155014,
+     "hard": 4.531418812903225,
+     "all": 2.4632901500000006
+    },
+    "n": {
+     "light": 29,
+     "near capacity": 21,
+     "overload": 10,
+     "hard": 31,
+     "all": 60
+    },
+    "hard_ci": [
+     2.521871826774193,
+     7.001630267580644
+    ],
+    "gaming_gap_hard": 4.767446425806451,
+    "viol_hard": 0.0,
+    "starved_hard": 1.52,
+    "unkept": 0.016666666666666666
+   },
+   "route 4 doubly robust (DR) (eps 0.05, N 10k)": {
+    "regimes": {
+     "light": 0.06393068275862071,
+     "near capacity": 5.134576933333333,
+     "overload": 4.41542648,
+     "hard": 4.902592916129033,
+     "all": 2.56390617
+    },
+    "n": {
+     "light": 29,
+     "near capacity": 21,
+     "overload": 10,
+     "hard": 31,
+     "all": 60
+    },
+    "hard_ci": [
+     3.0471957419354845,
+     7.0122101385483875
+    ],
+    "gaming_gap_hard": 5.10731781935484,
+    "viol_hard": 0.0,
+    "starved_hard": 1.8099999999999998,
+    "unkept": 0.0011666666666666668
+   }
+  }
+ }
+}

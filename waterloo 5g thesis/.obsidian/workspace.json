@@ -1,0 +1,236 @@
+{
+  "main": {
+    "id": "b5a096849fe4d99f",
+    "type": "split",
+    "children": [
+      {
+        "id": "20caae681bdc6a70",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e0072e3eead989ee",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      },
+      {
+        "id": "ef2c6a9be633fb46",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d65630912f244ad5",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "deb10c9b1a69aab3",
+    "type": "split",
+    "children": [
+      {
+        "id": "3c9e1656dc11dcff",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6e43fe17684e6213",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "cec7650e0b22b892",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "82279f80453f2d5b",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "28a1aa8ec1931aca",
+    "type": "split",
+    "children": [
+      {
+        "id": "e9fca2406a10a493",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1c69183c94c3bec0",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "ce170736a383de4a",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "d43c9fb22ba91dab",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "f5df22abdece7b65",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "adac3ced1dcadac7",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "e0072e3eead989ee",
+  "lastOpenFiles": [
+    "Packet scheduler study/REPORT_THEORY.pdf",
+    "Packet scheduler study/REPORT_AGENT1.pdf",
+    "Packet scheduler study/Theory T1–T4 — results.md",
+    "Packet scheduler study/Agent over the pipeline — phase 1 results.md",
+    "Packet scheduler study/Plan to NOMS — 11 Oct 2026.pdf",
+    "Packet scheduler study/Plan to NOMS — 11 Oct 2026.md",
+    "Packet scheduler study/PCF action list — what the PCF can change and where it lands.md",
+    "Welcome.md",
+    "Packet scheduler study/Packet scheduler — glossary.md.tmp.2804378.f50976c9f428",
+    "Packet scheduler study/Packet scheduler — lessons and testbed traps.md.tmp.2804378.29ae57015956",
+    "Packet scheduler study/Packet scheduler — status and handoff.md.tmp.2804378.413b994be097",
+    "Packet scheduler study/Meeting 9 Oct 2026 — scheduler review and the plan after it.md",
+    "Packet scheduler study/Meeting 9 Oct 2026 — scheduler review and the plan after it.md.tmp.2804378.f5b28d216260",
+    "context thesis/text/Queueing report 7 Oct 2026 - fixed configuration and PCF step.md",
+    "context thesis/text/Meeting transcript 9 Oct 2026 - scheduler review.md",
+    "context thesis/Queueing report 7 Oct 2026 - fixed configuration and PCF step.pdf",
+    "context thesis/Meeting transcript 9 Oct 2026 - scheduler review.pdf",
+    "Packet scheduler study/Packet scheduler — glossary.md",
+    "Packet scheduler study/Packet scheduler — lessons and testbed traps.md",
+    "Packet scheduler study/Packet scheduler — status and handoff.md",
+    "Packet scheduler study",
+    "sedG7pl2v",
+    "Context thesis — index.md",
+    "context thesis/text/Thesis Presentation.pptx-3.md",
+    "context thesis/text/Scheduling_Stage-2.md",
+    "context thesis/text/RL_Implementation_Report.md",
+    "context thesis/text/Progress Meeting - (QoS Model, Hooks, SLA violations).md",
+    "context thesis/text/MS1_Presentation (1).pptx.md",
+    "context thesis/text/Meeting updates - post initial project proposal.md",
+    "context thesis/text/5G Meeting 7_5.md",
+    "context thesis/text/5_6_2026 UWXAuc.md",
+    "context thesis/text/28_5_2026 UWXAuc-2.md",
+    "context thesis/text/14_5 Presentation.pptx.md"
+  ]
+}

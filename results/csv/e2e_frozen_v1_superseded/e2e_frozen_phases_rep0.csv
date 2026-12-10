@@ -1,0 +1,4 @@
+rep,phase,voice_sla_pct,gaming_sla_pct,gaming_p95_ms,greedy_offered_mbps,greedy_delivered_mbps,modest_delivered_share_pct,greedy_offered_pkts_n3,greedy_red_pkts,greedy_excess_pkts,greedy_green_pkts,other_ues_red_pkts,other_ues_excess_pkts
+0,1 unpoliced,100.0,100.0,6.740727747192977,39.99197866666667,5.943022933333333,100.0,210872,0,0,210872,0,0
+0,2 greedy policed,100.0,100.0,14.26239106677167,39.99092363636363,4.579886545454545,100.0,245026,212945,18331,13754,0,0
+0,3 cleared,100.0,100.0,8.174440755126852,39.990693647058826,6.270735058823529,100.0,198187,1239,115,196829,0,0

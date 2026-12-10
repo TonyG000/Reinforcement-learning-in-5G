@@ -1,0 +1,1406 @@
+{
+ "fig10": {
+  "none": {
+   "G": 0.6792907482215659,
+   "Gmin": 0.5830620752830574,
+   "B": 0.6791137594599581
+  },
+  "calc": {
+   "G": 0.8915543365765234,
+   "Gmin": 0.7912618637332068,
+   "B": 0.42871113280926754
+  },
+  "calcsafe": {
+   "G": 0.9158541966518027,
+   "Gmin": 0.8317289310316732,
+   "B": 0.26354044921232117
+  },
+  "bestfixed": {
+   "G": 0.9666261229667854,
+   "Gmin": 0.8469976828407335,
+   "B": 0.5441629616547848
+  },
+  "oracle": {
+   "G": 0.9660880903952084,
+   "Gmin": 0.8439560043354635,
+   "B": 0.5759193824776453
+  },
+  "bestfixed_config": "r0.5_b0.2_lowprio_shape"
+ },
+ "fig13": {
+  "A_none": {
+   "measured": {
+    "gaming_thr": 9.766576501881842,
+    "gaming_loss": 0.1861092859804365,
+    "gaming_rtt": 27.552333333333333,
+    "be_goodput": 19.838315529978747,
+    "be_frac": 0.4959578882494687
+   },
+   "model": {
+    "rate_mbps": null,
+    "depth_s": 1.2,
+    "gaming_thr": 10.147777777777751,
+    "gaming_loss": 0.15435185185185252,
+    "gaming_rtt": 27.33265082667247,
+    "be_frac": 0.5073888888888886,
+    "be_goodput": 20.295555555555502,
+    "be_drop_adm": 0.0,
+    "be_drop_q": 0.4926111111111116
+   }
+  },
+  "A_b1.2": {
+   "measured": {
+    "gaming_thr": 11.632783034034517,
+    "gaming_loss": 0.03059250852596758,
+    "gaming_rtt": 23.067666666666668,
+    "be_goodput": 15.749748815550722,
+    "be_frac": 0.3937437203887681
+   },
+   "model": {
+    "rate_mbps": 7.880777777777781,
+    "depth_s": 1.2,
+    "gaming_thr": 11.99999999999998,
+    "gaming_loss": 0.0,
+    "gaming_rtt": 1.500000000000004,
+    "be_frac": 0.39403888888888927,
+    "be_goodput": 15.76155555555554,
+    "be_drop_adm": 0.6059611111111829,
+    "be_drop_q": 0.0
+   }
+  },
+  "B_none": {
+   "measured": {
+    "gaming_thr": 10.853124585417225,
+    "gaming_loss": 0.09556884776421769,
+    "gaming_rtt": 11.794333333333334,
+    "be_goodput": 12.819154823529411,
+    "be_frac": 0.3204800771014667
+   },
+   "model": {
+    "rate_mbps": null,
+    "depth_s": 1.2,
+    "gaming_thr": 10.927127555555533,
+    "gaming_loss": 0.08940603703703733,
+    "gaming_rtt": 17.07239622408019,
+    "be_frac": 0.3304944444444445,
+    "be_goodput": 13.219777777777754,
+    "be_drop_adm": 0.0,
+    "be_drop_q": 0.6695055555555566
+   }
+  },
+  "B_b0.05": {
+   "measured": {
+    "gaming_thr": 11.860068448655676,
+    "gaming_loss": 0.01165168300806775,
+    "gaming_rtt": 9.754666666666667,
+    "be_goodput": 8.139996862745098,
+    "be_frac": 0.20350068768886345
+   },
+   "model": {
+    "rate_mbps": 7.880777777777781,
+    "depth_s": 0.05,
+    "gaming_thr": 11.971382555555538,
+    "gaming_loss": 0.0023847870370370867,
+    "gaming_rtt": 6.16665852908846,
+    "be_frac": 0.2068704166666669,
+    "be_goodput": 8.27481666666666,
+    "be_drop_adm": 0.7931295833333075,
+    "be_drop_q": 0.0
+   }
+  },
+  "B_b1.2": {
+   "measured": {
+    "gaming_thr": 10.998668130079855,
+    "gaming_loss": 0.08343714979720235,
+    "gaming_rtt": 10.206000000000001,
+    "be_goodput": 11.324355764705883,
+    "be_frac": 0.2831099599433786
+   },
+   "model": {
+    "rate_mbps": 7.880777777777781,
+    "depth_s": 1.2,
+    "gaming_thr": 11.084566444444421,
+    "gaming_loss": 0.0762861296296299,
+    "gaming_rtt": 15.155621228543913,
+    "be_frac": 0.28798819444444446,
+    "be_goodput": 11.519527777777757,
+    "be_drop_adm": 0.6059611111111136,
+    "be_drop_q": 0.10605069444444433
+   }
+  },
+  "B_none@ogstun": {
+   "measured": {
+    "gaming_thr": 10.851752329621064,
+    "gaming_loss": 0.09568301433541843,
+    "gaming_rtt": 12.340666666666666,
+    "be_goodput": 12.83244674509804,
+    "be_frac": 0.32081237639169147
+   },
+   "model": {
+    "rate_mbps": null,
+    "depth_s": 1.2,
+    "gaming_thr": 10.927127555555533,
+    "gaming_loss": 0.08940603703703733,
+    "gaming_rtt": 17.07239622408019,
+    "be_frac": 0.3304944444444445,
+    "be_goodput": 13.219777777777754,
+    "be_drop_adm": 0.0,
+    "be_drop_q": 0.6695055555555566
+   }
+  },
+  "B_police0.05@ogstun": {
+   "measured": {
+    "gaming_thr": 11.789892394137375,
+    "gaming_loss": 0.01749946584194249,
+    "gaming_rtt": 9.999,
+    "be_goodput": 8.259584,
+    "be_frac": 0.20649037737553835
+   },
+   "model": {
+    "rate_mbps": 7.880777777777781,
+    "depth_s": 0.05,
+    "gaming_thr": 11.971382555555538,
+    "gaming_loss": 0.0023847870370370867,
+    "gaming_rtt": 6.16665852908846,
+    "be_frac": 0.2068704166666669,
+    "be_goodput": 8.27481666666666,
+    "be_drop_adm": 0.7931295833333075,
+    "be_drop_q": 0.0
+   }
+  },
+  "B_shape0.05@ogstun": {
+   "measured": {
+    "gaming_thr": 11.81687619885752,
+    "gaming_loss": 0.015251126168583026,
+    "gaming_rtt": 12.688333333333333,
+    "be_goodput": 13.038330980392159,
+    "be_frac": 0.3259595016514572
+   },
+   "model": {
+    "rate_mbps": 7.880777777777781,
+    "depth_s": 0.05,
+    "gaming_thr": 11.99999999999998,
+    "gaming_loss": 0.0,
+    "gaming_rtt": 1.512684722222221,
+    "be_frac": 0.39403888888888927,
+    "be_goodput": 15.76155555555554,
+    "be_drop_adm": 0.6059611111111135,
+    "be_drop_q": 0.0
+   }
+  },
+  "B_shape1.2@ogstun": {
+   "measured": {
+    "gaming_thr": 11.087811254433461,
+    "gaming_loss": 0.07600754354353222,
+    "gaming_rtt": 12.224333333333334,
+    "be_goodput": 14.779893960784314,
+    "be_frac": 0.36949874007368816
+   },
+   "model": {
+    "rate_mbps": 7.880777777777781,
+    "depth_s": 1.2,
+    "gaming_thr": 11.99999999999998,
+    "gaming_loss": 0.0,
+    "gaming_rtt": 1.512684722222221,
+    "be_frac": 0.39403888888888927,
+    "be_goodput": 15.76155555555554,
+    "be_drop_adm": 0.6059611111111151,
+    "be_drop_q": 0.0
+   }
+  },
+  "B_none_g-onoff_r0.5": {
+   "measured": {
+    "gaming_thr": 4.454339764705883,
+    "gaming_loss": 0.25350308515351133,
+    "gaming_rtt": 9.919333333333332,
+    "be_goodput": 14.754394352941176,
+    "be_frac": 0.36886124747763754
+   },
+   "model": {
+    "rate_mbps": null,
+    "depth_s": 1.2,
+    "gaming_thr": 4.630855904761906,
+    "gaming_loss": 0.22859853056852364,
+    "gaming_rtt": 25.80982084552709,
+    "be_frac": 0.37935949523809565,
+    "be_goodput": 15.174379809523796,
+    "be_drop_adm": 0.0,
+    "be_drop_q": 0.6206405047619056
+   }
+  },
+  "B_police0.05_g-onoff_r0.5": {
+   "measured": {
+    "gaming_thr": 5.6828385882352945,
+    "gaming_loss": 0.047491952350362375,
+    "gaming_rtt": 5.268666666666667,
+    "be_goodput": 5.424308705882353,
+    "be_frac": 0.13560822817215312
+   },
+   "model": {
+    "rate_mbps": 5.243015873015873,
+    "depth_s": 0.05,
+    "gaming_thr": 5.813750571428571,
+    "gaming_loss": 0.031541571428571384,
+    "gaming_rtt": 12.627188158960148,
+    "be_frac": 0.137629166666667,
+    "be_goodput": 5.5051666666666685,
+    "be_drop_adm": 0.8623708333333678,
+    "be_drop_q": 0.0
+   }
+  },
+  "B_shape0.05@ogstun_g-onoff_r0.5": {
+   "measured": {
+    "gaming_thr": 5.5357841568627455,
+    "gaming_loss": 0.0719089359646563,
+    "gaming_rtt": 8.468666666666666,
+    "be_goodput": 9.02513443137255,
+    "be_frac": 0.2256292102119286
+   },
+   "model": {
+    "rate_mbps": 5.243015873015873,
+    "depth_s": 0.05,
+    "gaming_thr": 5.885151936507931,
+    "gaming_loss": 0.019631219903517107,
+    "gaming_rtt": 16.67699352332132,
+    "be_frac": 0.2621507936507942,
+    "be_goodput": 10.486031746031745,
+    "be_drop_adm": 0.7378492063492218,
+    "be_drop_q": 0.0
+   }
+  },
+  "B_lowprio0.05@n3colour_g-onoff_r0.5": {
+   "measured": {
+    "gaming_thr": 5.685268078431373,
+    "gaming_loss": 0.04697273679541351,
+    "gaming_rtt": 5.600333333333334,
+    "be_goodput": 13.209921254901962,
+    "be_frac": 0.3302525882948912
+   },
+   "model": {
+    "rate_mbps": 5.243015873015873,
+    "depth_s": 0.05,
+    "gaming_thr": 5.8110735698587135,
+    "gaming_loss": 0.031987738356881186,
+    "gaming_rtt": 12.638866127315339,
+    "be_frac": 0.40282251198325547,
+    "be_goodput": 16.112900479330186,
+    "be_drop_adm": 0.0,
+    "be_drop_q": 0.5971774880167456
+   }
+  },
+  "B_lowpriop0.05@n3colour_g-onoff_r0.5": {
+   "measured": {
+    "gaming_thr": 5.673381647058824,
+    "gaming_loss": 0.04874123531391539,
+    "gaming_rtt": 5.460666666666666,
+    "be_goodput": 9.322295215686275,
+    "be_frac": 0.2330582577879509
+   },
+   "model": {
+    "rate_mbps": 5.243015873015873,
+    "depth_s": 0.05,
+    "gaming_thr": 5.8110735698587135,
+    "gaming_loss": 0.031987738356881186,
+    "gaming_rtt": 12.638866127315339,
+    "be_frac": 0.27305786912611246,
+    "be_goodput": 10.922314765044478,
+    "be_drop_adm": 0.0,
+    "be_drop_q": 0.7269421308738885
+   }
+  },
+  "B_none_g-trace_r0.5": {
+   "measured": {
+    "gaming_thr": 9.881660235294119,
+    "gaming_loss": 0.2435502726705092,
+    "gaming_rtt": 9.240333333333334,
+    "be_goodput": 14.72030117647059,
+    "be_frac": 0.36800891485709125
+   },
+   "model": {
+    "rate_mbps": null,
+    "depth_s": 1.2,
+    "gaming_thr": 9.56560452140815,
+    "gaming_loss": 0.11456941418503493,
+    "gaming_rtt": 9.51774069538012,
+    "be_frac": 0.37184838586627234,
+    "be_goodput": 14.873935434650866,
+    "be_drop_adm": 0.0,
+    "be_drop_q": 0.6281516141337293
+   }
+  },
+  "B_police0.05_g-trace_r0.5": {
+   "measured": {
+    "gaming_thr": 12.588493803921567,
+    "gaming_loss": 0.03632350655837702,
+    "gaming_rtt": 6.341,
+    "be_goodput": 4.291082039215687,
+    "be_frac": 0.10727745484845748
+   },
+   "model": {
+    "rate_mbps": 4.14777777777778,
+    "depth_s": 0.05,
+    "gaming_thr": 11.280405624751582,
+    "gaming_loss": 0.005390088760443585,
+    "gaming_rtt": 3.691799383296831,
+    "be_frac": 0.10887916666666682,
+    "be_goodput": 4.355166666666664,
+    "be_drop_adm": 0.8911208333333024,
+    "be_drop_q": 0.0
+   }
+  },
+  "B_shape0.05@ogstun_g-trace_r0.5": {
+   "measured": {
+    "gaming_thr": 12.320085333333333,
+    "gaming_loss": 0.05687945332280264,
+    "gaming_rtt": 9.146333333333333,
+    "be_goodput": 7.353926274509804,
+    "be_frac": 0.1838488489995884
+   },
+   "model": {
+    "rate_mbps": 4.14777777777778,
+    "depth_s": 0.05,
+    "gaming_thr": 11.184514658325075,
+    "gaming_loss": 0.011060292119851274,
+    "gaming_rtt": 5.472143749073362,
+    "be_frac": 0.20738888888888918,
+    "be_goodput": 8.29555555555555,
+    "be_drop_adm": 0.7926111111110946,
+    "be_drop_q": 0.0
+   }
+  },
+  "B_lowprio0.05@n3colour_g-trace_r0.5": {
+   "measured": {
+    "gaming_thr": 12.581747450980393,
+    "gaming_loss": 0.036863640145301746,
+    "gaming_rtt": 6.530333333333334,
+    "be_goodput": 9.912842039215688,
+    "be_frac": 0.24782447275600203
+   },
+   "model": {
+    "rate_mbps": 4.14777777777778,
+    "depth_s": 0.05,
+    "gaming_thr": 11.278173702102674,
+    "gaming_loss": 0.005524739723993999,
+    "gaming_rtt": 3.7062449352537596,
+    "be_frac": 0.32753551492516314,
+    "be_goodput": 13.1014205970065,
+    "be_drop_adm": 0.0,
+    "be_drop_q": 0.6724644850748398
+   }
+  },
+  "B_lowpriop0.05@n3colour_g-trace_r0.5": {
+   "measured": {
+    "gaming_thr": 12.573896784313726,
+    "gaming_loss": 0.037464608575401605,
+    "gaming_rtt": 6.652,
+    "be_goodput": 6.894612078431372,
+    "be_frac": 0.1723659508678935
+   },
+   "model": {
+    "rate_mbps": 4.14777777777778,
+    "depth_s": 0.05,
+    "gaming_thr": 11.278190175767898,
+    "gaming_loss": 0.005523834961353737,
+    "gaming_rtt": 3.7060256923869215,
+    "be_frac": 0.23086933812178578,
+    "be_goodput": 9.234773524871413,
+    "be_drop_adm": 0.0,
+    "be_drop_q": 0.7691306618782167
+   }
+  }
+ },
+ "fig14": {
+  "groups": {
+   "synthetic sources": 54,
+   "real traces": 54,
+   "held out: Pareto-ON": 18,
+   "held out: Amazon traces": 18
+  },
+  "values": {
+   "none": {
+    "gbr_score": {
+     "synthetic sources": 0.6557360971494776,
+     "real traces": 0.7813549810270778,
+     "held out: Pareto-ON": 0.6853817119604325,
+     "held out: Amazon traces": 0.7539855809599083
+    },
+    "be_frac": {
+     "synthetic sources": 68.69223371088236,
+     "real traces": 65.50360663284651,
+     "held out: Pareto-ON": 65.29569926064211,
+     "held out: Amazon traces": 61.218513079329554
+    }
+   },
+   "calculus": {
+    "gbr_score": {
+     "synthetic sources": 0.9108162239400424,
+     "real traces": 0.944671144851349,
+     "held out: Pareto-ON": 0.9341740075638069,
+     "held out: Amazon traces": 0.9485010420989816
+    },
+    "be_frac": {
+     "synthetic sources": 43.33058604918726,
+     "real traces": 42.99957840694929,
+     "held out: Pareto-ON": 36.61493308326863,
+     "held out: Amazon traces": 38.9922329850892
+    }
+   },
+   "best_fixed": {
+    "gbr_score": {
+     "synthetic sources": 0.9810978038899802,
+     "real traces": 0.9746756563620183,
+     "held out: Pareto-ON": 0.9800429003040768,
+     "held out: Amazon traces": 0.9770044649359476
+    },
+    "be_frac": {
+     "synthetic sources": 29.22062148625789,
+     "real traces": 36.150264831944746,
+     "held out: Pareto-ON": 30.10204421493532,
+     "held out: Amazon traces": 31.896827617772338
+    }
+   },
+   "feedback_shape": {
+    "gbr_score": {
+     "synthetic sources": 0.9911482247550164,
+     "real traces": 0.9914703214966859,
+     "held out: Pareto-ON": 0.9915000002961661,
+     "held out: Amazon traces": 0.9913209160514079
+    },
+    "be_frac": {
+     "synthetic sources": 46.44218671801027,
+     "real traces": 49.85832100746029,
+     "held out: Pareto-ON": 44.55748373749499,
+     "held out: Amazon traces": 47.56777778090996
+    }
+   },
+   "agent": {
+    "gbr_score": {
+     "synthetic sources": 0.9889996644001074,
+     "real traces": 0.985954871197574,
+     "held out: Pareto-ON": 0.98768055338308,
+     "held out: Amazon traces": 0.9899396570049375
+    },
+    "be_frac": {
+     "synthetic sources": 43.02062745650534,
+     "real traces": 51.11026606600103,
+     "held out: Pareto-ON": 41.164192630101724,
+     "held out: Amazon traces": 45.94719261740502
+    }
+   },
+   "oracle": {
+    "gbr_score": {
+     "synthetic sources": 0.9840702287457661,
+     "real traces": 0.9860893822233805,
+     "held out: Pareto-ON": 0.9863385464428229,
+     "held out: Amazon traces": 0.9861039032684837
+    },
+    "be_frac": {
+     "synthetic sources": 51.767089133546975,
+     "real traces": 54.68246350433468,
+     "held out: Pareto-ON": 49.70131250673464,
+     "held out: Amazon traces": 51.64539976574063
+    }
+   }
+  },
+  "summary": {
+   "synthetic": {
+    "none": {
+     "meanG": 0.6557360971494776,
+     "meanB": 0.6869223371088237,
+     "meanJ": 0.8274666814266837,
+     "sla_ok_rate": 0.5
+    },
+    "calculus": {
+     "meanG": 0.9108162239400424,
+     "meanB": 0.4333058604918726,
+     "meanJ": 1.0191426890630106,
+     "sla_ok_rate": 0.7222222222222222
+    },
+    "calculus_safe": {
+     "meanG": 0.9343565043888696,
+     "meanB": 0.26797926776770625,
+     "meanJ": 1.0013513213307959,
+     "sla_ok_rate": 0.7962962962962963
+    },
+    "best_fixed": {
+     "meanG": 0.9810978038899802,
+     "meanB": 0.2922062148625789,
+     "meanJ": 1.0541493576056244,
+     "sla_ok_rate": 0.8333333333333334
+    },
+    "feedback": {
+     "meanG": 0.9919013664433686,
+     "meanB": 0.3639053747944764,
+     "meanJ": 1.0828777101419877,
+     "sla_ok_rate": 0.8888888888888888
+    },
+    "feedback_shape": {
+     "meanG": 0.9911482247550164,
+     "meanB": 0.4644218671801027,
+     "meanJ": 1.107253691550042,
+     "sla_ok_rate": 0.8888888888888888
+    },
+    "oracle": {
+     "meanG": 0.9840702287457661,
+     "meanB": 0.5176708913354697,
+     "meanJ": 1.1134879515796337,
+     "sla_ok_rate": 0.8333333333333334
+    },
+    "agent": {
+     "meanG": 0.9889996644001074,
+     "meanB": 0.4302062745650534,
+     "meanJ": 1.0965512330413711,
+     "sla_ok_rate": 0.8703703703703703
+    },
+    "_value_recovered_frac": 0.5594029588834272,
+    "_n_cells_with_gap": 37,
+    "_agent_gbr_within_eps_of_oracle": 0.9814814814814815
+   },
+   "traces": {
+    "none": {
+     "meanG": 0.7813549810270778,
+     "meanB": 0.6550360663284651,
+     "meanJ": 0.9451139976091943,
+     "sla_ok_rate": 0.5
+    },
+    "calculus": {
+     "meanG": 0.944671144851349,
+     "meanB": 0.4299957840694929,
+     "meanJ": 1.0521700908687222,
+     "sla_ok_rate": 0.7407407407407407
+    },
+    "calculus_safe": {
+     "meanG": 0.9564934991001695,
+     "meanB": 0.3290595276323337,
+     "meanJ": 1.038758381008253,
+     "sla_ok_rate": 0.8148148148148148
+    },
+    "best_fixed": {
+     "meanG": 0.9746756563620183,
+     "meanB": 0.36150264831944745,
+     "meanJ": 1.0650513184418802,
+     "sla_ok_rate": 0.7777777777777778
+    },
+    "feedback": {
+     "meanG": 0.9921001769412549,
+     "meanB": 0.39040751736712487,
+     "meanJ": 1.089702056283036,
+     "sla_ok_rate": 0.8888888888888888
+    },
+    "feedback_shape": {
+     "meanG": 0.9914703214966859,
+     "meanB": 0.49858321007460293,
+     "meanJ": 1.1161161240153366,
+     "sla_ok_rate": 0.8888888888888888
+    },
+    "oracle": {
+     "meanG": 0.9860893822233805,
+     "meanB": 0.5468246350433468,
+     "meanJ": 1.122795540984217,
+     "sla_ok_rate": 0.8703703703703703
+    },
+    "agent": {
+     "meanG": 0.985954871197574,
+     "meanB": 0.5111026606600103,
+     "meanJ": 1.1137305363625765,
+     "sla_ok_rate": 0.7962962962962963
+    },
+    "_value_recovered_frac": 0.7081921782903416,
+    "_n_cells_with_gap": 34,
+    "_agent_gbr_within_eps_of_oracle": 0.9259259259259259
+   }
+  }
+ },
+ "fig15": {
+  "P1400": {
+   "n": 4,
+   "gaming_thr": 11.999904356458254,
+   "gaming_rtt": 2.056,
+   "be_goodput": 72.76603201527163,
+   "tun_drop": 0.0,
+   "upf_cores": 3.578975
+  },
+  "P512": {
+   "n": 4,
+   "gaming_thr": 11.99980486193965,
+   "gaming_rtt": 2.6080000000000005,
+   "be_goodput": 72.30683109046959,
+   "tun_drop": 0.0,
+   "upf_cores": 3.890625
+  },
+  "P128": {
+   "n": 7,
+   "gaming_thr": 1.714295313953293,
+   "gaming_rtt": 7370.042714285715,
+   "be_goodput": 18.036326400000004,
+   "tun_drop": 86667.0,
+   "upf_cores": 8.45127619047619
+  },
+  "P128_bytes": {
+   "n": 4,
+   "gaming_thr": 0.0,
+   "gaming_rtt": 4822.815,
+   "be_goodput": 20.054208000000003,
+   "tun_drop": 590.5,
+   "upf_cores": 9.955308333333333
+  },
+  "P128_pkts": {
+   "n": 6,
+   "gaming_thr": 9.999871073645002,
+   "gaming_rtt": 1289.4188333333332,
+   "be_goodput": 26.31767778987283,
+   "tun_drop": 0.0,
+   "upf_cores": 4.275205555555555
+  }
+ },
+ "fig16": {
+  "A_none": {
+   "measured": {
+    "gaming_thr": 9.766576501881842,
+    "gaming_loss": 0.1861092859804365,
+    "gaming_rtt": 27.552333333333333,
+    "be_goodput": 19.838315529978747,
+    "be_frac": 0.4959578882494687
+   },
+   "model": {
+    "rate_mbps": null,
+    "depth_s": 1.2,
+    "gaming_thr": 10.147777777777751,
+    "gaming_loss": 0.15435185185185252,
+    "gaming_rtt": 27.33265082667247,
+    "be_frac": 0.5073888888888886,
+    "be_goodput": 20.295555555555502,
+    "be_drop_adm": 0.0,
+    "be_drop_q": 0.4926111111111116
+   }
+  },
+  "A_b1.2": {
+   "measured": {
+    "gaming_thr": 11.632783034034517,
+    "gaming_loss": 0.03059250852596758,
+    "gaming_rtt": 23.067666666666668,
+    "be_goodput": 15.749748815550722,
+    "be_frac": 0.3937437203887681
+   },
+   "model": {
+    "rate_mbps": 7.880777777777781,
+    "depth_s": 1.2,
+    "gaming_thr": 11.99999999999998,
+    "gaming_loss": 0.0,
+    "gaming_rtt": 1.500000000000004,
+    "be_frac": 0.39403888888888927,
+    "be_goodput": 15.76155555555554,
+    "be_drop_adm": 0.6059611111111829,
+    "be_drop_q": 0.0
+   }
+  },
+  "B_none": {
+   "measured": {
+    "gaming_thr": 10.853124585417225,
+    "gaming_loss": 0.09556884776421769,
+    "gaming_rtt": 11.794333333333334,
+    "be_goodput": 12.819154823529411,
+    "be_frac": 0.3204800771014667
+   },
+   "model": {
+    "rate_mbps": null,
+    "depth_s": 1.2,
+    "gaming_thr": 10.927127555555533,
+    "gaming_loss": 0.08940603703703733,
+    "gaming_rtt": 17.07239622408019,
+    "be_frac": 0.3304944444444445,
+    "be_goodput": 13.219777777777754,
+    "be_drop_adm": 0.0,
+    "be_drop_q": 0.6695055555555566
+   }
+  },
+  "B_b0.05": {
+   "measured": {
+    "gaming_thr": 11.860068448655676,
+    "gaming_loss": 0.01165168300806775,
+    "gaming_rtt": 9.754666666666667,
+    "be_goodput": 8.139996862745098,
+    "be_frac": 0.20350068768886345
+   },
+   "model": {
+    "rate_mbps": 7.880777777777781,
+    "depth_s": 0.05,
+    "gaming_thr": 11.971382555555538,
+    "gaming_loss": 0.0023847870370370867,
+    "gaming_rtt": 6.16665852908846,
+    "be_frac": 0.2068704166666669,
+    "be_goodput": 8.27481666666666,
+    "be_drop_adm": 0.7931295833333075,
+    "be_drop_q": 0.0
+   }
+  },
+  "B_b1.2": {
+   "measured": {
+    "gaming_thr": 10.998668130079855,
+    "gaming_loss": 0.08343714979720235,
+    "gaming_rtt": 10.206000000000001,
+    "be_goodput": 11.324355764705883,
+    "be_frac": 0.2831099599433786
+   },
+   "model": {
+    "rate_mbps": 7.880777777777781,
+    "depth_s": 1.2,
+    "gaming_thr": 11.084566444444421,
+    "gaming_loss": 0.0762861296296299,
+    "gaming_rtt": 15.155621228543913,
+    "be_frac": 0.28798819444444446,
+    "be_goodput": 11.519527777777757,
+    "be_drop_adm": 0.6059611111111136,
+    "be_drop_q": 0.10605069444444433
+   }
+  },
+  "B_police0.05@ogstun": {
+   "measured": {
+    "gaming_thr": 11.789892394137375,
+    "gaming_loss": 0.01749946584194249,
+    "gaming_rtt": 9.999,
+    "be_goodput": 8.259584,
+    "be_frac": 0.20649037737553835
+   },
+   "model": {
+    "rate_mbps": 7.880777777777781,
+    "depth_s": 0.05,
+    "gaming_thr": 11.971382555555538,
+    "gaming_loss": 0.0023847870370370867,
+    "gaming_rtt": 6.16665852908846,
+    "be_frac": 0.2068704166666669,
+    "be_goodput": 8.27481666666666,
+    "be_drop_adm": 0.7931295833333075,
+    "be_drop_q": 0.0
+   }
+  },
+  "B_shape0.05@ogstun": {
+   "measured": {
+    "gaming_thr": 11.81687619885752,
+    "gaming_loss": 0.015251126168583026,
+    "gaming_rtt": 12.688333333333333,
+    "be_goodput": 13.038330980392159,
+    "be_frac": 0.3259595016514572
+   },
+   "model": {
+    "rate_mbps": 7.880777777777781,
+    "depth_s": 0.05,
+    "gaming_thr": 11.99999999999998,
+    "gaming_loss": 0.0,
+    "gaming_rtt": 1.512684722222221,
+    "be_frac": 0.39403888888888927,
+    "be_goodput": 15.76155555555554,
+    "be_drop_adm": 0.6059611111111135,
+    "be_drop_q": 0.0
+   }
+  },
+  "B_shape1.2@ogstun": {
+   "measured": {
+    "gaming_thr": 11.087811254433461,
+    "gaming_loss": 0.07600754354353222,
+    "gaming_rtt": 12.224333333333334,
+    "be_goodput": 14.779893960784314,
+    "be_frac": 0.36949874007368816
+   },
+   "model": {
+    "rate_mbps": 7.880777777777781,
+    "depth_s": 1.2,
+    "gaming_thr": 11.99999999999998,
+    "gaming_loss": 0.0,
+    "gaming_rtt": 1.512684722222221,
+    "be_frac": 0.39403888888888927,
+    "be_goodput": 15.76155555555554,
+    "be_drop_adm": 0.6059611111111151,
+    "be_drop_q": 0.0
+   }
+  }
+ },
+ "fig17": {
+  "none": {
+   "onoff": {
+    "gaming_thr": 10.795751809513769,
+    "gaming_loss": 0.10034631602715915,
+    "gaming_rtt": 12.9815,
+    "be_frac": 0.32045476213175705
+   },
+   "netflix": {
+    "gaming_thr": 11.04865309544375,
+    "gaming_loss": 0.07927328771799005,
+    "gaming_rtt": 9.361,
+    "be_frac": 0.23327283752894798
+   }
+  },
+  "best_fixed": {
+   "onoff": {
+    "gaming_thr": 11.916907048067923,
+    "gaming_loss": 0.006919701977832219,
+    "gaming_rtt": 2.2785,
+    "be_frac": 0.19298965759543507
+   },
+   "netflix": {
+    "gaming_thr": 11.941965292553911,
+    "gaming_loss": 0.00483109545089349,
+    "gaming_rtt": 2.2235,
+    "be_frac": 0.08915948744943221
+   }
+  },
+  "feedback_shape": {
+   "onoff": {
+    "gaming_thr": 11.882186805172758,
+    "gaming_loss": 0.009810537039273655,
+    "gaming_rtt": 5.2509999999999994,
+    "be_frac": 0.27214489253291807
+   },
+   "netflix": {
+    "gaming_thr": 11.941863837128382,
+    "gaming_loss": 0.004838972236954729,
+    "gaming_rtt": 2.4844999999999997,
+    "be_frac": 0.11082882864104131
+   }
+  },
+  "agent": {
+   "onoff": {
+    "gaming_thr": 11.83071594311458,
+    "gaming_loss": 0.014099447049618501,
+    "gaming_rtt": 3.2305,
+    "be_frac": 0.10690657454142838
+   },
+   "netflix": {
+    "gaming_thr": 11.72828608603108,
+    "gaming_loss": 0.022633765774228373,
+    "gaming_rtt": 3.9325,
+    "be_frac": 0.1663159445918387
+   }
+  }
+ },
+ "fig20": {
+  "admission_grid": {
+   "oracle": {
+    "gbr": 0.9689783562065432,
+    "be": 0.5786386779911091
+   },
+   "best_fixed": {
+    "all": {
+     "config": "r0.5_b0.01_lowprio_shape",
+     "gbr": 0.9685145249720847,
+     "gbr_min_cell": 0.6846728463317988,
+     "be": 0.5425364212435934,
+     "within_eps_cells": 1.0,
+     "be_gap_to_oracle_pp": 3.610225674751577,
+     "max_be_gap_pp": 31.083076620370232
+    },
+    "no_lowprio": {
+     "config": "r0.5_b0.01_protected10_police",
+     "gbr": 0.9125759788819813,
+     "gbr_min_cell": 0.29812756944444413,
+     "be": 0.5128985365715913,
+     "within_eps_cells": 0.7592592592592593,
+     "be_gap_to_oracle_pp": 6.574014141951778,
+     "max_be_gap_pp": 46.113243287036894,
+     "gaming_loss": 0.03589410273634164,
+     "gaming_rtt_ms": 5.2146927941547805,
+     "be_shaper_delay_ms": 0.0,
+     "be_queue_rtt_ms": 67.2924614109371
+    },
+    "lowprio": {
+     "config": "r0.5_b0.01_lowprio_shape",
+     "gbr": 0.9685145249720847,
+     "gbr_min_cell": 0.6846728463317988,
+     "be": 0.5425364212435934,
+     "within_eps_cells": 1.0,
+     "be_gap_to_oracle_pp": 3.610225674751577,
+     "max_be_gap_pp": 31.083076620370232,
+     "gaming_loss": 0.01944759123378166,
+     "gaming_rtt_ms": 3.2732934979520962,
+     "be_shaper_delay_ms": 0.0,
+     "be_queue_rtt_ms": 331.4272703731562
+    }
+   },
+   "attains": 52,
+   "n": 54
+  },
+  "admission_grid_strict": {
+   "oracle": {
+    "gbr": 0.8070872740745503,
+    "be": 0.6093815892924472
+   },
+   "best_fixed": {
+    "all": {
+     "config": "r0.5_b0.01_lowprio_shape",
+     "gbr": 0.8066111672954035,
+     "gbr_min_cell": 0.0,
+     "be": 0.5425364212435935,
+     "within_eps_cells": 1.0,
+     "be_gap_to_oracle_pp": 6.6845168048853765,
+     "max_be_gap_pp": 99.78456147027576
+    },
+    "no_lowprio": {
+     "config": "r0.5_b0.01_protected10_police",
+     "gbr": 0.7333619274230085,
+     "gbr_min_cell": 0.0,
+     "be": 0.5128985365715913,
+     "within_eps_cells": 0.7407407407407407,
+     "be_gap_to_oracle_pp": 9.648305272085588,
+     "max_be_gap_pp": 100.0,
+     "gaming_loss": 0.03589410273634163,
+     "gaming_rtt_ms": 5.2146927941547805,
+     "be_shaper_delay_ms": 0.0,
+     "be_queue_rtt_ms": 67.2924614109371
+    },
+    "lowprio": {
+     "config": "r0.5_b0.01_lowprio_shape",
+     "gbr": 0.8066111672954035,
+     "gbr_min_cell": 0.0,
+     "be": 0.5425364212435935,
+     "within_eps_cells": 1.0,
+     "be_gap_to_oracle_pp": 6.6845168048853765,
+     "max_be_gap_pp": 99.78456147027576,
+     "gaming_loss": 0.01944759123378166,
+     "gaming_rtt_ms": 3.2732934979520962,
+     "be_shaper_delay_ms": 0.0,
+     "be_queue_rtt_ms": 331.4272703731561
+    }
+   },
+   "attains": 51,
+   "n": 54
+  },
+  "admission_grid_traces": {
+   "oracle": {
+    "gbr": 0.9705272227208435,
+    "be": 0.5097483289891677
+   },
+   "best_fixed": {
+    "all": {
+     "config": "r0.5_b0.01_lowprio_shape",
+     "gbr": 0.9701268282624353,
+     "gbr_min_cell": 0.7013076746203156,
+     "be": 0.47012504341703526,
+     "within_eps_cells": 1.0,
+     "be_gap_to_oracle_pp": 3.9623285572132403,
+     "max_be_gap_pp": 17.98115049114419
+    },
+    "no_lowprio": {
+     "config": "r0.5_b0.01_protected10_police",
+     "gbr": 0.9304263229768304,
+     "gbr_min_cell": 0.49273903763510357,
+     "be": 0.44785405151554025,
+     "within_eps_cells": 0.7222222222222222,
+     "be_gap_to_oracle_pp": 6.189427747362741,
+     "max_be_gap_pp": 28.643651617973525,
+     "gaming_loss": 0.031567414489738516,
+     "gaming_rtt_ms": 4.555363929021947,
+     "be_shaper_delay_ms": 0.0,
+     "be_queue_rtt_ms": 35.230438416007935
+    },
+    "lowprio": {
+     "config": "r0.5_b0.01_lowprio_shape",
+     "gbr": 0.9701268282624353,
+     "gbr_min_cell": 0.7013076746203156,
+     "be": 0.47012504341703526,
+     "within_eps_cells": 1.0,
+     "be_gap_to_oracle_pp": 3.9623285572132403,
+     "max_be_gap_pp": 17.98115049114419,
+     "gaming_loss": 0.018653820428946137,
+     "gaming_rtt_ms": 3.1668689978165325,
+     "be_shaper_delay_ms": 0.0,
+     "be_queue_rtt_ms": 162.58373110654614
+    }
+   },
+   "attains": 53,
+   "n": 54
+  },
+  "admission_grid_traces_gtrace": {
+   "oracle": {
+    "gbr": 0.9356486002964478,
+    "be": 0.5065152624917771
+   },
+   "best_fixed": {
+    "all": {
+     "config": "r0.5_b0.01_lowprio_shape",
+     "gbr": 0.935362965735748,
+     "gbr_min_cell": 0.654670245502672,
+     "be": 0.47903550810299367,
+     "within_eps_cells": 1.0,
+     "be_gap_to_oracle_pp": 2.7479754388783473,
+     "max_be_gap_pp": 7.101384353059166
+    },
+    "no_lowprio": {
+     "config": "r0.5_b0.01_protected10_shape",
+     "gbr": 0.9288065860717699,
+     "gbr_min_cell": 0.6325215779343947,
+     "be": 0.47278705972354484,
+     "within_eps_cells": 0.9259259259259259,
+     "be_gap_to_oracle_pp": 3.3728202768232296,
+     "max_be_gap_pp": 11.318410844179283,
+     "gaming_loss": 0.027968430240357712,
+     "gaming_rtt_ms": 4.067749615303641,
+     "be_shaper_delay_ms": 170.3189857514389,
+     "be_queue_rtt_ms": 41.496987332598195
+    },
+    "lowprio": {
+     "config": "r0.5_b0.01_lowprio_shape",
+     "gbr": 0.935362965735748,
+     "gbr_min_cell": 0.654670245502672,
+     "be": 0.47903550810299367,
+     "within_eps_cells": 1.0,
+     "be_gap_to_oracle_pp": 2.7479754388783473,
+     "max_be_gap_pp": 7.101384353059166,
+     "gaming_loss": 0.022442239640196066,
+     "gaming_rtt_ms": 2.834591855200361,
+     "be_shaper_delay_ms": 0.0,
+     "be_queue_rtt_ms": 510.5519962259243
+    }
+   },
+   "attains": 21,
+   "n": 27
+  }
+ },
+ "fig21": {
+  "B_none_g-onoff_r0.5": {
+   "measured": {
+    "gaming_thr": 4.454339764705883,
+    "gaming_loss": 0.25350308515351133,
+    "gaming_rtt": 9.919333333333332,
+    "be_goodput": 14.754394352941176,
+    "be_frac": 0.36886124747763754
+   },
+   "model": {
+    "rate_mbps": null,
+    "depth_s": 1.2,
+    "gaming_thr": 4.630855904761906,
+    "gaming_loss": 0.22859853056852364,
+    "gaming_rtt": 25.80982084552709,
+    "be_frac": 0.37935949523809565,
+    "be_goodput": 15.174379809523796,
+    "be_drop_adm": 0.0,
+    "be_drop_q": 0.6206405047619056
+   }
+  },
+  "B_police0.05_g-onoff_r0.5": {
+   "measured": {
+    "gaming_thr": 5.6828385882352945,
+    "gaming_loss": 0.047491952350362375,
+    "gaming_rtt": 5.268666666666667,
+    "be_goodput": 5.424308705882353,
+    "be_frac": 0.13560822817215312
+   },
+   "model": {
+    "rate_mbps": 5.243015873015873,
+    "depth_s": 0.05,
+    "gaming_thr": 5.813750571428571,
+    "gaming_loss": 0.031541571428571384,
+    "gaming_rtt": 12.627188158960148,
+    "be_frac": 0.137629166666667,
+    "be_goodput": 5.5051666666666685,
+    "be_drop_adm": 0.8623708333333678,
+    "be_drop_q": 0.0
+   }
+  },
+  "B_shape0.05@ogstun_g-onoff_r0.5": {
+   "measured": {
+    "gaming_thr": 5.5357841568627455,
+    "gaming_loss": 0.0719089359646563,
+    "gaming_rtt": 8.468666666666666,
+    "be_goodput": 9.02513443137255,
+    "be_frac": 0.2256292102119286
+   },
+   "model": {
+    "rate_mbps": 5.243015873015873,
+    "depth_s": 0.05,
+    "gaming_thr": 5.885151936507931,
+    "gaming_loss": 0.019631219903517107,
+    "gaming_rtt": 16.67699352332132,
+    "be_frac": 0.2621507936507942,
+    "be_goodput": 10.486031746031745,
+    "be_drop_adm": 0.7378492063492218,
+    "be_drop_q": 0.0
+   }
+  },
+  "B_lowprio0.05@n3colour_g-onoff_r0.5": {
+   "measured": {
+    "gaming_thr": 5.685268078431373,
+    "gaming_loss": 0.04697273679541351,
+    "gaming_rtt": 5.600333333333334,
+    "be_goodput": 13.209921254901962,
+    "be_frac": 0.3302525882948912
+   },
+   "model": {
+    "rate_mbps": 5.243015873015873,
+    "depth_s": 0.05,
+    "gaming_thr": 5.8110735698587135,
+    "gaming_loss": 0.031987738356881186,
+    "gaming_rtt": 12.638866127315339,
+    "be_frac": 0.40282251198325547,
+    "be_goodput": 16.112900479330186,
+    "be_drop_adm": 0.0,
+    "be_drop_q": 0.5971774880167456
+   }
+  },
+  "B_lowpriop0.05@n3colour_g-onoff_r0.5": {
+   "measured": {
+    "gaming_thr": 5.673381647058824,
+    "gaming_loss": 0.04874123531391539,
+    "gaming_rtt": 5.460666666666666,
+    "be_goodput": 9.322295215686275,
+    "be_frac": 0.2330582577879509
+   },
+   "model": {
+    "rate_mbps": 5.243015873015873,
+    "depth_s": 0.05,
+    "gaming_thr": 5.8110735698587135,
+    "gaming_loss": 0.031987738356881186,
+    "gaming_rtt": 12.638866127315339,
+    "be_frac": 0.27305786912611246,
+    "be_goodput": 10.922314765044478,
+    "be_drop_adm": 0.0,
+    "be_drop_q": 0.7269421308738885
+   }
+  },
+  "B_none_g-trace_r0.5": {
+   "measured": {
+    "gaming_thr": 9.881660235294119,
+    "gaming_loss": 0.2435502726705092,
+    "gaming_rtt": 9.240333333333334,
+    "be_goodput": 14.72030117647059,
+    "be_frac": 0.36800891485709125
+   },
+   "model": {
+    "rate_mbps": null,
+    "depth_s": 1.2,
+    "gaming_thr": 9.56560452140815,
+    "gaming_loss": 0.11456941418503493,
+    "gaming_rtt": 9.51774069538012,
+    "be_frac": 0.37184838586627234,
+    "be_goodput": 14.873935434650866,
+    "be_drop_adm": 0.0,
+    "be_drop_q": 0.6281516141337293
+   }
+  },
+  "B_police0.05_g-trace_r0.5": {
+   "measured": {
+    "gaming_thr": 12.588493803921567,
+    "gaming_loss": 0.03632350655837702,
+    "gaming_rtt": 6.341,
+    "be_goodput": 4.291082039215687,
+    "be_frac": 0.10727745484845748
+   },
+   "model": {
+    "rate_mbps": 4.14777777777778,
+    "depth_s": 0.05,
+    "gaming_thr": 11.280405624751582,
+    "gaming_loss": 0.005390088760443585,
+    "gaming_rtt": 3.691799383296831,
+    "be_frac": 0.10887916666666682,
+    "be_goodput": 4.355166666666664,
+    "be_drop_adm": 0.8911208333333024,
+    "be_drop_q": 0.0
+   }
+  },
+  "B_shape0.05@ogstun_g-trace_r0.5": {
+   "measured": {
+    "gaming_thr": 12.320085333333333,
+    "gaming_loss": 0.05687945332280264,
+    "gaming_rtt": 9.146333333333333,
+    "be_goodput": 7.353926274509804,
+    "be_frac": 0.1838488489995884
+   },
+   "model": {
+    "rate_mbps": 4.14777777777778,
+    "depth_s": 0.05,
+    "gaming_thr": 11.184514658325075,
+    "gaming_loss": 0.011060292119851274,
+    "gaming_rtt": 5.472143749073362,
+    "be_frac": 0.20738888888888918,
+    "be_goodput": 8.29555555555555,
+    "be_drop_adm": 0.7926111111110946,
+    "be_drop_q": 0.0
+   }
+  },
+  "B_lowprio0.05@n3colour_g-trace_r0.5": {
+   "measured": {
+    "gaming_thr": 12.581747450980393,
+    "gaming_loss": 0.036863640145301746,
+    "gaming_rtt": 6.530333333333334,
+    "be_goodput": 9.912842039215688,
+    "be_frac": 0.24782447275600203
+   },
+   "model": {
+    "rate_mbps": 4.14777777777778,
+    "depth_s": 0.05,
+    "gaming_thr": 11.278173702102674,
+    "gaming_loss": 0.005524739723993999,
+    "gaming_rtt": 3.7062449352537596,
+    "be_frac": 0.32753551492516314,
+    "be_goodput": 13.1014205970065,
+    "be_drop_adm": 0.0,
+    "be_drop_q": 0.6724644850748398
+   }
+  },
+  "B_lowpriop0.05@n3colour_g-trace_r0.5": {
+   "measured": {
+    "gaming_thr": 12.573896784313726,
+    "gaming_loss": 0.037464608575401605,
+    "gaming_rtt": 6.652,
+    "be_goodput": 6.894612078431372,
+    "be_frac": 0.1723659508678935
+   },
+   "model": {
+    "rate_mbps": 4.14777777777778,
+    "depth_s": 0.05,
+    "gaming_thr": 11.278190175767898,
+    "gaming_loss": 0.005523834961353737,
+    "gaming_rtt": 3.7060256923869215,
+    "be_frac": 0.23086933812178578,
+    "be_goodput": 9.234773524871413,
+    "be_drop_adm": 0.0,
+    "be_drop_q": 0.7691306618782167
+   }
+  }
+ },
+ "fig22": {
+  "clean": {
+   "feedback_shape": {
+    "synthetic": {
+     "meanG": 0.9911482247550164,
+     "meanB": 0.4644218671801027,
+     "meanJ": 1.107253691550042,
+     "sla_ok_rate": 0.8888888888888888
+    },
+    "traces": {
+     "meanG": 0.9914703214966859,
+     "meanB": 0.49858321007460293,
+     "meanJ": 1.1161161240153366,
+     "sla_ok_rate": 0.8888888888888888
+    }
+   },
+   "agent": {
+    "synthetic": {
+     "meanG": 0.9889996644001074,
+     "meanB": 0.4302062745650534,
+     "meanJ": 1.0965512330413711,
+     "sla_ok_rate": 0.8703703703703703
+    },
+    "traces": {
+     "meanG": 0.985954871197574,
+     "meanB": 0.5111026606600103,
+     "meanJ": 1.1137305363625765,
+     "sla_ok_rate": 0.7962962962962963
+    }
+   },
+   "agent2": {
+    "synthetic": {
+     "meanG": 0.9892695575641147,
+     "meanB": 0.4183879715644129,
+     "meanJ": 1.0938665504552179,
+     "sla_ok_rate": 0.8518518518518519
+    },
+    "traces": {
+     "meanG": 0.9854664647113572,
+     "meanB": 0.5145225985881168,
+     "meanJ": 1.1140971143583862,
+     "sla_ok_rate": 0.7592592592592593
+    }
+   },
+   "yellow_fixed": {
+    "synthetic": {
+     "meanG": 0.9864676544223525,
+     "meanB": 0.5500727422072641,
+     "meanJ": 1.1239858399741685,
+     "sla_ok_rate": 0.8518518518518519
+    },
+    "traces": {
+     "meanG": 0.9878018652476316,
+     "meanB": 0.5770061440868487,
+     "meanJ": 1.1320534012693437,
+     "sla_ok_rate": 0.8333333333333334
+    }
+   },
+   "oracle": {
+    "synthetic": {
+     "meanG": 0.9840714106387702,
+     "meanB": 0.521015555103927,
+     "meanJ": 1.1143252994147521,
+     "sla_ok_rate": 0.8333333333333334
+    },
+    "traces": {
+     "meanG": 0.9858759360383447,
+     "meanB": 0.5587954945481052,
+     "meanJ": 1.125574809675371,
+     "sla_ok_rate": 0.8703703703703703
+    }
+   }
+  },
+  "loss_floor_0.015": {
+   "feedback_shape": {
+    "synthetic": {
+     "meanG": 0.9744087283630365,
+     "meanB": 0.08711312502767779,
+     "meanJ": 0.9961870096199561,
+     "sla_ok_rate": 0.8333333333333334
+    },
+    "traces": {
+     "meanG": 0.9750077140332841,
+     "meanB": 0.1698618308109619,
+     "meanJ": 1.0174731717360248,
+     "sla_ok_rate": 0.8333333333333334
+    }
+   },
+   "agent": {
+    "synthetic": {
+     "meanG": 0.973695093495762,
+     "meanB": 0.3970316219031477,
+     "meanJ": 1.0729529989715492,
+     "sla_ok_rate": 0.8148148148148148
+    },
+    "traces": {
+     "meanG": 0.971485805251222,
+     "meanB": 0.48821031411754306,
+     "meanJ": 1.0935383837806079,
+     "sla_ok_rate": 0.7037037037037037
+    }
+   },
+   "agent2": {
+    "synthetic": {
+     "meanG": 0.9731411027891073,
+     "meanB": 0.4012898878203409,
+     "meanJ": 1.0734635747441923,
+     "sla_ok_rate": 0.7592592592592593
+    },
+    "traces": {
+     "meanG": 0.9696851906968686,
+     "meanB": 0.5011164497426911,
+     "meanJ": 1.0949643031325413,
+     "sla_ok_rate": 0.6851851851851852
+    }
+   },
+   "yellow_fixed": {
+    "synthetic": {
+     "meanG": 0.9672853089131569,
+     "meanB": 0.5500727422072641,
+     "meanJ": 1.1048034944649732,
+     "sla_ok_rate": 0.7777777777777778
+    },
+    "traces": {
+     "meanG": 0.9691875417200401,
+     "meanB": 0.5770061440868487,
+     "meanJ": 1.1134390777417524,
+     "sla_ok_rate": 0.7777777777777778
+    }
+   },
+   "oracle": {
+    "synthetic": {
+     "meanG": 0.9642486253923193,
+     "meanB": 0.521015555103927,
+     "meanJ": 1.094502514168301,
+     "sla_ok_rate": 0.7222222222222222
+    },
+    "traces": {
+     "meanG": 0.9671016278647367,
+     "meanB": 0.5587954945481052,
+     "meanJ": 1.1068005015017632,
+     "sla_ok_rate": 0.7037037037037037
+    }
+   }
+  }
+ }
+}

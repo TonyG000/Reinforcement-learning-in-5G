@@ -1,0 +1,86 @@
+{
+ "cells": {
+  "light": {
+   "cell": "grid-r0.6-g55",
+   "ep": [
+    5,
+    3,
+    0.33,
+    null,
+    0.2414
+   ],
+   "setups": [
+    "1pc|-|SP|FIFO|tail|none",
+    "1pc|-|SP|FIFO|late|none",
+    "1pc|-|SP|FIFO|late|class",
+    "1pf|OHOL|SP|FIFO|late|none",
+    "1pc|-|WFQ-gbr|FIFO|late|none",
+    "1pc|-|WFQ-gbr|FIFO|tail|none"
+   ],
+   "sim_scores6": {
+    "1pc|-|SP|FIFO|tail|none": 0.0,
+    "1pc|-|SP|FIFO|late|none": 0.0,
+    "1pc|-|SP|FIFO|late|class": -6.888719999999999,
+    "1pf|OHOL|SP|FIFO|late|none": 0.0,
+    "1pc|-|WFQ-gbr|FIFO|late|none": 0.0,
+    "1pc|-|WFQ-gbr|FIFO|tail|none": 0.0
+   },
+   "oracle_sim": "1pc|-|SP|FIFO|tail|none"
+  },
+  "near capacity": {
+   "cell": "grid-r1.0-g85",
+   "ep": [
+    8,
+    8,
+    0.88,
+    null,
+    0.0742
+   ],
+   "setups": [
+    "1pc|-|SP|FIFO|late|none",
+    "1pf|OHOL|SP|FIFO|late|none",
+    "1pc|-|SP|FIFO|late|class",
+    "1pc|-|SP|FIFO|tail|flow",
+    "1pc|-|SP|FIFO|tail|none",
+    "1pc|-|WFQ-gbr|FIFO|late|none"
+   ],
+   "sim_scores6": {
+    "1pc|-|SP|FIFO|late|none": -1.71738,
+    "1pf|OHOL|SP|FIFO|late|none": -1.71738,
+    "1pc|-|SP|FIFO|late|class": -4.79814,
+    "1pc|-|SP|FIFO|tail|flow": -29.114910000000002,
+    "1pc|-|SP|FIFO|tail|none": -31.714469999999995,
+    "1pc|-|WFQ-gbr|FIFO|late|none": -4.4316699999999996
+   },
+   "oracle_sim": "1pc|-|SP|FIFO|late|none"
+  },
+  "overload": {
+   "cell": "grid-r1.2-g85",
+   "ep": [
+    9,
+    9,
+    0.99,
+    null,
+    0.1585
+   ],
+   "setups": [
+    "1pc|-|SP|FIFO|late|class",
+    "1pf|OHOL|SP|FIFO|late|class",
+    "1pf|OHOL|SP|FIFO|late|none",
+    "1pc|-|SP|FIFO|tail|flow",
+    "1pc|-|SP|FIFO|tail|none",
+    "1pc|-|SP|FIFO|late|none"
+   ],
+   "sim_scores6": {
+    "1pc|-|SP|FIFO|late|class": -6.5271,
+    "1pf|OHOL|SP|FIFO|late|class": -6.5271,
+    "1pf|OHOL|SP|FIFO|late|none": -6.54145,
+    "1pc|-|SP|FIFO|tail|flow": -67.24749999999999,
+    "1pc|-|SP|FIFO|tail|none": -67.64894999999999,
+    "1pc|-|SP|FIFO|late|none": -6.54145
+   },
+   "oracle_sim": "1pc|-|SP|FIFO|late|class"
+  }
+ },
+ "note": "3 min per setup, random order per cell, settle 20 s, score after the first 60 s; score6; simulator scores from the run 1 grid table (seeds 1-10)"
+}

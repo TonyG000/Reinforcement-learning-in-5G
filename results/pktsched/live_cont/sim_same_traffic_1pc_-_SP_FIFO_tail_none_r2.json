@@ -1,0 +1,221 @@
+{
+ "run": "prediction",
+ "policy": "fixed:1pc|-|SP|FIFO|tail|none",
+ "rep": 2,
+ "score_offset_ms": 0.0,
+ "method": [
+  "testbed results. Each 5-minute period of the live schedule is cut into ten 30-second pieces; each piece is one standard",
+  "simulator run (sim_one): its 30 s fall in the simulator's measured window, the 5 s before it (same period only) are the",
+  "warm-up. Flows and rates of the piece's scenario are the period's. Piece results are summed (packet-weighted) per period.",
+  "For a fixed configuration this is the simulator's prediction of the live run; for the agent, each piece uses the",
+  "configuration the agent was running at the piece's midpoint (switching losses are not simulated; labelled as such)."
+ ],
+ "periods": [
+  {
+   "period": 0,
+   "mix": [
+    4,
+    8,
+    0.3,
+    null
+   ],
+   "configs": [
+    "1pc|-|SP|FIFO|tail|none"
+   ],
+   "voice": 0.0,
+   "gaming": 0.0,
+   "gaming_heavy": NaN,
+   "be_mbps": 12.721592000000001,
+   "be_share_median": 0.6896736
+  },
+  {
+   "period": 1,
+   "mix": [
+    4,
+    8,
+    0.6,
+    null
+   ],
+   "configs": [
+    "1pc|-|SP|FIFO|tail|none"
+   ],
+   "voice": 0.0,
+   "gaming": 0.0,
+   "gaming_heavy": NaN,
+   "be_mbps": 7.070717333333333,
+   "be_share_median": 0.368676
+  },
+  {
+   "period": 2,
+   "mix": [
+    4,
+    8,
+    0.8,
+    null
+   ],
+   "configs": [
+    "1pc|-|SP|FIFO|tail|none"
+   ],
+   "voice": 0.0,
+   "gaming": 0.6219574891955721,
+   "gaming_heavy": NaN,
+   "be_mbps": 2.5558693333333338,
+   "be_share_median": 0.12612600000000002
+  },
+  {
+   "period": 3,
+   "mix": [
+    4,
+    8,
+    0.95,
+    null
+   ],
+   "configs": [
+    "1pc|-|SP|FIFO|tail|none"
+   ],
+   "voice": 0.0,
+   "gaming": 9.34878655666067,
+   "gaming_heavy": NaN,
+   "be_mbps": 0.7535146666666667,
+   "be_share_median": 0.0
+  },
+  {
+   "period": 4,
+   "mix": [
+    4,
+    8,
+    1.05,
+    null
+   ],
+   "configs": [
+    "1pc|-|SP|FIFO|tail|none"
+   ],
+   "voice": 0.0,
+   "gaming": 14.276261425409922,
+   "gaming_heavy": NaN,
+   "be_mbps": 0.514904,
+   "be_share_median": 0.0
+  },
+  {
+   "period": 5,
+   "mix": [
+    4,
+    8,
+    0.8,
+    2
+   ],
+   "configs": [
+    "1pc|-|SP|FIFO|tail|none"
+   ],
+   "voice": 0.0,
+   "gaming": 1.7638235421073079,
+   "gaming_heavy": 0.44195406834503986,
+   "be_mbps": 2.425349333333334,
+   "be_share_median": 0.1017324
+  },
+  {
+   "period": 6,
+   "mix": [
+    12,
+    6,
+    0.6,
+    null
+   ],
+   "configs": [
+    "1pc|-|SP|FIFO|tail|none"
+   ],
+   "voice": 0.0,
+   "gaming": 0.0,
+   "gaming_heavy": NaN,
+   "be_mbps": 6.215906666666667,
+   "be_share_median": 0.3634092
+  },
+  {
+   "period": 7,
+   "mix": [
+    14,
+    4,
+    0.45,
+    null
+   ],
+   "configs": [
+    "1pc|-|SP|FIFO|tail|none"
+   ],
+   "voice": 0.0,
+   "gaming": 0.0,
+   "gaming_heavy": NaN,
+   "be_mbps": 8.751877333333333,
+   "be_share_median": 0.4604292
+  },
+  {
+   "period": 8,
+   "mix": [
+    12,
+    6,
+    0.8,
+    null
+   ],
+   "configs": [
+    "1pc|-|SP|FIFO|tail|none"
+   ],
+   "voice": 0.0,
+   "gaming": 3.783458483784583,
+   "gaming_heavy": NaN,
+   "be_mbps": 1.6626480000000001,
+   "be_share_median": 0.0133056
+  },
+  {
+   "period": 9,
+   "mix": [
+    10,
+    8,
+    0.85,
+    4
+   ],
+   "configs": [
+    "1pc|-|SP|FIFO|tail|none"
+   ],
+   "voice": 0.0,
+   "gaming": 0.0,
+   "gaming_heavy": 9.1650390625,
+   "be_mbps": 1.2322960000000003,
+   "be_share_median": 0.0
+  },
+  {
+   "period": 10,
+   "mix": [
+    8,
+    2,
+    0.25,
+    null
+   ],
+   "configs": [
+    "1pc|-|SP|FIFO|tail|none"
+   ],
+   "voice": 0.0,
+   "gaming": 0.0,
+   "gaming_heavy": NaN,
+   "be_mbps": 13.203250666666667,
+   "be_share_median": 0.723492
+  },
+  {
+   "period": 11,
+   "mix": [
+    4,
+    8,
+    0.9,
+    null
+   ],
+   "configs": [
+    "1pc|-|SP|FIFO|tail|none"
+   ],
+   "voice": 0.0,
+   "gaming": 2.7619920007981063,
+   "gaming_heavy": NaN,
+   "be_mbps": 1.3862506666666667,
+   "be_share_median": 0.036313200000000004
+  }
+ ],
+ "note": null,
+ "saved_at": "2026-10-14 07:37:53"
+}

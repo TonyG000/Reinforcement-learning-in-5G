@@ -1,0 +1,18 @@
+{
+ "agent": "pcf",
+ "seed": 0,
+ "gamma": 0.9,
+ "n_envs": 3,
+ "algorithm": "DQN",
+ "curve": [
+  {
+   "steps": 12288,
+   "hours_of_traffic": 34.13333333333333,
+   "eps": 0.8703249999999998,
+   "reward": 0.9110036375661376,
+   "penalty": 28.033854166666668,
+   "switches": 9.375,
+   "wall_s": 1964.0993330478668
+  }
+ ]
+}

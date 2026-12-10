@@ -1,0 +1,218 @@
+{
+ "balanced": {
+  "n_complete": 1232,
+  "best_pir0": {
+   "cid": "1pf|OHOL|SP|FIFO|late|none",
+   "penalty": 37.163652191756874
+  },
+  "best_pir1.5": {
+   "cid": "1pf|LQF|SP|FIFO|late|flow3",
+   "penalty": 43.02197794385804
+  },
+  "best_pir2": {
+   "cid": "1pf|LQF|SP|FIFO|late|flow3",
+   "penalty": 34.24275992210906
+  },
+  "paired_pir1.5": {
+   "n": 352,
+   "better": 158,
+   "worse": 194,
+   "mean": -2.2439570070410797,
+   "median": 0.6249681106904319
+  },
+  "paired_pir2": {
+   "n": 352,
+   "better": 157,
+   "worse": 195,
+   "mean": -3.7939082191694222,
+   "median": 2.2391670413511378
+  },
+  "oracle_r0.6": [
+   "0.00",
+   "0.00",
+   "0.00"
+  ],
+  "oracle_r0.8": [
+   "0.32",
+   "0.29",
+   "0.31"
+  ],
+  "oracle_r1.0": [
+   "21.86",
+   "19.19",
+   "20.54"
+  ],
+  "oracle_r1.2": [
+   "56.86",
+   "67.32",
+   "45.00"
+  ],
+  "oracle_r1.4": [
+   "94.94",
+   "117.01",
+   "93.86"
+  ]
+ },
+ "gaming-heavy": {
+  "n_complete": 1232,
+  "best_pir0": {
+   "cid": "1pf|RR|SP|FIFO|late|none",
+   "penalty": 45.92150645044693
+  },
+  "best_pir1.5": {
+   "cid": "1pf|RR|SP|FIFO|late|flow3",
+   "penalty": 45.80970426030126
+  },
+  "best_pir2": {
+   "cid": "1pf|RR|SP|FIFO|late|flow3",
+   "penalty": 45.929142821860836
+  },
+  "paired_pir1.5": {
+   "n": 352,
+   "better": 192,
+   "worse": 160,
+   "mean": 0.40371337826833553,
+   "median": -0.7509749270148518
+  },
+  "paired_pir2": {
+   "n": 352,
+   "better": 214,
+   "worse": 138,
+   "mean": -0.776948208459023,
+   "median": -3.660017314412812
+  },
+  "oracle_r0.6": [
+   "0.00",
+   "0.00",
+   "0.00"
+  ],
+  "oracle_r0.8": [
+   "0.00",
+   "0.00",
+   "0.00"
+  ],
+  "oracle_r1.0": [
+   "21.90",
+   "21.89",
+   "21.90"
+  ],
+  "oracle_r1.2": [
+   "86.84",
+   "86.84",
+   "86.37"
+  ],
+  "oracle_r1.4": [
+   "118.30",
+   "118.31",
+   "118.30"
+  ]
+ },
+ "video-heavy": {
+  "n_complete": 1232,
+  "best_pir0": {
+   "cid": "1pc|-|WFQ-pdb|FIFO|late|none",
+   "penalty": 34.17747788448341
+  },
+  "best_pir1.5": {
+   "cid": "1pc|-|WFQ-pdb|FIFO|late|class3",
+   "penalty": 39.19659210379245
+  },
+  "best_pir2": {
+   "cid": "1pc|-|WFQ-pdb|FIFO|late|class3",
+   "penalty": 34.181785968560874
+  },
+  "paired_pir1.5": {
+   "n": 352,
+   "better": 292,
+   "worse": 60,
+   "mean": -12.34351476999904,
+   "median": -15.371310347927146
+  },
+  "paired_pir2": {
+   "n": 352,
+   "better": 292,
+   "worse": 60,
+   "mean": -16.18433681493207,
+   "median": -20.370880938978853
+  },
+  "oracle_r0.6": [
+   "0.00",
+   "0.00",
+   "0.00"
+  ],
+  "oracle_r0.8": [
+   "0.08",
+   "0.08",
+   "0.08"
+  ],
+  "oracle_r1.0": [
+   "30.49",
+   "30.49",
+   "30.49"
+  ],
+  "oracle_r1.2": [
+   "62.78",
+   "62.79",
+   "62.78"
+  ],
+  "oracle_r1.4": [
+   "69.10",
+   "94.18",
+   "69.12"
+  ]
+ },
+ "voice-video": {
+  "n_complete": 1232,
+  "best_pir0": {
+   "cid": "1pf|RR|SP|FIFO|late|none",
+   "penalty": 27.1747605962698
+  },
+  "best_pir1.5": {
+   "cid": "1pf|RR|SP|FIFO|late|flow3",
+   "penalty": 32.1215583642111
+  },
+  "best_pir2": {
+   "cid": "1pf|RR|SP|FIFO|late|class3",
+   "penalty": 27.152201846161482
+  },
+  "paired_pir1.5": {
+   "n": 352,
+   "better": 300,
+   "worse": 52,
+   "mean": -16.88465412181934,
+   "median": -21.483268066991045
+  },
+  "paired_pir2": {
+   "n": 352,
+   "better": 300,
+   "worse": 52,
+   "mean": -22.099324919317258,
+   "median": -25.98343549807987
+  },
+  "oracle_r0.6": [
+   "0.00",
+   "0.00",
+   "0.00"
+  ],
+  "oracle_r0.8": [
+   "0.00",
+   "0.00",
+   "0.00"
+  ],
+  "oracle_r1.0": [
+   "16.89",
+   "16.89",
+   "16.89"
+  ],
+  "oracle_r1.2": [
+   "40.86",
+   "40.77",
+   "40.83"
+  ],
+  "oracle_r1.4": [
+   "71.59",
+   "96.91",
+   "71.59"
+  ]
+ }
+}

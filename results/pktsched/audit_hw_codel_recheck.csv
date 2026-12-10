@@ -1,0 +1,2 @@
+config,events,arrivals,dequeue_decisions,delivered,drop_tb,drop_buf,drop_red,drop_codel,drop_dl,mismatches,ev_lost,errors
+T3_FIFO+CODEL,52325,26735,24231,22872,0,1007,0,1359,0,0,0,{}

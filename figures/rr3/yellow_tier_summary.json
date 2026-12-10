@@ -1,0 +1,218 @@
+{
+ "admission_grid": {
+  "label": "synthetic",
+  "grid": "admission_grid",
+  "n_cells": 54,
+  "n_configs": 163,
+  "oracle": {
+   "gbr": 0.9689783562065432,
+   "be": 0.5786386779911091
+  },
+  "none": {
+   "gbr": 0.6792907482215659,
+   "be": 0.6791137594599581
+  },
+  "best_fixed": {
+   "all": {
+    "config": "r0.5_b0.01_lowprio_shape",
+    "gbr": 0.9685145249720847,
+    "gbr_min_cell": 0.6846728463317988,
+    "be": 0.5425364212435934,
+    "within_eps_cells": 1.0,
+    "be_gap_to_oracle_pp": 3.610225674751577,
+    "max_be_gap_pp": 31.083076620370232
+   },
+   "no_lowprio": {
+    "config": "r0.5_b0.01_protected10_police",
+    "gbr": 0.9125759788819813,
+    "gbr_min_cell": 0.29812756944444413,
+    "be": 0.5128985365715913,
+    "within_eps_cells": 0.7592592592592593,
+    "be_gap_to_oracle_pp": 6.574014141951778,
+    "max_be_gap_pp": 46.113243287036894,
+    "gaming_loss": 0.03589410273634164,
+    "gaming_rtt_ms": 5.2146927941547805,
+    "be_shaper_delay_ms": 0.0,
+    "be_queue_rtt_ms": 67.2924614109371
+   },
+   "lowprio": {
+    "config": "r0.5_b0.01_lowprio_shape",
+    "gbr": 0.9685145249720847,
+    "gbr_min_cell": 0.6846728463317988,
+    "be": 0.5425364212435934,
+    "within_eps_cells": 1.0,
+    "be_gap_to_oracle_pp": 3.610225674751577,
+    "max_be_gap_pp": 31.083076620370232,
+    "gaming_loss": 0.01944759123378166,
+    "gaming_rtt_ms": 3.2732934979520962,
+    "be_shaper_delay_ms": 0.0,
+    "be_queue_rtt_ms": 331.4272703731562
+   }
+  },
+  "lowprio_attains_oracle_cells": 52,
+  "only_lowprio_attains_oracle_cells": 29,
+  "oracle_uses_lowprio_cells": 50
+ },
+ "admission_grid_strict": {
+  "label": "synthetic, strict 1% loss",
+  "grid": "admission_grid_strict",
+  "n_cells": 54,
+  "n_configs": 163,
+  "oracle": {
+   "gbr": 0.8070872740745503,
+   "be": 0.6093815892924472
+  },
+  "none": {
+   "gbr": 0.5467517546049641,
+   "be": 0.6791137594599581
+  },
+  "best_fixed": {
+   "all": {
+    "config": "r0.5_b0.01_lowprio_shape",
+    "gbr": 0.8066111672954035,
+    "gbr_min_cell": 0.0,
+    "be": 0.5425364212435935,
+    "within_eps_cells": 1.0,
+    "be_gap_to_oracle_pp": 6.6845168048853765,
+    "max_be_gap_pp": 99.78456147027576
+   },
+   "no_lowprio": {
+    "config": "r0.5_b0.01_protected10_police",
+    "gbr": 0.7333619274230085,
+    "gbr_min_cell": 0.0,
+    "be": 0.5128985365715913,
+    "within_eps_cells": 0.7407407407407407,
+    "be_gap_to_oracle_pp": 9.648305272085588,
+    "max_be_gap_pp": 100.0,
+    "gaming_loss": 0.03589410273634163,
+    "gaming_rtt_ms": 5.2146927941547805,
+    "be_shaper_delay_ms": 0.0,
+    "be_queue_rtt_ms": 67.2924614109371
+   },
+   "lowprio": {
+    "config": "r0.5_b0.01_lowprio_shape",
+    "gbr": 0.8066111672954035,
+    "gbr_min_cell": 0.0,
+    "be": 0.5425364212435935,
+    "within_eps_cells": 1.0,
+    "be_gap_to_oracle_pp": 6.6845168048853765,
+    "max_be_gap_pp": 99.78456147027576,
+    "gaming_loss": 0.01944759123378166,
+    "gaming_rtt_ms": 3.2732934979520962,
+    "be_shaper_delay_ms": 0.0,
+    "be_queue_rtt_ms": 331.4272703731561
+   }
+  },
+  "lowprio_attains_oracle_cells": 51,
+  "only_lowprio_attains_oracle_cells": 27,
+  "oracle_uses_lowprio_cells": 47
+ },
+ "admission_grid_traces": {
+  "label": "best-effort traces",
+  "grid": "admission_grid_traces",
+  "n_cells": 54,
+  "n_configs": 163,
+  "oracle": {
+   "gbr": 0.9705272227208435,
+   "be": 0.5097483289891677
+  },
+  "none": {
+   "gbr": 0.7909028676927912,
+   "be": 0.5654079264195491
+  },
+  "best_fixed": {
+   "all": {
+    "config": "r0.5_b0.01_lowprio_shape",
+    "gbr": 0.9701268282624353,
+    "gbr_min_cell": 0.7013076746203156,
+    "be": 0.47012504341703526,
+    "within_eps_cells": 1.0,
+    "be_gap_to_oracle_pp": 3.9623285572132403,
+    "max_be_gap_pp": 17.98115049114419
+   },
+   "no_lowprio": {
+    "config": "r0.5_b0.01_protected10_police",
+    "gbr": 0.9304263229768304,
+    "gbr_min_cell": 0.49273903763510357,
+    "be": 0.44785405151554025,
+    "within_eps_cells": 0.7222222222222222,
+    "be_gap_to_oracle_pp": 6.189427747362741,
+    "max_be_gap_pp": 28.643651617973525,
+    "gaming_loss": 0.031567414489738516,
+    "gaming_rtt_ms": 4.555363929021947,
+    "be_shaper_delay_ms": 0.0,
+    "be_queue_rtt_ms": 35.230438416007935
+   },
+   "lowprio": {
+    "config": "r0.5_b0.01_lowprio_shape",
+    "gbr": 0.9701268282624353,
+    "gbr_min_cell": 0.7013076746203156,
+    "be": 0.47012504341703526,
+    "within_eps_cells": 1.0,
+    "be_gap_to_oracle_pp": 3.9623285572132403,
+    "max_be_gap_pp": 17.98115049114419,
+    "gaming_loss": 0.018653820428946137,
+    "gaming_rtt_ms": 3.1668689978165325,
+    "be_shaper_delay_ms": 0.0,
+    "be_queue_rtt_ms": 162.58373110654614
+   }
+  },
+  "lowprio_attains_oracle_cells": 53,
+  "only_lowprio_attains_oracle_cells": 45,
+  "oracle_uses_lowprio_cells": 49
+ },
+ "admission_grid_traces_gtrace": {
+  "label": "gaming traces",
+  "grid": "admission_grid_traces_gtrace",
+  "n_cells": 27,
+  "n_configs": 163,
+  "oracle": {
+   "gbr": 0.9356486002964478,
+   "be": 0.5065152624917771
+  },
+  "none": {
+   "gbr": 0.6958709819778943,
+   "be": 0.6491538310994912
+  },
+  "best_fixed": {
+   "all": {
+    "config": "r0.5_b0.01_lowprio_shape",
+    "gbr": 0.935362965735748,
+    "gbr_min_cell": 0.654670245502672,
+    "be": 0.47903550810299367,
+    "within_eps_cells": 1.0,
+    "be_gap_to_oracle_pp": 2.7479754388783473,
+    "max_be_gap_pp": 7.101384353059166
+   },
+   "no_lowprio": {
+    "config": "r0.5_b0.01_protected10_shape",
+    "gbr": 0.9288065860717699,
+    "gbr_min_cell": 0.6325215779343947,
+    "be": 0.47278705972354484,
+    "within_eps_cells": 0.9259259259259259,
+    "be_gap_to_oracle_pp": 3.3728202768232296,
+    "max_be_gap_pp": 11.318410844179283,
+    "gaming_loss": 0.027968430240357712,
+    "gaming_rtt_ms": 4.067749615303641,
+    "be_shaper_delay_ms": 170.3189857514389,
+    "be_queue_rtt_ms": 41.496987332598195
+   },
+   "lowprio": {
+    "config": "r0.5_b0.01_lowprio_shape",
+    "gbr": 0.935362965735748,
+    "gbr_min_cell": 0.654670245502672,
+    "be": 0.47903550810299367,
+    "within_eps_cells": 1.0,
+    "be_gap_to_oracle_pp": 2.7479754388783473,
+    "max_be_gap_pp": 7.101384353059166,
+    "gaming_loss": 0.022442239640196066,
+    "gaming_rtt_ms": 2.834591855200361,
+    "be_shaper_delay_ms": 0.0,
+    "be_queue_rtt_ms": 510.5519962259243
+   }
+  },
+  "lowprio_attains_oracle_cells": 21,
+  "only_lowprio_attains_oracle_cells": 14,
+  "oracle_uses_lowprio_cells": 20
+ }
+}

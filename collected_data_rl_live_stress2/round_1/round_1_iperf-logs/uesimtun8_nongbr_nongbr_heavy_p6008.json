@@ -1,0 +1,19 @@
+{
+	"start":	{
+		"connected":	[],
+		"version":	"iperf 3.9",
+		"system_info":	"Linux ueransim-ue1-68d65c7ff4-rv5vf 6.17.0-35-generic #35~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Tue May 26 19:30:42 UTC 2 x86_64",
+		"timestamp":	{
+			"time":	"Thu, 11 Jun 2026 17:27:18 GMT",
+			"timesecs":	1781198838
+		},
+		"connecting_to":	{
+			"host":	"192.168.100.2",
+			"port":	6008
+		},
+		"cookie":	"ofvxspgicsh4kugtexg5v6jzstpkcvykht5f"
+	},
+	"intervals":	[],
+	"end":	{
+	}
+}

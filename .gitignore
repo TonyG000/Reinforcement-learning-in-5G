@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+venv/
+*.pkl
+*.npz
+*.gz
+*.log
+results/raw/
+host_kube_config

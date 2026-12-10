@@ -1,0 +1,17 @@
+# STATUS4 (updated after every task and every 30 min)
+
+- 19:50: Step 0 done (branch, brief saved). T0: benchmark 0.225 s/run/core; prereg written; plan next. Running: nothing. Next: T1 generators.
+- 19:49: T1a done (gen4, rules4, surrogate code; trainU 192, T-A 150, T-B 60, states). Running: T1 chain (trainU sweep 48 mixes, surrogate, curriculum rounds 1-2, T-W). Next: train4.py, eval4.py.
+- 19:55: T1 chain running (trainU sweep for 48 new mixes); masks for trainU/ta/tb building; code written: eval4, train4, online4 (route 1), route4, report4. Next: route3a, validate6, then wait for chain -> train policies -> freeze.
+- 20:00: trainU sweep 24/240 shards of the new mixes done; masks building; smoke training check pending. Code complete for T3-T7, T10 protocols written. Next: finish T1 (surrogate, curriculum, T-W), train policies, freeze.
+- 20:05: trainU sweep 11/240 (throughput 45 runs/s, slower than the benchmark on these heavier mixes); unit tests pass; references added. Next: wait for T1 chain, then train + freeze.
+- 22:33: T1 chain done (trainU 67 min, curriculum 2 x 25 mixes, T-W 100; R* = R2). Running: T2 sweeps (T-A, T-W, T-B, V1; 24 procs) and T1c (masks curr/tw, training on uniform and curr). Next: freeze manifest + tag when training ends; route 1 family/tune; route 4 logs.
+- 00:42: FROZEN (tag frozen-v4). T-A halving stage 2 at 621/1350 (T-A done about 02:10; T-W, then V1 before T-B: T-B is cut if the clock requires). Launched: route 1 tune + S1 runs; route 3a tune + PPO training; route 4 training (classifier fix). Next: T7/T8 after the sweeps; V1-V5 after gridv.
+- 01:49: T-A stage 2 at 1081/1350 (done about 02:20); route 1 and 3a chains stopped and being relaunched with precomputed prior matrices (the per-decision 528-regressor prediction made a session take 18 s); route 4 policies trained. Plan: T-W next, then V1 (gridv), T-B cut if the clock requires.
+- 01:56: prior cache built (115 pools, 113 s); hybrid session 0.1 s. Relaunched route 1 (tune, S1 x 10 procs) and route 3a (tune, PPO x 6 procs). T-A 1141/1350.
+- 02:06: route 3a tuned and 15 PPO models trained; its test run is armed behind the T-A sweep. Route 1 tune running. T-A stage 2 near the end.
+- 02:55: T-A evaluated (EASY by H4: 2 structures; H1 4.45, H2 9.65, H3 3.37; W1 diff +1.92 but T-A EASY -> FAIL; W1-W PASS +0.91, W prevalence 93 %; H-G PASS for all learners). Route 3a done (H-R2 at p = 0.5). T-W sweeping. Next: tw DONE -> gridv, S2, full eval, route 4 eval, validation.
+- 02:56: T-W halving stage 2 running (900 shards, about 03:40); chains armed: after tw -> V1 then T-B, S2, full eval, route 4 curves, summary; after V1 -> validation. Paper T-A paragraph added; SUMMARY4 body drafted.
+- 04:28: T-W done 04:27; V1 (gridv) sweeping, T-B after it; S2 sessions, full evaluation (ta, tw), route 4 curves and summary running in the post-T-W chain; validation armed after V1; final evaluation (ta, tw, tb) armed after T-B. Tables committed.
+- 06:18: T-W HARD; W1 FAIL (T-A EASY by H4) with +1.92 for the log-trained policy; W1-W PASS; W2 FAIL; H-G PASS for 5 of 6 learners; H-R1 PASS vs the rule (weak rule), level vs the selector; H-R2 PASS at p = 0.5 (PPO never switches); V5 FLAG (bias 0.78). T-B stage 2 running (about 06:50); route 4 curves rerunning; final evaluation armed.
+- 07:02: T-B done 06:38 (EASY by H4: 1 structure; H1 5.14, H2 18.9, H3 5.74); final evaluation on T-A, T-W, T-B done 07:02; route 4 curves done; composing SUMMARY4. Nothing running.

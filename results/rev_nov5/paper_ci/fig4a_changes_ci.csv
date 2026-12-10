@@ -1,0 +1,26 @@
+distribution,new,old,diff_mean,diff_ci_lo,diff_ci_hi,pct_change,pct_ci_lo,pct_ci_hi
+balanced,RL-UPF,RL-PCF,-12.99,-28.97,3.25,-25.4,-48.5,8.1
+balanced,RL-UPF,Best fixed,-36.18,-55.89,-16.71,-48.7,-64.7,-27.7
+balanced,RL-UPF,Threshold rule,-23.65,-42.56,-4.79,-38.2,-57.6,-9.6
+balanced,RL-PCF,Best fixed,-23.20,-44.54,-1.41,-31.2,-51.9,-2.3
+balanced,RL-PCF,Threshold rule,-10.66,-31.27,9.86,-17.2,-42.9,20.4
+gaming-heavy,RL-UPF,RL-PCF,-16.92,-40.59,7.22,-26.8,-53.8,15.3
+gaming-heavy,RL-UPF,Best fixed,-8.74,-30.58,12.45,-15.9,-46.8,29.2
+gaming-heavy,RL-UPF,Threshold rule,-9.94,-32.96,11.79,-17.7,-48.0,27.5
+gaming-heavy,RL-PCF,Best fixed,8.18,-16.76,33.46,14.9,-26.9,80.3
+gaming-heavy,RL-PCF,Threshold rule,6.97,-18.00,32.05,12.4,-27.5,74.4
+video-heavy,RL-UPF,RL-PCF,-17.89,-36.94,1.25,-30.1,-51.9,2.6
+video-heavy,RL-UPF,Best fixed,6.24,-7.89,20.99,17.6,-18.8,77.8
+video-heavy,RL-UPF,Threshold rule,6.32,-8.78,20.87,17.9,-20.7,76.1
+video-heavy,RL-PCF,Best fixed,24.13,5.09,42.66,68.2,12.3,154.6
+video-heavy,RL-PCF,Threshold rule,24.21,6.04,42.32,68.5,14.4,153.3
+voice-video,RL-UPF,RL-PCF,-7.29,-22.52,7.41,-19.2,-48.4,26.1
+voice-video,RL-UPF,Best fixed,-6.07,-19.34,7.12,-16.5,-44.9,25.9
+voice-video,RL-UPF,Threshold rule,-6.44,-20.47,7.32,-17.3,-45.8,25.6
+voice-video,RL-PCF,Best fixed,1.21,-14.61,17.16,3.3,-34.1,60.1
+voice-video,RL-PCF,Threshold rule,0.84,-14.95,16.41,2.3,-34.8,57.1
+average,RL-UPF,RL-PCF,-13.77,-23.14,-4.38,-26.0,-39.6,-9.5
+average,RL-UPF,Best fixed,-11.19,-20.17,-2.59,-22.2,-36.5,-5.7
+average,RL-UPF,Threshold rule,-8.43,-17.62,0.55,-17.7,-33.2,1.3
+average,RL-PCF,Best fixed,2.58,-7.47,12.52,5.1,-13.5,27.8
+average,RL-PCF,Threshold rule,5.34,-4.41,15.75,11.2,-8.7,36.3

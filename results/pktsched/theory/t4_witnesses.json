@@ -1,0 +1,716 @@
+{
+ "best_set_sizes": {
+  "g0.70": 1241,
+  "g0.90": 4,
+  "g1.10": 2,
+  "m2x": 226,
+  "m4x": 1116,
+  "mix-gaming-heavy-1.1": 1209,
+  "mix-be-heavy-1.1": 3477,
+  "mix-voice-heavy-1.1": 2814
+ },
+ "optimum": {
+  "g0.70": "1pc|-|WFQ-gbr|FIFO|tail|none",
+  "g0.90": "4pc.RR-pkt|OHOL|EDF|FIFO|CODEL|none",
+  "g1.10": "1pf|RR|EDF|FIFO|late|none",
+  "m2x": "1pf|RR|SP|FIFO|tail|flow",
+  "m4x": "1pf|OHOL|SP|FIFO|tail|flow",
+  "mix-gaming-heavy-1.1": "1pc|-|SP|FIFO|tail|none",
+  "mix-be-heavy-1.1": "4pc.JSQP-pkt|LQF|WFQ-gbr|FIFO|tail|none",
+  "mix-voice-heavy-1.1": "1pc|-|SP|FIFO|tail|none"
+ },
+ "disjoint_pairs": [
+  {
+   "a": "g0.70",
+   "b": "g0.90",
+   "common": 0,
+   "disjoint": true
+  },
+  {
+   "a": "g0.70",
+   "b": "g1.10",
+   "common": 0,
+   "disjoint": true
+  },
+  {
+   "a": "g0.90",
+   "b": "g1.10",
+   "common": 0,
+   "disjoint": true
+  },
+  {
+   "a": "g0.90",
+   "b": "m2x",
+   "common": 0,
+   "disjoint": true
+  },
+  {
+   "a": "g0.90",
+   "b": "m4x",
+   "common": 0,
+   "disjoint": true
+  },
+  {
+   "a": "g1.10",
+   "b": "m2x",
+   "common": 0,
+   "disjoint": true
+  },
+  {
+   "a": "g1.10",
+   "b": "m4x",
+   "common": 0,
+   "disjoint": true
+  },
+  {
+   "a": "g1.10",
+   "b": "mix-gaming-heavy-1.1",
+   "common": 0,
+   "disjoint": true
+  },
+  {
+   "a": "g1.10",
+   "b": "mix-voice-heavy-1.1",
+   "common": 0,
+   "disjoint": true
+  }
+ ],
+ "all_pairs": [
+  {
+   "a": "g0.70",
+   "b": "g0.90",
+   "common": 0,
+   "disjoint": true
+  },
+  {
+   "a": "g0.70",
+   "b": "g1.10",
+   "common": 0,
+   "disjoint": true
+  },
+  {
+   "a": "g0.70",
+   "b": "m2x",
+   "common": 144,
+   "disjoint": false
+  },
+  {
+   "a": "g0.70",
+   "b": "m4x",
+   "common": 433,
+   "disjoint": false
+  },
+  {
+   "a": "g0.70",
+   "b": "mix-gaming-heavy-1.1",
+   "common": 689,
+   "disjoint": false
+  },
+  {
+   "a": "g0.70",
+   "b": "mix-be-heavy-1.1",
+   "common": 1238,
+   "disjoint": false
+  },
+  {
+   "a": "g0.70",
+   "b": "mix-voice-heavy-1.1",
+   "common": 1051,
+   "disjoint": false
+  },
+  {
+   "a": "g0.90",
+   "b": "g1.10",
+   "common": 0,
+   "disjoint": true
+  },
+  {
+   "a": "g0.90",
+   "b": "m2x",
+   "common": 0,
+   "disjoint": true
+  },
+  {
+   "a": "g0.90",
+   "b": "m4x",
+   "common": 0,
+   "disjoint": true
+  },
+  {
+   "a": "g0.90",
+   "b": "mix-gaming-heavy-1.1",
+   "common": 4,
+   "disjoint": false
+  },
+  {
+   "a": "g0.90",
+   "b": "mix-be-heavy-1.1",
+   "common": 4,
+   "disjoint": false
+  },
+  {
+   "a": "g0.90",
+   "b": "mix-voice-heavy-1.1",
+   "common": 4,
+   "disjoint": false
+  },
+  {
+   "a": "g1.10",
+   "b": "m2x",
+   "common": 0,
+   "disjoint": true
+  },
+  {
+   "a": "g1.10",
+   "b": "m4x",
+   "common": 0,
+   "disjoint": true
+  },
+  {
+   "a": "g1.10",
+   "b": "mix-gaming-heavy-1.1",
+   "common": 0,
+   "disjoint": true
+  },
+  {
+   "a": "g1.10",
+   "b": "mix-be-heavy-1.1",
+   "common": 2,
+   "disjoint": false
+  },
+  {
+   "a": "g1.10",
+   "b": "mix-voice-heavy-1.1",
+   "common": 0,
+   "disjoint": true
+  },
+  {
+   "a": "m2x",
+   "b": "m4x",
+   "common": 226,
+   "disjoint": false
+  },
+  {
+   "a": "m2x",
+   "b": "mix-gaming-heavy-1.1",
+   "common": 202,
+   "disjoint": false
+  },
+  {
+   "a": "m2x",
+   "b": "mix-be-heavy-1.1",
+   "common": 226,
+   "disjoint": false
+  },
+  {
+   "a": "m2x",
+   "b": "mix-voice-heavy-1.1",
+   "common": 225,
+   "disjoint": false
+  },
+  {
+   "a": "m4x",
+   "b": "mix-gaming-heavy-1.1",
+   "common": 388,
+   "disjoint": false
+  },
+  {
+   "a": "m4x",
+   "b": "mix-be-heavy-1.1",
+   "common": 1034,
+   "disjoint": false
+  },
+  {
+   "a": "m4x",
+   "b": "mix-voice-heavy-1.1",
+   "common": 851,
+   "disjoint": false
+  },
+  {
+   "a": "mix-gaming-heavy-1.1",
+   "b": "mix-be-heavy-1.1",
+   "common": 1209,
+   "disjoint": false
+  },
+  {
+   "a": "mix-gaming-heavy-1.1",
+   "b": "mix-voice-heavy-1.1",
+   "common": 1198,
+   "disjoint": false
+  },
+  {
+   "a": "mix-be-heavy-1.1",
+   "b": "mix-voice-heavy-1.1",
+   "common": 2811,
+   "disjoint": false
+  }
+ ],
+ "price_of_fixing": {
+  "g0.70": {
+   "g0.70": {
+    "regret_pp": 0.0,
+    "hw": 0.0,
+    "fails": false,
+    "score": 0.0,
+    "be_mbps": 5.1710199999999995
+   },
+   "g0.90": {
+    "regret_pp": 3.5163400000000005,
+    "hw": 0.786350604742703,
+    "fails": false,
+    "score": 6.10505,
+    "be_mbps": 2.4008700000000003
+   },
+   "g1.10": {
+    "regret_pp": 3.1945699999999997,
+    "hw": 0.53795000910772,
+    "fails": false,
+    "score": 19.49378,
+    "be_mbps": 1.8837999999999997
+   },
+   "m2x": {
+    "regret_pp": 3.17268,
+    "hw": 1.7670171524688247,
+    "fails": false,
+    "score": 3.17268,
+    "be_mbps": 2.9975
+   },
+   "m4x": {
+    "regret_pp": 8.722280000000001,
+    "hw": 5.147279737851934,
+    "fails": false,
+    "score": 8.722280000000001,
+    "be_mbps": 1.8837999999999997
+   },
+   "mix-gaming-heavy-1.1": {
+    "regret_pp": 0.32441,
+    "hw": 0.30907068022635914,
+    "fails": false,
+    "score": 0.32441,
+    "be_mbps": 4.255789999999999
+   },
+   "mix-be-heavy-1.1": {
+    "regret_pp": 0.0,
+    "hw": 0.0,
+    "fails": false,
+    "score": 0.0,
+    "be_mbps": 14.586260000000001
+   },
+   "mix-voice-heavy-1.1": {
+    "regret_pp": 2.00034,
+    "hw": 3.659058233213376,
+    "fails": false,
+    "score": 2.00034,
+    "be_mbps": 1.6238199999999998
+   }
+  },
+  "g0.90": {
+   "g0.70": {
+    "regret_pp": 0.23679999999999998,
+    "hw": 0.2338052678294824,
+    "fails": false,
+    "score": 0.23679999999999998,
+    "be_mbps": 5.06795
+   },
+   "g0.90": {
+    "regret_pp": 0.0,
+    "hw": 0.0,
+    "fails": false,
+    "score": 2.58871,
+    "be_mbps": 1.56402
+   },
+   "g1.10": {
+    "regret_pp": -3.71093,
+    "hw": 0.3846872739032832,
+    "fails": true,
+    "score": 12.588280000000001,
+    "be_mbps": 0.325
+   },
+   "m2x": {
+    "regret_pp": 1.2558799999999999,
+    "hw": 0.6198226250610424,
+    "fails": false,
+    "score": 1.2558799999999999,
+    "be_mbps": 2.50495
+   },
+   "m4x": {
+    "regret_pp": 11.02077,
+    "hw": 1.7953914308043435,
+    "fails": true,
+    "score": 11.02077,
+    "be_mbps": 0.50099
+   },
+   "mix-gaming-heavy-1.1": {
+    "regret_pp": 0.30105,
+    "hw": 0.2663434967260473,
+    "fails": false,
+    "score": 0.30105,
+    "be_mbps": 4.12035
+   },
+   "mix-be-heavy-1.1": {
+    "regret_pp": 0.13218000000000002,
+    "hw": 0.29899116,
+    "fails": false,
+    "score": 0.13218000000000002,
+    "be_mbps": 14.51709
+   },
+   "mix-voice-heavy-1.1": {
+    "regret_pp": 0.019459999999999998,
+    "hw": 0.04401852,
+    "fails": false,
+    "score": 0.019459999999999998,
+    "be_mbps": 1.5807600000000002
+   }
+  },
+  "g1.10": {
+   "g0.70": {
+    "regret_pp": 3.88773,
+    "hw": 1.2155044233589094,
+    "fails": false,
+    "score": 3.88773,
+    "be_mbps": 5.70838
+   },
+   "g0.90": {
+    "regret_pp": 5.16097,
+    "hw": 0.8649103211885749,
+    "fails": false,
+    "score": 7.74968,
+    "be_mbps": 2.69927
+   },
+   "g1.10": {
+    "regret_pp": 0.0,
+    "hw": 0.0,
+    "fails": false,
+    "score": 16.29921,
+    "be_mbps": 1.45544
+   },
+   "m2x": {
+    "regret_pp": 1.2754699999999999,
+    "hw": 0.4670631818084182,
+    "fails": false,
+    "score": 1.2754699999999999,
+    "be_mbps": 3.6679000000000004
+   },
+   "m4x": {
+    "regret_pp": 0.03253,
+    "hw": 0.02367382419136376,
+    "fails": false,
+    "score": 0.03253,
+    "be_mbps": 1.59911
+   },
+   "mix-gaming-heavy-1.1": {
+    "regret_pp": 4.77161,
+    "hw": 1.4574535152360313,
+    "fails": false,
+    "score": 4.77161,
+    "be_mbps": 4.91944
+   },
+   "mix-be-heavy-1.1": {
+    "regret_pp": 0.0,
+    "hw": 0.0,
+    "fails": false,
+    "score": 0.0,
+    "be_mbps": 14.54662
+   },
+   "mix-voice-heavy-1.1": {
+    "regret_pp": 4.09013,
+    "hw": 2.3625683325094546,
+    "fails": true,
+    "score": 4.09013,
+    "be_mbps": 1.69936
+   }
+  },
+  "m2x": {
+   "g0.70": {
+    "regret_pp": 0.0,
+    "hw": 0.0,
+    "fails": false,
+    "score": 0.0,
+    "be_mbps": 5.13289
+   },
+   "g0.90": {
+    "regret_pp": -0.13041999999999992,
+    "hw": 0.5479295295910027,
+    "fails": true,
+    "score": 2.45829,
+    "be_mbps": 1.50585
+   },
+   "g1.10": {
+    "regret_pp": 11.23482,
+    "hw": 1.4584334885449775,
+    "fails": true,
+    "score": 27.53403,
+    "be_mbps": 0.49894999999999995
+   },
+   "m2x": {
+    "regret_pp": 0.0,
+    "hw": 0.0,
+    "fails": false,
+    "score": 0.0,
+    "be_mbps": 3.76344
+   },
+   "m4x": {
+    "regret_pp": 0.0,
+    "hw": 0.0,
+    "fails": false,
+    "score": 0.0,
+    "be_mbps": 1.8621499999999997
+   },
+   "mix-gaming-heavy-1.1": {
+    "regret_pp": 0.0017000000000000001,
+    "hw": 0.0038454,
+    "fails": false,
+    "score": 0.0017000000000000001,
+    "be_mbps": 4.17841
+   },
+   "mix-be-heavy-1.1": {
+    "regret_pp": 0.0,
+    "hw": 0.0,
+    "fails": false,
+    "score": 0.0,
+    "be_mbps": 14.546630000000002
+   },
+   "mix-voice-heavy-1.1": {
+    "regret_pp": 0.0,
+    "hw": 0.0,
+    "fails": false,
+    "score": 0.0,
+    "be_mbps": 1.61053
+   }
+  },
+  "m4x": {
+   "g0.70": {
+    "regret_pp": 0.0,
+    "hw": 0.0,
+    "fails": false,
+    "score": 0.0,
+    "be_mbps": 5.14482
+   },
+   "g0.90": {
+    "regret_pp": -0.24179,
+    "hw": 0.5646207561247322,
+    "fails": true,
+    "score": 2.3469200000000003,
+    "be_mbps": 1.4855
+   },
+   "g1.10": {
+    "regret_pp": -2.39862,
+    "hw": 1.099741731332713,
+    "fails": true,
+    "score": 13.90059,
+    "be_mbps": 0.50824
+   },
+   "m2x": {
+    "regret_pp": 0.0007700000000000001,
+    "hw": 0.0017417399999999999,
+    "fails": false,
+    "score": 0.0007700000000000001,
+    "be_mbps": 3.8118499999999997
+   },
+   "m4x": {
+    "regret_pp": 0.0,
+    "hw": 0.0,
+    "fails": false,
+    "score": 0.0,
+    "be_mbps": 1.8765099999999997
+   },
+   "mix-gaming-heavy-1.1": {
+    "regret_pp": 0.0,
+    "hw": 0.0,
+    "fails": false,
+    "score": 0.0,
+    "be_mbps": 4.1802399999999995
+   },
+   "mix-be-heavy-1.1": {
+    "regret_pp": 0.0,
+    "hw": 0.0,
+    "fails": false,
+    "score": 0.0,
+    "be_mbps": 14.553100000000004
+   },
+   "mix-voice-heavy-1.1": {
+    "regret_pp": 0.0,
+    "hw": 0.0,
+    "fails": false,
+    "score": 0.0,
+    "be_mbps": 1.61432
+   }
+  },
+  "mix-gaming-heavy-1.1": {
+   "g0.70": {
+    "regret_pp": 0.0,
+    "hw": 0.0,
+    "fails": false,
+    "score": 0.0,
+    "be_mbps": 5.16885
+   },
+   "g0.90": {
+    "regret_pp": -0.9142899999999999,
+    "hw": 0.2981195755169934,
+    "fails": true,
+    "score": 1.67442,
+    "be_mbps": 1.3687099999999999
+   },
+   "g1.10": {
+    "regret_pp": -5.0780899999999995,
+    "hw": 0.2820643022130247,
+    "fails": true,
+    "score": 11.22112,
+    "be_mbps": 0.19622
+   },
+   "m2x": {
+    "regret_pp": 0.58818,
+    "hw": 0.4909182963530057,
+    "fails": true,
+    "score": 0.58818,
+    "be_mbps": 2.3982200000000002
+   },
+   "m4x": {
+    "regret_pp": 6.3023299999999995,
+    "hw": 4.228163358133138,
+    "fails": true,
+    "score": 6.3023299999999995,
+    "be_mbps": 0.42176
+   },
+   "mix-gaming-heavy-1.1": {
+    "regret_pp": 0.0,
+    "hw": 0.0,
+    "fails": false,
+    "score": 0.0,
+    "be_mbps": 4.19045
+   },
+   "mix-be-heavy-1.1": {
+    "regret_pp": 0.0,
+    "hw": 0.0,
+    "fails": false,
+    "score": 0.0,
+    "be_mbps": 14.585969999999998
+   },
+   "mix-voice-heavy-1.1": {
+    "regret_pp": 0.0,
+    "hw": 0.0,
+    "fails": false,
+    "score": 0.0,
+    "be_mbps": 1.6223200000000002
+   }
+  },
+  "mix-be-heavy-1.1": {
+   "g0.70": {
+    "regret_pp": 0.00745,
+    "hw": 0.016851900000000003,
+    "fails": false,
+    "score": 0.00745,
+    "be_mbps": 5.08679
+   },
+   "g0.90": {
+    "regret_pp": 16.913400000000003,
+    "hw": 2.819335815685707,
+    "fails": false,
+    "score": 19.50211,
+    "be_mbps": 2.17775
+   },
+   "g1.10": {
+    "regret_pp": 23.06089,
+    "hw": 1.232154714418442,
+    "fails": false,
+    "score": 39.3601,
+    "be_mbps": 1.8179200000000002
+   },
+   "m2x": {
+    "regret_pp": 11.662090000000003,
+    "hw": 4.037326000049145,
+    "fails": false,
+    "score": 11.662090000000003,
+    "be_mbps": 2.79591
+   },
+   "m4x": {
+    "regret_pp": 27.8558,
+    "hw": 5.427100653361832,
+    "fails": false,
+    "score": 27.8558,
+    "be_mbps": 1.8392499999999998
+   },
+   "mix-gaming-heavy-1.1": {
+    "regret_pp": 2.4699899999999997,
+    "hw": 2.28860413950807,
+    "fails": false,
+    "score": 2.4699899999999997,
+    "be_mbps": 4.11858
+   },
+   "mix-be-heavy-1.1": {
+    "regret_pp": 0.0,
+    "hw": 0.0,
+    "fails": false,
+    "score": 0.0,
+    "be_mbps": 14.58629
+   },
+   "mix-voice-heavy-1.1": {
+    "regret_pp": 1.6836100000000003,
+    "hw": 3.0359382023943096,
+    "fails": false,
+    "score": 1.6836100000000003,
+    "be_mbps": 1.59275
+   }
+  },
+  "mix-voice-heavy-1.1": {
+   "g0.70": {
+    "regret_pp": 0.0,
+    "hw": 0.0,
+    "fails": false,
+    "score": 0.0,
+    "be_mbps": 5.16885
+   },
+   "g0.90": {
+    "regret_pp": -0.9142899999999999,
+    "hw": 0.2981195755169934,
+    "fails": true,
+    "score": 1.67442,
+    "be_mbps": 1.3687099999999999
+   },
+   "g1.10": {
+    "regret_pp": -5.0780899999999995,
+    "hw": 0.2820643022130247,
+    "fails": true,
+    "score": 11.22112,
+    "be_mbps": 0.19622
+   },
+   "m2x": {
+    "regret_pp": 0.58818,
+    "hw": 0.4909182963530057,
+    "fails": true,
+    "score": 0.58818,
+    "be_mbps": 2.3982200000000002
+   },
+   "m4x": {
+    "regret_pp": 6.3023299999999995,
+    "hw": 4.228163358133138,
+    "fails": true,
+    "score": 6.3023299999999995,
+    "be_mbps": 0.42176
+   },
+   "mix-gaming-heavy-1.1": {
+    "regret_pp": 0.0,
+    "hw": 0.0,
+    "fails": false,
+    "score": 0.0,
+    "be_mbps": 4.19045
+   },
+   "mix-be-heavy-1.1": {
+    "regret_pp": 0.0,
+    "hw": 0.0,
+    "fails": false,
+    "score": 0.0,
+    "be_mbps": 14.585969999999998
+   },
+   "mix-voice-heavy-1.1": {
+    "regret_pp": 0.0,
+    "hw": 0.0,
+    "fails": false,
+    "score": 0.0,
+    "be_mbps": 1.6223200000000002
+   }
+  }
+ },
+ "configurations_best_everywhere": [],
+ "n_best_everywhere": 0
+}

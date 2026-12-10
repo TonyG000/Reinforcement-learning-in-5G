@@ -1,0 +1,24 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: mlflow-model-logger
+spec:
+  template:
+    metadata:
+      labels:
+        app: mlflow-model-logger
+    spec:
+      restartPolicy: OnFailure
+      containers:
+        - name: model-logger
+          image: curlimages/curl:8.5.0
+          imagePullPolicy: IfNotPresent
+          command: ["/bin/sh", "/scripts/log-model.sh"]
+          volumeMounts:
+            - name: mlflow-model-logger-script
+              mountPath: /scripts
+      volumes:
+        - name: mlflow-model-logger-script
+          configMap:
+            name: mlflow-model-logger
+            defaultMode: 0755

@@ -1,0 +1,3181 @@
+<!doctype html><html><head><meta charset='utf-8'><title>Downlink pipeline: full report</title><style>
+@page { size: A4 landscape; margin: 14mm 12mm; }
+body { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 9.5pt; line-height: 1.4; color: #1d2330; }
+h1 { font-size: 17pt; margin: 0 0 6pt; } h2 { font-size: 13pt; margin: 16pt 0 5pt; border-bottom: 1px solid #c9d1de; padding-bottom: 2pt; }
+h3 { font-size: 11pt; margin: 10pt 0 4pt; }
+p, li { max-width: 190mm; }
+table { border-collapse: collapse; margin: 4pt 0 10pt; font-size: 7.8pt; width: 100%; table-layout: auto; }
+th, td { border: 1px solid #c9d1de; padding: 2pt 4pt; vertical-align: top; word-break: break-word; }
+th { background: #eef2f7; text-align: left; }
+tr:nth-child(even) td { background: #f8fafc; }
+code { font-size: 8.5pt; background: #f1f3f7; padding: 0 2pt; }
+img { max-width: 100%; } pre { font-size: 7.8pt; background: #f6f8fb; padding: 6pt; }</style></head><body><h1>The downlink pipeline study: everything that was done, explained from zero</h1>
+<p><em>Written 2026-09-30 for readers who were not part of the work. Every technical word is explained the first time it is
+used, and again in the glossary at the end (Appendix A). Every number comes from a results file in the repository; the
+file is named next to the number. This document is also the source for the slides (Appendix C).</em></p>
+<p><em>Status: complete. The end-to-end configuration grid (§12.3) finished on 2026-09-30 at 16:32.</em></p>
+<hr />
+<h2>0. How to read this document</h2>
+<ul>
+<li><strong>Structure.</strong> §1 says in plain language what the project is about. §2 teaches every concept needed later (mobile
+  networks, quality of service, queues, schedulers, token buckets, reinforcement learning, statistics). §3 describes the
+  system we study. §4 describes the tools (two simulators and a real testbed). §5 defines every metric. §6 is the project
+  history before this phase. §7–§12 are the studies and their results, in the order they were done. §13 lists the
+  problems we hit on the testbed and how they were handled. §14 lists every decision taken, §15 the limits and open
+  questions. Appendices: glossary, file map, slide outline.</li>
+<li><strong>Numbers.</strong> "%" is a share (e.g. 95 % of seconds). "pp" (percentage points) is a difference between two percentages:
+  going from 90 % to 95 % is +5 pp. "Mbps" (also written Mbit/s) is megabits per second, a rate. "ms" is milliseconds.</li>
+<li><strong>Brackets.</strong> <code>95.8 [92.9, 98.3]</code> means: the average is 95.8, and the 95 % confidence interval (§2.9) is 92.9 to 98.3.
+  On the testbed, where we repeat each experiment only 3–5 times, brackets are instead <code>[lowest, highest]</code> over the
+  repetitions.</li>
+<li><strong>Bold</strong> in a results table marks a difference that passes our pre-fixed effect-size rule (§2.9).</li>
+</ul>
+<hr />
+<h2>1. What this project is about, in one page</h2>
+<p>A mobile network (4G, 5G) carries many kinds of traffic at once to the same phone or to phones in the same cell: a voice
+call, an online game, a video, a file download. At some point on the path from the internet to the phone there is a link
+that cannot carry everything that arrives: the <strong>bottleneck</strong>. When too much traffic arrives, something must decide
+<strong>what gets through, what waits, and what is thrown away</strong>.</p>
+<p>Some traffic has a <strong>guarantee</strong>: the operator promised a voice call and a cloud-gaming session a minimum rate and a
+maximum delay. Other traffic has no guarantee (<strong>best-effort</strong>: web, video, downloads); it should get as much as possible
+of whatever is left, but never at the expense of the guarantees.</p>
+<p>That decision is made by three mechanisms, one after the other, which together we call the <strong>downlink pipeline</strong>
+("downlink" = towards the phone):</p>
+<ol>
+<li><strong>Admission</strong> — decides how much of each flow is allowed in at all (a "token bucket", §2.7).</li>
+<li><strong>Queueing</strong> — decides where admitted packets wait, and which are dropped when a waiting area is full (§2.5).</li>
+<li><strong>Scheduling</strong> — decides which waiting packet is sent next (§2.6).</li>
+</ol>
+<p><strong>The research goal of the larger project</strong> is an <strong>RL-PCF</strong>: a controller that uses <strong>reinforcement learning (RL)</strong>
+(§2.8) inside the 5G <strong>Policy Control Function (PCF)</strong> (§2.1) to set, for every flow, the rates the network enforces.
+The PCF can only set a few numbers per flow (a guaranteed rate and a maximum rate, §2.2); it cannot change how the
+network's queues and scheduler are built. So before building the RL-PCF we had to answer: <strong>which queues and which
+scheduler should the network use, and which admission mechanism, so that the PCF's two numbers are the right knobs?</strong>
+That is this phase: study the pipeline, choose ("freeze") the best design, put it on the real testbed, and give the
+RL-PCF agent a clean interface to it.</p>
+<p><strong>The answer, in short</strong> (details in §7–§12):</p>
+<ul>
+<li><strong>Scheduler: strict priority</strong> (voice first, then gaming, then best-effort). It protects the guarantees best in every
+  study. Rules that give best-effort a fixed share (a "floor", weighted round robin, FIFO) always cost the guaranteed
+  traffic, badly when gaming is bursty.</li>
+<li><strong>Queues: one queue per flow</strong>, with the class's flows served in turn (round robin). On real hardware a single shared
+  queue per class lets one gaming flow fall far behind the others.</li>
+<li><strong>Admission: a standard three-colour token bucket per phone (RFC 2698), switched off by default</strong>, whose two rates
+  (CIR, PIR) the PCF sets. With strict priority, admission never changes whether the guarantees are met; it only decides
+  how much best-effort gets through, which is exactly what the RL-PCF will control.</li>
+<li><strong>No separate queue for "excess" packets</strong>: it reorders 17–50 % of a flow's packets on real hardware (the limit fixed in
+  advance was 1 %).</li>
+<li><strong>No fixed best-effort floor</strong>: on hardware with bursty gaming it cost the worst gaming flow 8–23 points of SLA on every
+  repetition.</li>
+<li><strong>Is RL needed for the scheduler?</strong> No: a simple hand-written rule matches the RL agent, in simulation (pre-registered
+  test) and on the testbed. This is marked <strong>provisional</strong>: the real RL question is for the PCF, and there the reward
+  design is still open (§11).</li>
+<li><strong>End-to-end grid on the testbed</strong> (25 configurations × 4 scenarios, §12.3): strict priority is the only scheduler
+  that protects the guarantees on its own; the pre-registered rule picks "two-colour bucket · FIFO per class · strict
+  priority" by a margin that is not consistent across reps, while it consistently costs best-effort, so the frozen design
+  stands (D18).</li>
+<li>The frozen pipeline runs on the testbed, and the PCF's knob <code>set_rates(ue_ip, cir, cbs, pir, pbs)</code> was verified end to
+  end with live traffic (41 of 42 checks pass, §12.2).</li>
+</ul>
+<hr />
+<h2>2. Background, from zero</h2>
+<h3>2.1 The mobile network and its parts</h3>
+<ul>
+<li><strong>UE (User Equipment)</strong>: the phone or device. In our experiments each UE carries exactly one <strong>flow</strong>.</li>
+<li><strong>Flow</strong>: one stream of packets between one application and one UE (e.g. one voice call). A <strong>packet</strong> is one unit of
+  data sent over the network (here 512 bytes of application data, called the <strong>payload</strong>, plus headers).</li>
+<li><strong>gNB</strong>: the 5G base station (the antenna site). It sends data to the UE over the radio.</li>
+<li><strong>Core network</strong>: the servers behind the base stations that route traffic and apply policy. In 5G it is split into
+  <strong>network functions (NFs)</strong>, each a program with one job:</li>
+<li><strong>UPF (User Plane Function)</strong>: the router that every data packet of a UE passes through; it is where rates are
+    enforced and where our queues and scheduler live.</li>
+<li><strong>SMF (Session Management Function)</strong>: sets up each UE's data session and tells the UPF what to enforce.</li>
+<li><strong>PCF (Policy Control Function)</strong>: decides the policy (which quality of service each flow gets, with which rates).
+    The <strong>RL-PCF</strong> is our planned learning version of it.</li>
+<li><strong>AMF</strong>: handles UE registration and mobility. <strong>NWDAF</strong>: network analytics (used in earlier phases, §6).</li>
+<li><strong>Downlink</strong> = from the network to the UE (what we study); <strong>uplink</strong> = from the UE to the network.</li>
+<li><strong>User plane</strong> = the data packets themselves; <strong>control plane</strong> = the signalling that configures the network.</li>
+<li><strong>N3</strong>: the name of the link between the UPF and the gNB. On our testbed N3 is the <strong>bottleneck</strong>: every downlink packet
+  of every UE crosses it, and we set its capacity.</li>
+<li><strong>GTP-U</strong>: the tunnelling protocol on N3: each user packet is wrapped in extra headers. A 512-byte payload becomes a
+  <strong>598-byte frame</strong> on N3 (measured on 2026-09-29); every rate we set on N3 is scaled by 598/512 for this reason.</li>
+<li><strong>Open5GS</strong>: the open-source 5G core software we run. <strong>UERANSIM</strong>: open-source software that emulates the gNB and the
+  UEs (the radio is simulated in software, not real radio).</li>
+</ul>
+<h3>2.2 Quality of service (QoS) in 5G</h3>
+<ul>
+<li><strong>QoS flow</strong>: 5G's unit of treatment; every packet belongs to one. It is identified by a <strong>QFI</strong> (QoS Flow Identifier)
+  and has a <strong>5QI</strong> (a standardised class number describing delay and loss targets).</li>
+<li><strong>GBR flow (Guaranteed Bit Rate)</strong>: a QoS flow with a promised minimum rate. <strong>Non-GBR</strong>: no promise (best-effort).</li>
+<li><strong>GFBR (Guaranteed Flow Bit Rate)</strong>: the promised minimum rate of a GBR flow.</li>
+<li><strong>MFBR / MBR (Maximum Flow / Bit Rate)</strong>: the most the flow may use; traffic above it is cut.</li>
+<li><strong>PDB (Packet Delay Budget)</strong>: the maximum delay the class should see.</li>
+<li><strong>QER (QoS Enforcement Rule)</strong>: the rule the SMF installs in the UPF to enforce these rates for one flow.</li>
+<li><strong>PCC rule</strong>: the policy rule the PCF sends; it carries the 5QI, GFBR, MFBR for a flow.</li>
+<li><strong>What the PCF controls</strong>: per flow, essentially <strong>GFBR and MFBR</strong> (plus the class and a priority). It does <strong>not</strong>
+  control how many queues the UPF has or how the UPF's scheduler works: those are implementation choices of the vendor.
+  That is why this study freezes the queues and scheduler and leaves the per-flow rates as the PCF's knob.</li>
+</ul>
+<h3>2.3 Our three traffic classes and their SLA</h3>
+<p>A <strong>class</strong> is a group of flows treated the same way. We use three:</p>
+<table>
+<thead>
+<tr>
+<th>class</th>
+<th>stands for</th>
+<th>rate each flow sends</th>
+<th>guaranteed rate (GFBR)</th>
+<th>maximum (MBR)</th>
+<th>delay budget</th>
+<th>loss allowed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>voice</td>
+<td>a voice call</td>
+<td>0.12 Mbps</td>
+<td>0.064 Mbps</td>
+<td>0.128 Mbps</td>
+<td>100 ms</td>
+<td>2 %</td>
+</tr>
+<tr>
+<td>gaming</td>
+<td>a cloud-gaming stream</td>
+<td>12 Mbps</td>
+<td>10 Mbps</td>
+<td>20 Mbps</td>
+<td>50 ms</td>
+<td>10 %</td>
+</tr>
+<tr>
+<td>best-effort (BE)</td>
+<td>web, video, downloads</td>
+<td>20 Mbps (mean)</td>
+<td>none</td>
+<td>none</td>
+<td>none</td>
+<td>none</td>
+</tr>
+</tbody>
+</table>
+<p>Note that voice and gaming send more than their guarantee (0.12 &gt; 0.064, 12 &gt; 10): the guarantee covers most, not all,
+of their traffic. This matters for weighted schedulers (§7.2).</p>
+<p><strong>SLA (Service Level Agreement)</strong>: the promise to a guaranteed flow. We check it <strong>every second, per flow</strong>: a
+<strong>flow-second</strong> (one voice or gaming flow in one second) <strong>meets its SLA</strong> if in that second (a) it delivered at least 99 %
+of min(what it sent, its guaranteed rate), (b) its average queueing delay was within the budget, and (c) it lost no more
+than the allowed share of the traffic within its MBR. Best-effort has no SLA; for it we measure how much gets through and
+whether it <strong>starves</strong> (a second in which it gets less than 10 % of what it asked for).</p>
+<h3>2.4 The bottleneck, load and feasibility</h3>
+<ul>
+<li><strong>Link capacity (C)</strong>: how many Mbps the bottleneck can carry. We set it per experiment.</li>
+<li><strong>Offered load</strong>: the total rate all flows send. <strong>ρ (rho) = offered load ÷ capacity</strong>. ρ = 1.2 means 20 % more traffic
+  arrives than the link can carry, so something must be dropped or delayed. ρ &lt; 1 is <strong>light load</strong>.</li>
+<li><strong>Residual capacity</strong>: capacity minus the mean voice + gaming demand, i.e. what is left for best-effort.</li>
+<li><strong>Feasible scenario</strong>: the link can carry the mean voice + gaming demand (residual ≥ 0). <strong>Infeasible</strong>: it cannot (the
+  gaming flows alone ask for more than the link), so <strong>no design can meet every guarantee</strong>; there we can only compare
+  how badly designs fail. Of our 200 standard scenarios, 161 are feasible and 39 infeasible (mostly "gaming-heavy").</li>
+<li><strong>Regimes</strong> (a coarser grouping of the traffic models of §4.6): <em>light</em> (light load), <em>near-capacity</em> (voice-heavy,
+  gaming heavy hitter), <em>overload</em> (the other seven).</li>
+</ul>
+<h3>2.5 Packets, queues and buffers</h3>
+<ul>
+<li><strong>Queue</strong>: a waiting line of packets in front of the link. <strong>FIFO (First In, First Out)</strong>: packets leave in the order
+  they arrived.</li>
+<li><strong>Buffer</strong>: the memory for a queue, counted in packets. Standard class buffers here: voice 128, gaming 128,
+  best-effort 1500 packets. When a buffer is full, an arriving packet is thrown away: <strong>tail drop</strong>.</li>
+<li><strong>Backlog</strong>: packets waiting. <strong>Queueing delay</strong>: time a packet waits in queues. <strong>One-way delay</strong>: time from sender to
+  receiver (we measure it on the testbed; the fixed propagation part is subtracted).</li>
+<li><strong>p95 / p99</strong>: the 95th / 99th percentile: 95 % of values are below it. "Gaming p95 delay 12 ms" = 95 % of gaming
+  traffic waited less than 12 ms.</li>
+<li><strong>Jitter</strong>: variation of delay. <strong>Reordering</strong>: packets of one flow arriving in a different order than sent. A packet is
+  <strong>reordered with extent ≥ 3</strong> if at least 3 later packets overtook it; that is what makes TCP (the protocol behind most
+  best-effort traffic) think a packet was lost and resend it needlessly, cutting its speed.</li>
+<li><strong>Queue structures we compare</strong> (for each class):</li>
+<li><strong>Q1 — one FIFO per class</strong>: all flows of the class share one queue.</li>
+<li><strong>Q2 — one FIFO per flow</strong>: every flow has its own queue; the class's queues take turns (round robin, §2.6).</li>
+<li><strong>K2 / K3 / K4 — K queues per class</strong> when there are more flows than queues: flow i goes to queue i mod K (i.e.
+    flows are dealt out to the queues like cards); flows landing in the same queue share it as a FIFO.</li>
+<li><strong>Buffer policy</strong>: <code>split</code> = the class buffer divided among its queues; <code>full</code> = every queue gets the whole class
+    buffer (more memory); <code>scaled</code> = one class queue with n × the buffer (same memory as per-flow <code>full</code>).</li>
+</ul>
+<h3>2.6 Schedulers</h3>
+<p>A <strong>scheduler</strong> decides which queue sends next. Ours has <strong>two levels</strong>:</p>
+<ul>
+<li><strong>Outer rule</strong> — how the three classes share the link:</li>
+<li><strong>SP (strict priority)</strong>: always serve voice first; gaming only when voice is empty; best-effort only when both are
+    empty. Label <code>O-SP</code>.</li>
+<li><strong>SPF (strict priority + floor)</strong>: the same, but best-effort is guaranteed a <strong>floor</strong> of 10 % of the link even when
+    gaming is busy. Label <code>O-SPF</code>.</li>
+<li><strong>WRR (weighted round robin) / WFQ (weighted fair queueing)</strong>: classes take turns, each getting a share proportional
+    to its <strong>weight</strong>. With equal weights both reduce to plain <strong>round robin</strong>. Labels <code>O-WRR</code>, <code>O-WFQ</code>. <strong>DRR (deficit
+    round robin)</strong> is the packet-level implementation of WRR we use on hardware.</li>
+<li><strong>FIFO</strong>: no class distinction at all, one line for everybody. Label <code>O-FIFO</code>.</li>
+<li><strong>Inner rule</strong> — how the queues of one class share the class's turn: FIFO (only one queue), round robin, or strict
+  priority by flow number.</li>
+<li><strong>Work-conserving</strong>: the link never idles while any packet waits. <strong>Starvation</strong>: a class or flow getting (almost)
+  nothing for a long time, e.g. best-effort under strict priority when gaming fills the link.</li>
+</ul>
+<h3>2.7 Admission: token buckets, CIR and PIR</h3>
+<ul>
+<li><strong>Token bucket</strong>: a counter that fills with "tokens" at a fixed <strong>rate</strong> up to a maximum <strong>depth</strong> (the <strong>burst</strong>
+  allowance). A packet may pass if there are enough tokens, and uses them up. It lets a flow send at the rate on average,
+  plus short bursts up to the depth.</li>
+<li><strong>Police vs shape</strong>: a <strong>policer</strong> drops packets that find no tokens; a <strong>shaper</strong> holds them in a small queue until
+  tokens arrive (delays instead of drops).</li>
+<li><strong>Two-colour bucket</strong>: one rate. Packets within it are <strong>green</strong> (pass), the rest <strong>red</strong> (dropped). Label <code>ADM-2P</code>.</li>
+<li><strong>Three-colour bucket, RFC 2698 trTCM</strong> (Two-Rate Three-Colour Marker, an internet standard): two buckets, checked in
+  this order:</li>
+<li>the <strong>PIR</strong> bucket (<strong>Peak Information Rate</strong>, depth <strong>PBS</strong>, Peak Burst Size): a packet that does not fit is
+     <strong>red</strong> and dropped;</li>
+<li>the <strong>CIR</strong> bucket (<strong>Committed Information Rate</strong>, depth <strong>CBS</strong>, Committed Burst Size): a packet that fits is
+     <strong>green</strong>; otherwise it is <strong>excess</strong> (passed but marked).
+  So at most PIR gets through, of which up to CIR is green. We state every bucket in these four numbers per flow: CIR
+  and PIR in Mbps, CBS and PBS in bytes. ("Colour-blind" = the marker ignores any colour the packet already had.)</li>
+<li><strong>Mapping to 5G</strong>: <strong>CIR ↔ GFBR</strong> (what is guaranteed) and <strong>PIR ↔ MFBR/MBR</strong> (what is admitted at most). So the
+  three-colour bucket's two rates are exactly the PCF's two knobs.</li>
+<li><strong>Excess queue</strong>: an optional separate queue, served last, where excess packets wait instead of in the flow's own
+  queue. It splits one flow over two queues, which is why it can reorder packets.</li>
+<li>Older names we no longer use: the "yellow tier/yellow bucket" of earlier reports = excess packets kept in a
+  lowest-priority queue. "LEGACY-OVF" = the older two-colour bucket that kept its red packets in such a queue instead of
+  dropping them (§7.4). The "chained" variant = an older, non-standard three-colour implementation in which the PIR
+  bucket only saw the excess; it is kept only so old results can be reproduced exactly.</li>
+<li><code>ADM-0</code> = no bucket at all.</li>
+</ul>
+<h3>2.8 Reinforcement learning (RL) and controllers</h3>
+<ul>
+<li><strong>Controller</strong>: a program that watches the network and changes a setting. Ours act every <strong>5 s</strong> (the PCF's
+  cadence): they look at the last 5 s and choose the pipeline (or the rates) for the next 5 s.</li>
+<li><strong>RL (reinforcement learning)</strong>: a way to <em>learn</em> a controller by trial and error in a simulator. The <strong>agent</strong> sees
+  an <strong>observation</strong> (numbers describing the last 5 s), takes an <strong>action</strong> (e.g. which pipeline to use), and receives a
+  <strong>reward</strong> (a number saying how good the result was). Training adjusts the <strong>policy</strong> (the mapping from observation
+  to action) to get more reward over time.</li>
+<li><strong>PPO (Proximal Policy Optimization)</strong>: the RL training algorithm we use (library stable-baselines3).</li>
+<li><strong>Training seed</strong>: the random starting point of one training run; different seeds give different agents.
+  <strong>Checkpoint</strong>: a saved trained agent. <strong>Model-selected</strong>: the checkpoint chosen using training traffic only.</li>
+<li><strong>Hand-written rules</strong> we compare RL against (§7.5): the <strong>spec simple rule</strong> (turn the 10 % floor on when best-effort
+  starves), a <strong>tuned</strong> version of it, and the <strong>SLA-keyed rule</strong> (turn the floor on only while voice/gaming are already
+  missing their SLA).</li>
+<li><strong>Lagrangian (constrained) reward</strong>: a reward of the form "best-effort delivered, minus λ × how far the SLA is below its
+  target", where the weight <strong>λ (lambda)</strong> is itself adjusted during training (raised while the SLA target is missed).
+  This turns "maximise best-effort subject to the SLA" into one number without a fixed trade-off. <strong>Converged</strong>: training
+  settled (the SLA target is met and the reward stopped changing).</li>
+</ul>
+<h3>2.9 Statistics and how we decide</h3>
+<ul>
+<li><strong>Scenario</strong>: one concrete traffic situation: how many flows of each class, their traffic shapes, and the link
+  capacity. A <strong>traffic model</strong> is a recipe that generates scenarios; a <strong>seed</strong> picks one scenario from a model.</li>
+<li><strong>Run</strong>: one experiment, 65 s long; the first 5 s are <strong>warm-up</strong> (not scored). <strong>Rep (repetition)</strong>: the same run
+  repeated on the testbed.</li>
+<li><strong>Paired comparison</strong>: two designs are run on exactly the same scenarios and we look at the difference scenario by
+  scenario (removes most noise).</li>
+<li><strong>95 % bootstrap confidence interval (CI)</strong>: a range that, by resampling the scenarios 2000 times, contains the true
+  average with about 95 % probability. If the CI of a difference <strong>excludes 0</strong>, the difference is unlikely to be chance.</li>
+<li><strong>Effect-size rule</strong> (fixed before the final studies): a simulator difference counts only if it is <strong>≥ 2 pp with a CI
+  excluding 0</strong>; a testbed difference counts only if it has <strong>the same sign on every rep and is ≥ 0.5 pp</strong> on each.
+  Anything else is reported as "no difference / inconclusive".</li>
+<li><strong>Pre-registration</strong>: writing down the hypothesis, the test and the pass rule <strong>before</strong> running the experiment, so the
+  result cannot be tuned after the fact. Our pre-registered decisions are in <code>DECISIONS.md</code> (§14) and
+  <code>results/PREREGISTRATION.md</code>.</li>
+<li><strong>Seen / unseen</strong>: <em>seen</em> scenarios use best-effort traffic shapes that appeared in RL training; <em>unseen</em> ones replace
+  the best-effort shape with held-out shapes (Pareto bursts or a real Amazon Prime trace) never used in training.</li>
+<li><strong>Oracle</strong>: for each scenario, the best fixed design chosen after the fact (within 2 pp of the best worst-flow SLA, then
+  most best-effort). An upper reference, not a real controller.</li>
+<li><strong>Pareto front</strong>: when two goals conflict (SLA vs best-effort), the set of designs that no other design beats on both.
+  We plot SLA on one axis and best-effort on the other (<code>results/figures/pareto2_*.png</code>) instead of adding them.</li>
+</ul>
+<hr />
+<h2>3. The system we study</h2>
+<h3>3.1 The pipeline</h3>
+<pre><code> downlink packets for all UEs (from the internet, via the UPF)
+      │
+      ▼
+ ┌──────────────────────────┐   per best-effort UE: no bucket / two-colour / three-colour (CIR, CBS, PIR, PBS)
+ │ 1. ADMISSION             │   red → dropped;  green / excess → passed on
+ └──────────────────────────┘
+      │
+      ▼
+ ┌──────────────────────────┐   Q1 one FIFO per class | Q2 one FIFO per flow | K queues per class
+ │ 2. QUEUEING              │   (+ optional excess queue for three-colour excess packets)
+ └──────────────────────────┘
+      │
+      ▼
+ ┌──────────────────────────┐   inner rule: between the queues of one class (round robin, ...)
+ │ 3. SCHEDULING            │   outer rule: between classes (SP, SPF, WRR/WFQ, FIFO)
+ └──────────────────────────┘
+      │
+      ▼
+ N3 link (the bottleneck, capacity C)  →  gNB  →  radio  →  UEs
+</code></pre>
+<p><strong>Why this order and why together.</strong> Admission decides <em>what</em> enters, queueing decides <em>where it waits and what is dropped
+when a buffer is full</em>, scheduling decides <em>who goes next</em>. Each stage can fail alone (a bucket can drop best-effort the
+link could have carried; a shared queue can let one flow's burst push out another's packets; a scheduler can starve a
+class), and the stages interact. So every result below is for a <strong>full pipeline</strong>, not one stage in isolation.</p>
+<h3>3.2 Design labels used in tables</h3>
+<p>A design is written <code>admission|queues[/buffer]|outer rule</code>, for example <code>ADM-0|Q2/split|O-SP</code> = no bucket, one queue per
+flow with the class buffer split, strict priority. In the testbed grid (§12.3) the same thing is spelled out in words,
+e.g. "no bucket · FIFO per flow · strict priority".</p>
+<h3>3.3 The two teams' parts</h3>
+<p>The work is split between two developers who share one pipeline and one set of scenarios: <strong>Dev A (Aly)</strong> owns
+admission (token buckets); <strong>Dev B (Tony)</strong> owns queueing and scheduling. In this phase the admission conclusions of Dev A
+were re-derived on the shared scenarios (§10) so that both halves rest on the same evidence.</p>
+<hr />
+<h2>4. The tools</h2>
+<h3>4.1 The fluid simulator</h3>
+<p>A <strong>fluid model</strong> treats traffic as a continuous flow of bits rather than individual packets. Every 10 ms step it
+computes, for each flow, what arrives, what the bucket admits, how the queues fill and drain, and what the scheduler
+serves. It is fast (thousands of runs per hour), so it is used for the large comparisons: 200 scenarios per design, many
+designs. Code: <code>scripts/rl/pl_sim.py</code>, <code>scheduler.py</code>, <code>admission.py</code>. Its known weakness: inside a shared FIFO it
+shares service in proportion to arrivals, which real packets do not do (§7.1, §8).</p>
+<h3>4.2 The packet-level simulator</h3>
+<p>The same arrivals replayed as individual 576-byte packets with real tail-drop FIFOs, packet-by-packet round robin and a
+non-preemptive link (<code>scripts/rl/pl_packet.py</code>). It checks which fluid conclusions survive when packet timing matters:
+random timing within each step, perfectly periodic timing, and 60-frames-per-second gaming bursts.</p>
+<h3>4.3 The testbed (real hardware)</h3>
+<ul>
+<li><strong>PC1</strong> (32 CPU cores) runs a one-node <strong>Kubernetes</strong> cluster (software that runs programs in isolated containers
+  called <strong>pods</strong>). The pods include the Open5GS network functions (AMF, SMF, <strong>UPF2</strong>, PCF, …) and UERANSIM (one gNB and
+  one UE pod that emulates <strong>30 UEs</strong>, each with its own tunnel interface <code>uesimtunN</code> and IP address <code>10.42.0.x</code>).</li>
+<li><strong>PC2</strong> (<code>192.168.100.2</code>) is the traffic source: it sends the downlink streams towards the UEs.</li>
+<li>The <strong>bottleneck is the UPF2 pod's <code>n3</code> interface</strong> (the N3 link towards the gNB). Linux <strong>tc (traffic control)</strong>, the
+  kernel's queueing system, builds our pipeline on it: an <strong>htb</strong> (hierarchical token bucket) at the root sets the link
+  capacity; under it a <code>prio</code> qdisc implements strict priority (or <code>drr</code> for WRR, an htb class tree for the floor); under
+  each class a <code>drr</code> gives one <code>pfifo</code> (packet FIFO) per flow; <strong>policers</strong> (<code>tc police</code>) at the root implement the token
+  buckets. (A <strong>qdisc</strong> is one tc queueing element.)</li>
+<li>Earlier phases also used the PCF's live control loop and NWDAF on this testbed (§6).</li>
+</ul>
+<h3>4.4 The live measurement engine (built in this phase)</h3>
+<p>To get exact, per-second, per-flow data on hardware (instead of tool summaries such as iperf's):</p>
+<ul>
+<li>Every flow is a <strong>sequenced UDP stream</strong> from PC2: each packet carries the second it was sent in, a sequence number and
+  a send timestamp. (UDP is a simple transport protocol with no retransmission, so what we measure is what the network
+  did.)</li>
+<li>On the UE side a receiver per flow counts, <strong>per sender second</strong>, the packets received, the exact losses (from gaps in
+  the sequence numbers), each packet's <strong>one-way delay</strong> (receive time − send time, with the clock offset between PC1 and
+  PC2 removed) and reordering (packets arriving behind a higher sequence number).</li>
+<li>Once per second the tc counters on the UPF are sampled (per-UE packets offered, policer colours, per-queue sent / dropped
+  / backlog), as an independent cross-check.</li>
+<li>Controllers run the <strong>same code as in the simulator</strong> on these live records every 5 s and rebuild the tc tree when
+  they switch pipeline.</li>
+<li>Output per run: <code>results/raw/testbed_live/&lt;run&gt;/persecond_flows.csv</code> (one row per flow per second),
+  <code>persecond_tc.csv</code>, <code>decisions.csv</code>, <code>meta.json</code>. These raw files are the "not aggregated" data.</li>
+</ul>
+<h3>4.5 Validity checks (a run is thrown away and retried if any fails)</h3>
+<p>Every sender reported all its seconds; the emulated radio dropped no packets; no radio link failure; PC1/PC2 clocks agree
+within 50 ms; the tc root never sent above its configured rate (so the bottleneck was really enforced); the node is not
+under <strong>disk pressure</strong> and not overloaded (CPU load ≤ 0.35 × cores), because UERANSIM's software radio slows down and
+adds delay when the CPU is busy; and (added in this phase, §13) <strong>the UPF container did not restart during the run</strong> and
+the tc sampler covered the whole run. A run that fails is retried once, then logged.</p>
+<h3>4.6 Traffic models and scenarios</h3>
+<p>Ten traffic models (<code>scripts/rl/traffic_model.py</code>); each seed draws the number of flows, the split between classes
+(random around the model's mix), the load ρ and the traffic shapes:</p>
+<table>
+<thead>
+<tr>
+<th>traffic model</th>
+<th>flows</th>
+<th>class mix voice : gaming : BE</th>
+<th>load ρ</th>
+<th>best-effort shapes</th>
+<th>gaming shapes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>balanced, smooth</td>
+<td>5–9</td>
+<td>1 : 2 : 2</td>
+<td>1.1–1.4</td>
+<td>constant</td>
+<td>constant</td>
+</tr>
+<tr>
+<td>balanced, bursty</td>
+<td>5–9</td>
+<td>1 : 2 : 2</td>
+<td>1.1–1.4</td>
+<td>on/off, Pareto</td>
+<td>on/off, trace</td>
+</tr>
+<tr>
+<td>gaming-heavy, smooth</td>
+<td>5–9</td>
+<td>1 : 6 : 1</td>
+<td>1.1–1.4</td>
+<td>constant</td>
+<td>constant</td>
+</tr>
+<tr>
+<td>gaming-heavy, bursty</td>
+<td>5–9</td>
+<td>1 : 6 : 1</td>
+<td>1.1–1.4</td>
+<td>on/off, Netflix trace</td>
+<td>trace, on/off</td>
+</tr>
+<tr>
+<td>best-effort-heavy, streaming</td>
+<td>5–9</td>
+<td>1 : 1 : 6</td>
+<td>1.1–1.4</td>
+<td>Netflix, Amazon traces</td>
+<td>constant, trace</td>
+</tr>
+<tr>
+<td>best-effort-heavy, downloads</td>
+<td>5–9</td>
+<td>1 : 1 : 6</td>
+<td>1.1–1.4</td>
+<td>download trace, constant</td>
+<td>constant</td>
+</tr>
+<tr>
+<td>voice-heavy</td>
+<td>8–14</td>
+<td>6 : 1 : 1</td>
+<td>1.0–1.3</td>
+<td>on/off, constant</td>
+<td>constant, on/off</td>
+</tr>
+<tr>
+<td>gaming heavy hitter</td>
+<td>6–10</td>
+<td>1 : 3 : 2</td>
+<td>1.0–1.3</td>
+<td>on/off, constant</td>
+<td>constant, trace (some gaming flows 2–4 × larger)</td>
+</tr>
+<tr>
+<td>best-effort heavy hitter</td>
+<td>6–10</td>
+<td>1 : 2 : 3</td>
+<td>1.1–1.4</td>
+<td>constant, download trace</td>
+<td>constant, on/off (some BE flows 3–6 × larger)</td>
+</tr>
+<tr>
+<td>light load, bursty</td>
+<td>5–9</td>
+<td>1 : 2 : 2</td>
+<td>0.8–1.05</td>
+<td>on/off, Pareto, Netflix</td>
+<td>on/off, trace</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Shapes</strong>: <em>constant</em> = steady rate; <em>on/off</em> = alternating bursts and silence; <em>Pareto</em> = heavy-tailed random bursts;
+  <em>traces</em> = recorded real sessions: best-effort from a production 5G network (Netflix, Amazon Prime, file downloads;
+  UCC 5G dataset), gaming from real cloud-gaming captures (PlayStation Now, Stadia) at 10 ms resolution.</li>
+<li><strong>Standard set</strong>: 10 models × 20 seeds = <strong>200 scenarios</strong>, each in a seen and an unseen version. Fresh sets for
+  confirmation: seeds 20–59 and 60–99 (400 scenarios each). RL training uses only seeds ≥ 1000 and only seen shapes.</li>
+<li><strong>Colour-contention scenario</strong> (built in this phase, §8.2): 2 voice, 4 gaming, 5 best-effort flows (one greedy
+  40 Mbps constant, four modest 3 Mbps on/off flows with random phase); voice + gaming take 80 % ("moderate") or 92 %
+  ("tight") of the link; gaming constant or a real trace.</li>
+</ul>
+<hr />
+<h2>5. Metrics (exact definitions)</h2>
+<table>
+<thead>
+<tr>
+<th>metric</th>
+<th>definition</th>
+<th>how to read it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>β (one SLA value per run)</strong></td>
+<td>bad voice/gaming flow-seconds ÷ active voice/gaming flow-seconds (pooled); <strong>SLA met ⇔ β ≤ 0.05</strong></td>
+<td>0 = perfect, 1 = every guaranteed flow-second failed; best-effort has no β (§12.4)</td>
+</tr>
+<tr>
+<td><strong>worst-flow SLA %</strong></td>
+<td>for each voice/gaming flow, the % of its seconds that met the SLA (§2.3); then the <strong>lowest</strong> over all voice/gaming flows of the run</td>
+<td>the headline guarantee metric: 100 = every guaranteed flow met its SLA every second. We use the worst flow because an average can hide one starved flow</td>
+</tr>
+<tr>
+<td>voice / gaming SLA %</td>
+<td>% of all flow-seconds of that class that met the SLA</td>
+<td>per class</td>
+</tr>
+<tr>
+<td>GBR flows meeting SLA</td>
+<td>count of voice/gaming flows whose own SLA % ≥ 95 %</td>
+<td>"how many SLAs were satisfied"</td>
+</tr>
+<tr>
+<td><strong>best-effort delivered %</strong></td>
+<td>best-effort bytes delivered ÷ offered, whole run</td>
+<td>0–100</td>
+</tr>
+<tr>
+<td><strong>starved seconds %</strong></td>
+<td>seconds in which best-effort got &lt; 10 % of its demand</td>
+<td>lower is better; "starvation rate"</td>
+</tr>
+<tr>
+<td>BE flow-seconds starved</td>
+<td>the same test per best-effort flow</td>
+<td>counts</td>
+</tr>
+<tr>
+<td>BE max-min attainment</td>
+<td>how close the best-effort flows are to a fair (water-filling) split of what best-effort got; the worst flow's attainment</td>
+<td>fairness among best-effort flows</td>
+</tr>
+<tr>
+<td>worst modest BE flow</td>
+<td>delivered share of the smallest best-effort flow</td>
+<td>fairness</td>
+</tr>
+<tr>
+<td>gaming p95 delay</td>
+<td>95th percentile of gaming queueing delay (byte-weighted)</td>
+<td>against the 50 ms budget</td>
+</tr>
+<tr>
+<td>reordering (extent ≥ 3) %</td>
+<td>share of a best-effort flow's packets that at least 3 later packets overtook; worst flow of the run</td>
+<td>limit fixed in advance: 1 %</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Why no single score.</strong> Earlier slides showed an RL "score" above 1.0 (e.g. 1.056, 1.103). That was the RL <em>reward</em>
+(SLA margin + 0.25 × best-effort − starvation), which can exceed 1 and lets a design with no SLA and full best-effort
+look like one with full SLA and no best-effort. <strong>It is no longer reported anywhere.</strong> Every result now shows the SLA,
+best-effort and starvation separately; RL is still <em>trained</em> on a single number but <em>judged</em> only on the separate
+metrics.</p>
+<hr />
+<h2>6. Project history before this phase (from the project notes)</h2>
+<ol>
+<li><strong>RL as the PCF on the testbed (June 2026).</strong> The original PCF used a fixed "congestion ladder": when the NWDAF
+   reported congestion, it multiplied the non-GBR (best-effort) MBR by a factor down to 0.4. We replaced the ladder by an
+   RL agent trained in a simulator calibrated on testbed measurements, fixed several Open5GS bugs on the way (a UPF packet
+   classification bug that sent gaming traffic into the best-effort flow; a PCF that compounded the reduction every cycle;
+   a PCF file-descriptor leak; per-flow reporting errors), and added a real shared bottleneck (tc on N3), without which
+   throttling best-effort could not free capacity for gaming. Result: on congested scenarios the RL agent protected the
+   gaming flow better than the static policy in 7 of 7 scenarios and better than the heuristic in 5 of 7.</li>
+<li><strong>Queue stage (Sep 16).</strong> A three-queue round-robin design ("rr3", one queue per class, per-flow round robin inside)
+   was built in the simulator and on tc and validated: at ρ = 1.4 gaming went from 1.74 Mbps (86 % loss) under the old
+   two-queue strict design to 9.77 Mbps (19 % loss), within a few percent of the model.</li>
+<li><strong>Admission stage (Sep 22, Dev A).</strong> Large simulator grids (54 traffic cells × 131 bucket configurations × 8 seeds, on
+   synthetic and on real traces) produced four rules for which bucket to use in which situation; these are the "claims
+   (a)–(d)" re-checked in §10.</li>
+<li><strong>Scheduler stage and review loop (Sep 23–29).</strong> The queue/scheduler catalogue, the 200-scenario comparison, the RL
+   chooser and its pre-registered tests went through eight rounds of internal review; this is the basis of §7.</li>
+<li><strong>This phase (Sep 29–30).</strong> The professor's checklist from the Waterloo meeting was audited item by item, the token
+   bucket was re-expressed as a standard RFC 2698 bucket in CIR/PIR, the open questions were tested with pre-registered
+   rules, the pipeline was frozen and implemented on the testbed with the PCF interface, and the end-to-end checks were run
+   (§8–§12).</li>
+</ol>
+<hr />
+<h2>7. Results I — queues and schedulers in the simulator</h2>
+<p>All numbers in §7 are from the fluid simulator on the 200 standard scenarios unless stated; source
+<code>results/csv/gaps_designs.csv</code>, <code>fixed_designs.csv</code>, full tables in <code>results/EXPLAINED.md</code> §3–6 and Appendix A.</p>
+<h3>7.1 One queue per class, one per flow, or K per class</h3>
+<p>Strict priority, no bucket, split buffer. Worst-flow SLA %:</p>
+<table>
+<thead>
+<tr>
+<th>queues</th>
+<th>feasible (161)</th>
+<th>infeasible (39)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Q1 one FIFO per class</td>
+<td>95.8 [92.9, 98.3]</td>
+<td>45.0 [31.2, 58.8]</td>
+</tr>
+<tr>
+<td>K2</td>
+<td>95.2</td>
+<td>40.4</td>
+</tr>
+<tr>
+<td>K3</td>
+<td>95.5</td>
+<td><strong>36.1</strong> (−9.0 pp vs Q1, CI excludes 0)</td>
+</tr>
+<tr>
+<td>K4</td>
+<td>95.2</td>
+<td>40.1</td>
+</tr>
+<tr>
+<td>Q2 one FIFO per flow</td>
+<td>95.6</td>
+<td>47.0</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>When the guarantees fit (feasible), the number of queues hardly matters.</strong></li>
+<li><strong>In gaming overload, sharing a few queues among more flows hurts the worst flow</strong>, because round robin gives each
+  <em>queue</em> an equal share, not each <em>flow</em>: with 7 gaming flows in 3 queues (3 + 2 + 2), each flow in the crowded queue
+  gets 1/9 of the class and the others 1/6. Only K = 3 is significantly worse. This is the professor's "3 queues per
+  class, round robin inside, strict priority outside" design: 95.5 % feasible, 36.1 % infeasible.</li>
+<li><strong>How flows are let in when there are more flows than queues</strong>: flow i → queue i mod K, fixed for the flow's life (so
+  its packets stay in order); flows in the same queue share it as a FIFO; no flow is ever refused.</li>
+<li><strong>Dispatch policy</strong> (which flow goes to which queue): round robin by index vs "demand-balanced" (biggest flows first,
+  each to the least-loaded queue): <strong>no difference passes the rule</strong> (<code>dispatch.csv</code>); the K &lt; n penalty is structural.</li>
+<li><strong>Memory</strong>: giving every per-flow queue the whole class buffer (<code>full</code>) raises the gaming delay tail a lot in overload
+  (p95 8.7 → 44.6 ms) for little SLA gain.</li>
+<li><strong>Packet-level check</strong> (<code>packet_validation_*.csv</code>): with realistic 60 fps gaming frame bursts (~43 packets per frame),
+  splitting a small class buffer across per-flow queues loses worst-flow SLA (−11.6 to −26.1 pp); with perfectly periodic
+  arrivals a shared FIFO "locks out" one flow and per-flow queues win (+5.7 pp). So packet timing matters; the testbed
+  (§7.6) settles it for real packets.</li>
+</ul>
+<h3>7.2 Outer rules (how classes share the link)</h3>
+<p>One queue per class, no bucket. Cells: <strong>worst-flow SLA % / best-effort % / starved seconds %</strong>:</p>
+<table>
+<thead>
+<tr>
+<th>outer rule</th>
+<th>feasible</th>
+<th>infeasible</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SP strict priority</td>
+<td><strong>95.8</strong> / 57.3 / 3.6</td>
+<td><strong>45.0</strong> / 10.7 / 77.1</td>
+</tr>
+<tr>
+<td>SPF strict priority + 10 % floor</td>
+<td>94.7 / 58.2 / 0.6</td>
+<td>19.7 / 34.2 / 6.3</td>
+</tr>
+<tr>
+<td>WRR (weights from guaranteed rates)</td>
+<td>17.3 / 65.3 / 0.6</td>
+<td>8.9 / 34.3 / 6.8</td>
+</tr>
+<tr>
+<td>FIFO</td>
+<td>16.6 / 70.3 / 0.0</td>
+<td>6.5 / 64.9 / 0.0</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>The outer rule decides the guarantee.</strong> Strict priority is best on worst-flow SLA; every rule that gives best-effort
+  more costs the guarantee.</li>
+<li><strong>The floor</strong> costs little when the guarantees fit but a lot in gaming overload (45.0 → 19.7 %): the 10 % for
+  best-effort comes straight out of gaming.</li>
+<li><strong>WRR with weights computed from the guaranteed rates fails</strong> because voice and gaming send more than their guarantee,
+  so they are held below their demand.</li>
+<li><strong>Inner rule</strong>: strict priority <em>by flow number</em> inside a class starves the last flows (infeasible, per-flow queues:
+  worst flow 21.7 % vs 47.0 % with round robin) while the class <em>average</em> looks fine: the worst-flow metric exposes it.</li>
+<li><strong>Token bucket × scheduler</strong>: under strict priority a two-colour bucket (rate = residual) never improves the guarantee and
+  costs best-effort (57.3 → 40.0 % feasible). Under WRR or FIFO it is what rescues the guarantee (FIFO: 16.6 → 87.6 %),
+  because it removes the best-effort flood before the queues. <strong>Bucket and scheduler are substitutes</strong> for protecting the
+  guarantee; strict priority does it without throwing best-effort away.</li>
+</ul>
+<h3>7.3 WRR/WFQ with real weights</h3>
+<p>The weights were then set from <strong>demand</strong> (voice 1.5 × its demand share, best-effort weight w_BE, gaming the rest) and
+w_BE was swept (<code>gaps_designs.csv</code>, EXPLAINED §6). One queue per class, feasible: w_BE 0.02 → 0.40 moves worst-flow SLA
+95.4 → 75.0 % and best-effort 57.4 → 65.6 %; infeasible: worst-flow 39.3 → 7.4 %, best-effort 15.5 → 82.4 %. <strong>At
+w_BE = 0.10 WRR is exactly the operating point of strict priority + 10 % floor</strong> (94.7 / 58.2 / 0.6 both), and at 0.02
+close to plain strict priority. So weighted sharing reaches the <em>same</em> trade-off points as priority + floor, not better
+ones; the bad WRR result of §7.2 came from the guarantee-based weight formula. (Old reports that called equal-weight round
+robin "WFQ" carry a correction note.)</p>
+<h3>7.4 Legacy design: two-colour bucket keeping its red packets in a lowest-priority queue</h3>
+<p>Rate = half the residual per best-effort flow (median 6.65 Mbps in feasible scenarios). Keeping the red packets in a queue
+served last instead of dropping them gives best-effort back most of the spare capacity (+38.5 pp feasible) and never
+touches the guarantees (the queue is served last). But against <strong>no bucket at all</strong> it gains little when feasible and
+loses in overload (8.2 % vs 10.7 %), and a 10 % floor does not stop starvation with it (79.8 % starved seconds), because
+in overload nearly all best-effort ends up in the excess queue that the floor does not cover.</p>
+<h3>7.5 Adaptive controllers and RL (simulator)</h3>
+<p><strong>What the controllers choose from</strong>: 32 pipelines (bucket off/on × 4 queue options × SP/SPF/WRR/FIFO), every 5 s.
+<strong>RL reward</strong> used for training (<code>results/REWARD.md</code>): with S = share of voice/gaming flow-seconds meeting the SLA in the
+last 5 s, B = best-effort delivered share, Z = share of starved seconds: <code>reward = B if S = 1, else −10 × (1 − S)</code>, then
+<code>− 1 × Z</code>. The SLA acts as a <strong>gate</strong>: the agent can never buy best-effort with SLA. <strong>Known blind spot</strong>: whenever S &lt; 1
+the best-effort term disappears, which happens in 61 % of 5 s intervals in gaming overload, exactly where the trade-off
+lives.</p>
+<p><strong>Pre-registered head-to-head on 400 fresh scenarios</strong> (seeds 60–99, <code>s6_h7_tests.csv</code>); "RL necessary" only if the rule
+loses &gt; 2 pp worst-flow SLA (CI excluding 0) or RL gains ≥ 5 % best-effort without losing SLA, on both seen and unseen:</p>
+<table>
+<thead>
+<tr>
+<th>test</th>
+<th>where</th>
+<th>RL vs</th>
+<th>worst-flow SLA, RL − rule</th>
+<th>best-effort, RL − rule</th>
+<th>RL necessary?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>H7</td>
+<td>gaming overload</td>
+<td>SLA-keyed rule</td>
+<td>+0.25 to +0.54 pp</td>
+<td>−1.4 to −2.7 pp</td>
+<td><strong>no</strong></td>
+</tr>
+<tr>
+<td>H8</td>
+<td>gaming overload</td>
+<td>spec simple rule</td>
+<td>+31 to +36 pp</td>
+<td>−12.7 to −13.5 pp</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>H9</td>
+<td>feasible</td>
+<td>spec simple rule</td>
+<td>+0.9 to +1.2 pp</td>
+<td>−2.0 to −3.0 pp</td>
+<td><strong>no</strong></td>
+</tr>
+</tbody>
+</table>
+<p><img alt="Controllers on the SLA / best-effort plane (simulator, seeds 60–99; bars = 95 % CI; dashed = Pareto front)." src="figures/pareto2_controllers.png" /></p>
+<p><em>Controllers on the SLA / best-effort plane (simulator, seeds 60–99; bars = 95 % CI; dashed = Pareto front).</em></p>
+<p>So: when the guarantees fit, the spec's simple rule is enough; in gaming overload the spec's rule is not (it switches the
+floor on when best-effort starves, i.e. exactly when gaming cannot spare it), but the <strong>SLA-keyed rule matches RL</strong>. RL is
+not necessary on the tested traffic. RL training was also unreliable (2 of 5 training seeds learned the useful behaviour).
+Earlier confirmed results (seeds 20–59): RL delivers +7 to +8 pp more best-effort than the best fixed design in gaming
+overload (H1) with fewer starved seconds (H2), but at a cost of in-profile gaming bytes (−1.2 to −1.6 pp) and more gaming
+delay: a trade-off chosen by the reward, not a free gain. <strong>This verdict is PROVISIONAL</strong>: the real RL question is on the
+PCF's action space and reward (§11).</p>
+<hr />
+<h2>8. Results II — the three-colour bucket and the excess queue</h2>
+<h3>8.1 The question</h3>
+<p>The professor asked whether a three-colour bucket (with an excess queue) is needed or whether two colours suffice. An
+earlier answer "two-colour is sufficient" was criticised because (1) it was stated with ambiguous rates ("× residual"
+instead of CIR/PIR), (2) its 12–19 pp best-effort gain came from comparing a two-colour bucket at a <em>high</em> rate with one at
+a <em>low</em> rate (i.e. from admitting more, which a two-colour bucket can do by itself), and (3) the mechanism was never
+exercised: under strict priority best-effort is served last anyway, so a colour tag cannot matter. So the question was
+redone properly.</p>
+<p><strong>The arms compared</strong> (per best-effort flow; "residual" = capacity left after mean voice + gaming demand, divided by the
+number of best-effort flows; every result table states the resulting Mbps):</p>
+<table>
+<thead>
+<tr>
+<th>arm</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>T0</td>
+<td>no bucket</td>
+</tr>
+<tr>
+<td>T1</td>
+<td>two-colour at CIR</td>
+</tr>
+<tr>
+<td>T2</td>
+<td>two-colour at PIR (same admitted volume as the three-colour arms)</td>
+</tr>
+<tr>
+<td>T2-Q2</td>
+<td>T2 with one queue per flow</td>
+</tr>
+<tr>
+<td>T3</td>
+<td>three-colour RFC 2698, excess stays in the flow's queue</td>
+</tr>
+<tr>
+<td>T4</td>
+<td>three-colour + excess queue, one green queue per flow</td>
+</tr>
+<tr>
+<td>T4-Q1</td>
+<td>three-colour + excess queue, one green queue per class</td>
+</tr>
+</tbody>
+</table>
+<p>The <strong>key comparison</strong> is <strong>T4 − T2</strong>: same admitted volume, with vs without the colour mechanism.</p>
+<h3>8.2 Simulator results (200 scenarios × seen/unseen, strict priority; <code>colour_rfc2698_tests.csv</code>)</h3>
+<ul>
+<li><strong>T2 − T1 (admit more)</strong>: +7 to +21.7 pp best-effort in every regime. This is where the earlier "12–19 pp" came from:
+  admitted volume, not colour.</li>
+<li><strong>T4 − T2 (the colour mechanism at equal volume)</strong>: <strong>no best-effort gain anywhere</strong>; losses of −1.6 to −4.6 pp in the
+  light and near-capacity regimes (several pass the rule as losses). Reordering proxy of T4: ~40–50 % of a flow's packets.</li>
+<li><strong>Colour-contention scenario</strong> (§4.6; 30 seeds; <code>colour_contention_tests.csv</code>): three-colour + excess queue vs
+  two-colour at the same PIR (CIR 2.41 / PIR 4.82 Mbps at 80 % load, CIR 0.84 / PIR 1.68 Mbps at 92 %):</li>
+<li><strong>no SLA loss anywhere</strong>; with trace gaming, tight load and the floor, it even protects gaming (+6.6 to +8.7 pp
+    worst-flow SLA), because the floor then covers only green packets;</li>
+<li>but it <strong>costs best-effort fairness</strong> in 14 of the 16 cells (worst modest flow −1.9 to −19.7 pp, max-min attainment
+    down to −26 pp; the two exceptions, +1.9 and +5.1 pp, are trace gaming with one queue per class at 80 % load) and,
+    with the floor at 92 % load, 57–100 pp more starved seconds.</li>
+</ul>
+<p><img alt="Contention scenario, simulator: every admission × queue × outer-rule arm on the SLA / best-effort plane." src="figures/pareto2_contention.png" /></p>
+<p><em>Contention scenario, simulator: every admission × queue × outer-rule arm on the SLA / best-effort plane.</em></p>
+<h3>8.3 Hardware results (<code>testbed_live_colour2698.csv</code>, 84 runs; <code>testbed_live_contention.csv</code>, 72 runs)</h3>
+<ul>
+<li>The RFC 2698 marker works exactly on the UPF: a 10 Mbps flow at CIR 2 / PIR 5 Mbps delivered 5.02 Mbps, with 50 % red,
+  green and excess in the right shares, every excess packet in the excess queue.</li>
+<li><strong>Reordering, exact count from sequence numbers</strong> (<code>colour_hw_reordering.csv</code>): every excess-queue run reordered
+  <strong>16.9–50.0 %</strong> of a best-effort flow's packets (extent ≥ 3); every other run ≤ 0.12 %. The limit fixed before the runs
+  was <strong>1 %</strong> (D2).</li>
+<li>T4 − T2 on hardware (rep by rep, <code>colour_hw_tests.csv</code>): no difference in three of the four ablation scenarios and at
+  both contention loads without the floor (e.g. +0.0 pp SLA, +0.1 pp best-effort at the tight load); with the floor,
+  best-effort −1.7 to −1.8 pp on every rep. <strong>One exception</strong>: in <em>light load, bursty</em> the excess queue gives
+  +1.7 pp worst-flow SLA and +0.9 to +1.3 pp best-effort on every rep (passes the hardware rule), but reorders 19–37 % of
+  that flow's packets there. Test (1) below is judged on the simulator's 200 scenarios (≥ 2 pp rule), where it fails.</li>
+</ul>
+<h3>8.4 Freeze decision (rule fixed before the results, D4; <code>freeze_decision.json</code>)</h3>
+<p>The excess queue enters the frozen design only if it passes all three tests:</p>
+<table>
+<thead>
+<tr>
+<th>test</th>
+<th>result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>(1) best-effort gain vs two-colour at the same admitted volume</td>
+<td><strong>fail</strong></td>
+</tr>
+<tr>
+<td>(2) contention scenario: no voice/gaming SLA loss and a gain in SLA or fairness</td>
+<td>pass (with fairness losses elsewhere)</td>
+</tr>
+<tr>
+<td>(3) reordering ≤ 1 %</td>
+<td><strong>fail</strong> (max 50.0 %, hardware)</td>
+</tr>
+<tr>
+<td><strong>excess queue in the frozen design</strong></td>
+<td><strong>no</strong></td>
+</tr>
+</tbody>
+</table>
+<p>The three-colour <em>marker</em> stays, but only as <strong>measurement</strong>: per flow it counts green / excess / red packets, i.e. how
+far the flow runs above its guaranteed rate. Excess packets stay in the flow's own queue, so no reordering.</p>
+<h3>8.5 The best-effort floor, with and without the three-colour tag</h3>
+<p>The contention scenario ran both with and without the 10 % floor. Simulator: with bursty gaming the floor costs the
+guarantee (worst-flow 92.6 → 78.1 % at 80 % load, 75.6 → 61.5 % at 92 %) while removing starvation. Hardware, constant
+gaming: no SLA cost. Hardware, <strong>trace (bursty) gaming</strong> (<code>testbed_live_floortrace.csv</code>, 3 reps): floor on − off, rep by
+rep: <strong>worst-flow SLA −8.3, −18.3, −23.3 pp</strong>; best-effort +6.5, +5.0, +5.6 pp; starved seconds −31.7, −25.0, −21.7 pp.
+Same sign on every rep → the frozen design has <strong>no fixed floor</strong> (D11). If starvation protection is wanted, it belongs in
+an SLA-keyed controller that switches the floor on only while the guarantees are already failing.</p>
+<hr />
+<h2>9. Results III — the testbed campaigns for queues and controllers</h2>
+<h3>9.1 Fixed designs on hardware vs the model (<code>testbed_agreement.csv</code>, 6 designs × 4 scenarios × 3 reps)</h3>
+<p>Throughput trade-offs match the model within about 1 point. What the model gets wrong is sharing <strong>inside one FIFO</strong>: on
+real hardware, flows sharing one tail-drop FIFO lose very different fractions. Gaming-heavy smooth: worst gaming flow
+delivered <strong>53.8 %</strong> with one queue per class vs <strong>89.4 %</strong> with one queue per flow (model: 90.9 % for both). <strong>On
+hardware, per-flow queues are the better default</strong> whenever gaming can overload the link.</p>
+<h3>9.2 Controllers in closed loop on hardware (<code>testbed_live_runs.csv</code>, 72 runs, 4 scenarios × 6 controllers × 3 reps)</h3>
+<table>
+<thead>
+<tr>
+<th>scenario</th>
+<th>RL</th>
+<th>SLA-keyed rule</th>
+<th>spec simple rule</th>
+<th>best fixed (Q2 + SP)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>balanced, smooth</td>
+<td>100.0 / 20.4</td>
+<td>100.0 / 20.4</td>
+<td>77.2 / 26.2</td>
+<td>100.0 / 20.4</td>
+</tr>
+<tr>
+<td>light load, bursty</td>
+<td>97.8 / 44.6</td>
+<td>97.8 / 44.6</td>
+<td>83.9 / 48.6</td>
+<td>97.8 / 44.8</td>
+</tr>
+<tr>
+<td>gaming-heavy, smooth</td>
+<td>97.2 / 0.5</td>
+<td>96.7 / 0.5</td>
+<td>0.0 / 34.8</td>
+<td>100.0 / 0.5</td>
+</tr>
+<tr>
+<td>gaming-heavy, bursty</td>
+<td>38.3 / 9.1</td>
+<td>35.6 / 13.0</td>
+<td>30.6 / 13.7</td>
+<td>36.7 / 8.7</td>
+</tr>
+</tbody>
+</table>
+<p>(cells: worst-flow SLA % / best-effort %, mean over 3 reps)</p>
+<ul>
+<li>The model predicts the hardware decisions and throughput closely.</li>
+<li><strong>RL and the SLA-keyed rule are identical in 3 of 4 scenarios</strong>; in gaming-heavy bursty the rule gives 2–6 pp more
+  best-effort, RL 0–5 pp more worst-flow SLA.</li>
+<li><strong>The spec's simple rule fails on hardware</strong> even when feasible (−17 to −28 pp), because the pipeline it switches to
+  (one queue per class + floor) is unfair on real packets.</li>
+<li>Residual loss outside the scheduler: about 0.1 % of packets are lost between PC2 and the UPF; for voice (≈24 packets/s)
+  one lost packet is 4 % of a second, above its 2 % tolerance, so a few voice seconds per run fail regardless of design.</li>
+</ul>
+<hr />
+<h2>10. Results IV — the admission claims, re-derived on the shared scenarios</h2>
+<p>Dev A's four admission rules came from a separate grid (54 fixed cells, ρ 1.0–1.4, 1–8 seeds, no confidence intervals)
+under <strong>equal-weight round robin across the three classes (rr3)</strong>. They were re-derived on the <strong>same 400 scenarios</strong> as
+everything else, with paired CIs, under rr3 <strong>and</strong> under the frozen strict-priority design (<code>admission_tests.csv</code>). The
+bucket's CIR was swept from ¼ to 1½ of the residual per best-effort flow; results are reported in Mbps.</p>
+<table>
+<thead>
+<tr>
+<th>claim</th>
+<th>verdict on the shared scenarios</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>(a) no admission when gaming is not under pressure</td>
+<td>holds under strict priority; <strong>not under rr3</strong> (there a bucket raises worst-flow SLA 91.0 → 98.8 % at a large best-effort cost)</td>
+</tr>
+<tr>
+<td>(b) shape instead of police when best-effort is bursty</td>
+<td><strong>supported</strong>: shaping gives +3.4 to +8.3 pp best-effort at the same CIR</td>
+</tr>
+<tr>
+<td>(c) half the residual when gaming is bursty</td>
+<td><strong>not reproduced as a number</strong>: the best choice is the lowest CIR tested (0.62 Mbps median) — "lower is better", not "½"</td>
+</tr>
+<tr>
+<td>(d) gaming-heavy with bursty gaming is not fixable by admission</td>
+<td><strong>supported</strong> under both schedulers (best 31.7 % under rr3)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Under strict priority, admission never changes the voice/gaming SLA</strong> (the oracle picks "no bucket" in every
+  pressured stratum). It only moves best-effort between delivered, delayed and starved: exactly the trade-off the RL-PCF
+  will make.</li>
+<li><strong>Mapping of Dev A's "unfixable" cells</strong>: the 9 cells called unfixable (mix 1:4:1 with on/off gaming) are all
+  <strong>feasible by mean demand</strong>: they fail because gaming's <em>bursts</em> collide in its queue, not because the mean demand
+  exceeds the link. So they are a different set from the 39 infeasible scenarios; their counterpart in the shared set is
+  the traffic model "gaming-heavy, bursty".</li>
+</ul>
+<hr />
+<h2>11. Results V — a prototype reward for the RL-PCF</h2>
+<p><strong>Why.</strong> The professor's remark "RL ≈ simple rule — that depends on your reward". The chooser's gated reward has the
+blind spot of §7.5. <strong>Requirement 1 for the RL-PCF reward (recorded)</strong>: the best-effort term must stay in the reward
+whatever the SLA is doing; the SLA must be a <strong>constraint</strong>, not a gate.</p>
+<p><strong>The prototype</strong> (D5, D7): PPO acting on the PCF's knobs, per best-effort flow CIR/CBS/PIR/PBS (PIR 0.2–60 Mbps on a log
+scale, CIR = PIR × 0.05–1, bursts 0.01–1 s of rate); reward <code>r = B − λ · max(0, 0.99 − S) − Z</code> with λ raised after every
+training batch while the SLA is below 0.99 (cap 50); scheduler strict priority with a 10 % best-effort floor (under plain
+strict priority admission cannot affect the SLA at all, §10). 10 training seeds, run in the background.</p>
+<p><strong>Result</strong> (<code>pcf_reward_convergence.csv</code>, <code>pcf_reward_eval.csv</code>):</p>
+<ul>
+<li><strong>0 of 10 seeds converge</strong> by the pre-registered test (last 20 % of training: SLA pass ≥ 0.98 and reward change &lt; 5 %).
+  The SLA stays at 0.85–0.88 and λ keeps rising (19–22 at the end).</li>
+<li>Why: the training traffic contains gaming-overload scenarios in which <strong>no admission setting can reach 0.99</strong> (best-effort
+  is already served last; blocking it creates no capacity for gaming). The constraint is unreachable, so λ grows forever.</li>
+<li><strong>Requirement 2 for the RL-PCF reward (recorded, D12)</strong>: the SLA target must be <strong>attainable per scenario</strong>, e.g. set
+  relative to the SLA reached with best-effort fully blocked, or learned per feasibility group.</li>
+<li>What the agents do anyway: when feasible they leave best-effort almost unpoliced (PIR ≈ 56–60 Mbps, close to "no
+  bucket": 92.8 % SLA / 53.7 % best-effort vs 92.8 / 54.1 without a bucket); in overload each seed lands somewhere between
+  "no bucket" (17.8 % / 30.8 %) and a strict two-colour bucket (47.1 % / 0.0 %).</li>
+<li>"RL not necessary" stays <strong>provisional</strong> whatever this shows: this is only a prototype of the PCF's reward.</li>
+</ul>
+<hr />
+<h2>12. Results VI — the frozen pipeline on the testbed, and end-to-end checks</h2>
+<h3>12.1 The frozen design and the PCF interface</h3>
+<table>
+<thead>
+<tr>
+<th>stage</th>
+<th>frozen choice</th>
+<th>why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>queues</td>
+<td>one FIFO per flow, class buffer split across the class's flows (voice 128, gaming 128, best-effort 1500 packets)</td>
+<td>on hardware a shared class FIFO leaves one gaming flow far behind (§9.1); K &lt; n is worse (§7.1)</td>
+</tr>
+<tr>
+<td>scheduler</td>
+<td>strict priority voice &gt; gaming &gt; best-effort; round robin among a class's flows</td>
+<td>best worst-flow SLA of every rule (§7.2); weights reach the same points at best (§7.3)</td>
+</tr>
+<tr>
+<td>best-effort floor</td>
+<td><strong>none</strong></td>
+<td>costs guaranteed traffic under bursty gaming, on hardware on every rep (§8.5)</td>
+</tr>
+<tr>
+<td>admission</td>
+<td>RFC 2698 three-colour bucket per UE, <strong>unpoliced by default</strong> (CIR = PIR = 10 Gbit/s), rates set by the PCF</td>
+<td>no bucket gives the most best-effort under strict priority, and admission never changes the SLA there (§10)</td>
+</tr>
+<tr>
+<td>excess queue</td>
+<td><strong>no</strong>: excess packets are only counted and stay in the flow's queue</td>
+<td>freeze rule D4 (§8.4)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>The PCF interface</strong> (<code>scripts/rl/set_final_pipeline.py</code>):</p>
+<pre><code class="language-python">from set_final_pipeline import FrozenPipeline
+fp = FrozenPipeline.attach()                  # find the UE and UPF pods and the UE addresses
+fp.apply(link_mbps=50.0)                      # build the frozen tc tree on N3 (application-level Mbps)
+fp.set_rates(&quot;10.42.0.37&quot;, cir=2.0, cbs=12500, pir=6.0, pbs=37500)   # Mbps, bytes; changed in place
+fp.counters()                                 # per UE: offered, green, excess, red packets
+fp.clear_rates(&quot;10.42.0.37&quot;)                  # back to unpoliced
+</code></pre>
+<p><code>set_rates</code> changes one UE's two policers <strong>in place</strong> (they are named tc actions; nothing else is rebuilt and no other
+flow is touched) in 0.07–0.09 s. Mapping to 3GPP: CIR ↔ GFBR, PIR ↔ MFBR/MBR. The frozen tree is <strong>live on UPF2 now</strong>
+(50 Mbps link, 30 UEs attached, none policed).</p>
+<p><strong>Hardware validation of the frozen design</strong> (<code>testbed_live_final.csv</code>, 5 reps per scenario):</p>
+<table>
+<thead>
+<tr>
+<th>scenario</th>
+<th>worst-flow SLA %</th>
+<th>gaming SLA %</th>
+<th>best-effort %</th>
+<th>starved s %</th>
+<th>gaming p95 ms</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>balanced, smooth</td>
+<td>100.0 [100, 100]</td>
+<td>100.0</td>
+<td>20.4</td>
+<td>0.0</td>
+<td>3.2</td>
+</tr>
+<tr>
+<td>light load, bursty</td>
+<td>97.7 [95.0, 100]</td>
+<td>99.0</td>
+<td>44.3</td>
+<td>12.7</td>
+<td>11.6</td>
+</tr>
+<tr>
+<td>gaming-heavy, smooth</td>
+<td>100.0 [100, 100]</td>
+<td>100.0</td>
+<td>0.5</td>
+<td>100.0</td>
+<td>9.1</td>
+</tr>
+<tr>
+<td>gaming-heavy, bursty</td>
+<td>37.3 [35.0, 40.0]</td>
+<td>44.5</td>
+<td>10.3</td>
+<td>71.4</td>
+<td>11.7</td>
+</tr>
+</tbody>
+</table>
+<p>Gaming-heavy scenarios are infeasible: the guaranteed traffic alone exceeds the link, so best-effort gets almost nothing
+and, in the bursty case, gaming itself cannot meet its SLA in most seconds. No design can fix that (§10 claim (d)).</p>
+<h3>12.2 End-to-end functional test through the PCF interface (<code>results/E2E_FROZEN.md</code>, <code>e2e_frozen.csv</code>)</h3>
+<p><strong>Question</strong>: does admission → queueing → scheduling work <em>together</em> on hardware when the PCF changes a rate while traffic
+runs? The tree is built only through <code>FrozenPipeline</code>, and rates are changed only through <code>set_rates</code> / <code>clear_rates</code>.</p>
+<p><strong>Set-up</strong>: contention scenario at 80 % load (2 voice, 4 gaming, 5 best-effort: one greedy 40 Mbps, four 3 Mbps on/off).
+0–20 s unpoliced; at 20 s <code>set_rates(greedy UE, CIR 2 Mbps, CBS 25 kB, PIR 5 Mbps, PBS 62.5 kB)</code>; at 45 s <code>clear_rates</code>.
+Counters snapshotted just before and after each action. 3 reps.</p>
+<p><strong>Result: 41 of 42 checks pass.</strong></p>
+<table>
+<thead>
+<tr>
+<th>stage</th>
+<th>check</th>
+<th>result (3 reps)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>admission</td>
+<td>policed flow delivers ≈ PIR</td>
+<td>4.59–4.62 Mbps (PIR 5)</td>
+</tr>
+<tr>
+<td>admission</td>
+<td>red share = (offered − PIR) ÷ offered</td>
+<td>87.5 % measured vs 87.5 % expected</td>
+</tr>
+<tr>
+<td>admission</td>
+<td>green ≈ CIR ÷ PIR of admitted packets</td>
+<td>40.0 % vs 40 %</td>
+</tr>
+<tr>
+<td>admission</td>
+<td>no colour on any other UE, none while unpoliced</td>
+<td>0 packets</td>
+</tr>
+<tr>
+<td>admission</td>
+<td><code>clear_rates</code> restores the flow</td>
+<td>5.9 → 4.6 → 6.3 Mbps</td>
+</tr>
+<tr>
+<td>queueing</td>
+<td>per UE: offered = red + own-queue sent + own-queue dropped</td>
+<td>exact (0.00 % error)</td>
+</tr>
+<tr>
+<td>queueing</td>
+<td>per UE: received at the UE = own-queue sent</td>
+<td>within 0.12 %</td>
+</tr>
+<tr>
+<td>queueing</td>
+<td>one distinct FIFO per flow</td>
+<td>11 queues for 11 flows</td>
+</tr>
+<tr>
+<td>scheduling</td>
+<td>voice and gaming SLA ≥ 95 % in every phase</td>
+<td>100 % in every phase</td>
+</tr>
+<tr>
+<td>scheduling</td>
+<td>modest best-effort flows get ≥ 95 % of their demand</td>
+<td>100 % (round robin shields them from the greedy flow)</td>
+</tr>
+<tr>
+<td>scheduling</td>
+<td>work-conserving: link full while best-effort wants more</td>
+<td>60.34 of 60.30 Mbps</td>
+</tr>
+<tr>
+<td>scheduling</td>
+<td>gaming p95 delay &lt; 50 ms in every phase</td>
+<td>pass in 8 of 9 phase-reps; <strong>fail once</strong>: 56.5 ms</td>
+</tr>
+</tbody>
+</table>
+<p>The one failure is a single second (rep 2, t = 23 s, 1.3 s after <code>set_rates</code> finished) in which <strong>every class, voice
+included, was delayed by the same ~50–55 ms</strong>. Under strict priority voice (0.12 Mbps, empty queue) cannot wait behind
+anything, so this is a stall of the whole path (the software radio or the host), not the pipeline. The same signature
+appears with no PCF action at all in 0.42 % of seconds of the frozen-design runs. The check is kept as failed.</p>
+<p>(Version 1 of this test had three errors of our own: a snapshot taken before instead of after the action, comparing 65 s
+of receiver counts with 67 s of sender traffic, and a fairness check that assumed the modest flows were squeezed before
+policing. They are fixed; v1's outputs are kept in <code>results/csv/e2e_frozen_v1_superseded/</code>.)</p>
+<h3>12.3 End-to-end configuration grid on the testbed (<code>results/E2E_GRID.md</code>, <code>e2e_grid.csv</code>, D16, D18)</h3>
+<p><strong>Question (user)</strong>: end-to-end results of the whole system for every combination, and which is best (e.g. "two-colour
+bucket with strict priority").</p>
+<p><strong>Grid</strong> (25 configurations per scenario): admission {no bucket, two-colour, three-colour (excess stays in the flow's
+queue), three-colour + excess queue} × queues {one FIFO per class, one FIFO per flow} × scheduling {strict priority, strict
+priority + 10 % floor, WRR with guarantee-based weights}, plus "FIFO for everything, no bucket". Rates per best-effort flow:
+CIR = residual ÷ number of best-effort flows, PIR = 2 × CIR, two-colour at PIR (light load: CIR 11.80 / PIR 23.60 Mbps;
+moderate: 2.41 / 4.82; tight: 0.84 / 1.68). Four scenarios light → stress, 3 reps each: <strong>198 new hardware runs</strong> plus the
+contention/floor cells reused (same harness, scenario and reps); 0 failed cells (two runs voided by UPF restarts and re-run).</p>
+<p><strong>Best-configuration rule (pre-registered, D16)</strong>: per scenario, keep the configurations within 2 pp of the best worst-flow
+SLA whose best-effort reordering ≤ 1 %, then take the most best-effort; overall, the configuration with the smallest
+worst-case SLA shortfall across the four scenarios (ties within 1 pp by mean best-effort; reordering &gt; 1 % disqualifies).</p>
+<p><strong>Best per scenario:</strong></p>
+<table>
+<thead>
+<tr>
+<th>scenario</th>
+<th>best worst-flow SLA % in the grid</th>
+<th>best configuration</th>
+<th>its best-effort %</th>
+<th>configurations within 2 pp</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>light load, bursty</td>
+<td>97.8</td>
+<td>no bucket · FIFO per flow · strict priority</td>
+<td>44.9</td>
+<td>5</td>
+</tr>
+<tr>
+<td>colour contention, moderate</td>
+<td>100.0</td>
+<td>no bucket · FIFO per class · strict priority</td>
+<td>26.6</td>
+<td>16</td>
+</tr>
+<tr>
+<td>colour contention, tight</td>
+<td>100.0</td>
+<td>no bucket · FIFO per class · SP + 10 % BE floor</td>
+<td>11.6</td>
+<td>11</td>
+</tr>
+<tr>
+<td>colour contention, tight, gaming trace</td>
+<td>70.0</td>
+<td>two-colour · FIFO per class · strict priority</td>
+<td>6.8</td>
+<td>2</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Overall ranking</strong> (worst-case shortfall = the configuration's largest gap to each scenario's best worst-flow SLA):</p>
+<table>
+<thead>
+<tr>
+<th>rank</th>
+<th>configuration</th>
+<th>worst-case SLA shortfall pp</th>
+<th>mean best-effort %</th>
+<th>max BE reordering %</th>
+<th>disqualified</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>three-colour · FIFO per class · strict priority</td>
+<td>0.6</td>
+<td>20.1</td>
+<td>0.00</td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td>two-colour · FIFO per class · strict priority</td>
+<td>1.1</td>
+<td>20.1</td>
+<td>0.00</td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td>two-colour · FIFO per flow · strict priority</td>
+<td>3.3</td>
+<td>19.9</td>
+<td>0.00</td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td>no bucket · FIFO per flow · strict priority</td>
+<td>3.9</td>
+<td>24.4</td>
+<td>0.00</td>
+<td></td>
+</tr>
+<tr>
+<td>5</td>
+<td>three-colour · FIFO per flow · strict priority</td>
+<td>3.9</td>
+<td>19.8</td>
+<td>0.00</td>
+<td></td>
+</tr>
+<tr>
+<td>6</td>
+<td>no bucket · FIFO per class · strict priority</td>
+<td>7.8</td>
+<td>24.6</td>
+<td>0.12</td>
+<td></td>
+</tr>
+<tr>
+<td>7</td>
+<td>three-colour · FIFO per class · SP + 10 % BE floor</td>
+<td>18.3</td>
+<td>22.8</td>
+<td>0.00</td>
+<td></td>
+</tr>
+<tr>
+<td>8</td>
+<td>three-colour · FIFO per flow · SP + 10 % BE floor</td>
+<td>18.9</td>
+<td>22.6</td>
+<td>0.00</td>
+<td></td>
+</tr>
+<tr>
+<td>9</td>
+<td>two-colour · FIFO per flow · SP + 10 % BE floor</td>
+<td>19.4</td>
+<td>22.6</td>
+<td>0.00</td>
+<td></td>
+</tr>
+<tr>
+<td>10</td>
+<td>no bucket · FIFO per flow · SP + 10 % BE floor</td>
+<td>20.6</td>
+<td>27.6</td>
+<td>0.00</td>
+<td></td>
+</tr>
+<tr>
+<td>11</td>
+<td>two-colour · FIFO per class · SP + 10 % BE floor</td>
+<td>20.6</td>
+<td>22.8</td>
+<td>0.00</td>
+<td></td>
+</tr>
+<tr>
+<td>12</td>
+<td>no bucket · FIFO per class · SP + 10 % BE floor</td>
+<td>27.2</td>
+<td>27.6</td>
+<td>0.03</td>
+<td></td>
+</tr>
+<tr>
+<td>13</td>
+<td>three-colour · FIFO per flow · WRR (guarantee weights)</td>
+<td>99.4</td>
+<td>26.8</td>
+<td>0.00</td>
+<td></td>
+</tr>
+<tr>
+<td>14</td>
+<td>three-colour · FIFO per class · WRR (guarantee weights)</td>
+<td>99.4</td>
+<td>26.8</td>
+<td>0.00</td>
+<td></td>
+</tr>
+<tr>
+<td>15</td>
+<td>two-colour · FIFO per flow · WRR (guarantee weights)</td>
+<td>99.4</td>
+<td>26.8</td>
+<td>0.00</td>
+<td></td>
+</tr>
+<tr>
+<td>16</td>
+<td>FIFO for everything, no bucket</td>
+<td>100.0</td>
+<td>59.3</td>
+<td>0.00</td>
+<td></td>
+</tr>
+<tr>
+<td>17</td>
+<td>no bucket · FIFO per flow · WRR (guarantee weights)</td>
+<td>100.0</td>
+<td>50.8</td>
+<td>0.00</td>
+<td></td>
+</tr>
+<tr>
+<td>18</td>
+<td>no bucket · FIFO per class · WRR (guarantee weights)</td>
+<td>100.0</td>
+<td>49.4</td>
+<td>0.00</td>
+<td></td>
+</tr>
+<tr>
+<td>19</td>
+<td>two-colour · FIFO per class · WRR (guarantee weights)</td>
+<td>100.0</td>
+<td>26.8</td>
+<td>0.00</td>
+<td></td>
+</tr>
+<tr>
+<td>20</td>
+<td>three-colour + excess queue · FIFO per flow · strict priority</td>
+<td>3.9</td>
+<td>21.9</td>
+<td>47.18</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>21</td>
+<td>three-colour + excess queue · FIFO per class · strict priority</td>
+<td>5.6</td>
+<td>21.9</td>
+<td>47.16</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>22</td>
+<td>three-colour + excess queue · FIFO per flow · SP + 10 % BE floor</td>
+<td>11.7</td>
+<td>23.6</td>
+<td>46.58</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>23</td>
+<td>three-colour + excess queue · FIFO per class · SP + 10 % BE floor</td>
+<td>18.9</td>
+<td>23.5</td>
+<td>46.50</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>24</td>
+<td>three-colour + excess queue · FIFO per flow · WRR (guarantee weights)</td>
+<td>19.4</td>
+<td>24.3</td>
+<td>46.63</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>25</td>
+<td>three-colour + excess queue · FIFO per class · WRR (guarantee weights)</td>
+<td>21.1</td>
+<td>24.3</td>
+<td>46.55</td>
+<td>yes</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Answer.</strong> By the pre-registered rule the overall best is <strong>two-colour bucket · FIFO per class · strict priority</strong> (shortfall
+1.1 pp; the three-colour version, 0.6 pp, ties with it and loses the best-effort tie-break by &lt; 0.1 pp). The frozen design
+(no bucket · FIFO per flow · strict priority) ranks 4th: shortfall 3.9 pp, and the highest mean best-effort of all
+strict-priority designs (24.4 % vs 20.1 %). <strong>The freeze is not revised (D18)</strong>: winner − frozen, rep by rep, the worst-flow
+SLA difference is not consistent in any scenario (+6.7, +0.0, +1.7 pp in the bursty-gaming scenario, where single reps range
+47–80 %), while best-effort is consistently lower in 3 of 4 scenarios (−1.1 to −16.7 pp) and starved seconds consistently
+higher under bursty gaming (+13 to +18 pp). A bucket is the PCF's knob, not part of the fixed tree: it can buy a small,
+unreliable SLA gain under bursty gaming overload at a large best-effort cost — a per-situation decision for the RL-PCF.</p>
+<p><strong>What the grid shows, stage by stage:</strong></p>
+<ul>
+<li><strong>Scheduling dominates.</strong> Strict priority is the only outer rule that protects the guarantees on its own. The 10 % floor
+  costs 18–27 pp worst-flow SLA in the worst scenario. WRR (guarantee weights) and FIFO without a bucket fail the guarantee
+  completely somewhere (β up to 1.0; gaming p95 delay 30–150 ms).</li>
+<li><strong>Admission and scheduling are substitutes.</strong> WRR behind a bucket meets the SLA at moderate load (β ≈ 0, worst-flow
+  97–100 %), because the bucket removes the best-effort flood before the scheduler; without the bucket the same WRR scores
+  0 %. Under strict priority the bucket is not needed for that, and it costs best-effort.</li>
+<li><strong>Queueing</strong>: per-flow vs per-class FIFOs differ by a few points here, in both directions, within the rep spread; the
+  clearer per-flow advantage of §9.1 was in gaming-heavy overload with many gaming flows, which this grid does not include.</li>
+<li><strong>Excess queue</strong>: every excess-queue configuration reorders 30–47 % of best-effort packets (limit 1 %) and is
+  disqualified, again.</li>
+</ul>
+<p><strong>Selected configurations per scenario</strong> (full 25-row tables in <code>results/E2E_GRID.md</code>):</p>
+<p><strong>light load, bursty</strong> (β / worst-flow SLA % mean [min, max] / best-effort % / starved s % / gaming p95 ms / BE reordering %):</p>
+<table>
+<thead>
+<tr>
+<th>configuration</th>
+<th>β</th>
+<th>worst-flow SLA %</th>
+<th>best-effort %</th>
+<th>starved s %</th>
+<th>gaming p95 ms</th>
+<th>reordering %</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>no bucket · FIFO per flow · strict priority <strong>(frozen design)</strong></td>
+<td>0.008</td>
+<td>97.8 [96.7, 100.0]</td>
+<td>44.9</td>
+<td>13.3</td>
+<td>11.3</td>
+<td>0.00</td>
+</tr>
+<tr>
+<td>no bucket · FIFO per class · strict priority</td>
+<td>0.015</td>
+<td>95.6 [93.3, 98.3]</td>
+<td>44.9</td>
+<td>13.3</td>
+<td>12.6</td>
+<td>0.00</td>
+</tr>
+<tr>
+<td>two-colour · FIFO per class · strict priority</td>
+<td>0.014</td>
+<td>96.7 [95.0, 98.3]</td>
+<td>40.6</td>
+<td>14.4</td>
+<td>12.5</td>
+<td>0.00</td>
+</tr>
+<tr>
+<td>three-colour · FIFO per class · strict priority</td>
+<td>0.011</td>
+<td>97.2 [96.7, 98.3]</td>
+<td>40.6</td>
+<td>13.3</td>
+<td>12.3</td>
+<td>0.00</td>
+</tr>
+<tr>
+<td>two-colour · FIFO per flow · strict priority</td>
+<td>0.008</td>
+<td>97.8 [96.7, 100.0]</td>
+<td>40.6</td>
+<td>13.3</td>
+<td>11.3</td>
+<td>0.00</td>
+</tr>
+<tr>
+<td>no bucket · FIFO per flow · SP + 10 % BE floor</td>
+<td>0.074</td>
+<td>86.7 [76.7, 91.7]</td>
+<td>49.6</td>
+<td>0.0</td>
+<td>13.9</td>
+<td>0.00</td>
+</tr>
+<tr>
+<td>two-colour · FIFO per flow · WRR (guarantee weights)</td>
+<td>0.464</td>
+<td>45.6 [36.7, 53.3]</td>
+<td>61.4</td>
+<td>0.0</td>
+<td>45.1</td>
+<td>0.00</td>
+</tr>
+<tr>
+<td>no bucket · FIFO per flow · WRR (guarantee weights)</td>
+<td>0.667</td>
+<td>17.8 [16.7, 20.0]</td>
+<td>83.8</td>
+<td>0.0</td>
+<td>62.6</td>
+<td>0.00</td>
+</tr>
+<tr>
+<td>three-colour + excess queue · FIFO per flow · strict priority</td>
+<td>0.008</td>
+<td>97.8 [96.7, 100.0]</td>
+<td>47.8</td>
+<td>13.3</td>
+<td>11.4</td>
+<td>47.18</td>
+</tr>
+<tr>
+<td>FIFO for everything, no bucket</td>
+<td>0.692</td>
+<td>27.8 [25.0, 31.7]</td>
+<td>72.6</td>
+<td>0.0</td>
+<td>152.2</td>
+<td>0.00</td>
+</tr>
+</tbody>
+</table>
+<p><strong>colour contention, moderate</strong> (β / worst-flow SLA % mean [min, max] / best-effort % / starved s % / gaming p95 ms / BE reordering %):</p>
+<table>
+<thead>
+<tr>
+<th>configuration</th>
+<th>β</th>
+<th>worst-flow SLA %</th>
+<th>best-effort %</th>
+<th>starved s %</th>
+<th>gaming p95 ms</th>
+<th>reordering %</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>no bucket · FIFO per flow · strict priority <strong>(frozen design)</strong></td>
+<td>0.000</td>
+<td>100.0 [100.0, 100.0]</td>
+<td>26.4</td>
+<td>0.0</td>
+<td>2.9</td>
+<td>0.00</td>
+</tr>
+<tr>
+<td>no bucket · FIFO per class · strict priority</td>
+<td>0.002</td>
+<td>99.4 [98.3, 100.0]</td>
+<td>26.6</td>
+<td>0.0</td>
+<td>2.7</td>
+<td>0.00</td>
+</tr>
+<tr>
+<td>two-colour · FIFO per class · strict priority</td>
+<td>0.000</td>
+<td>100.0 [100.0, 100.0]</td>
+<td>23.5</td>
+<td>0.0</td>
+<td>2.7</td>
+<td>0.00</td>
+</tr>
+<tr>
+<td>three-colour · FIFO per class · strict priority</td>
+<td>0.000</td>
+<td>100.0 [100.0, 100.0]</td>
+<td>23.5</td>
+<td>0.0</td>
+<td>2.7</td>
+<td>0.00</td>
+</tr>
+<tr>
+<td>two-colour · FIFO per flow · strict priority</td>
+<td>0.000</td>
+<td>100.0 [100.0, 100.0]</td>
+<td>22.8</td>
+<td>0.0</td>
+<td>2.8</td>
+<td>0.00</td>
+</tr>
+<tr>
+<td>no bucket · FIFO per flow · SP + 10 % BE floor</td>
+<td>0.000</td>
+<td>100.0 [100.0, 100.0]</td>
+<td>26.4</td>
+<td>0.0</td>
+<td>2.9</td>
+<td>0.00</td>
+</tr>
+<tr>
+<td>two-colour · FIFO per flow · WRR (guarantee weights)</td>
+<td>0.011</td>
+<td>98.9 [96.7, 100.0]</td>
+<td>23.3</td>
+<td>0.6</td>
+<td>13.4</td>
+<td>0.00</td>
+</tr>
+<tr>
+<td>no bucket · FIFO per flow · WRR (guarantee weights)</td>
+<td>1.000</td>
+<td>0.0 [0.0, 0.0]</td>
+<td>53.5</td>
+<td>0.0</td>
+<td>29.2</td>
+<td>0.00</td>
+</tr>
+<tr>
+<td>three-colour + excess queue · FIFO per flow · strict priority</td>
+<td>0.000</td>
+<td>100.0 [100.0, 100.0]</td>
+<td>23.5</td>
+<td>0.0</td>
+<td>2.8</td>
+<td>39.26</td>
+</tr>
+<tr>
+<td>FIFO for everything, no bucket</td>
+<td>1.000</td>
+<td>0.0 [0.0, 0.0]</td>
+<td>59.9</td>
+<td>0.0</td>
+<td>119.7</td>
+<td>0.00</td>
+</tr>
+</tbody>
+</table>
+<p><strong>colour contention, tight</strong> (β / worst-flow SLA % mean [min, max] / best-effort % / starved s % / gaming p95 ms / BE reordering %):</p>
+<table>
+<thead>
+<tr>
+<th>configuration</th>
+<th>β</th>
+<th>worst-flow SLA %</th>
+<th>best-effort %</th>
+<th>starved s %</th>
+<th>gaming p95 ms</th>
+<th>reordering %</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>no bucket · FIFO per flow · strict priority <strong>(frozen design)</strong></td>
+<td>0.001</td>
+<td>99.4 [98.3, 100.0]</td>
+<td>9.4</td>
+<td>50.0</td>
+<td>3.2</td>
+<td>0.00</td>
+</tr>
+<tr>
+<td>no bucket · FIFO per class · strict priority</td>
+<td>0.031</td>
+<td>96.1 [95.0, 96.7]</td>
+<td>9.5</td>
+<td>96.1</td>
+<td>2.7</td>
+<td>0.12</td>
+</tr>
+<tr>
+<td>two-colour · FIFO per class · strict priority</td>
+<td>0.000</td>
+<td>100.0 [100.0, 100.0]</td>
+<td>9.4</td>
+<td>50.0</td>
+<td>2.7</td>
+<td>0.00</td>
+</tr>
+<tr>
+<td>three-colour · FIFO per class · strict priority</td>
+<td>0.000</td>
+<td>100.0 [100.0, 100.0]</td>
+<td>9.4</td>
+<td>50.0</td>
+<td>2.8</td>
+<td>0.00</td>
+</tr>
+<tr>
+<td>two-colour · FIFO per flow · strict priority</td>
+<td>0.000</td>
+<td>100.0 [100.0, 100.0]</td>
+<td>9.3</td>
+<td>50.0</td>
+<td>3.1</td>
+<td>0.00</td>
+</tr>
+<tr>
+<td>no bucket · FIFO per flow · SP + 10 % BE floor</td>
+<td>0.006</td>
+<td>99.4 [98.3, 100.0]</td>
+<td>11.6</td>
+<td>49.4</td>
+<td>12.8</td>
+<td>0.00</td>
+</tr>
+<tr>
+<td>two-colour · FIFO per flow · WRR (guarantee weights)</td>
+<td>0.331</td>
+<td>0.6 [0.0, 1.7]</td>
+<td>11.2</td>
+<td>50.0</td>
+<td>15.5</td>
+<td>0.00</td>
+</tr>
+<tr>
+<td>no bucket · FIFO per flow · WRR (guarantee weights)</td>
+<td>1.000</td>
+<td>0.0 [0.0, 0.0]</td>
+<td>26.8</td>
+<td>0.0</td>
+<td>25.7</td>
+<td>0.00</td>
+</tr>
+<tr>
+<td>three-colour + excess queue · FIFO per flow · strict priority</td>
+<td>0.000</td>
+<td>100.0 [100.0, 100.0]</td>
+<td>9.5</td>
+<td>50.0</td>
+<td>3.1</td>
+<td>43.46</td>
+</tr>
+<tr>
+<td>FIFO for everything, no bucket</td>
+<td>1.000</td>
+<td>0.0 [0.0, 0.0]</td>
+<td>48.3</td>
+<td>0.0</td>
+<td>137.4</td>
+<td>0.00</td>
+</tr>
+</tbody>
+</table>
+<p><strong>colour contention, tight, gaming trace</strong> (β / worst-flow SLA % mean [min, max] / best-effort % / starved s % / gaming p95 ms / BE reordering %):</p>
+<table>
+<thead>
+<tr>
+<th>configuration</th>
+<th>β</th>
+<th>worst-flow SLA %</th>
+<th>best-effort %</th>
+<th>starved s %</th>
+<th>gaming p95 ms</th>
+<th>reordering %</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>no bucket · FIFO per flow · strict priority <strong>(frozen design)</strong></td>
+<td>0.188</td>
+<td>66.1 [46.7, 78.3]</td>
+<td>17.0</td>
+<td>57.2</td>
+<td>11.8</td>
+<td>0.00</td>
+</tr>
+<tr>
+<td>no bucket · FIFO per class · strict priority</td>
+<td>0.177</td>
+<td>62.2 [46.7, 71.7]</td>
+<td>17.2</td>
+<td>56.1</td>
+<td>12.1</td>
+<td>0.11</td>
+</tr>
+<tr>
+<td>two-colour · FIFO per class · strict priority</td>
+<td>0.166</td>
+<td>68.9 [53.3, 78.3]</td>
+<td>6.8</td>
+<td>73.9</td>
+<td>12.0</td>
+<td>0.00</td>
+</tr>
+<tr>
+<td>three-colour · FIFO per class · strict priority</td>
+<td>0.175</td>
+<td>70.0 [55.0, 78.3]</td>
+<td>6.8</td>
+<td>73.9</td>
+<td>12.0</td>
+<td>0.00</td>
+</tr>
+<tr>
+<td>two-colour · FIFO per flow · strict priority</td>
+<td>0.181</td>
+<td>66.7 [46.7, 78.3]</td>
+<td>6.7</td>
+<td>73.9</td>
+<td>11.8</td>
+<td>0.00</td>
+</tr>
+<tr>
+<td>no bucket · FIFO per flow · SP + 10 % BE floor</td>
+<td>0.295</td>
+<td>49.4 [38.3, 60.0]</td>
+<td>22.7</td>
+<td>31.1</td>
+<td>13.1</td>
+<td>0.00</td>
+</tr>
+<tr>
+<td>two-colour · FIFO per flow · WRR (guarantee weights)</td>
+<td>0.444</td>
+<td>49.4 [40.0, 56.7]</td>
+<td>11.2</td>
+<td>50.0</td>
+<td>16.3</td>
+<td>0.00</td>
+</tr>
+<tr>
+<td>no bucket · FIFO per flow · WRR (guarantee weights)</td>
+<td>0.842</td>
+<td>7.2 [0.0, 11.7]</td>
+<td>38.9</td>
+<td>0.0</td>
+<td>29.1</td>
+<td>0.00</td>
+</tr>
+<tr>
+<td>three-colour + excess queue · FIFO per flow · strict priority</td>
+<td>0.182</td>
+<td>66.1 [46.7, 78.3]</td>
+<td>7.1</td>
+<td>73.3</td>
+<td>11.8</td>
+<td>31.30</td>
+</tr>
+<tr>
+<td>FIFO for everything, no bucket</td>
+<td>1.000</td>
+<td>0.0 [0.0, 0.0]</td>
+<td>56.4</td>
+<td>0.0</td>
+<td>137.8</td>
+<td>0.00</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="End-to-end configuration grid on the testbed: mean and min–max over 3 reps per configuration." src="figures/e2e_grid.png" /></p>
+<p><em>End-to-end configuration grid on the testbed: mean and min–max over 3 reps per configuration.</em></p>
+<h3>12.4 The SLA as one number: β (added 2026-09-30)</h3>
+<p><strong>Definition</strong> (§5): β = bad guaranteed flow-seconds ÷ active guaranteed flow-seconds of the run, voice and gaming pooled;
+<strong>SLA met ⇔ β ≤ 0.05</strong>. Computed from counts already stored with every current result (<code>scripts/rl/pl_beta.py</code>,
+<code>results/csv/sla_beta.csv</code>, all tables in <code>results/SLA_BETA.md</code>); nothing was re-run. Best-effort has no β.</p>
+<p><strong>Frozen design on the testbed</strong> (5 reps; β mean [min, max], reps passing):</p>
+<table>
+<thead>
+<tr>
+<th>scenario</th>
+<th>design</th>
+<th>β</th>
+<th>reps with β ≤ 0.05</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>balanced, smooth</td>
+<td>frozen design</td>
+<td>0.000 [0.000, 0.000]</td>
+<td>5 / 5</td>
+</tr>
+<tr>
+<td>light load, bursty</td>
+<td>frozen design</td>
+<td>0.007 [0.000, 0.017]</td>
+<td>5 / 5</td>
+</tr>
+<tr>
+<td>gaming-heavy, smooth</td>
+<td>frozen design</td>
+<td>0.000 [0.000, 0.000]</td>
+<td>5 / 5</td>
+</tr>
+<tr>
+<td>gaming-heavy, bursty</td>
+<td>frozen design</td>
+<td>0.462 [0.425, 0.511]</td>
+<td>0 / 5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Controllers on the testbed</strong> (3 reps):</p>
+<table>
+<thead>
+<tr>
+<th>scenario</th>
+<th>controller</th>
+<th>β</th>
+<th>reps with β ≤ 0.05</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>balanced, smooth</td>
+<td>RL, model-selected</td>
+<td>0.000 [0.000, 0.000]</td>
+<td>3 / 3</td>
+</tr>
+<tr>
+<td>balanced, smooth</td>
+<td>SLA-keyed rule (th=0.5, fl=0.1)</td>
+<td>0.000 [0.000, 0.000]</td>
+<td>3 / 3</td>
+</tr>
+<tr>
+<td>balanced, smooth</td>
+<td>spec simple rule (th=0.2, fl=0.1)</td>
+<td>0.059 [0.053, 0.067]</td>
+<td>0 / 3</td>
+</tr>
+<tr>
+<td>balanced, smooth</td>
+<td>tuned simple rule (th=0.4, fl=0.05)</td>
+<td>0.007 [0.000, 0.017]</td>
+<td>3 / 3</td>
+</tr>
+<tr>
+<td>balanced, smooth</td>
+<td>best fixed infeasible (ADM-0&#124;Q2/split&#124;O-SP)</td>
+<td>0.000 [0.000, 0.000]</td>
+<td>3 / 3</td>
+</tr>
+<tr>
+<td>balanced, smooth</td>
+<td>no-starvation fixed (ADM-0&#124;Q1/scaled&#124;O-SPF)</td>
+<td>0.032 [0.014, 0.042]</td>
+<td>3 / 3</td>
+</tr>
+<tr>
+<td>light load, bursty</td>
+<td>RL, model-selected</td>
+<td>0.008 [0.000, 0.017]</td>
+<td>3 / 3</td>
+</tr>
+<tr>
+<td>light load, bursty</td>
+<td>spec simple rule (th=0.2, fl=0.1)</td>
+<td>0.062 [0.037, 0.108]</td>
+<td>2 / 3</td>
+</tr>
+<tr>
+<td>light load, bursty</td>
+<td>tuned simple rule (th=0.4, fl=0.05)</td>
+<td>0.025 [0.017, 0.042]</td>
+<td>3 / 3</td>
+</tr>
+<tr>
+<td>light load, bursty</td>
+<td>no-starvation fixed (ADM-0&#124;Q1/scaled&#124;O-SPF)</td>
+<td>0.058 [0.037, 0.096]</td>
+<td>2 / 3</td>
+</tr>
+<tr>
+<td>light load, bursty</td>
+<td>SLA-keyed rule (th=0.5, fl=0.1)</td>
+<td>0.007 [0.000, 0.012]</td>
+<td>3 / 3</td>
+</tr>
+<tr>
+<td>light load, bursty</td>
+<td>best fixed infeasible (ADM-0&#124;Q2/split&#124;O-SP)</td>
+<td>0.008 [0.000, 0.017]</td>
+<td>3 / 3</td>
+</tr>
+<tr>
+<td>gaming-heavy, smooth</td>
+<td>RL, model-selected</td>
+<td>0.003 [0.002, 0.004]</td>
+<td>3 / 3</td>
+</tr>
+<tr>
+<td>gaming-heavy, smooth</td>
+<td>spec simple rule (th=0.2, fl=0.1)</td>
+<td>0.858 [0.856, 0.858]</td>
+<td>0 / 3</td>
+</tr>
+<tr>
+<td>gaming-heavy, smooth</td>
+<td>tuned simple rule (th=0.4, fl=0.05)</td>
+<td>0.856 [0.852, 0.860]</td>
+<td>0 / 3</td>
+</tr>
+<tr>
+<td>gaming-heavy, smooth</td>
+<td>no-starvation fixed (ADM-0&#124;Q1/scaled&#124;O-SPF)</td>
+<td>0.875 [0.875, 0.875]</td>
+<td>0 / 3</td>
+</tr>
+<tr>
+<td>gaming-heavy, smooth</td>
+<td>SLA-keyed rule (th=0.5, fl=0.1)</td>
+<td>0.019 [0.006, 0.031]</td>
+<td>3 / 3</td>
+</tr>
+<tr>
+<td>gaming-heavy, smooth</td>
+<td>best fixed infeasible (ADM-0&#124;Q2/split&#124;O-SP)</td>
+<td>0.000 [0.000, 0.000]</td>
+<td>3 / 3</td>
+</tr>
+<tr>
+<td>gaming-heavy, bursty</td>
+<td>RL, model-selected</td>
+<td>0.459 [0.431, 0.514]</td>
+<td>0 / 3</td>
+</tr>
+<tr>
+<td>gaming-heavy, bursty</td>
+<td>SLA-keyed rule (th=0.5, fl=0.1)</td>
+<td>0.475 [0.453, 0.506]</td>
+<td>0 / 3</td>
+</tr>
+<tr>
+<td>gaming-heavy, bursty</td>
+<td>spec simple rule (th=0.2, fl=0.1)</td>
+<td>0.494 [0.469, 0.533]</td>
+<td>0 / 3</td>
+</tr>
+<tr>
+<td>gaming-heavy, bursty</td>
+<td>tuned simple rule (th=0.4, fl=0.05)</td>
+<td>0.492 [0.469, 0.531]</td>
+<td>0 / 3</td>
+</tr>
+<tr>
+<td>gaming-heavy, bursty</td>
+<td>best fixed infeasible (ADM-0&#124;Q2/split&#124;O-SP)</td>
+<td>0.465 [0.425, 0.511]</td>
+<td>0 / 3</td>
+</tr>
+<tr>
+<td>gaming-heavy, bursty</td>
+<td>no-starvation fixed (ADM-0&#124;Q1/scaled&#124;O-SPF)</td>
+<td>0.501 [0.469, 0.550]</td>
+<td>0 / 3</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Main designs in the simulator</strong> (200 scenarios; β mean, share of scenarios passing):</p>
+<table>
+<thead>
+<tr>
+<th>design</th>
+<th>stratum</th>
+<th>β mean</th>
+<th>scenarios with β ≤ 0.05</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ADM-0&#124;Q1&#124;O-SP</td>
+<td>feasible</td>
+<td>0.026</td>
+<td>94 %</td>
+</tr>
+<tr>
+<td>ADM-0&#124;Q1&#124;O-SP</td>
+<td>infeasible</td>
+<td>0.436</td>
+<td>31 %</td>
+</tr>
+<tr>
+<td>ADM-0&#124;K3/split&#124;O-SP</td>
+<td>feasible</td>
+<td>0.025</td>
+<td>94 %</td>
+</tr>
+<tr>
+<td>ADM-0&#124;K3/split&#124;O-SP</td>
+<td>infeasible</td>
+<td>0.379</td>
+<td>21 %</td>
+</tr>
+<tr>
+<td>ADM-0&#124;Q2/split&#124;O-SP</td>
+<td>feasible</td>
+<td>0.027</td>
+<td>94 %</td>
+</tr>
+<tr>
+<td>ADM-0&#124;Q2/split&#124;O-SP</td>
+<td>infeasible</td>
+<td>0.407</td>
+<td>33 %</td>
+</tr>
+<tr>
+<td>ADM-0&#124;Q1&#124;O-SPF</td>
+<td>feasible</td>
+<td>0.035</td>
+<td>93 %</td>
+</tr>
+<tr>
+<td>ADM-0&#124;Q1&#124;O-SPF</td>
+<td>infeasible</td>
+<td>0.655</td>
+<td>5 %</td>
+</tr>
+<tr>
+<td>ADM-0&#124;Q1&#124;O-WRR</td>
+<td>feasible</td>
+<td>0.719</td>
+<td>5 %</td>
+</tr>
+<tr>
+<td>ADM-0&#124;Q1&#124;O-WRR</td>
+<td>infeasible</td>
+<td>0.851</td>
+<td>0 %</td>
+</tr>
+<tr>
+<td>ADM-0&#124;Q1&#124;O-FIFO</td>
+<td>feasible</td>
+<td>0.801</td>
+<td>1 %</td>
+</tr>
+<tr>
+<td>ADM-0&#124;Q1&#124;O-FIFO</td>
+<td>infeasible</td>
+<td>0.916</td>
+<td>0 %</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Controllers in the simulator</strong> (unseen, seeds 60–99):</p>
+<table>
+<thead>
+<tr>
+<th>controller</th>
+<th>stratum</th>
+<th>β mean</th>
+<th>scenarios with β ≤ 0.05</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RL, model-selected</td>
+<td>feasible</td>
+<td>0.029</td>
+<td>93 %</td>
+</tr>
+<tr>
+<td>RL, model-selected</td>
+<td>infeasible</td>
+<td>0.418</td>
+<td>40 %</td>
+</tr>
+<tr>
+<td>SLA-keyed rule (th=0.5, fl=0.1)</td>
+<td>feasible</td>
+<td>0.032</td>
+<td>93 %</td>
+</tr>
+<tr>
+<td>SLA-keyed rule (th=0.5, fl=0.1)</td>
+<td>infeasible</td>
+<td>0.425</td>
+<td>40 %</td>
+</tr>
+<tr>
+<td>spec simple rule (th=0.2, fl=0.1)</td>
+<td>feasible</td>
+<td>0.042</td>
+<td>90 %</td>
+</tr>
+<tr>
+<td>spec simple rule (th=0.2, fl=0.1)</td>
+<td>infeasible</td>
+<td>0.711</td>
+<td>4 %</td>
+</tr>
+<tr>
+<td>tuned simple rule (th=0.4, fl=0.05)</td>
+<td>feasible</td>
+<td>0.034</td>
+<td>91 %</td>
+</tr>
+<tr>
+<td>tuned simple rule (th=0.4, fl=0.05)</td>
+<td>infeasible</td>
+<td>0.576</td>
+<td>25 %</td>
+</tr>
+<tr>
+<td>best fixed infeasible (ADM-0&#124;Q2/split&#124;O-SP)</td>
+<td>feasible</td>
+<td>0.038</td>
+<td>92 %</td>
+</tr>
+<tr>
+<td>best fixed infeasible (ADM-0&#124;Q2/split&#124;O-SP)</td>
+<td>infeasible</td>
+<td>0.427</td>
+<td>38 %</td>
+</tr>
+<tr>
+<td>no-starvation fixed (ADM-0&#124;Q1/scaled&#124;O-SPF)</td>
+<td>feasible</td>
+<td>0.042</td>
+<td>90 %</td>
+</tr>
+<tr>
+<td>no-starvation fixed (ADM-0&#124;Q1/scaled&#124;O-SPF)</td>
+<td>infeasible</td>
+<td>0.709</td>
+<td>4 %</td>
+</tr>
+</tbody>
+</table>
+<p><em>Reading.</em> β tells the same story as the worst-flow SLA: strict priority passes when the guarantees fit, rules that give
+best-effort a share fail more often, RL and the SLA-keyed rule are indistinguishable, and in gaming overload no design
+passes. Because β pools all guaranteed flows, it is milder than the worst-flow SLA when one flow is served much worse
+than the others (e.g. one queue per class on hardware); the tables keep both.</p>
+<hr />
+<h2>13. Testbed problems found in this phase, and what was done</h2>
+<table>
+<thead>
+<tr>
+<th>problem</th>
+<th>how it showed</th>
+<th>what was done</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>UPF out-of-memory restarts</strong></td>
+<td>the UPF container's memory grows ~45 MB/min under load and is killed at its 8 GiB limit after ~3 h; tc is rebuilt with the pod, so the run looks valid except that every flow (voice included) loses 80–100 % from that second</td>
+<td>two runs found and voided (moved to <code>results/raw/testbed_live_invalid_upf_restart/</code>), each re-run once; the harness now rejects runs where the UPF restart count changes or the tc sampler stops early (D15). Lasting fix needs the user (raise the limit or restart the UPF between campaigns)</td>
+</tr>
+<tr>
+<td><strong>disk pressure</strong></td>
+<td>other users' monitoring pods ("monarch") fill the disk to Kubernetes' eviction threshold (20.5 GB free); under the resulting "disk-pressure" state the data path breaks</td>
+<td>the harness pauses below 21 GB free (D13); the monarch pods are evicted automatically and the pause ends; their data is not ours and was not deleted</td>
+</tr>
+<tr>
+<td><strong>CPU contamination</strong></td>
+<td>with a CPU load around 40, all gaming packets were delayed ~550 ms (the software radio slows down)</td>
+<td>contaminated runs quarantined (<code>results/raw/testbed_live_contaminated_cpu/</code>); hardware runs only on an idle node (load ≤ 0.35 × cores, D10); other people's jobs on the shared PC pause the campaign, never killed</td>
+</tr>
+<tr>
+<td><strong>capacity check</strong></td>
+<td>the UE-side rate looked above the link because the emulated radio buffers and releases in bursts</td>
+<td>the capacity check uses the tc root counter instead (D9)</td>
+</tr>
+<tr>
+<td><strong>frame size</strong></td>
+<td>tc counts the 598-byte N3 frame, not 512 bytes of payload (an earlier campaign used 590)</td>
+<td>all live campaigns scale by 598/512</td>
+</tr>
+<tr>
+<td><strong>radio receive buffers</strong></td>
+<td>UERANSIM dropped packets under load</td>
+<td><code>sudo sysctl -w net.core.rmem_default=8388608 net.core.rmem_max=16777216</code> on PC1 (must be re-run after a reboot)</td>
+</tr>
+<tr>
+<td><strong>hardware tests among the unit tests</strong></td>
+<td>four <code>test_*.py</code> files are live testbed experiments; running all tests rebuilt the UPF tree for a minute</td>
+<td>stopped, nothing written, frozen tree restored; only the six offline test files are run as tests now</td>
+</tr>
+<tr>
+<td><strong>excess queue under WRR</strong></td>
+<td>the hardware builder refused "three-colour + excess queue · WRR"</td>
+<td>builder extended (excess class with the smallest drr share); cells re-run</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>14. Decisions taken (full text in <code>DECISIONS.md</code>)</h2>
+<table>
+<thead>
+<tr>
+<th>id</th>
+<th>decision</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>D1</td>
+<td>Token buckets are always stated as CIR / CBS / PIR / PBS per flow (Mbps, bytes); the standard RFC 2698 marker is used; the old "chained" variant is kept only to reproduce old results bit for bit</td>
+</tr>
+<tr>
+<td>D2</td>
+<td>Reordering limit fixed before measuring: ≤ 1 % of a best-effort flow's packets reordered with extent ≥ 3</td>
+</tr>
+<tr>
+<td>D3</td>
+<td>The colour-contention scenario (2 voice, 4 gaming, 5 best-effort incl. one greedy flow; 80 / 92 % load; constant / trace gaming; with and without the floor; 30 seeds)</td>
+</tr>
+<tr>
+<td>D4</td>
+<td>The excess queue is frozen in only if it passes all three tests (best-effort gain, contention incl. SLA, reordering)</td>
+</tr>
+<tr>
+<td>D5</td>
+<td>Reward prototype: one Lagrangian-constrained variant, ≥ 10 seeds, pre-registered convergence test</td>
+</tr>
+<tr>
+<td>D6</td>
+<td>Git policy: code and summary CSVs committed; raw per-second data not committed</td>
+</tr>
+<tr>
+<td>D7</td>
+<td>Reward prototype set-up (action ranges, scheduler, λ cap 50)</td>
+</tr>
+<tr>
+<td>D8</td>
+<td>Best-effort fairness metric: max-min attainment</td>
+</tr>
+<tr>
+<td>D9</td>
+<td>Capacity validity check on the tc root, not the UE side</td>
+</tr>
+<tr>
+<td>D10</td>
+<td>Hardware runs only on an idle node</td>
+</tr>
+<tr>
+<td>D11</td>
+<td>No fixed best-effort floor in the frozen design (simulator, confirmed on hardware)</td>
+</tr>
+<tr>
+<td>D12</td>
+<td>Reward prototype: 0/10 converge; second RL-PCF reward requirement (attainable SLA target)</td>
+</tr>
+<tr>
+<td>D13</td>
+<td>Disk guard 22 → 21 GB</td>
+</tr>
+<tr>
+<td>D14</td>
+<td>Excess queue out on hardware (reordering 38–44 % in contention, 17–50 % in the ablation)</td>
+</tr>
+<tr>
+<td>D15</td>
+<td>Runs voided by a UPF container death; two new validity checks</td>
+</tr>
+<tr>
+<td>D16</td>
+<td>End-to-end configuration grid and the best-configuration rule (pre-registered before any result)</td>
+</tr>
+<tr>
+<td>D18</td>
+<td>Grid outcome: the rule picks two-colour · FIFO per class · SP; its SLA gain is not consistent rep by rep and it costs best-effort, so the freeze stands</td>
+</tr>
+<tr>
+<td>D17</td>
+<td>One SLA value per run, β, reported alongside the existing metrics (threshold 0.05); the pre-registered selection rules are unchanged</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>15. Limits, open questions and the roadmap</h2>
+<ul>
+<li><strong>Provisional</strong>: "RL is not needed" holds for the <em>scheduler chooser</em> on the tested traffic. The RL-PCF question is on
+  the PCF's action space (per-flow rates) and reward, and is open; §11 gives two requirements for that reward.</li>
+<li><strong>Out of scope by the professor's decision</strong> (roadmap): a full jitter/reordering study across the whole pipeline (only
+  the excess queue's reordering was measured); one global agent versus three per-stage agents (one agent for now).</li>
+<li>The fluid simulator cannot show packet effects inside a FIFO; the packet model and the testbed cover them partly.</li>
+<li>Testbed: one scenario per traffic model, 3 reps per cell (5 for the frozen design); differences are judged rep by rep,
+  not with confidence intervals.</li>
+<li>The unseen set changes only the best-effort shape, so it tests best-effort generalisation, not SLA generalisation.</li>
+<li>One flow per device; per-flow rates fixed (voice 0.12, gaming 12, best-effort 20 Mbps).</li>
+<li>Starvation (&lt; 10 % of demand) penalises per-flow round robin for capping a greedy flow; max-min attainment (D8) is the
+  better fairness view.</li>
+<li><strong>Needs the user</strong>: the UPF memory growth (§13); the disk filled by other users' pods; the sysctl after a reboot;
+  whether an SLA-keyed floor controller should run on the UPF; reviewing the admission verdicts with Dev A; whether RL and
+  rule-based controllers should be added as rows of the end-to-end grid; whether the PCF should ever police gaming/voice
+  (their buckets exist in the frozen tree but have never been switched on in a measured run).</li>
+</ul>
+<hr />
+<h2>Appendix A. Glossary (alphabetical)</h2>
+<table>
+<thead>
+<tr>
+<th>term</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>5QI</td>
+<td>standard number for a QoS class (delay/loss targets)</td>
+</tr>
+<tr>
+<td>ADM-0 / ADM-2P</td>
+<td>no token bucket / two-colour policing bucket</td>
+</tr>
+<tr>
+<td>admission</td>
+<td>first pipeline stage: how much of a flow is let in (token bucket)</td>
+</tr>
+<tr>
+<td>AMF</td>
+<td>5G core function for registration and mobility</td>
+</tr>
+<tr>
+<td>backlog</td>
+<td>packets waiting in a queue</td>
+</tr>
+<tr>
+<td>β</td>
+<td>one SLA value per run: bad ÷ active voice/gaming flow-seconds; SLA met if β ≤ 0.05</td>
+</tr>
+<tr>
+<td>best-effort (BE)</td>
+<td>traffic with no guarantee (web, video, downloads)</td>
+</tr>
+<tr>
+<td>bootstrap CI</td>
+<td>range containing the true mean with ~95 % probability, from resampling</td>
+</tr>
+<tr>
+<td>bottleneck</td>
+<td>the link that cannot carry all arriving traffic (here N3)</td>
+</tr>
+<tr>
+<td>buffer</td>
+<td>memory of a queue, in packets</td>
+</tr>
+<tr>
+<td>CBS / PBS</td>
+<td>Committed / Peak Burst Size: depths of the CIR / PIR buckets (bytes)</td>
+</tr>
+<tr>
+<td>checkpoint</td>
+<td>a saved trained RL agent</td>
+</tr>
+<tr>
+<td>CIR / PIR</td>
+<td>Committed / Peak Information Rate: the two rates of a three-colour bucket (Mbps); CIR ↔ GFBR, PIR ↔ MFBR</td>
+</tr>
+<tr>
+<td>class</td>
+<td>group of flows treated alike (voice, gaming, best-effort)</td>
+</tr>
+<tr>
+<td>controller</td>
+<td>program that changes a network setting every 5 s from what it observed</td>
+</tr>
+<tr>
+<td>DRR</td>
+<td>deficit round robin, the packet-level form of weighted round robin</td>
+</tr>
+<tr>
+<td>downlink / uplink</td>
+<td>towards the UE / towards the network</td>
+</tr>
+<tr>
+<td>excess (packet)</td>
+<td>three-colour: within PIR but above CIR; passed and marked</td>
+</tr>
+<tr>
+<td>excess queue</td>
+<td>separate queue, served last, for excess packets (rejected in the frozen design)</td>
+</tr>
+<tr>
+<td>feasible / infeasible</td>
+<td>the link can / cannot carry the mean guaranteed demand</td>
+</tr>
+<tr>
+<td>FIFO</td>
+<td>first in, first out queue</td>
+</tr>
+<tr>
+<td>floor (SPF)</td>
+<td>a guaranteed share (10 %) of the link for best-effort under strict priority</td>
+</tr>
+<tr>
+<td>flow</td>
+<td>one packet stream between one application and one UE</td>
+</tr>
+<tr>
+<td>flow-second</td>
+<td>one guaranteed flow in one second; the unit of the SLA test</td>
+</tr>
+<tr>
+<td>fluid model</td>
+<td>simulator treating traffic as continuous bit flows (10 ms steps)</td>
+</tr>
+<tr>
+<td>GBR / non-GBR</td>
+<td>QoS flow with / without a guaranteed bit rate</td>
+</tr>
+<tr>
+<td>GFBR / MFBR (MBR)</td>
+<td>guaranteed / maximum flow bit rate of a QoS flow</td>
+</tr>
+<tr>
+<td>gNB</td>
+<td>5G base station</td>
+</tr>
+<tr>
+<td>GTP-U</td>
+<td>tunnelling protocol on N3 (adds headers; 512-B payload → 598-B frame)</td>
+</tr>
+<tr>
+<td>green / red</td>
+<td>within CIR (passes) / above PIR (dropped)</td>
+</tr>
+<tr>
+<td>htb, prio, drr, pfifo, qdisc</td>
+<td>Linux tc queueing elements (rate limiter, strict priority, deficit round robin, packet FIFO; a qdisc is any of them)</td>
+</tr>
+<tr>
+<td>inner / outer rule</td>
+<td>scheduling between the queues of one class / between classes</td>
+</tr>
+<tr>
+<td>Kubernetes, pod</td>
+<td>software running programs in containers; a pod is one such unit</td>
+</tr>
+<tr>
+<td>Lagrangian reward, λ</td>
+<td>reward = objective − λ × constraint violation, with λ adapted during training</td>
+</tr>
+<tr>
+<td>max-min attainment</td>
+<td>fairness among best-effort flows relative to a water-filling fair split</td>
+</tr>
+<tr>
+<td>N3</td>
+<td>link between the UPF and the gNB; our bottleneck</td>
+</tr>
+<tr>
+<td>NF</td>
+<td>network function (a 5G core program)</td>
+</tr>
+<tr>
+<td>NWDAF</td>
+<td>5G network analytics function</td>
+</tr>
+<tr>
+<td>offered load, ρ</td>
+<td>total rate sent; ρ = offered ÷ capacity</td>
+</tr>
+<tr>
+<td>Open5GS / UERANSIM</td>
+<td>open-source 5G core / gNB+UE emulator</td>
+</tr>
+<tr>
+<td>oracle</td>
+<td>best fixed design per scenario, chosen after the fact</td>
+</tr>
+<tr>
+<td>p95 / p99</td>
+<td>95th / 99th percentile</td>
+</tr>
+<tr>
+<td>paired comparison</td>
+<td>two designs on the same scenarios, compared scenario by scenario</td>
+</tr>
+<tr>
+<td>Pareto front</td>
+<td>designs not beaten on both goals by any other</td>
+</tr>
+<tr>
+<td>PCC rule, QER</td>
+<td>policy rule from the PCF / enforcement rule in the UPF</td>
+</tr>
+<tr>
+<td>PCF</td>
+<td>5G Policy Control Function; the RL-PCF is the learning version planned</td>
+</tr>
+<tr>
+<td>PDB</td>
+<td>packet delay budget</td>
+</tr>
+<tr>
+<td>police / shape</td>
+<td>drop / delay packets that exceed a bucket</td>
+</tr>
+<tr>
+<td>PPO</td>
+<td>the RL training algorithm used</td>
+</tr>
+<tr>
+<td>pp</td>
+<td>percentage points (difference between two percentages)</td>
+</tr>
+<tr>
+<td>pre-registration</td>
+<td>fixing hypothesis and pass rule before running</td>
+</tr>
+<tr>
+<td>Q1 / Q2 / K3</td>
+<td>one queue per class / one per flow / three per class</td>
+</tr>
+<tr>
+<td>QFI, QoS flow</td>
+<td>identifier / 5G unit of QoS treatment</td>
+</tr>
+<tr>
+<td>queueing delay, one-way delay</td>
+<td>time waiting in queues / sender-to-receiver time</td>
+</tr>
+<tr>
+<td>RFC 2698 trTCM</td>
+<td>standard two-rate three-colour marker (PIR checked first, then CIR)</td>
+</tr>
+<tr>
+<td>reordering (extent ≥ 3)</td>
+<td>packets overtaken by ≥ 3 later ones; triggers needless TCP resends</td>
+</tr>
+<tr>
+<td>rep</td>
+<td>one repetition of a testbed run</td>
+</tr>
+<tr>
+<td>residual capacity</td>
+<td>capacity − mean voice + gaming demand</td>
+</tr>
+<tr>
+<td>RL, agent, observation, action, reward, policy</td>
+<td>reinforcement learning and its parts (§2.8)</td>
+</tr>
+<tr>
+<td>round robin</td>
+<td>queues take turns; rr3 = round robin across the three classes</td>
+</tr>
+<tr>
+<td>run, warm-up</td>
+<td>one 65-s experiment; its first 5 s, not scored</td>
+</tr>
+<tr>
+<td>scenario, traffic model, seed</td>
+<td>one traffic situation / its generator / the draw that picks it</td>
+</tr>
+<tr>
+<td>seen / unseen</td>
+<td>best-effort shapes used / never used in RL training</td>
+</tr>
+<tr>
+<td>set_rates</td>
+<td>the PCF's call that sets one UE's CIR, CBS, PIR, PBS in place</td>
+</tr>
+<tr>
+<td>SLA</td>
+<td>the per-second promise to a guaranteed flow (rate, delay, loss)</td>
+</tr>
+<tr>
+<td>SLA-keyed rule</td>
+<td>turns the floor on only while guarantees are already failing</td>
+</tr>
+<tr>
+<td>SMF</td>
+<td>5G function setting up sessions and UPF rules</td>
+</tr>
+<tr>
+<td>SP</td>
+<td>strict priority: voice, then gaming, then best-effort</td>
+</tr>
+<tr>
+<td>starvation, starved second</td>
+<td>best-effort getting &lt; 10 % of its demand in a second</td>
+</tr>
+<tr>
+<td>tail drop</td>
+<td>discarding the arriving packet when the buffer is full</td>
+</tr>
+<tr>
+<td>tc</td>
+<td>Linux traffic control, used to build the pipeline on N3</td>
+</tr>
+<tr>
+<td>token bucket</td>
+<td>rate + burst limiter</td>
+</tr>
+<tr>
+<td>two-colour / three-colour</td>
+<td>one rate (green/red) / two rates (green/excess/red)</td>
+</tr>
+<tr>
+<td>UDP, TCP</td>
+<td>transport protocols without / with retransmission</td>
+</tr>
+<tr>
+<td>UE</td>
+<td>user equipment (phone)</td>
+</tr>
+<tr>
+<td>UPF</td>
+<td>5G user-plane router; hosts our queues and scheduler</td>
+</tr>
+<tr>
+<td>work-conserving</td>
+<td>the link never idles while packets wait</td>
+</tr>
+<tr>
+<td>worst-flow SLA</td>
+<td>lowest per-flow SLA % over the guaranteed flows of a run</td>
+</tr>
+<tr>
+<td>WRR / WFQ</td>
+<td>weighted round robin / weighted fair queueing</td>
+</tr>
+</tbody>
+</table>
+<h2>Appendix B. Where everything is (file map)</h2>
+<table>
+<thead>
+<tr>
+<th>what</th>
+<th>file</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>decisions and pre-registrations</td>
+<td><code>DECISIONS.md</code>, <code>results/PREREGISTRATION.md</code></td>
+</tr>
+<tr>
+<td>status of every checklist item, what needs the user</td>
+<td><code>STATUS.md</code></td>
+</tr>
+<tr>
+<td>detailed tables of the whole study</td>
+<td><code>results/EXPLAINED.md</code> / <code>.pdf</code>, <code>results/SUMMARY.md</code></td>
+</tr>
+<tr>
+<td>hardware live campaigns, per run</td>
+<td><code>results/TESTBED_LIVE.md</code>, <code>results/csv/testbed_live_*.csv</code>, raw <code>results/raw/testbed_live/</code></td>
+</tr>
+<tr>
+<td>end-to-end functional test</td>
+<td><code>results/E2E_FROZEN.md</code>, <code>results/csv/e2e_frozen*.csv</code></td>
+</tr>
+<tr>
+<td>end-to-end configuration grid</td>
+<td><code>results/E2E_GRID.md</code>, <code>results/csv/e2e_grid.csv</code>, <code>results/figures/e2e_grid.png</code></td>
+</tr>
+<tr>
+<td>three-colour tests, freeze</td>
+<td><code>results/csv/colour_*</code>, <code>freeze_decision.json</code></td>
+</tr>
+<tr>
+<td>admission re-derivation</td>
+<td><code>results/csv/admission_tests.csv</code>, <code>admission_grid_mapping.csv</code></td>
+</tr>
+<tr>
+<td>reward prototype</td>
+<td><code>results/csv/pcf_reward_*.csv</code>, <code>results/REWARD.md</code></td>
+</tr>
+<tr>
+<td>Pareto figures</td>
+<td><code>results/figures/pareto2_*.png</code></td>
+</tr>
+<tr>
+<td>frozen pipeline and PCF interface</td>
+<td><code>scripts/rl/set_final_pipeline.py</code>, <code>scripts/rl/README.md</code></td>
+</tr>
+<tr>
+<td>save / restore the UPF tc state</td>
+<td><code>scripts/rl/restore_tc.py</code>, <code>results/testbed_state/</code></td>
+</tr>
+<tr>
+<td>simulator</td>
+<td><code>scripts/rl/pl_sim.py</code>, <code>scheduler.py</code>, <code>admission.py</code>, <code>traffic_model.py</code>, <code>pl_packet.py</code></td>
+</tr>
+<tr>
+<td>testbed harness</td>
+<td><code>scripts/rl/pl_testbed_live.py</code>, <code>pl_e2e_frozen.py</code>, <code>testbed_eval.py</code></td>
+</tr>
+<tr>
+<td>analysis and document generators</td>
+<td><code>pl_live_analysis.py</code>, <code>pl_verdicts.py</code>, <code>pl_e2e_grid.py</code>, <code>pl_pareto2.py</code>, <code>pl_explained.py</code>, <code>pl_summary.py</code>, <code>pl_slides.py</code>, <code>pl_status.py</code></td>
+</tr>
+</tbody>
+</table>
+<h2>Appendix D. Anatomy of one real downlink packet (captured 2026-09-30 on the testbed)</h2>
+<p>Captured with <code>tcpdump</code> on the gNB's N3 interface (the link from the UPF), in a temporary debug container attached to
+the gNB pod. PC2 sent a 512-byte probe with our measurement header to gaming UE 10.42.0.35 (tunnel <code>uesimtun1</code>), UE port
+27800, after the UE's "hello" (the UEs sit behind the UPF's NAT, which is why PC2 saw the hello coming from
+192.168.100.1). Frame length on N3: <strong>598 bytes</strong> = 14 + 20 + 8 + 12 + 4 + 20 + 8 + 512.</p>
+<table>
+<thead>
+<tr>
+<th>bytes (frame offset)</th>
+<th>layer</th>
+<th>field</th>
+<th>value in this packet</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0–5</td>
+<td>Ethernet (14 B)</td>
+<td>destination MAC</td>
+<td>0a:58:0a:0a:03:e7</td>
+<td>gNB's N3 interface</td>
+</tr>
+<tr>
+<td>6–11</td>
+<td></td>
+<td>source MAC</td>
+<td>0a:58:0a:0a:03:02</td>
+<td>UPF's N3 interface</td>
+</tr>
+<tr>
+<td>12–13</td>
+<td></td>
+<td>EtherType</td>
+<td>0x0800</td>
+<td>IPv4 follows</td>
+</tr>
+<tr>
+<td>14</td>
+<td>outer IPv4 (20 B)</td>
+<td>version / header length</td>
+<td>0x45</td>
+<td>IPv4, 20-byte header</td>
+</tr>
+<tr>
+<td>15</td>
+<td></td>
+<td>DSCP / ECN</td>
+<td>0x00</td>
+<td><strong>no QoS marking on the transport</strong> (the QFI is not mapped to a DSCP here)</td>
+</tr>
+<tr>
+<td>16–17</td>
+<td></td>
+<td>total length</td>
+<td>0x0248 = 584</td>
+<td>everything after the Ethernet header</td>
+</tr>
+<tr>
+<td>18–21</td>
+<td></td>
+<td>ID, flags</td>
+<td>0x1173, DF</td>
+<td>don't fragment</td>
+</tr>
+<tr>
+<td>22</td>
+<td></td>
+<td>TTL</td>
+<td>64</td>
+<td></td>
+</tr>
+<tr>
+<td>23</td>
+<td></td>
+<td>protocol</td>
+<td>17</td>
+<td>UDP</td>
+</tr>
+<tr>
+<td>26–29</td>
+<td></td>
+<td>source address</td>
+<td>10.10.3.2</td>
+<td>UPF (N3 side)</td>
+</tr>
+<tr>
+<td>30–33</td>
+<td></td>
+<td>destination address</td>
+<td>10.10.3.231</td>
+<td>gNB (N3 side)</td>
+</tr>
+<tr>
+<td>34–35</td>
+<td>outer UDP (8 B)</td>
+<td>source port</td>
+<td>2152</td>
+<td>GTP-U</td>
+</tr>
+<tr>
+<td>36–37</td>
+<td></td>
+<td>destination port</td>
+<td>2152</td>
+<td>GTP-U</td>
+</tr>
+<tr>
+<td>38–39</td>
+<td></td>
+<td>length</td>
+<td>564</td>
+<td>UDP header + 556 bytes</td>
+</tr>
+<tr>
+<td>42</td>
+<td>GTP-U header (12 B)</td>
+<td>flags</td>
+<td>0x34</td>
+<td>version 1, protocol type GTP, <strong>E = 1: an extension header follows</strong>, no sequence number</td>
+</tr>
+<tr>
+<td>43</td>
+<td></td>
+<td>message type</td>
+<td>0xFF</td>
+<td>G-PDU = carries a user packet</td>
+</tr>
+<tr>
+<td>44–45</td>
+<td></td>
+<td>length</td>
+<td>548</td>
+<td>bytes after the first 8 GTP bytes</td>
+</tr>
+<tr>
+<td>46–49</td>
+<td></td>
+<td><strong>TEID</strong></td>
+<td>0x00000002</td>
+<td>Tunnel Endpoint ID: which UE session this is, at the gNB (each UE has its own)</td>
+</tr>
+<tr>
+<td>50–52</td>
+<td></td>
+<td>sequence / N-PDU</td>
+<td>0x0000 / 0x00</td>
+<td>present but unused (they exist because E = 1)</td>
+</tr>
+<tr>
+<td>53</td>
+<td></td>
+<td>next extension type</td>
+<td>0x85</td>
+<td>PDU Session Container follows</td>
+</tr>
+<tr>
+<td>54</td>
+<td>PDU Session Container (4 B)</td>
+<td>length</td>
+<td>1 (× 4 bytes)</td>
+<td></td>
+</tr>
+<tr>
+<td>55</td>
+<td></td>
+<td>PDU type</td>
+<td>0</td>
+<td>downlink PDU session information</td>
+</tr>
+<tr>
+<td>56</td>
+<td></td>
+<td>PPP / RQI / <strong>QFI</strong></td>
+<td>0x01 → <strong>QFI = 1</strong></td>
+<td>QoS Flow Identifier (6 bits): which QoS flow of the session the packet belongs to</td>
+</tr>
+<tr>
+<td>57</td>
+<td></td>
+<td>next extension type</td>
+<td>0x00</td>
+<td>none</td>
+</tr>
+<tr>
+<td>58</td>
+<td>inner IPv4 (20 B)</td>
+<td>version / header length</td>
+<td>0x45</td>
+<td>the user's own packet starts here</td>
+</tr>
+<tr>
+<td>60–61</td>
+<td></td>
+<td>total length</td>
+<td>540</td>
+<td>20 + 8 + 512</td>
+</tr>
+<tr>
+<td>66</td>
+<td></td>
+<td>TTL</td>
+<td>62</td>
+<td>64 from PC2, minus two routing hops</td>
+</tr>
+<tr>
+<td>67</td>
+<td></td>
+<td>protocol</td>
+<td>17</td>
+<td>UDP</td>
+</tr>
+<tr>
+<td>70–73</td>
+<td></td>
+<td>source address</td>
+<td>192.168.100.2</td>
+<td>PC2 (the traffic server)</td>
+</tr>
+<tr>
+<td>74–77</td>
+<td></td>
+<td><strong>destination address</strong></td>
+<td>10.42.0.35</td>
+<td>the UE; <strong>our tc pipeline classifies on this field</strong> (<code>u32 match … at 60</code>: 60 bytes after the outer IP header)</td>
+</tr>
+<tr>
+<td>78–79</td>
+<td>inner UDP (8 B)</td>
+<td>source port</td>
+<td>5990</td>
+<td>PC2's probe sender</td>
+</tr>
+<tr>
+<td>80–81</td>
+<td></td>
+<td>destination port</td>
+<td>27800</td>
+<td>the UE port (27000–27999 = the gaming rule)</td>
+</tr>
+<tr>
+<td>82–83</td>
+<td></td>
+<td>length</td>
+<td>520</td>
+<td>8 + 512</td>
+</tr>
+<tr>
+<td>86–89</td>
+<td>payload (512 B)</td>
+<td>sender second</td>
+<td>0</td>
+<td>our measurement header: which second of the run the packet was sent in</td>
+</tr>
+<tr>
+<td>90–93</td>
+<td></td>
+<td>sequence number</td>
+<td>0</td>
+<td>per flow; gaps = exact losses, out-of-order = reordering</td>
+</tr>
+<tr>
+<td>94–101</td>
+<td></td>
+<td>send time</td>
+<td>0x18da2530ea68a624 = 1 790 784 693 854 578 212 ns</td>
+<td>PC2's clock; receive time − send time = one-way delay</td>
+</tr>
+<tr>
+<td>102–597</td>
+<td></td>
+<td>padding</td>
+<td>496 zero bytes</td>
+<td>brings the payload to 512 bytes</td>
+</tr>
+</tbody>
+</table>
+<p><strong>What happens to it.</strong> PC2 → UPF (N6, NAT back to the UE address) → the UPF matches the packet to the UE's session and a
+QoS flow (the downlink PDR), adds the GTP-U header with the session's TEID and the flow's QFI, and sends it on N3 → <strong>our
+tc pipeline on N3</strong> (admission policers, per-flow queue, strict priority) → gNB, which removes the GTP-U header and uses
+the QFI to pick the radio bearer → emulated radio (UERANSIM's own protocol between the gNB and UE pods, not a real radio
+stack) → the UE's tunnel interface, which sees only the inner 540-byte IP packet (no GTP-U, no QFI).</p>
+<p><strong>QFI per class, measured in the same capture session</strong> (TEID = the UE's tunnel at the gNB):</p>
+<table>
+<thead>
+<tr>
+<th>class</th>
+<th>UE</th>
+<th>UE port</th>
+<th>TEID</th>
+<th>QFI</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>voice</td>
+<td>10.42.0.34</td>
+<td>17000</td>
+<td>1</td>
+<td>2 (dedicated voice flow)</td>
+</tr>
+<tr>
+<td>best-effort</td>
+<td>10.42.0.38</td>
+<td>7000</td>
+<td>5</td>
+<td>1 (default flow)</td>
+</tr>
+<tr>
+<td>gaming</td>
+<td>10.42.0.36</td>
+<td>27000</td>
+<td>3</td>
+<td>3 (dedicated gaming flow)</td>
+</tr>
+<tr>
+<td>gaming</td>
+<td>10.42.0.41</td>
+<td>27000</td>
+<td>8</td>
+<td>3</td>
+</tr>
+<tr>
+<td>gaming</td>
+<td>10.42.0.44</td>
+<td>27500</td>
+<td>10</td>
+<td>3</td>
+</tr>
+<tr>
+<td>gaming</td>
+<td><strong>10.42.0.35</strong></td>
+<td>27000 and 27800</td>
+<td>2</td>
+<td><strong>1 — its dedicated gaming flow is missing</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Caveat found by this capture.</strong> On UE 10.42.0.35 the gaming packets ride the default QoS flow (QFI 1): its dedicated
+gaming flow is missing in the current session state (a known effect of restarting UEs without a clean gNB-then-UE
+restart). Our results do not depend on the QFI: the tc pipeline classifies by the UE's inner destination address, and
+no MBR/GFBR limit was ever binding (§13). But any future experiment that relies on the UPF's per-QoS-flow rules (QERs)
+for gaming must first check the QFI of every gaming UE, as above, or do a clean restart.</p>
+<h2>Appendix C. Slide outline (to be built from this document)</h2>
+<ol>
+<li>Title; the question in one sentence (§1).</li>
+<li>Why it matters: the PCF sets per-flow rates, not the scheduler (§2.2, §3).</li>
+<li>The three traffic classes and the SLA test (§2.3, §5).</li>
+<li>The pipeline diagram (§3.1) and the design labels.</li>
+<li>Tools: fluid model, packet model, testbed and live measurement (§4).</li>
+<li>Queues: per class vs per flow vs K (§7.1) + hardware per-flow result (§9.1).</li>
+<li>Outer rules and weights (§7.2, §7.3): strict priority wins; WRR = priority + floor at best.</li>
+<li>Bucket × scheduler are substitutes (§7.2).</li>
+<li>RL vs rules: pre-registered H7–H9; hardware closed loop (§7.5, §9.2); provisional.</li>
+<li>The three-colour question, done properly: arms and the T4 − T2 comparison (§8.1–8.2).</li>
+<li>Reordering on hardware and the freeze decision (§8.3–8.4).</li>
+<li>The floor on hardware (§8.5).</li>
+<li>Admission claims re-derived (§10).</li>
+<li>Reward prototype: 0/10 converge and the two requirements (§11).</li>
+<li>The frozen design and <code>set_rates</code> (§12.1) + hardware validation.</li>
+<li>End-to-end functional test: 41/42 (§12.2).</li>
+<li>End-to-end configuration grid and the best configuration (§12.3, final when complete).</li>
+<li>The SLA as one number, β (§12.4).</li>
+<li>Testbed problems and safeguards (§13).</li>
+<li>Limits, roadmap, what we need (§15).</li>
+<li>Backup: anatomy of one real packet and the QFI per class (Appendix D).</li>
+</ol></body></html>

@@ -1,0 +1,695 @@
+{
+ "results": {
+  "pcf": {
+   "label": "PCF-reach agent (8 setups)",
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "per_seed": [
+    {
+     "seed": 0,
+     "plateau_updates": 2995,
+     "plateau_picks": 1533440,
+     "final_ma": -12.152824,
+     "viol_bound": 2530,
+     "viol_voice_bound": 439,
+     "viol_outcome": 20,
+     "override_train": 0,
+     "n_picks": 1536000,
+     "gap": {
+      "light": 0.0,
+      "near capacity": 7.0379375,
+      "overload": 42.422285
+     },
+     "gap_hard": 18.83272,
+     "gap_all": 9.416359999999997,
+     "sgap_hard": 24.119653333333325,
+     "sgap_all": 12.060024185826023,
+     "starved_deploy": 30,
+     "viol_deploy": 0,
+     "n_deploy": 120,
+     "deploy_override": 0.0,
+     "settle_mean": 2.0,
+     "settle_max": 2,
+     "settle_frac_unsettled": 0.0
+    },
+    {
+     "seed": 1,
+     "plateau_updates": 2995,
+     "plateau_picks": 1533440,
+     "final_ma": -12.245417999999999,
+     "viol_bound": 2368,
+     "viol_voice_bound": 405,
+     "viol_outcome": 15,
+     "override_train": 0,
+     "n_picks": 1536000,
+     "gap": {
+      "light": 0.0,
+      "near capacity": 7.0379375,
+      "overload": 42.422285
+     },
+     "gap_hard": 18.83272,
+     "gap_all": 9.416359999999997,
+     "sgap_hard": 24.119653333333325,
+     "sgap_all": 12.060024185826023,
+     "starved_deploy": 30,
+     "viol_deploy": 0,
+     "n_deploy": 120,
+     "deploy_override": 0.0,
+     "settle_mean": 2.0,
+     "settle_max": 2,
+     "settle_frac_unsettled": 0.0
+    },
+    {
+     "seed": 2,
+     "plateau_updates": 2967,
+     "plateau_picks": 1519104,
+     "final_ma": -12.591282,
+     "viol_bound": 2587,
+     "viol_voice_bound": 385,
+     "viol_outcome": 15,
+     "override_train": 0,
+     "n_picks": 1536000,
+     "gap": {
+      "light": 0.0,
+      "near capacity": 7.687827499999997,
+      "overload": 43.837025
+     },
+     "gap_hard": 19.73756,
+     "gap_all": 9.86878,
+     "sgap_hard": 25.327426666666668,
+     "sgap_all": 12.663910852492693,
+     "starved_deploy": 30,
+     "viol_deploy": 0,
+     "n_deploy": 120,
+     "deploy_override": 0.0,
+     "settle_mean": 2.0,
+     "settle_max": 2,
+     "settle_frac_unsettled": 0.0
+    },
+    {
+     "seed": 3,
+     "plateau_updates": 2988,
+     "plateau_picks": 1529856,
+     "final_ma": -12.178938,
+     "viol_bound": 2595,
+     "viol_voice_bound": 394,
+     "viol_outcome": 32,
+     "override_train": 0,
+     "n_picks": 1536000,
+     "gap": {
+      "light": 0.0,
+      "near capacity": 7.0379375,
+      "overload": 42.422285
+     },
+     "gap_hard": 18.83272,
+     "gap_all": 9.416359999999997,
+     "sgap_hard": 24.119653333333325,
+     "sgap_all": 12.060024185826023,
+     "starved_deploy": 30,
+     "viol_deploy": 0,
+     "n_deploy": 120,
+     "deploy_override": 0.0,
+     "settle_mean": 2.0,
+     "settle_max": 2,
+     "settle_frac_unsettled": 0.0
+    },
+    {
+     "seed": 4,
+     "plateau_updates": 2980,
+     "plateau_picks": 1525760,
+     "final_ma": -12.344804,
+     "viol_bound": 2516,
+     "viol_voice_bound": 439,
+     "viol_outcome": 30,
+     "override_train": 0,
+     "n_picks": 1536000,
+     "gap": {
+      "light": 0.0,
+      "near capacity": 7.0379375,
+      "overload": 43.6363
+     },
+     "gap_hard": 19.237391666666664,
+     "gap_all": 9.618695833333334,
+     "sgap_hard": 24.70165833333333,
+     "sgap_all": 12.351026685826024,
+     "starved_deploy": 30,
+     "viol_deploy": 0,
+     "n_deploy": 120,
+     "deploy_override": 0.0,
+     "settle_mean": 2.0,
+     "settle_max": 2,
+     "settle_frac_unsettled": 0.0
+    }
+   ],
+   "plateau_updates": [
+    2985.0,
+    10.564090116995406
+   ],
+   "plateau_picks": [
+    1528320.0,
+    5408.814139901648
+   ],
+   "viol_bound": [
+    2519.2,
+    81.64655534681178
+   ],
+   "viol_voice_bound": [
+    412.4,
+    22.623881187806834
+   ],
+   "viol_outcome": [
+    22.4,
+    7.28285658241325
+   ],
+   "override_train": [
+    0.0,
+    0.0
+   ],
+   "n_picks": 1536000,
+   "gap_light": [
+    0.0,
+    0.0
+   ],
+   "gap_near": [
+    7.167915499999999,
+    0.25995599999999897
+   ],
+   "gap_over": [
+    42.948036,
+    0.6470318566840408
+   ],
+   "gap_hard": [
+    19.09462233333333,
+    0.3576396013798123
+   ],
+   "gap_all": [
+    9.547311166666665,
+    0.1788198006899071
+   ],
+   "sgap_hard": [
+    24.477608999999994,
+    0.48099583121732786
+   ],
+   "sgap_all": [
+    12.239002019159358,
+    0.24049791560866315
+   ],
+   "starved_deploy": [
+    30.0,
+    0.0
+   ],
+   "viol_deploy": [
+    0.0,
+    0.0
+   ],
+   "deploy_override": [
+    0.0,
+    0.0
+   ],
+   "settle_mean": [
+    2.0,
+    0.0
+   ],
+   "settle_max": [
+    2.0,
+    0.0
+   ],
+   "settle_unsettled": [
+    0.0,
+    0.0
+   ]
+  },
+  "upf": {
+   "label": "UPF agent, unmasked (528)",
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "per_seed": [
+    {
+     "seed": 0,
+     "plateau_updates": 2333,
+     "plateau_picks": 1194496,
+     "final_ma": -0.025776000000000004,
+     "viol_bound": 94088,
+     "viol_voice_bound": 78863,
+     "viol_outcome": 586,
+     "override_train": 0,
+     "n_picks": 1536000,
+     "gap": {
+      "light": 0.0,
+      "near capacity": 0.0,
+      "overload": 0.004430000000001044
+     },
+     "gap_hard": 0.0014766666666670147,
+     "gap_all": 0.0007383333333335074,
+     "sgap_hard": 0.0014766666666670147,
+     "sgap_all": 0.0009358524926919946,
+     "starved_deploy": 10,
+     "viol_deploy": 0,
+     "n_deploy": 120,
+     "deploy_override": 0.16666666666666666,
+     "settle_mean": 2.1083333333333334,
+     "settle_max": 4,
+     "settle_frac_unsettled": 0.0
+    },
+    {
+     "seed": 1,
+     "plateau_updates": 2541,
+     "plateau_picks": 1300992,
+     "final_ma": -0.06708800000000001,
+     "viol_bound": 38603,
+     "viol_voice_bound": 15127,
+     "viol_outcome": 54,
+     "override_train": 0,
+     "n_picks": 1536000,
+     "gap": {
+      "light": 0.0,
+      "near capacity": 0.0,
+      "overload": 0.00032999999999994145
+     },
+     "gap_hard": 0.00010999999999998049,
+     "gap_all": 5.4999999999990244e-05,
+     "sgap_hard": 0.00011000000000027654,
+     "sgap_all": 0.0002525191593586255,
+     "starved_deploy": 10,
+     "viol_deploy": 0,
+     "n_deploy": 120,
+     "deploy_override": 0.16666666666666666,
+     "settle_mean": 2.1348484848484848,
+     "settle_max": 4,
+     "settle_frac_unsettled": 0.0
+    },
+    {
+     "seed": 2,
+     "plateau_updates": 2990,
+     "plateau_picks": 1530880,
+     "final_ma": -0.159154,
+     "viol_bound": 10300,
+     "viol_voice_bound": 2112,
+     "viol_outcome": 48,
+     "override_train": 0,
+     "n_picks": 1536000,
+     "gap": {
+      "light": 0.0,
+      "near capacity": 0.0,
+      "overload": 0.0
+     },
+     "gap_hard": 0.0,
+     "gap_all": 0.0,
+     "sgap_hard": 0.0,
+     "sgap_all": 0.0001975191593584872,
+     "starved_deploy": 10,
+     "viol_deploy": 0,
+     "n_deploy": 120,
+     "deploy_override": 0.16666666666666666,
+     "settle_mean": 2.047727272727273,
+     "settle_max": 4,
+     "settle_frac_unsettled": 0.0
+    },
+    {
+     "seed": 3,
+     "plateau_updates": 1802,
+     "plateau_picks": 922624,
+     "final_ma": -0.577608,
+     "viol_bound": 9443,
+     "viol_voice_bound": 492,
+     "viol_outcome": 22,
+     "override_train": 0,
+     "n_picks": 1536000,
+     "gap": {
+      "light": 0.0,
+      "near capacity": 0.121815,
+      "overload": 5.778050000000002
+     },
+     "gap_hard": 2.0072266666666674,
+     "gap_all": 1.0036133333333335,
+     "sgap_hard": 1.7082933333333339,
+     "sgap_all": 0.8543441858260253,
+     "starved_deploy": 10,
+     "viol_deploy": 0,
+     "n_deploy": 120,
+     "deploy_override": 0.0,
+     "settle_mean": 1.8409090909090908,
+     "settle_max": 3,
+     "settle_frac_unsettled": 0.0
+    },
+    {
+     "seed": 4,
+     "plateau_updates": 1486,
+     "plateau_picks": 760832,
+     "final_ma": -0.21982400000000002,
+     "viol_bound": 11087,
+     "viol_voice_bound": 558,
+     "viol_outcome": 23,
+     "override_train": 0,
+     "n_picks": 1536000,
+     "gap": {
+      "light": 0.0,
+      "near capacity": 0.09161750000000013,
+      "overload": 3.633065000000003
+     },
+     "gap_hard": 1.2721000000000011,
+     "gap_all": 0.6360500000000004,
+     "sgap_hard": 0.9731666666666674,
+     "sgap_all": 0.4867808524926922,
+     "starved_deploy": 10,
+     "viol_deploy": 0,
+     "n_deploy": 120,
+     "deploy_override": 0.0,
+     "settle_mean": 2.0083333333333333,
+     "settle_max": 3,
+     "settle_frac_unsettled": 0.0
+    }
+   ],
+   "plateau_updates": [
+    2230.4,
+    533.2258808422562
+   ],
+   "plateau_picks": [
+    1141964.8,
+    273011.65099123516
+   ],
+   "viol_bound": [
+    32704.2,
+    32597.857852319074
+   ],
+   "viol_voice_bound": [
+    19430.4,
+    30217.57981440605
+   ],
+   "viol_outcome": [
+    146.6,
+    220.07780442379917
+   ],
+   "override_train": [
+    0.0,
+    0.0
+   ],
+   "n_picks": 1536000,
+   "gap_light": [
+    0.0,
+    0.0
+   ],
+   "gap_near": [
+    0.04268650000000003,
+    0.05314503574182637
+   ],
+   "gap_over": [
+    1.8831750000000014,
+    2.4022199078102746
+   ],
+   "gap_hard": [
+    0.656182666666667,
+    0.835980984694429
+   ],
+   "gap_all": [
+    0.32809133333333346,
+    0.41799049234721447
+   ],
+   "sgap_hard": [
+    0.5366093333333337,
+    0.6965017994757007
+   ],
+   "sgap_all": [
+    0.26850218582602536,
+    0.3482508997378503
+   ],
+   "starved_deploy": [
+    10.0,
+    0.0
+   ],
+   "viol_deploy": [
+    0.0,
+    0.0
+   ],
+   "deploy_override": [
+    0.1,
+    0.0816496580927726
+   ],
+   "settle_mean": [
+    2.0280303030303033,
+    0.10358473816058998
+   ],
+   "settle_max": [
+    3.6,
+    0.4898979485566356
+   ],
+   "settle_unsettled": [
+    0.0,
+    0.0
+   ]
+  },
+  "masked": {
+   "label": "UPF agent, SLA-masked (528)",
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "per_seed": [
+    {
+     "seed": 0,
+     "plateau_updates": 112,
+     "plateau_picks": 57344,
+     "final_ma": -0.28390400000000005,
+     "viol_bound": 735599,
+     "viol_voice_bound": 165273,
+     "viol_outcome": 64187,
+     "override_train": 730794,
+     "n_picks": 1536000,
+     "gap": {
+      "light": 0.0,
+      "near capacity": 0.09229750000000014,
+      "overload": 3.4480550000000023
+     },
+     "gap_hard": 1.2108833333333344,
+     "gap_all": 0.6054416666666671,
+     "sgap_hard": 0.9119500000000007,
+     "sgap_all": 0.45617251915935886,
+     "starved_deploy": 10,
+     "viol_deploy": 0,
+     "n_deploy": 120,
+     "deploy_override": 0.25,
+     "settle_mean": 2.025,
+     "settle_max": 3,
+     "settle_frac_unsettled": 0.0
+    },
+    {
+     "seed": 1,
+     "plateau_updates": 2806,
+     "plateau_picks": 1436672,
+     "final_ma": -0.280598,
+     "viol_bound": 735456,
+     "viol_voice_bound": 164278,
+     "viol_outcome": 64244,
+     "override_train": 731427,
+     "n_picks": 1536000,
+     "gap": {
+      "light": 0.0,
+      "near capacity": 0.09229750000000014,
+      "overload": 3.447890000000001
+     },
+     "gap_hard": 1.2108283333333338,
+     "gap_all": 0.6054141666666669,
+     "sgap_hard": 0.9118950000000007,
+     "sgap_all": 0.45614501915935873,
+     "starved_deploy": 10,
+     "viol_deploy": 0,
+     "n_deploy": 120,
+     "deploy_override": 0.6666666666666666,
+     "settle_mean": 2.117424242424242,
+     "settle_max": 4,
+     "settle_frac_unsettled": 0.0
+    },
+    {
+     "seed": 2,
+     "plateau_updates": 105,
+     "plateau_picks": 53760,
+     "final_ma": -0.278332,
+     "viol_bound": 735119,
+     "viol_voice_bound": 164176,
+     "viol_outcome": 64163,
+     "override_train": 731602,
+     "n_picks": 1536000,
+     "gap": {
+      "light": 0.0,
+      "near capacity": 0.121815,
+      "overload": 3.447890000000001
+     },
+     "gap_hard": 1.230506666666667,
+     "gap_all": 0.6152533333333335,
+     "sgap_hard": 0.9315733333333339,
+     "sgap_all": 0.46598418582602535,
+     "starved_deploy": 10,
+     "viol_deploy": 0,
+     "n_deploy": 120,
+     "deploy_override": 0.75,
+     "settle_mean": 2.0833333333333335,
+     "settle_max": 4,
+     "settle_frac_unsettled": 0.0
+    },
+    {
+     "seed": 3,
+     "plateau_updates": 103,
+     "plateau_picks": 52736,
+     "final_ma": -0.27951000000000004,
+     "viol_bound": 723384,
+     "viol_voice_bound": 163873,
+     "viol_outcome": 64200,
+     "override_train": 720076,
+     "n_picks": 1536000,
+     "gap": {
+      "light": 0.0,
+      "near capacity": 0.09229750000000014,
+      "overload": 3.4480550000000023
+     },
+     "gap_hard": 1.2108833333333344,
+     "gap_all": 0.6054416666666671,
+     "sgap_hard": 0.9119500000000007,
+     "sgap_all": 0.45617251915935886,
+     "starved_deploy": 10,
+     "viol_deploy": 0,
+     "n_deploy": 120,
+     "deploy_override": 0.16666666666666666,
+     "settle_mean": 2.0833333333333335,
+     "settle_max": 3,
+     "settle_frac_unsettled": 0.0
+    },
+    {
+     "seed": 4,
+     "plateau_updates": 110,
+     "plateau_picks": 56320,
+     "final_ma": -0.27785200000000004,
+     "viol_bound": 764205,
+     "viol_voice_bound": 163967,
+     "viol_outcome": 64279,
+     "override_train": 760827,
+     "n_picks": 1536000,
+     "gap": {
+      "light": 0.0,
+      "near capacity": 0.121815,
+      "overload": 3.447890000000001
+     },
+     "gap_hard": 1.230506666666667,
+     "gap_all": 0.6152533333333335,
+     "sgap_hard": 0.9315733333333339,
+     "sgap_all": 0.46598418582602535,
+     "starved_deploy": 10,
+     "viol_deploy": 0,
+     "n_deploy": 120,
+     "deploy_override": 0.75,
+     "settle_mean": 2.153030303030303,
+     "settle_max": 4,
+     "settle_frac_unsettled": 0.0
+    }
+   ],
+   "plateau_updates": [
+    647.2,
+    1079.4049101240923
+   ],
+   "plateau_picks": [
+    331366.4,
+    552655.3139835353
+   ],
+   "viol_bound": [
+    738752.6,
+    13550.161218229103
+   ],
+   "viol_voice_bound": [
+    164313.4,
+    500.9808778785873
+   ],
+   "viol_outcome": [
+    64214.6,
+    41.591345253550045
+   ],
+   "override_train": [
+    734945.2,
+    13650.991603542945
+   ],
+   "n_picks": 1536000,
+   "gap_light": [
+    0.0,
+    0.0
+   ],
+   "gap_near": [
+    0.10410450000000009,
+    0.014460562696520424
+   ],
+   "gap_over": [
+    3.4479560000000014,
+    8.083316151248321e-05
+   ],
+   "gap_hard": [
+    1.2187216666666674,
+    0.009622433164225954
+   ],
+   "gap_all": [
+    0.6093608333333336,
+    0.004811216582113012
+   ],
+   "sgap_hard": [
+    0.9197883333333339,
+    0.009622433164226134
+   ],
+   "sgap_all": [
+    0.46009168582602544,
+    0.004811216582113031
+   ],
+   "starved_deploy": [
+    10.0,
+    0.0
+   ],
+   "viol_deploy": [
+    0.0,
+    0.0
+   ],
+   "deploy_override": [
+    0.5166666666666666,
+    0.25495097567963926
+   ],
+   "settle_mean": [
+    2.0924242424242427,
+    0.04244858608921344
+   ],
+   "settle_max": [
+    3.6,
+    0.4898979485566356
+   ],
+   "settle_unsettled": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "gates": {
+  "G4": {
+   "agent": "upf",
+   "agent_gap_hard": 0.656182666666667,
+   "rule_gap_hard": -0.6347199999999997,
+   "passed": false,
+   "rule": "agent gap <= rule gap - 0.3 pp over the hard cells",
+   "agent_score_gap_hard": 0.5366093333333337,
+   "rule_score_gap_hard": 1.138813333333334,
+   "passed_on_score": true
+  },
+  "G5": {
+   "unmasked_violating_picks": 32704.2,
+   "masked_violating_picks_raw": 738752.6,
+   "masked_executed_violations": 0,
+   "passed": false,
+   "rule": "mask cuts SLA-violating training picks by at least 50 % versus unmasked (raw picks before projection; executed picks after projection never violate the bound)"
+  }
+ }
+}

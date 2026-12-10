@@ -1,0 +1,21 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: upf-adm-build
+  namespace: open5gs
+  labels: {app: upf-adm-build}
+spec:
+  restartPolicy: Never
+  containers:
+  - name: build
+    image: ghcr.io/alyelaswad/open5gs:pcf_policy_rl_v14
+    imagePullPolicy: Never
+    command: ["sleep", "infinity"]
+    resources:
+      limits: {memory: "6Gi", ephemeral-storage: "3Gi"}
+      requests: {cpu: "2", memory: "2Gi"}
+    volumeMounts:
+    - {name: src, mountPath: /src}
+  volumes:
+  - name: src
+    hostPath: {path: /home/g6/Aly/open5gs-pcf-adm, type: Directory}

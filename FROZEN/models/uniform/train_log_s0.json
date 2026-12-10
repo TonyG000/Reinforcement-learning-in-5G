@@ -1,0 +1,16 @@
+{
+ "n_mixes": 192,
+ "n_states": 26880,
+ "seconds_sklearn": 246.67934322357178,
+ "weights": {
+  "min": 1.0,
+  "max": 1.0,
+  "mean": 1.0
+ },
+ "ppo": {
+  "bc_accuracy": 0.8718006014823914,
+  "bc_loss": 0.43494534492492676,
+  "ppo_updates": 150,
+  "ppo_seconds": 43.0243136882782
+ }
+}

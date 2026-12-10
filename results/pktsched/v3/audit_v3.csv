@@ -1,0 +1,5 @@
+scn,cfg,events,arrivals,delivered,mismatches,ev_lost,send_miss,ooo,errors
+g1.10,1pf|OHOL|WFQ-pdb|EDFSEND|tail|none,49817,25589,24224,0,0,6,"[0, 0, 0]",{}
+g1.10,4pc.JSQB-flow|RR|EDF|EDFVC|late|none,51266,25602,24354,0,0,0,"[0, 6156, 0]",{}
+m2x,1pc|-|SP|EDFSEND|CODEL|flow,46053,22936,22757,0,0,6,"[0, 4, 3]",{}
+m2x,1pf|LQF|WFQ-gbr|FIFO|RED|class,45724,22911,22811,0,0,0,"[0, 0, 0]",{}

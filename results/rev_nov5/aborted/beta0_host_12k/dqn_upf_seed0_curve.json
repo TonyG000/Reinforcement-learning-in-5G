@@ -1,0 +1,18 @@
+{
+ "agent": "upf",
+ "seed": 0,
+ "gamma": 0.9,
+ "n_envs": 3,
+ "algorithm": "DQN",
+ "curve": [
+  {
+   "steps": 12288,
+   "hours_of_traffic": 34.13333333333333,
+   "eps": 0.8703249999999998,
+   "reward": 0.8368468915343915,
+   "penalty": 51.393229166666664,
+   "switches": 16.375,
+   "wall_s": 2234.628552675247
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: nwdaf-engine-congestion
+  namespace: open5gs
+  labels:
+    app: nwdaf-engine-congestion
+spec:
+  type: ClusterIP
+  selector:
+    app: nwdaf-engine-congestion
+  ports:
+    - protocol: TCP
+      port: 8080
+      targetPort: 8080

@@ -1,0 +1,1104 @@
+{
+ "agreement": {
+  "P1": {
+   "all": 0.7875,
+   "SP": 0.75,
+   "WFQ": 0.825,
+   "gaming_part": 0.7875
+  },
+  "P2": {
+   "all": 0.7625,
+   "SP": 0.8,
+   "WFQ": 0.725,
+   "gaming_part": 0.7
+  },
+  "P3": {
+   "all": 0.9875,
+   "SP": 0.975,
+   "WFQ": 1.0,
+   "gaming_part": 0.9875
+  }
+ },
+ "disagreements": {
+  "P1": [
+   {
+    "rule": "WFQ",
+    "rate": 14.0,
+    "lam_g": 13.95470232,
+    "k": 1.0,
+    "predicted": false,
+    "simulated": true,
+    "gaming_miss": 0.0,
+    "be_mbps": 5.52101088,
+    "voice_miss": 0.0
+   },
+   {
+    "rule": "WFQ",
+    "rate": 14.0,
+    "lam_g": 13.927701226666667,
+    "k": 1.5,
+    "predicted": false,
+    "simulated": true,
+    "gaming_miss": 0.1391770581664058,
+    "be_mbps": 5.46501648,
+    "voice_miss": 0.0
+   },
+   {
+    "rule": "SP",
+    "rate": 14.0,
+    "lam_g": 13.914035279999998,
+    "k": 2.0,
+    "predicted": false,
+    "simulated": true,
+    "gaming_miss": 0.016109826994466624,
+    "be_mbps": 5.4009648,
+    "voice_miss": 0.0
+   },
+   {
+    "rule": "WFQ",
+    "rate": 14.0,
+    "lam_g": 13.914035279999998,
+    "k": 2.0,
+    "predicted": false,
+    "simulated": true,
+    "gaming_miss": 0.40195746648401426,
+    "be_mbps": 5.4560352000000005,
+    "voice_miss": 0.0
+   },
+   {
+    "rule": "SP",
+    "rate": 14.0,
+    "lam_g": 13.901836453333335,
+    "k": 2.5,
+    "predicted": false,
+    "simulated": true,
+    "gaming_miss": 0.03433685353101885,
+    "be_mbps": 5.38492416,
+    "voice_miss": 0.0
+   },
+   {
+    "rule": "WFQ",
+    "rate": 14.0,
+    "lam_g": 13.901836453333335,
+    "k": 2.5,
+    "predicted": false,
+    "simulated": true,
+    "gaming_miss": 0.5666013930422672,
+    "be_mbps": 5.4601747199999995,
+    "voice_miss": 0.0
+   },
+   {
+    "rule": "WFQ",
+    "rate": 15.0,
+    "lam_g": 14.953522000000001,
+    "k": 1.0,
+    "predicted": false,
+    "simulated": true,
+    "gaming_miss": 0.32440706389449897,
+    "be_mbps": 4.536211679999999,
+    "voice_miss": 0.0
+   },
+   {
+    "rule": "SP",
+    "rate": 15.0,
+    "lam_g": 14.929553120000003,
+    "k": 1.5,
+    "predicted": false,
+    "simulated": true,
+    "gaming_miss": 0.09605751013087487,
+    "be_mbps": 4.413356640000001,
+    "voice_miss": 0.0
+   },
+   {
+    "rule": "SP",
+    "rate": 15.0,
+    "lam_g": 14.912668773333332,
+    "k": 2.0,
+    "predicted": false,
+    "simulated": true,
+    "gaming_miss": 0.3095959109587923,
+    "be_mbps": 4.3940635200000004,
+    "voice_miss": 0.0
+   },
+   {
+    "rule": "SP",
+    "rate": 15.0,
+    "lam_g": 14.899682533333333,
+    "k": 2.5,
+    "predicted": false,
+    "simulated": true,
+    "gaming_miss": 0.42079155998620754,
+    "be_mbps": 4.3932504,
+    "voice_miss": 0.0
+   },
+   {
+    "rule": "WFQ",
+    "rate": 16.0,
+    "lam_g": 16.018567786666665,
+    "k": 0.5,
+    "predicted": false,
+    "simulated": true,
+    "gaming_miss": 0.06150929697898601,
+    "be_mbps": 3.53237808,
+    "voice_miss": 0.0
+   },
+   {
+    "rule": "SP",
+    "rate": 16.0,
+    "lam_g": 16.006399973333338,
+    "k": 1.0,
+    "predicted": false,
+    "simulated": true,
+    "gaming_miss": 0.11855544747081712,
+    "be_mbps": 3.36528192,
+    "voice_miss": 0.0
+   },
+   {
+    "rule": "SP",
+    "rate": 16.0,
+    "lam_g": 15.979887119999997,
+    "k": 1.5,
+    "predicted": false,
+    "simulated": true,
+    "gaming_miss": 0.5735464303020746,
+    "be_mbps": 3.33963168,
+    "voice_miss": 0.0
+   },
+   {
+    "rule": "SP",
+    "rate": 16.0,
+    "lam_g": 15.960998799999999,
+    "k": 2.0,
+    "predicted": false,
+    "simulated": true,
+    "gaming_miss": 0.95356749668279,
+    "be_mbps": 3.3592574399999995,
+    "voice_miss": 0.0
+   },
+   {
+    "rule": "WFQ",
+    "rate": 17.0,
+    "lam_g": 17.066671226666667,
+    "k": 0.5,
+    "predicted": false,
+    "simulated": true,
+    "gaming_miss": 0.7650593224649177,
+    "be_mbps": 2.607528,
+    "voice_miss": 0.0
+   },
+   {
+    "rule": "SP",
+    "rate": 17.0,
+    "lam_g": 17.06080085333333,
+    "k": 1.0,
+    "predicted": false,
+    "simulated": true,
+    "gaming_miss": 0.301420613435749,
+    "be_mbps": 2.38029792,
+    "voice_miss": 0.0
+   },
+   {
+    "rule": "SP",
+    "rate": 18.0,
+    "lam_g": 17.926895733333332,
+    "k": 0.5,
+    "predicted": false,
+    "simulated": true,
+    "gaming_miss": 0.1350195543452898,
+    "be_mbps": 1.6363300799999998,
+    "voice_miss": 0.0
+   }
+  ],
+  "P2": [
+   {
+    "rule": "WFQ",
+    "rate": 15.0,
+    "lam_g": 14.929553120000003,
+    "k": 1.5,
+    "predicted": true,
+    "simulated": false,
+    "gaming_miss": 1.11143682318447,
+    "be_mbps": 4.568662559999999,
+    "voice_miss": 0.0
+   },
+   {
+    "rule": "WFQ",
+    "rate": 15.0,
+    "lam_g": 14.912668773333332,
+    "k": 2.0,
+    "predicted": true,
+    "simulated": false,
+    "gaming_miss": 1.71563831292579,
+    "be_mbps": 4.59623472,
+    "voice_miss": 0.0
+   },
+   {
+    "rule": "WFQ",
+    "rate": 15.0,
+    "lam_g": 14.899682533333333,
+    "k": 2.5,
+    "predicted": true,
+    "simulated": false,
+    "gaming_miss": 1.9784691284828746,
+    "be_mbps": 4.61793024,
+    "voice_miss": 0.0
+   },
+   {
+    "rule": "WFQ",
+    "rate": 16.0,
+    "lam_g": 16.006399973333338,
+    "k": 1.0,
+    "predicted": true,
+    "simulated": false,
+    "gaming_miss": 1.2825393074820624,
+    "be_mbps": 3.5562912000000004,
+    "voice_miss": 0.0
+   },
+   {
+    "rule": "WFQ",
+    "rate": 16.0,
+    "lam_g": 15.979887119999997,
+    "k": 1.5,
+    "predicted": true,
+    "simulated": false,
+    "gaming_miss": 2.6424079399269353,
+    "be_mbps": 3.656268,
+    "voice_miss": 0.0
+   },
+   {
+    "rule": "WFQ",
+    "rate": 16.0,
+    "lam_g": 15.960998799999999,
+    "k": 2.0,
+    "predicted": true,
+    "simulated": false,
+    "gaming_miss": 3.514250927631056,
+    "be_mbps": 3.74020416,
+    "voice_miss": 0.0
+   },
+   {
+    "rule": "SP",
+    "rate": 16.0,
+    "lam_g": 15.94781672,
+    "k": 2.5,
+    "predicted": true,
+    "simulated": false,
+    "gaming_miss": 1.1626888178891424,
+    "be_mbps": 3.38224656,
+    "voice_miss": 0.0
+   },
+   {
+    "rule": "WFQ",
+    "rate": 16.0,
+    "lam_g": 15.94781672,
+    "k": 2.5,
+    "predicted": true,
+    "simulated": false,
+    "gaming_miss": 3.9809146021518997,
+    "be_mbps": 3.7821168,
+    "voice_miss": 0.0
+   },
+   {
+    "rule": "WFQ",
+    "rate": 17.0,
+    "lam_g": 17.06080085333333,
+    "k": 1.0,
+    "predicted": true,
+    "simulated": false,
+    "gaming_miss": 2.9785059617239122,
+    "be_mbps": 2.8439980799999995,
+    "voice_miss": 0.0
+   },
+   {
+    "rule": "SP",
+    "rate": 17.0,
+    "lam_g": 17.033168186666668,
+    "k": 1.5,
+    "predicted": true,
+    "simulated": false,
+    "gaming_miss": 1.0375795557601732,
+    "be_mbps": 2.41208352,
+    "voice_miss": 0.0
+   },
+   {
+    "rule": "WFQ",
+    "rate": 17.0,
+    "lam_g": 17.033168186666668,
+    "k": 1.5,
+    "predicted": true,
+    "simulated": false,
+    "gaming_miss": 4.536894430549655,
+    "be_mbps": 2.97561264,
+    "voice_miss": 0.0
+   },
+   {
+    "rule": "SP",
+    "rate": 17.0,
+    "lam_g": 17.01434088,
+    "k": 2.0,
+    "predicted": true,
+    "simulated": false,
+    "gaming_miss": 1.6077302853451716,
+    "be_mbps": 2.47532208,
+    "voice_miss": 0.0
+   },
+   {
+    "rule": "WFQ",
+    "rate": 17.0,
+    "lam_g": 17.01434088,
+    "k": 2.0,
+    "predicted": true,
+    "simulated": false,
+    "gaming_miss": 5.341978881547097,
+    "be_mbps": 3.0635774400000004,
+    "voice_miss": 0.0
+   },
+   {
+    "rule": "SP",
+    "rate": 17.0,
+    "lam_g": 16.998149413333334,
+    "k": 2.5,
+    "predicted": true,
+    "simulated": false,
+    "gaming_miss": 1.890495563685572,
+    "be_mbps": 2.52444192,
+    "voice_miss": 0.0
+   },
+   {
+    "rule": "WFQ",
+    "rate": 17.0,
+    "lam_g": 16.998149413333334,
+    "k": 2.5,
+    "predicted": true,
+    "simulated": false,
+    "gaming_miss": 5.9852782813383865,
+    "be_mbps": 3.11114496,
+    "voice_miss": 0.0
+   },
+   {
+    "rule": "SP",
+    "rate": 18.0,
+    "lam_g": 17.95271701333333,
+    "k": 1.0,
+    "predicted": true,
+    "simulated": false,
+    "gaming_miss": 1.674428276179541,
+    "be_mbps": 1.7014166400000001,
+    "voice_miss": 0.0
+   },
+   {
+    "rule": "SP",
+    "rate": 18.0,
+    "lam_g": 17.944656533333337,
+    "k": 1.5,
+    "predicted": true,
+    "simulated": false,
+    "gaming_miss": 3.048198012948662,
+    "be_mbps": 1.77995664,
+    "voice_miss": 0.0
+   },
+   {
+    "rule": "SP",
+    "rate": 18.0,
+    "lam_g": 17.933557973333333,
+    "k": 2.0,
+    "predicted": true,
+    "simulated": false,
+    "gaming_miss": 3.887420533732773,
+    "be_mbps": 1.8446366399999998,
+    "voice_miss": 0.0
+   },
+   {
+    "rule": "SP",
+    "rate": 18.0,
+    "lam_g": 17.922044666666668,
+    "k": 2.5,
+    "predicted": true,
+    "simulated": false,
+    "gaming_miss": 4.246675830436307,
+    "be_mbps": 1.8777527999999997,
+    "voice_miss": 0.0
+   }
+  ],
+  "P3": [
+   {
+    "rule": "SP",
+    "rate": 16.0,
+    "lam_g": 15.960998799999999,
+    "k": 2.0,
+    "predicted": false,
+    "simulated": true,
+    "gaming_miss": 0.95356749668279,
+    "be_mbps": 3.3592574399999995,
+    "voice_miss": 0.0
+   }
+  ]
+ },
+ "unsafe": {
+  "P1": [],
+  "P2": [
+   {
+    "rule": "WFQ",
+    "rate": 15.0,
+    "lam_g": 14.929553120000003,
+    "k": 1.5,
+    "predicted": true,
+    "simulated": false,
+    "gaming_miss": 1.11143682318447,
+    "be_mbps": 4.568662559999999,
+    "voice_miss": 0.0
+   },
+   {
+    "rule": "WFQ",
+    "rate": 15.0,
+    "lam_g": 14.912668773333332,
+    "k": 2.0,
+    "predicted": true,
+    "simulated": false,
+    "gaming_miss": 1.71563831292579,
+    "be_mbps": 4.59623472,
+    "voice_miss": 0.0
+   },
+   {
+    "rule": "WFQ",
+    "rate": 15.0,
+    "lam_g": 14.899682533333333,
+    "k": 2.5,
+    "predicted": true,
+    "simulated": false,
+    "gaming_miss": 1.9784691284828746,
+    "be_mbps": 4.61793024,
+    "voice_miss": 0.0
+   },
+   {
+    "rule": "WFQ",
+    "rate": 16.0,
+    "lam_g": 16.006399973333338,
+    "k": 1.0,
+    "predicted": true,
+    "simulated": false,
+    "gaming_miss": 1.2825393074820624,
+    "be_mbps": 3.5562912000000004,
+    "voice_miss": 0.0
+   },
+   {
+    "rule": "WFQ",
+    "rate": 16.0,
+    "lam_g": 15.979887119999997,
+    "k": 1.5,
+    "predicted": true,
+    "simulated": false,
+    "gaming_miss": 2.6424079399269353,
+    "be_mbps": 3.656268,
+    "voice_miss": 0.0
+   },
+   {
+    "rule": "WFQ",
+    "rate": 16.0,
+    "lam_g": 15.960998799999999,
+    "k": 2.0,
+    "predicted": true,
+    "simulated": false,
+    "gaming_miss": 3.514250927631056,
+    "be_mbps": 3.74020416,
+    "voice_miss": 0.0
+   },
+   {
+    "rule": "SP",
+    "rate": 16.0,
+    "lam_g": 15.94781672,
+    "k": 2.5,
+    "predicted": true,
+    "simulated": false,
+    "gaming_miss": 1.1626888178891424,
+    "be_mbps": 3.38224656,
+    "voice_miss": 0.0
+   },
+   {
+    "rule": "WFQ",
+    "rate": 16.0,
+    "lam_g": 15.94781672,
+    "k": 2.5,
+    "predicted": true,
+    "simulated": false,
+    "gaming_miss": 3.9809146021518997,
+    "be_mbps": 3.7821168,
+    "voice_miss": 0.0
+   },
+   {
+    "rule": "WFQ",
+    "rate": 17.0,
+    "lam_g": 17.06080085333333,
+    "k": 1.0,
+    "predicted": true,
+    "simulated": false,
+    "gaming_miss": 2.9785059617239122,
+    "be_mbps": 2.8439980799999995,
+    "voice_miss": 0.0
+   },
+   {
+    "rule": "SP",
+    "rate": 17.0,
+    "lam_g": 17.033168186666668,
+    "k": 1.5,
+    "predicted": true,
+    "simulated": false,
+    "gaming_miss": 1.0375795557601732,
+    "be_mbps": 2.41208352,
+    "voice_miss": 0.0
+   },
+   {
+    "rule": "WFQ",
+    "rate": 17.0,
+    "lam_g": 17.033168186666668,
+    "k": 1.5,
+    "predicted": true,
+    "simulated": false,
+    "gaming_miss": 4.536894430549655,
+    "be_mbps": 2.97561264,
+    "voice_miss": 0.0
+   },
+   {
+    "rule": "SP",
+    "rate": 17.0,
+    "lam_g": 17.01434088,
+    "k": 2.0,
+    "predicted": true,
+    "simulated": false,
+    "gaming_miss": 1.6077302853451716,
+    "be_mbps": 2.47532208,
+    "voice_miss": 0.0
+   },
+   {
+    "rule": "WFQ",
+    "rate": 17.0,
+    "lam_g": 17.01434088,
+    "k": 2.0,
+    "predicted": true,
+    "simulated": false,
+    "gaming_miss": 5.341978881547097,
+    "be_mbps": 3.0635774400000004,
+    "voice_miss": 0.0
+   },
+   {
+    "rule": "SP",
+    "rate": 17.0,
+    "lam_g": 16.998149413333334,
+    "k": 2.5,
+    "predicted": true,
+    "simulated": false,
+    "gaming_miss": 1.890495563685572,
+    "be_mbps": 2.52444192,
+    "voice_miss": 0.0
+   },
+   {
+    "rule": "WFQ",
+    "rate": 17.0,
+    "lam_g": 16.998149413333334,
+    "k": 2.5,
+    "predicted": true,
+    "simulated": false,
+    "gaming_miss": 5.9852782813383865,
+    "be_mbps": 3.11114496,
+    "voice_miss": 0.0
+   },
+   {
+    "rule": "SP",
+    "rate": 18.0,
+    "lam_g": 17.95271701333333,
+    "k": 1.0,
+    "predicted": true,
+    "simulated": false,
+    "gaming_miss": 1.674428276179541,
+    "be_mbps": 1.7014166400000001,
+    "voice_miss": 0.0
+   },
+   {
+    "rule": "SP",
+    "rate": 18.0,
+    "lam_g": 17.944656533333337,
+    "k": 1.5,
+    "predicted": true,
+    "simulated": false,
+    "gaming_miss": 3.048198012948662,
+    "be_mbps": 1.77995664,
+    "voice_miss": 0.0
+   },
+   {
+    "rule": "SP",
+    "rate": 18.0,
+    "lam_g": 17.933557973333333,
+    "k": 2.0,
+    "predicted": true,
+    "simulated": false,
+    "gaming_miss": 3.887420533732773,
+    "be_mbps": 1.8446366399999998,
+    "voice_miss": 0.0
+   },
+   {
+    "rule": "SP",
+    "rate": 18.0,
+    "lam_g": 17.922044666666668,
+    "k": 2.5,
+    "predicted": true,
+    "simulated": false,
+    "gaming_miss": 4.246675830436307,
+    "be_mbps": 1.8777527999999997,
+    "voice_miss": 0.0
+   }
+  ],
+  "P3": []
+ },
+ "best_rule": [
+  {
+   "rate": 14.0,
+   "lam_g": 13.938384160000002,
+   "k": 0.5,
+   "best": "both",
+   "why": "",
+   "sp_gaming_miss": 0.0,
+   "wfq_gaming_miss": 0.0,
+   "sp_be": 5.6042448,
+   "wfq_be": 5.60428176
+  },
+  {
+   "rate": 14.0,
+   "lam_g": 13.95470232,
+   "k": 1.0,
+   "best": "both",
+   "why": "",
+   "sp_gaming_miss": 0.0,
+   "wfq_gaming_miss": 0.0,
+   "sp_be": 5.5186824,
+   "wfq_be": 5.52101088
+  },
+  {
+   "rate": 14.0,
+   "lam_g": 13.927701226666667,
+   "k": 1.5,
+   "best": "both",
+   "why": "",
+   "sp_gaming_miss": 0.0,
+   "wfq_gaming_miss": 0.1391770581664058,
+   "sp_be": 5.444244960000001,
+   "wfq_be": 5.46501648
+  },
+  {
+   "rate": 14.0,
+   "lam_g": 13.914035279999998,
+   "k": 2.0,
+   "best": "both",
+   "why": "",
+   "sp_gaming_miss": 0.016109826994466624,
+   "wfq_gaming_miss": 0.40195746648401426,
+   "sp_be": 5.4009648,
+   "wfq_be": 5.4560352000000005
+  },
+  {
+   "rate": 14.0,
+   "lam_g": 13.901836453333335,
+   "k": 2.5,
+   "best": "both",
+   "why": "",
+   "sp_gaming_miss": 0.03433685353101885,
+   "wfq_gaming_miss": 0.5666013930422672,
+   "sp_be": 5.38492416,
+   "wfq_be": 5.4601747199999995
+  },
+  {
+   "rate": 15.0,
+   "lam_g": 14.950675893333335,
+   "k": 0.5,
+   "best": "both",
+   "why": "",
+   "sp_gaming_miss": 0.0,
+   "wfq_gaming_miss": 0.0,
+   "sp_be": 4.592058240000001,
+   "wfq_be": 4.59220608
+  },
+  {
+   "rate": 15.0,
+   "lam_g": 14.953522000000001,
+   "k": 1.0,
+   "best": "both",
+   "why": "",
+   "sp_gaming_miss": 0.0,
+   "wfq_gaming_miss": 0.32440706389449897,
+   "sp_be": 4.48461552,
+   "wfq_be": 4.536211679999999
+  },
+  {
+   "rate": 15.0,
+   "lam_g": 14.929553120000003,
+   "k": 1.5,
+   "best": "SP only",
+   "why": "",
+   "sp_gaming_miss": 0.09605751013087487,
+   "wfq_gaming_miss": 1.11143682318447,
+   "sp_be": 4.413356640000001,
+   "wfq_be": 4.568662559999999
+  },
+  {
+   "rate": 15.0,
+   "lam_g": 14.912668773333332,
+   "k": 2.0,
+   "best": "SP only",
+   "why": "",
+   "sp_gaming_miss": 0.3095959109587923,
+   "wfq_gaming_miss": 1.71563831292579,
+   "sp_be": 4.3940635200000004,
+   "wfq_be": 4.59623472
+  },
+  {
+   "rate": 15.0,
+   "lam_g": 14.899682533333333,
+   "k": 2.5,
+   "best": "SP only",
+   "why": "",
+   "sp_gaming_miss": 0.42079155998620754,
+   "wfq_gaming_miss": 1.9784691284828746,
+   "sp_be": 4.3932504,
+   "wfq_be": 4.61793024
+  },
+  {
+   "rate": 16.0,
+   "lam_g": 16.018567786666665,
+   "k": 0.5,
+   "best": "both",
+   "why": "",
+   "sp_gaming_miss": 0.0,
+   "wfq_gaming_miss": 0.06150929697898601,
+   "sp_be": 3.52129008,
+   "wfq_be": 3.53237808
+  },
+  {
+   "rate": 16.0,
+   "lam_g": 16.006399973333338,
+   "k": 1.0,
+   "best": "SP only",
+   "why": "",
+   "sp_gaming_miss": 0.11855544747081712,
+   "wfq_gaming_miss": 1.2825393074820624,
+   "sp_be": 3.36528192,
+   "wfq_be": 3.5562912000000004
+  },
+  {
+   "rate": 16.0,
+   "lam_g": 15.979887119999997,
+   "k": 1.5,
+   "best": "SP only",
+   "why": "",
+   "sp_gaming_miss": 0.5735464303020746,
+   "wfq_gaming_miss": 2.6424079399269353,
+   "sp_be": 3.33963168,
+   "wfq_be": 3.656268
+  },
+  {
+   "rate": 16.0,
+   "lam_g": 15.960998799999999,
+   "k": 2.0,
+   "best": "SP only",
+   "why": "",
+   "sp_gaming_miss": 0.95356749668279,
+   "wfq_gaming_miss": 3.514250927631056,
+   "sp_be": 3.3592574399999995,
+   "wfq_be": 3.74020416
+  },
+  {
+   "rate": 16.0,
+   "lam_g": 15.94781672,
+   "k": 2.5,
+   "best": "neither",
+   "why": "SP fails gaming ; WFQ fails gaming ",
+   "sp_gaming_miss": 1.1626888178891424,
+   "wfq_gaming_miss": 3.9809146021518997,
+   "sp_be": 3.38224656,
+   "wfq_be": 3.7821168
+  },
+  {
+   "rate": 17.0,
+   "lam_g": 17.066671226666667,
+   "k": 0.5,
+   "best": "both",
+   "why": "",
+   "sp_gaming_miss": 0.0,
+   "wfq_gaming_miss": 0.7650593224649177,
+   "sp_be": 2.47306752,
+   "wfq_be": 2.607528
+  },
+  {
+   "rate": 17.0,
+   "lam_g": 17.06080085333333,
+   "k": 1.0,
+   "best": "SP only",
+   "why": "",
+   "sp_gaming_miss": 0.301420613435749,
+   "wfq_gaming_miss": 2.9785059617239122,
+   "sp_be": 2.38029792,
+   "wfq_be": 2.8439980799999995
+  },
+  {
+   "rate": 17.0,
+   "lam_g": 17.033168186666668,
+   "k": 1.5,
+   "best": "neither",
+   "why": "SP fails gaming ; WFQ fails gaming ",
+   "sp_gaming_miss": 1.0375795557601732,
+   "wfq_gaming_miss": 4.536894430549655,
+   "sp_be": 2.41208352,
+   "wfq_be": 2.97561264
+  },
+  {
+   "rate": 17.0,
+   "lam_g": 17.01434088,
+   "k": 2.0,
+   "best": "neither",
+   "why": "SP fails gaming ; WFQ fails gaming ",
+   "sp_gaming_miss": 1.6077302853451716,
+   "wfq_gaming_miss": 5.341978881547097,
+   "sp_be": 2.47532208,
+   "wfq_be": 3.0635774400000004
+  },
+  {
+   "rate": 17.0,
+   "lam_g": 16.998149413333334,
+   "k": 2.5,
+   "best": "neither",
+   "why": "SP fails gaming ; WFQ fails gaming ",
+   "sp_gaming_miss": 1.890495563685572,
+   "wfq_gaming_miss": 5.9852782813383865,
+   "sp_be": 2.52444192,
+   "wfq_be": 3.11114496
+  },
+  {
+   "rate": 18.0,
+   "lam_g": 17.926895733333332,
+   "k": 0.5,
+   "best": "SP only",
+   "why": "",
+   "sp_gaming_miss": 0.1350195543452898,
+   "wfq_gaming_miss": 3.7130359797640144,
+   "sp_be": 1.6363300799999998,
+   "wfq_be": 2.24332416
+  },
+  {
+   "rate": 18.0,
+   "lam_g": 17.95271701333333,
+   "k": 1.0,
+   "best": "neither",
+   "why": "SP fails gaming ; WFQ fails gaming ",
+   "sp_gaming_miss": 1.674428276179541,
+   "wfq_gaming_miss": 6.105048640567479,
+   "sp_be": 1.7014166400000001,
+   "wfq_be": 2.49875472
+  },
+  {
+   "rate": 18.0,
+   "lam_g": 17.944656533333337,
+   "k": 1.5,
+   "best": "neither",
+   "why": "SP fails gaming ; WFQ fails gaming ",
+   "sp_gaming_miss": 3.048198012948662,
+   "wfq_gaming_miss": 7.862826736213492,
+   "sp_be": 1.77995664,
+   "wfq_be": 2.5988054400000005
+  },
+  {
+   "rate": 18.0,
+   "lam_g": 17.933557973333333,
+   "k": 2.0,
+   "best": "neither",
+   "why": "SP fails gaming ; WFQ fails gaming ",
+   "sp_gaming_miss": 3.887420533732773,
+   "wfq_gaming_miss": 9.079875717852147,
+   "sp_be": 1.8446366399999998,
+   "wfq_be": 2.67039696
+  },
+  {
+   "rate": 18.0,
+   "lam_g": 17.922044666666668,
+   "k": 2.5,
+   "best": "neither",
+   "why": "SP fails gaming ; WFQ fails gaming ",
+   "sp_gaming_miss": 4.246675830436307,
+   "wfq_gaming_miss": 9.789600985131342,
+   "sp_be": 1.8777527999999997,
+   "wfq_be": 2.70303264
+  },
+  {
+   "rate": 19.0,
+   "lam_g": 19.063806800000002,
+   "k": 0.5,
+   "best": "neither",
+   "why": "SP fails gaming BE; WFQ fails gaming ",
+   "sp_gaming_miss": 1.4232674218991603,
+   "wfq_gaming_miss": 8.066552221625088,
+   "sp_be": 0.76189344,
+   "wfq_be": 1.99946208
+  },
+  {
+   "rate": 19.0,
+   "lam_g": 19.117274053333336,
+   "k": 1.0,
+   "best": "neither",
+   "why": "SP fails gaming ; WFQ fails gaming ",
+   "sp_gaming_miss": 4.058975758313112,
+   "wfq_gaming_miss": 10.215947718593679,
+   "sp_be": 1.0178044800000001,
+   "wfq_be": 2.1591662400000002
+  },
+  {
+   "rate": 19.0,
+   "lam_g": 19.127970746666666,
+   "k": 1.5,
+   "best": "neither",
+   "why": "SP fails gaming ; WFQ fails gaming ",
+   "sp_gaming_miss": 5.805654873962731,
+   "wfq_gaming_miss": 12.158310387660842,
+   "sp_be": 1.1486428800000001,
+   "wfq_be": 2.23955424
+  },
+  {
+   "rate": 19.0,
+   "lam_g": 19.118126799999995,
+   "k": 2.0,
+   "best": "neither",
+   "why": "SP fails gaming ; WFQ fails gaming ",
+   "sp_gaming_miss": 6.771109798471824,
+   "wfq_gaming_miss": 13.648559820893263,
+   "sp_be": 1.2242630399999999,
+   "wfq_be": 2.2761816
+  },
+  {
+   "rate": 19.0,
+   "lam_g": 19.109842346666664,
+   "k": 2.5,
+   "best": "neither",
+   "why": "SP fails gaming ; WFQ fails gaming ",
+   "sp_gaming_miss": 7.171343308907852,
+   "wfq_gaming_miss": 14.421547788350068,
+   "sp_be": 1.2571204800000002,
+   "wfq_be": 2.29266576
+  },
+  {
+   "rate": 20.0,
+   "lam_g": 19.84902328,
+   "k": 0.5,
+   "best": "neither",
+   "why": "SP fails gaming BE; WFQ fails gaming ",
+   "sp_gaming_miss": 3.1135987485243763,
+   "wfq_gaming_miss": 11.11191568533227,
+   "sp_be": 0.37529184,
+   "wfq_be": 1.9015920000000002
+  },
+  {
+   "rate": 20.0,
+   "lam_g": 19.9042604,
+   "k": 1.0,
+   "best": "neither",
+   "why": "SP fails gaming BE; WFQ fails gaming ",
+   "sp_gaming_miss": 5.604772110291925,
+   "wfq_gaming_miss": 12.471695895956568,
+   "sp_be": 0.7163587199999999,
+   "wfq_be": 1.95784512
+  },
+  {
+   "rate": 20.0,
+   "lam_g": 19.91615029333333,
+   "k": 1.5,
+   "best": "neither",
+   "why": "SP fails gaming BE; WFQ fails gaming ",
+   "sp_gaming_miss": 7.301025079586604,
+   "wfq_gaming_miss": 14.418288091848709,
+   "sp_be": 0.8663424000000001,
+   "wfq_be": 1.96930272
+  },
+  {
+   "rate": 20.0,
+   "lam_g": 19.910198586666667,
+   "k": 2.0,
+   "best": "neither",
+   "why": "SP fails gaming BE; WFQ fails gaming ",
+   "sp_gaming_miss": 8.269408777859677,
+   "wfq_gaming_miss": 15.66836979706267,
+   "sp_be": 0.9299505600000002,
+   "wfq_be": 1.9700788799999998
+  },
+  {
+   "rate": 20.0,
+   "lam_g": 19.900587386666665,
+   "k": 2.5,
+   "best": "neither",
+   "why": "SP fails gaming BE; WFQ fails gaming ",
+   "sp_gaming_miss": 8.699101419417438,
+   "wfq_gaming_miss": 16.583805868227902,
+   "sp_be": 0.9639537599999999,
+   "wfq_be": 1.9708919999999999
+  },
+  {
+   "rate": 21.0,
+   "lam_g": 20.906828986666664,
+   "k": 0.5,
+   "best": "neither",
+   "why": "SP fails gaming BE; WFQ fails gaming ",
+   "sp_gaming_miss": 6.433334985651827,
+   "wfq_gaming_miss": 16.0377256081485,
+   "sp_be": 0.11635008000000002,
+   "wfq_be": 1.8995961600000002
+  },
+  {
+   "rate": 21.0,
+   "lam_g": 20.948127386666666,
+   "k": 1.0,
+   "best": "neither",
+   "why": "SP fails gaming BE; WFQ fails gaming ",
+   "sp_gaming_miss": 8.496362747779013,
+   "wfq_gaming_miss": 16.176546439265543,
+   "sp_be": 0.47611872,
+   "wfq_be": 1.9320839999999997
+  },
+  {
+   "rate": 21.0,
+   "lam_g": 20.95284728,
+   "k": 1.5,
+   "best": "neither",
+   "why": "SP fails gaming BE; WFQ fails gaming ",
+   "sp_gaming_miss": 9.940886337807116,
+   "wfq_gaming_miss": 18.05506600559269,
+   "sp_be": 0.6641342399999999,
+   "wfq_be": 1.96908096
+  },
+  {
+   "rate": 21.0,
+   "lam_g": 20.947107146666667,
+   "k": 2.0,
+   "best": "neither",
+   "why": "SP fails gaming BE; WFQ fails gaming ",
+   "sp_gaming_miss": 10.876673711454103,
+   "wfq_gaming_miss": 19.204593893761228,
+   "sp_be": 0.7887264,
+   "wfq_be": 1.9730356800000002
+  },
+  {
+   "rate": 21.0,
+   "lam_g": 20.939504320000005,
+   "k": 2.5,
+   "best": "neither",
+   "why": "SP fails gaming BE; WFQ fails gaming ",
+   "sp_gaming_miss": 11.282191265471514,
+   "wfq_gaming_miss": 20.045268726809375,
+   "sp_be": 0.8438707200000002,
+   "wfq_be": 1.9796145600000004
+  }
+ ],
+ "best_counts": {
+  "both": 9,
+  "SP only": 8,
+  "WFQ only": 0,
+  "neither": 23
+ },
+ "verdicts": {
+  "P1 sufficient condition (no unsafe point)": true,
+  "best rule does not change (no WFQ-only point)": true
+ }
+}

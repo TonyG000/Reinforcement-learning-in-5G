@@ -1,0 +1,150 @@
+{
+ "side-grid-r1.0-g75-h2": {
+  "oracle": {
+   "setup": "1pf|RR|SP|FIFO|late|flow",
+   "gaming": 0.41696,
+   "heavy": 41.443780000000004,
+   "voice": 0.0,
+   "be": 2.72955,
+   "score": -0.41696,
+   "gap": 0.0
+  },
+  "best single safe setup (grid)": {
+   "setup": "4pc.JSQB-flow|OHOL|WFQ-pdb|FIFO|late|none",
+   "gaming": 8.84691,
+   "heavy": 13.418879999999998,
+   "voice": 0.0,
+   "be": 2.9885200000000003,
+   "score": -8.84691,
+   "gap": 8.42995
+  },
+  "best setup with a bucket per flow": {
+   "setup": "1pf|RR|SP|FIFO|late|flow",
+   "gaming": 0.41696,
+   "heavy": 41.443780000000004,
+   "voice": 0.0,
+   "be": 2.72955,
+   "score": -0.41696,
+   "gap": 0.0
+  },
+  "best setup with a bucket per class": {
+   "setup": "1pc|-|SP|FIFO|late|class",
+   "gaming": 11.745830000000002,
+   "heavy": 18.59618,
+   "voice": 0.0,
+   "be": 3.46515,
+   "score": -11.745830000000002,
+   "gap": 11.328870000000002
+  },
+  "best setup without any bucket": {
+   "setup": "1pf|RR|WFQ-pdb|FIFO|late|none",
+   "gaming": 0.7900699999999999,
+   "heavy": 39.3395,
+   "voice": 0.0,
+   "be": 2.9052800000000003,
+   "score": -0.7900699999999999,
+   "gap": 0.37310999999999994
+  },
+  "PCF-reach strict (best of 4)": {
+   "setup": "1pc|-|SP|FIFO|tail|flow",
+   "gaming": 6.1332,
+   "heavy": 46.076460000000004,
+   "voice": 0.0,
+   "be": 2.76275,
+   "score": -6.1332,
+   "gap": 5.716240000000001
+  },
+  "closed-form rule": {
+   "setup": "1pc|-|SP|FIFO|late|flow",
+   "gaming": 0.67465,
+   "heavy": 40.32663,
+   "voice": 0.0,
+   "be": 2.80405,
+   "score": -0.67465,
+   "gap": 0.25769
+  },
+  "strict priority (vendor default)": {
+   "setup": "1pc|-|SP|FIFO|tail|none",
+   "gaming": 41.39988000000001,
+   "heavy": 46.05911,
+   "voice": 0.0,
+   "be": 1.36514,
+   "score": -51.475080000000005,
+   "gap": 40.98292000000001
+  }
+ },
+ "side-grid-r1.0-g75-h4": {
+  "oracle": {
+   "setup": "4pc.JSQB-flow|RR|SP|FIFO|late|flow",
+   "gaming": 0.39417,
+   "heavy": 71.16234000000001,
+   "voice": 0.0,
+   "be": 2.78081,
+   "score": -0.39417,
+   "gap": 0.0
+  },
+  "best single safe setup (grid)": {
+   "setup": "4pc.JSQB-flow|OHOL|WFQ-pdb|FIFO|late|none",
+   "gaming": 11.31677,
+   "heavy": 46.39999,
+   "voice": 0.0,
+   "be": 2.80403,
+   "score": -11.31677,
+   "gap": 10.9226
+  },
+  "best setup with a bucket per flow": {
+   "setup": "4pc.JSQB-flow|RR|SP|FIFO|late|flow",
+   "gaming": 0.39417,
+   "heavy": 71.16234000000001,
+   "voice": 0.0,
+   "be": 2.78081,
+   "score": -0.39417,
+   "gap": 0.0
+  },
+  "best setup with a bucket per class": {
+   "setup": "1pc|-|SP|FIFO|late|class",
+   "gaming": 15.06984,
+   "heavy": 49.41015,
+   "voice": 0.0,
+   "be": 3.46515,
+   "score": -15.06984,
+   "gap": 14.675669999999998
+  },
+  "best setup without any bucket": {
+   "setup": "1pf|RR|WFQ-pdb|FIFO|late|none",
+   "gaming": 0.50114,
+   "heavy": 64.63005000000001,
+   "voice": 0.0,
+   "be": 2.76024,
+   "score": -0.50114,
+   "gap": 0.10697000000000001
+  },
+  "PCF-reach strict (best of 4)": {
+   "setup": "1pc|-|SP|FIFO|tail|flow",
+   "gaming": 4.48951,
+   "heavy": 72.92627,
+   "voice": 0.0,
+   "be": 2.87248,
+   "score": -4.48951,
+   "gap": 4.09534
+  },
+  "closed-form rule": {
+   "setup": "1pc|-|WFQ-gbr|FIFO|late|flow",
+   "gaming": 4.76459,
+   "heavy": 72.85384,
+   "voice": 0.0,
+   "be": 3.46515,
+   "score": -4.76459,
+   "gap": 4.37042
+  },
+  "strict priority (vendor default)": {
+   "setup": "1pc|-|SP|FIFO|tail|none",
+   "gaming": 79.85307,
+   "heavy": 88.83007,
+   "voice": 0.0,
+   "be": 0.49131,
+   "score": -99.85307,
+   "gap": 79.4589
+  }
+ }
+}

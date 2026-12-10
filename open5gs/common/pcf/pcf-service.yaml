@@ -1,0 +1,20 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: pcf-npcf
+  labels:
+    app: open5gs
+    nf: pcf
+spec:
+  ports:
+    - name: sbi
+      port: 80
+    - name: metrics
+      port: 9090
+    - name: ee
+      port: 8081       
+      targetPort: 8081 
+      protocol: TCP
+  selector:
+    app: open5gs
+    nf: pcf

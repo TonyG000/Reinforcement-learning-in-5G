@@ -1,0 +1,13 @@
+s4_shield: update 250, pool mean regret 0.494, distinct picks 12, 29 s
+s4_shield: update 500, pool mean regret 0.490, distinct picks 11, 57 s
+s4_shield: update 750, pool mean regret 0.325, distinct picks 12, 95 s
+s4_shield: update 1000, pool mean regret 0.325, distinct picks 13, 137 s
+s4_shield: update 1250, pool mean regret 0.325, distinct picks 13, 171 s
+s4_shield: update 1500, pool mean regret 0.325, distinct picks 12, 205 s
+s4_shield: update 1750, pool mean regret 0.325, distinct picks 12, 232 s
+s4_shield: update 2000, pool mean regret 0.325, distinct picks 14, 272 s
+s4_shield: update 2250, pool mean regret 0.325, distinct picks 12, 310 s
+s4_shield: update 2500, pool mean regret 0.325, distinct picks 14, 346 s
+s4_shield: update 2750, pool mean regret 0.325, distinct picks 13, 383 s
+s4_shield: update 3000, pool mean regret 0.325, distinct picks 14, 411 s
+s4_shield: done

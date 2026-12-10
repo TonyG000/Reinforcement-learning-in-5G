@@ -1,0 +1,13 @@
+dqn_pcf_seed0_best 344064 46.0
+dqn_pcf_seed1_best 349152 45.7
+dqn_pcf_seed2_best 373728 45.9
+dqn_upf_seed0_best 356500 42.0
+dqn_upf_seed1_best 282624 48.7
+dqn_upf_seed2_best 135168 36.6
+ppo_pcf_seed0_best 86016 62.1
+ppo_pcf_seed1_best 36864 54.5
+ppo_pcf_seed2_best 110592 61.9
+ppo_upf_seed0_best 86016 35.9
+ppo_upf_seed1_best 425984 29.0
+ppo_upf_seed2_best 561152 33.4
+Thu Nov  5 04:59:14 PM EET 2026

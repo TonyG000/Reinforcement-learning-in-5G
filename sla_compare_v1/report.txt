@@ -1,0 +1,36 @@
+=== HEADLINE (round-level) ===
+  scope  sat_mean.static  sat_mean.heuristic  sat_mean.agent  pct_sla_met.static  pct_sla_met.heuristic  pct_sla_met.agent
+ gaming   -998001.000000      -998001.000000  -998001.000000                 0.0                    0.0                0.0
+ nongbr      -821.724696         -813.142449     -810.989689                50.0                   50.0               50.0
+overall   -425589.120926      -425588.799092  -425588.718363                 NaN                    NaN                NaN
+  voice     -9801.000000        -9801.000000    -9801.000000                 0.0                    0.0                0.0
+
+=== PER-PHASE (sat_mean) ===
+         phase    flow  sat_mean.static  sat_mean.heuristic  sat_mean.agent  sat_mean.delta_vs_heuristic  sat_mean.delta_vs_static
+      balanced  gaming   -998001.000000      -998001.000000  -998001.000000                     0.000000                  0.000000
+      balanced  nongbr      -821.724696         -813.142449     -810.989689                     2.152760                 10.735007
+      balanced overall   -423224.923916      -423224.556105  -423224.463844                     0.092261                  0.460072
+      balanced   voice     -9801.000000        -9801.000000    -9801.000000                     0.000000                  0.000000
+pre_experiment  gaming   -998001.000000      -998001.000000  -998001.000000                     0.000000                  0.000000
+pre_experiment overall   -442138.500000      -442138.500000  -442138.500000                     0.000000                  0.000000
+pre_experiment   voice     -9801.000000        -9801.000000    -9801.000000                     0.000000                  0.000000
+
+=== PER-PHASE (pct_sla_met) ===
+         phase    flow  pct_sla_met.static  pct_sla_met.heuristic  pct_sla_met.agent  pct_sla_met.delta_vs_heuristic
+      balanced  gaming                 0.0                    0.0                0.0                             0.0
+      balanced  nongbr                50.0                   50.0               50.0                             0.0
+      balanced overall                 NaN                    NaN                NaN                             NaN
+      balanced   voice                 0.0                    0.0                0.0                             0.0
+pre_experiment  gaming                 0.0                    0.0                0.0                             0.0
+pre_experiment overall                 NaN                    NaN                NaN                             NaN
+pre_experiment   voice                 0.0                    0.0                0.0                             0.0
+
+=== WINNERS PER (phase, flow, metric) ===
+         phase    flow sat_mean.winner pct_sla_met.winner pct_seconds_violated.winner violation_severity_mean.winner
+      balanced  gaming          static             static                      static                         static
+      balanced  nongbr           agent             static                      static                          agent
+      balanced overall           agent                NaN                      static                          agent
+      balanced   voice          static             static                      static                         static
+pre_experiment  gaming          static             static                      static                         static
+pre_experiment overall          static                NaN                      static                         static
+pre_experiment   voice          static             static                      static                         static

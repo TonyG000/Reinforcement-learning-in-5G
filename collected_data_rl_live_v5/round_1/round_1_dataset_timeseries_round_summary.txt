@@ -1,0 +1,16 @@
+=== ROUND HEADLINE ===
+  scope  n_sec       sat_mean        sat_min  pct_sla_met  pct_seconds_violated  violation_severity_mean
+  voice     80   -9801.000000   -9801.000000          0.0                 100.0              9801.000000
+ gaming     80 -998001.000000 -998001.000000          0.0                 100.0            998001.000000
+ nongbr     15    -818.729243    -855.099175         50.0                 100.0               818.729243
+overall     80 -425589.008597 -442138.500000          NaN                 100.0            425589.008597
+
+=== PER-PHASE PER-FLOW ===
+         phase    flow  n_sec       sat_mean        sat_min        sat_p10  pct_sla_met  pct_seconds_violated  violation_severity_mean
+      balanced   voice     69   -9801.000000   -9801.000000   -9801.000000          0.0                 100.0              9801.000000
+      balanced  gaming     69 -998001.000000 -998001.000000 -998001.000000          0.0                 100.0            998001.000000
+      balanced  nongbr     15    -818.729243    -855.099175    -852.753331         50.0                 100.0               818.729243
+      balanced overall     69 -422950.683880 -442138.500000 -442138.500000          NaN                 100.0            422950.683880
+pre_experiment   voice     11   -9801.000000   -9801.000000   -9801.000000          0.0                 100.0              9801.000000
+pre_experiment  gaming     11 -998001.000000 -998001.000000 -998001.000000          0.0                 100.0            998001.000000
+pre_experiment overall     11 -442138.500000 -442138.500000 -442138.500000          NaN                 100.0            442138.500000

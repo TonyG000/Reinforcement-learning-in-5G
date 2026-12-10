@@ -1,0 +1,44 @@
+{
+ "b_pre": "1pc|-|WFQ-pdb|FIFO|tail|none",
+ "b_post": "1pf|OHOL|SP|FIFO|late|none",
+ "ckpt": "results/rev_nov5/train/beta0.2/ckpt/dqn_upf_seed0_208896.zip",
+ "ckpt_steps": 208896,
+ "arm": "upf",
+ "scenario": "T1",
+ "train_seed": 0,
+ "traffic_seed": 4,
+ "pre": [
+  "voice-video",
+  0.8
+ ],
+ "post": [
+  "balanced",
+  1.2
+ ],
+ "switches": 57,
+ "flushed_pkts": 45121,
+ "p99_qd_ms": {
+  "pre": {
+   "ptt": 0.5478456416827271,
+   "voice": 0.6130007424155796,
+   "gaming": 1.877881425302234,
+   "cvideo": 7.511998986663001,
+   "bvideo": 17.853808293498332,
+   "tcp": 22.504457968902624,
+   "igame": 29.782014577097,
+   "be": 2781.9114734047225
+  },
+  "post": {
+   "ptt": 0.5476854201197057,
+   "voice": 0.9767908320395691,
+   "gaming": 14.905995856541049,
+   "cvideo": 26.154727127361898,
+   "bvideo": 2198.9978358550557,
+   "tcp": 2811.5233722137486,
+   "igame": 19.709170788451047,
+   "be": 8313.136907281805
+  }
+ },
+ "mean_pre": 3.4630311760965493,
+ "mean_post": 67.89295767668408
+}

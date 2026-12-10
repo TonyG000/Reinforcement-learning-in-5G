@@ -1,0 +1,4 @@
+scenario,upf_minus_late,ci_lo,ci_hi,upf_gain_pct,pcf_minus_late,pcf_ci_lo,pcf_ci_hi,late_minus_tail,late_tail_ci_lo,late_tail_ci_hi
+T1,-50.75,-54.29,-47.09,43.4,-35.22,-38.29,-32.03,-61.92,-65.33,-59.22
+T2,-9.64,-18.5,-0.79,9.5,10.72,2.85,18.75,-41.01,-47.09,-35.23
+T3,10.75,8.89,12.19,-17.0,28.98,27.97,29.83,-26.38,-26.9,-25.79

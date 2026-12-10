@@ -1,0 +1,73 @@
+filter parent 1: protocol ip pref 1 u32 chain 0 
+filter parent 1: protocol ip pref 1 u32 chain 0 fh 800: ht divisor 1 
+filter parent 1: protocol ip pref 1 u32 chain 0 fh 800::800 order 2048 key ht 800 bkt 0 terminal flowid ??? not_in_hw 
+  match 0a2a0022/ffffffff at 60
+	action order 1: gact action continue
+	 random type none pass val 0
+	 index 2 ref 1 bind 1 installed 20516 sec used 20437 sec firstused 20516 sec
+	Action statistics:
+	Sent 977849 bytes 1636 pkt (dropped 0, overlimits 0 requeues 0) 
+	backlog 0b 0p requeues 0
+
+filter parent 1: protocol ip pref 1 u32 chain 0 fh 800::801 order 2049 key ht 800 bkt 0 terminal flowid ??? not_in_hw 
+  match 0a2a0023/ffffffff at 60
+	action order 1: gact action continue
+	 random type none pass val 0
+	 index 3 ref 1 bind 1 installed 20516 sec used 20437 sec firstused 20516 sec
+	Action statistics:
+	Sent 113431389 bytes 189687 pkt (dropped 0, overlimits 0 requeues 0) 
+	backlog 0b 0p requeues 0
+
+filter parent 1: protocol ip pref 1 u32 chain 0 fh 800::802 order 2050 key ht 800 bkt 0 terminal flowid ??? not_in_hw 
+  match 0a2a0024/ffffffff at 60
+	action order 1: gact action continue
+	 random type none pass val 0
+	 index 4 ref 1 bind 1 installed 20516 sec used 20437 sec firstused 20516 sec
+	Action statistics:
+	Sent 115675445 bytes 193438 pkt (dropped 0, overlimits 0 requeues 0) 
+	backlog 0b 0p requeues 0
+
+filter parent 1: protocol ip pref 1 u32 chain 0 fh 800::803 order 2051 key ht 800 bkt 0 terminal flowid ??? not_in_hw 
+  match 0a2a0026/ffffffff at 60
+	action order 1: gact action continue
+	 random type none pass val 0
+	 index 5 ref 1 bind 1 installed 20516 sec used 20437 sec firstused 20516 sec
+	Action statistics:
+	Sent 113440121 bytes 189700 pkt (dropped 0, overlimits 0 requeues 0) 
+	backlog 0b 0p requeues 0
+
+filter parent 1: protocol ip pref 1 u32 chain 0 fh 800::804 order 2052 key ht 800 bkt 0 terminal flowid ??? not_in_hw 
+  match 0a2a0028/ffffffff at 60
+	action order 1: gact action continue
+	 random type none pass val 0
+	 index 6 ref 1 bind 1 installed 20516 sec used 20437 sec firstused 20516 sec
+	Action statistics:
+	Sent 198525355 bytes 331983 pkt (dropped 0, overlimits 0 requeues 0) 
+	backlog 0b 0p requeues 0
+
+filter parent 1: protocol ip pref 2 u32 chain 0 
+filter parent 1: protocol ip pref 2 u32 chain 0 fh 801: ht divisor 1 
+filter parent 1: protocol ip pref 2 u32 chain 0 fh 801::800 order 2048 key ht 801 bkt 0 flowid 1:1 not_in_hw 
+  match 0a2a0028/ffffffff at 60
+	action order 1:  police 0x2 rate 6890Kbit burst 43065b mtu 2Kb action continue/pipe overhead 0b 
+	ref 1 bind 1  installed 20516 sec used 20437 sec firstused 20516 sec
+	Action statistics:
+	Sent 198525355 bytes 331983 pkt (dropped 0, overlimits 280634 requeues 0) 
+	backlog 0b 0p requeues 0
+
+filter parent 1: protocol ip pref 3 u32 chain 0 
+filter parent 1: protocol ip pref 3 u32 chain 0 fh 802: ht divisor 1 
+filter parent 1: protocol ip pref 3 u32 chain 0 fh 802::800 order 2048 key ht 802 bkt 0 flowid 1:1 not_in_hw 
+  match 0a2a0028/ffffffff at 60
+	action order 1:  police 0x3 rate 6890Kbit burst 43065b mtu 2Kb action drop/pipe overhead 0b 
+	ref 1 bind 1  installed 20516 sec used 20437 sec firstused 20504 sec
+	Action statistics:
+	Sent 167819132 bytes 280634 pkt (dropped 229680, overlimits 229680 requeues 0) 
+	backlog 0b 0p requeues 0
+
+	action order 2: skbedit  mark 2 pipe
+	 index 2 ref 1 bind 1 installed 20516 sec used 20437 sec firstused 20504 sec
+	Action statistics:
+	Sent 30470492 bytes 50954 pkt (dropped 0, overlimits 0 requeues 0) 
+	backlog 0b 0p requeues 0
+

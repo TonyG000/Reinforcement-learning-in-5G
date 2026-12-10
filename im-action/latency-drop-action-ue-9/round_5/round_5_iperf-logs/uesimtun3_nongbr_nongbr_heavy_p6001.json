@@ -1,0 +1,10 @@
+{
+	"start":	{
+		"connected":	[],
+		"version":	"iperf 3.9",
+		"system_info":	"Linux ueransim-ue1-788655487f-zw6wd 5.15.133-0515133-generic #202309231118 SMP Sat Sep 23 12:25:22 UTC 2023 x86_64"
+	},
+	"intervals":	[],
+	"end":	{
+	}
+}

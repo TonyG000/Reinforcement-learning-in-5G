@@ -1,0 +1,240 @@
+{
+ "method": "Nearest-neighbour lookup baseline (brief section 4): for a grid cell, take the K = 3 training mixes whose 8-number\nstate is closest (Euclidean) and pick the setup with the best mean core20 score over them (training table, T4).\nTwo variants: nominal state (space.descriptor of the cell; used in the gap table) and measured-style state (the 30-s\nwindow estimate of each grid seed; per-seed picks, majority reported). Output results/grid_sweep/nn_picks.json.",
+ "K": 3,
+ "picks": {
+  "grid-r0.6-g55": "1pc|-|SP|FIFO|late|none",
+  "grid-r0.6-g75": "1pc|-|SP|FIFO|late|none",
+  "grid-r0.6-g85": "1pc|-|SP|FIFO|late|none",
+  "grid-r0.8-g55": "1pc|-|SP|FIFO|late|none",
+  "grid-r0.8-g75": "1pc|-|SP|FIFO|late|none",
+  "grid-r0.8-g85": "1pc|-|SP|FIFO|late|none",
+  "grid-r1.0-g55": "1pc|-|SP|FIFO|late|none",
+  "grid-r1.0-g75": "4pc.JSQP-pkt|RR|SP|FIFO|late|none",
+  "grid-r1.0-g85": "1pc|-|WFQ-gbr|FIFO|late|none",
+  "grid-r1.2-g55": "1pc|-|SP|FIFO|late|none",
+  "grid-r1.2-g75": "1pc|-|WFQ-gbr|FIFO|late|none",
+  "grid-r1.2-g85": "4pc.JSQB-flow|OHOL|WFQ-pdb|FIFO|late|class"
+ },
+ "neighbours": {
+  "grid-r0.6-g55": [
+   "tr00-r0.58-v6.2-g63.4",
+   "tr37-r0.64-v6.3-g46.4",
+   "tr40-r0.64-v6.9-g58.3"
+  ],
+  "grid-r0.6-g75": [
+   "tr08-r0.61-v7.4-g79.9",
+   "tr05-r0.68-v4.1-g66.3",
+   "tr18-r0.71-v5.8-g60.8"
+  ],
+  "grid-r0.6-g85": [
+   "tr34-r0.74-v6.4-g70.2",
+   "tr03-r0.70-v7.8-g86.0",
+   "tr13-r0.77-v5.1-g64.7"
+  ],
+  "grid-r0.8-g55": [
+   "tr07-r0.85-v4.8-g49.8",
+   "tr09-r0.72-v6.5-g55.7",
+   "tr18-r0.71-v5.8-g60.8"
+  ],
+  "grid-r0.8-g75": [
+   "tr13-r0.77-v5.1-g64.7",
+   "tr34-r0.74-v6.4-g70.2",
+   "tr14-r0.87-v6.4-g68.9"
+  ],
+  "grid-r0.8-g85": [
+   "tr01-r0.77-v4.8-g79.5",
+   "tr15-r0.82-v3.0-g79.7",
+   "tr43-r0.74-v5.8-g87.9"
+  ],
+  "grid-r1.0-g55": [
+   "tr16-r0.92-v4.6-g65.0",
+   "tr14-r0.87-v6.4-g68.9",
+   "tr11-r0.89-v5.9-g49.4"
+  ],
+  "grid-r1.0-g75": [
+   "tr25-r1.02-v5.0-g78.3",
+   "tr12-r1.13-v5.7-g71.1",
+   "tr39-r1.16-v5.8-g61.9"
+  ],
+  "grid-r1.0-g85": [
+   "tr33-r1.05-v6.6-g82.1",
+   "tr47-r1.14-v3.4-g73.1",
+   "tr45-r1.12-v6.6-g82.5"
+  ],
+  "grid-r1.2-g55": [
+   "tr35-r1.36-v4.1-g45.7",
+   "tr31-r1.06-v7.1-g63.7",
+   "tr29-r1.06-v7.4-g57.8"
+  ],
+  "grid-r1.2-g75": [
+   "tr47-r1.14-v3.4-g73.1",
+   "tr36-r1.31-v4.6-g69.3",
+   "tr45-r1.12-v6.6-g82.5"
+  ],
+  "grid-r1.2-g85": [
+   "tr02-r1.31-v3.9-g72.6",
+   "tr22-r1.32-v3.9-g87.1",
+   "tr46-r1.38-v4.4-g71.4"
+  ]
+ },
+ "measured_style_per_seed": {
+  "grid-r0.6-g55": {
+   "1": "1pc|-|SP|FIFO|late|none",
+   "2": "1pc|-|SP|FIFO|late|none",
+   "3": "1pc|-|SP|FIFO|late|none",
+   "4": "1pc|-|SP|FIFO|late|none",
+   "5": "1pc|-|SP|FIFO|late|none",
+   "6": "1pc|-|SP|FIFO|late|none",
+   "7": "1pc|-|SP|FIFO|late|none",
+   "8": "1pc|-|SP|FIFO|late|none",
+   "9": "1pc|-|SP|FIFO|late|none",
+   "10": "1pc|-|SP|FIFO|late|none"
+  },
+  "grid-r0.6-g75": {
+   "1": "1pc|-|SP|FIFO|late|none",
+   "2": "1pc|-|SP|FIFO|late|none",
+   "3": "1pc|-|SP|FIFO|late|none",
+   "4": "1pc|-|SP|FIFO|late|none",
+   "5": "1pc|-|SP|FIFO|late|none",
+   "6": "1pc|-|SP|FIFO|late|none",
+   "7": "1pc|-|SP|FIFO|late|none",
+   "8": "1pc|-|SP|FIFO|late|none",
+   "9": "1pc|-|SP|FIFO|late|none",
+   "10": "1pc|-|SP|FIFO|late|none"
+  },
+  "grid-r0.6-g85": {
+   "1": "1pc|-|SP|FIFO|late|none",
+   "2": "1pc|-|SP|FIFO|late|none",
+   "3": "1pc|-|SP|FIFO|late|none",
+   "4": "1pc|-|SP|FIFO|late|none",
+   "5": "1pc|-|SP|FIFO|late|none",
+   "6": "1pc|-|SP|FIFO|late|none",
+   "7": "1pc|-|SP|FIFO|late|none",
+   "8": "1pc|-|SP|FIFO|late|none",
+   "9": "1pc|-|SP|FIFO|late|none",
+   "10": "1pc|-|SP|FIFO|late|none"
+  },
+  "grid-r0.8-g55": {
+   "1": "1pc|-|SP|FIFO|late|none",
+   "2": "1pc|-|SP|FIFO|late|none",
+   "3": "1pc|-|SP|FIFO|late|none",
+   "4": "1pc|-|SP|FIFO|late|none",
+   "5": "1pc|-|SP|FIFO|late|none",
+   "6": "1pc|-|SP|FIFO|late|none",
+   "7": "1pc|-|SP|FIFO|late|none",
+   "8": "1pc|-|SP|FIFO|late|none",
+   "9": "1pc|-|SP|FIFO|late|none",
+   "10": "1pc|-|SP|FIFO|late|none"
+  },
+  "grid-r0.8-g75": {
+   "1": "1pc|-|SP|FIFO|late|none",
+   "2": "1pc|-|SP|FIFO|late|none",
+   "3": "1pc|-|SP|FIFO|late|none",
+   "4": "1pc|-|SP|FIFO|late|none",
+   "5": "1pc|-|SP|FIFO|late|none",
+   "6": "1pc|-|SP|FIFO|late|none",
+   "7": "1pc|-|SP|FIFO|late|none",
+   "8": "1pc|-|SP|FIFO|late|none",
+   "9": "1pc|-|SP|FIFO|late|none",
+   "10": "1pc|-|SP|FIFO|late|none"
+  },
+  "grid-r0.8-g85": {
+   "1": "1pc|-|SP|FIFO|late|none",
+   "2": "1pc|-|SP|FIFO|late|none",
+   "3": "1pc|-|SP|FIFO|late|none",
+   "4": "1pc|-|SP|FIFO|late|none",
+   "5": "1pc|-|SP|FIFO|late|none",
+   "6": "1pc|-|SP|FIFO|late|none",
+   "7": "1pc|-|SP|FIFO|late|none",
+   "8": "1pc|-|SP|FIFO|late|none",
+   "9": "1pc|-|SP|FIFO|late|none",
+   "10": "1pc|-|SP|FIFO|late|none"
+  },
+  "grid-r1.0-g55": {
+   "1": "1pc|-|SP|FIFO|late|none",
+   "2": "1pc|-|SP|FIFO|late|none",
+   "3": "1pc|-|SP|FIFO|late|none",
+   "4": "1pc|-|SP|FIFO|late|none",
+   "5": "1pc|-|SP|FIFO|late|none",
+   "6": "1pc|-|SP|FIFO|late|none",
+   "7": "1pc|-|SP|FIFO|late|none",
+   "8": "1pc|-|SP|FIFO|late|none",
+   "9": "1pc|-|SP|FIFO|late|none",
+   "10": "1pc|-|SP|FIFO|late|none"
+  },
+  "grid-r1.0-g75": {
+   "1": "4pc.JSQP-pkt|RR|SP|FIFO|late|none",
+   "2": "4pc.JSQP-pkt|RR|SP|FIFO|late|none",
+   "3": "4pc.JSQP-pkt|RR|SP|FIFO|late|none",
+   "4": "4pc.JSQP-pkt|RR|SP|FIFO|late|none",
+   "5": "4pc.JSQP-pkt|RR|SP|FIFO|late|none",
+   "6": "4pc.JSQP-pkt|RR|SP|FIFO|late|none",
+   "7": "4pc.JSQP-pkt|RR|SP|FIFO|late|none",
+   "8": "4pc.JSQP-pkt|RR|SP|FIFO|late|none",
+   "9": "4pc.JSQP-pkt|RR|SP|FIFO|late|none",
+   "10": "4pc.JSQP-pkt|RR|SP|FIFO|late|none"
+  },
+  "grid-r1.0-g85": {
+   "1": "1pc|-|WFQ-gbr|FIFO|late|none",
+   "2": "1pc|-|WFQ-gbr|FIFO|late|none",
+   "3": "1pc|-|WFQ-gbr|FIFO|late|none",
+   "4": "1pc|-|WFQ-gbr|FIFO|late|none",
+   "5": "1pc|-|WFQ-gbr|FIFO|late|none",
+   "6": "1pc|-|WFQ-gbr|FIFO|late|none",
+   "7": "1pc|-|WFQ-gbr|FIFO|late|none",
+   "8": "1pc|-|WFQ-gbr|FIFO|late|none",
+   "9": "1pc|-|WFQ-gbr|FIFO|late|none",
+   "10": "1pc|-|WFQ-gbr|FIFO|late|none"
+  },
+  "grid-r1.2-g55": {
+   "1": "1pc|-|SP|FIFO|late|none",
+   "2": "1pc|-|SP|FIFO|late|none",
+   "3": "1pc|-|SP|FIFO|late|none",
+   "4": "1pc|-|SP|FIFO|late|none",
+   "5": "1pc|-|SP|FIFO|late|none",
+   "6": "1pc|-|SP|FIFO|late|none",
+   "7": "1pc|-|SP|FIFO|late|none",
+   "8": "1pc|-|SP|FIFO|late|none",
+   "9": "1pc|-|SP|FIFO|late|none",
+   "10": "1pc|-|SP|FIFO|late|none"
+  },
+  "grid-r1.2-g75": {
+   "1": "1pc|-|WFQ-gbr|FIFO|late|none",
+   "2": "1pc|-|WFQ-gbr|FIFO|late|none",
+   "3": "1pc|-|WFQ-gbr|FIFO|late|none",
+   "4": "1pc|-|WFQ-gbr|FIFO|late|none",
+   "5": "1pc|-|WFQ-gbr|FIFO|late|none",
+   "6": "1pc|-|WFQ-gbr|FIFO|late|none",
+   "7": "1pc|-|WFQ-gbr|FIFO|late|none",
+   "8": "1pc|-|WFQ-gbr|FIFO|late|none",
+   "9": "1pc|-|WFQ-gbr|FIFO|late|none",
+   "10": "1pc|-|WFQ-gbr|FIFO|late|none"
+  },
+  "grid-r1.2-g85": {
+   "1": "4pc.JSQB-flow|OHOL|WFQ-pdb|FIFO|late|class",
+   "2": "1pc|-|WFQ-gbr|FIFO|late|none",
+   "3": "4pc.JSQB-flow|OHOL|WFQ-pdb|FIFO|late|class",
+   "4": "4pc.JSQB-flow|OHOL|WFQ-pdb|FIFO|late|class",
+   "5": "4pc.JSQB-flow|OHOL|WFQ-pdb|FIFO|late|class",
+   "6": "4pc.JSQB-flow|OHOL|WFQ-pdb|FIFO|late|class",
+   "7": "4pc.JSQB-flow|OHOL|WFQ-pdb|FIFO|late|class",
+   "8": "4pc.JSQB-flow|OHOL|WFQ-pdb|FIFO|late|class",
+   "9": "4pc.JSQB-flow|OHOL|WFQ-pdb|FIFO|late|class",
+   "10": "1pc|-|WFQ-gbr|FIFO|late|none"
+  }
+ },
+ "measured_style_majority": {
+  "grid-r0.6-g55": "1pc|-|SP|FIFO|late|none",
+  "grid-r0.6-g75": "1pc|-|SP|FIFO|late|none",
+  "grid-r0.6-g85": "1pc|-|SP|FIFO|late|none",
+  "grid-r0.8-g55": "1pc|-|SP|FIFO|late|none",
+  "grid-r0.8-g75": "1pc|-|SP|FIFO|late|none",
+  "grid-r0.8-g85": "1pc|-|SP|FIFO|late|none",
+  "grid-r1.0-g55": "1pc|-|SP|FIFO|late|none",
+  "grid-r1.0-g75": "4pc.JSQP-pkt|RR|SP|FIFO|late|none",
+  "grid-r1.0-g85": "1pc|-|WFQ-gbr|FIFO|late|none",
+  "grid-r1.2-g55": "1pc|-|SP|FIFO|late|none",
+  "grid-r1.2-g75": "1pc|-|WFQ-gbr|FIFO|late|none",
+  "grid-r1.2-g85": "4pc.JSQB-flow|OHOL|WFQ-pdb|FIFO|late|class"
+ }
+}

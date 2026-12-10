@@ -1,0 +1,656 @@
+{
+ "agent": "pcf",
+ "seed": 1,
+ "gamma": 0.9,
+ "curve": [
+  {
+   "rollout": 10,
+   "steps": 240,
+   "excess": 43.61009369313678,
+   "per_dist": [
+    {
+     "dist": "gaming-heavy",
+     "excess": 28.795288818211418,
+     "penalty": 74.20342507895917,
+     "switches": 34,
+     "flushed": 21861
+    },
+    {
+     "dist": "video-heavy",
+     "excess": 34.651839426448866,
+     "penalty": 67.13992819843878,
+     "switches": 67,
+     "flushed": 60064
+    },
+    {
+     "dist": "balanced",
+     "excess": 67.38315283475008,
+     "penalty": 102.18016523095238,
+     "switches": 56,
+     "flushed": 46635
+    }
+   ],
+   "fit_s": 3.339310884475708,
+   "eval_s": 53.520066261291504,
+   "train_switches": 20.6,
+   "train_flushed": 14364.6
+  },
+  {
+   "rollout": 20,
+   "steps": 480,
+   "excess": 38.37389388977348,
+   "per_dist": [
+    {
+     "dist": "gaming-heavy",
+     "excess": 34.82080409583494,
+     "penalty": 80.2289403565827,
+     "switches": 73,
+     "flushed": 55687
+    },
+    {
+     "dist": "video-heavy",
+     "excess": 38.348933637687125,
+     "penalty": 70.83702240967705,
+     "switches": 76,
+     "flushed": 60779
+    },
+    {
+     "dist": "balanced",
+     "excess": 41.95194393579838,
+     "penalty": 76.74895633200067,
+     "switches": 54,
+     "flushed": 49695
+    }
+   ],
+   "fit_s": 2.6239840984344482,
+   "eval_s": 58.59812116622925,
+   "train_switches": 14.9,
+   "train_flushed": 9486.2
+  },
+  {
+   "rollout": 30,
+   "steps": 720,
+   "excess": 33.36052797912857,
+   "per_dist": [
+    {
+     "dist": "gaming-heavy",
+     "excess": 32.35593950742572,
+     "penalty": 77.76407576817346,
+     "switches": 62,
+     "flushed": 51679
+    },
+    {
+     "dist": "video-heavy",
+     "excess": 23.90264815751584,
+     "penalty": 56.390736929505756,
+     "switches": 60,
+     "flushed": 51155
+    },
+    {
+     "dist": "balanced",
+     "excess": 43.82299627244415,
+     "penalty": 78.62000866864646,
+     "switches": 65,
+     "flushed": 51150
+    }
+   ],
+   "fit_s": 2.6310102939605713,
+   "eval_s": 49.254749059677124,
+   "train_switches": 14.9,
+   "train_flushed": 10763.1
+  },
+  {
+   "rollout": 40,
+   "steps": 960,
+   "excess": 45.53942283801715,
+   "per_dist": [
+    {
+     "dist": "gaming-heavy",
+     "excess": 46.98662933096812,
+     "penalty": 92.39476559171588,
+     "switches": 85,
+     "flushed": 61002
+    },
+    {
+     "dist": "video-heavy",
+     "excess": 28.385795260225027,
+     "penalty": 60.87388403221494,
+     "switches": 73,
+     "flushed": 57491
+    },
+    {
+     "dist": "balanced",
+     "excess": 61.24584392285833,
+     "penalty": 96.04285631906063,
+     "switches": 89,
+     "flushed": 68901
+    }
+   ],
+   "fit_s": 3.2693262100219727,
+   "eval_s": 60.50324082374573,
+   "train_switches": 13.5,
+   "train_flushed": 9125.0
+  },
+  {
+   "rollout": 50,
+   "steps": 1200,
+   "excess": 41.76855917898897,
+   "per_dist": [
+    {
+     "dist": "gaming-heavy",
+     "excess": 32.21174751594465,
+     "penalty": 77.6198837766924,
+     "switches": 46,
+     "flushed": 22735
+    },
+    {
+     "dist": "video-heavy",
+     "excess": 39.2177808810035,
+     "penalty": 71.70586965299341,
+     "switches": 32,
+     "flushed": 26812
+    },
+    {
+     "dist": "balanced",
+     "excess": 53.876149140018775,
+     "penalty": 88.67316153622106,
+     "switches": 69,
+     "flushed": 43635
+    }
+   ],
+   "fit_s": 2.485222816467285,
+   "eval_s": 53.06830310821533,
+   "train_switches": 17.3,
+   "train_flushed": 12486.8
+  },
+  {
+   "rollout": 60,
+   "steps": 1440,
+   "excess": 41.11066494896201,
+   "per_dist": [
+    {
+     "dist": "gaming-heavy",
+     "excess": 27.40400916150515,
+     "penalty": 72.8121454222529,
+     "switches": 29,
+     "flushed": 18278
+    },
+    {
+     "dist": "video-heavy",
+     "excess": 46.14128428605924,
+     "penalty": 78.62937305804917,
+     "switches": 50,
+     "flushed": 38028
+    },
+    {
+     "dist": "balanced",
+     "excess": 49.78670139932164,
+     "penalty": 84.58371379552393,
+     "switches": 29,
+     "flushed": 15605
+    }
+   ],
+   "fit_s": 2.958529233932495,
+   "eval_s": 55.37282371520996,
+   "train_switches": 16.1,
+   "train_flushed": 13875.8
+  },
+  {
+   "rollout": 70,
+   "steps": 1680,
+   "excess": 24.029468483090753,
+   "per_dist": [
+    {
+     "dist": "gaming-heavy",
+     "excess": 26.47736725114697,
+     "penalty": 71.88550351189473,
+     "switches": 88,
+     "flushed": 55859
+    },
+    {
+     "dist": "video-heavy",
+     "excess": 23.03023740365884,
+     "penalty": 55.51832617564877,
+     "switches": 38,
+     "flushed": 28253
+    },
+    {
+     "dist": "balanced",
+     "excess": 22.580800794466448,
+     "penalty": 57.37781319066874,
+     "switches": 24,
+     "flushed": 9977
+    }
+   ],
+   "fit_s": 3.011634111404419,
+   "eval_s": 31.496559858322144,
+   "train_switches": 14.1,
+   "train_flushed": 8720.6
+  },
+  {
+   "rollout": 80,
+   "steps": 1920,
+   "excess": 27.137857123124906,
+   "per_dist": [
+    {
+     "dist": "gaming-heavy",
+     "excess": 28.281331612321136,
+     "penalty": 73.68946787306889,
+     "switches": 44,
+     "flushed": 24218
+    },
+    {
+     "dist": "video-heavy",
+     "excess": 25.848246174921606,
+     "penalty": 58.336334946911514,
+     "switches": 45,
+     "flushed": 25262
+    },
+    {
+     "dist": "balanced",
+     "excess": 27.28399358213199,
+     "penalty": 62.08100597833429,
+     "switches": 42,
+     "flushed": 25842
+    }
+   ],
+   "fit_s": 2.946697473526001,
+   "eval_s": 54.275240898132324,
+   "train_switches": 16.2,
+   "train_flushed": 11257.8
+  },
+  {
+   "rollout": 90,
+   "steps": 2160,
+   "excess": 35.410615554723414,
+   "per_dist": [
+    {
+     "dist": "gaming-heavy",
+     "excess": 34.96829249470886,
+     "penalty": 80.37642875545662,
+     "switches": 28,
+     "flushed": 16879
+    },
+    {
+     "dist": "video-heavy",
+     "excess": 36.25328100820399,
+     "penalty": 68.7413697801939,
+     "switches": 59,
+     "flushed": 46798
+    },
+    {
+     "dist": "balanced",
+     "excess": 35.01027316125739,
+     "penalty": 69.80728555745969,
+     "switches": 54,
+     "flushed": 36195
+    }
+   ],
+   "fit_s": 3.4089860916137695,
+   "eval_s": 40.76886343955994,
+   "train_switches": 14.5,
+   "train_flushed": 8975.3
+  },
+  {
+   "rollout": 100,
+   "steps": 2400,
+   "excess": 25.67662509175382,
+   "per_dist": [
+    {
+     "dist": "gaming-heavy",
+     "excess": 29.788083542845857,
+     "penalty": 75.19621980359359,
+     "switches": 38,
+     "flushed": 26249
+    },
+    {
+     "dist": "video-heavy",
+     "excess": 22.79047269815528,
+     "penalty": 55.2785614701452,
+     "switches": 30,
+     "flushed": 17753
+    },
+    {
+     "dist": "balanced",
+     "excess": 24.451319034260322,
+     "penalty": 59.248331430462606,
+     "switches": 34,
+     "flushed": 16619
+    }
+   ],
+   "fit_s": 2.706169366836548,
+   "eval_s": 29.131577491760254,
+   "train_switches": 12.1,
+   "train_flushed": 7528.8
+  },
+  {
+   "rollout": 110,
+   "steps": 2640,
+   "excess": 53.87471886320183,
+   "per_dist": [
+    {
+     "dist": "gaming-heavy",
+     "excess": 38.80538928646289,
+     "penalty": 84.21352554721064,
+     "switches": 17,
+     "flushed": 10213
+    },
+    {
+     "dist": "video-heavy",
+     "excess": 43.90832016589311,
+     "penalty": 76.39640893788304,
+     "switches": 42,
+     "flushed": 38615
+    },
+    {
+     "dist": "balanced",
+     "excess": 78.91044713724948,
+     "penalty": 113.70745953345177,
+     "switches": 57,
+     "flushed": 45263
+    }
+   ],
+   "fit_s": 3.560175657272339,
+   "eval_s": 47.51188635826111,
+   "train_switches": 11.8,
+   "train_flushed": 6592.8
+  },
+  {
+   "rollout": 120,
+   "steps": 2880,
+   "excess": 20.026347453387597,
+   "per_dist": [
+    {
+     "dist": "gaming-heavy",
+     "excess": 23.47803529088011,
+     "penalty": 68.88617155162787,
+     "switches": 46,
+     "flushed": 44960
+    },
+    {
+     "dist": "video-heavy",
+     "excess": 20.039305052436713,
+     "penalty": 52.52739382442663,
+     "switches": 18,
+     "flushed": 10131
+    },
+    {
+     "dist": "balanced",
+     "excess": 16.561702016845963,
+     "penalty": 51.358714413048254,
+     "switches": 21,
+     "flushed": 12651
+    }
+   ],
+   "fit_s": 3.3278868198394775,
+   "eval_s": 39.38225531578064,
+   "train_switches": 12.4,
+   "train_flushed": 7039.1
+  },
+  {
+   "rollout": 130,
+   "steps": 3120,
+   "excess": 20.228496025069166,
+   "per_dist": [
+    {
+     "dist": "gaming-heavy",
+     "excess": 21.776722668680396,
+     "penalty": 67.18485892942816,
+     "switches": 25,
+     "flushed": 11438
+    },
+    {
+     "dist": "video-heavy",
+     "excess": 19.528383979942813,
+     "penalty": 52.016472751932724,
+     "switches": 16,
+     "flushed": 8335
+    },
+    {
+     "dist": "balanced",
+     "excess": 19.380381426584297,
+     "penalty": 54.1773938227866,
+     "switches": 23,
+     "flushed": 10114
+    }
+   ],
+   "fit_s": 3.083346128463745,
+   "eval_s": 40.914530515670776,
+   "train_switches": 9.7,
+   "train_flushed": 8879.0
+  },
+  {
+   "rollout": 140,
+   "steps": 3360,
+   "excess": 21.416910749361097,
+   "per_dist": [
+    {
+     "dist": "gaming-heavy",
+     "excess": 23.651394778504574,
+     "penalty": 69.05953103925233,
+     "switches": 29,
+     "flushed": 29162
+    },
+    {
+     "dist": "video-heavy",
+     "excess": 21.962056353287927,
+     "penalty": 54.450145125277835,
+     "switches": 20,
+     "flushed": 10185
+    },
+    {
+     "dist": "balanced",
+     "excess": 18.6372811162908,
+     "penalty": 53.43429351249309,
+     "switches": 25,
+     "flushed": 17821
+    }
+   ],
+   "fit_s": 3.2393059730529785,
+   "eval_s": 42.347761392593384,
+   "train_switches": 9.8,
+   "train_flushed": 6573.7
+  },
+  {
+   "rollout": 150,
+   "steps": 3600,
+   "excess": 19.501771647217172,
+   "per_dist": [
+    {
+     "dist": "gaming-heavy",
+     "excess": 17.734575004404736,
+     "penalty": 63.142711265152485,
+     "switches": 15,
+     "flushed": 10182
+    },
+    {
+     "dist": "video-heavy",
+     "excess": 24.381376729332185,
+     "penalty": 56.8694655013221,
+     "switches": 38,
+     "flushed": 26594
+    },
+    {
+     "dist": "balanced",
+     "excess": 16.38936320791459,
+     "penalty": 51.18637560411688,
+     "switches": 19,
+     "flushed": 11880
+    }
+   ],
+   "fit_s": 3.6388158798217773,
+   "eval_s": 41.147897243499756,
+   "train_switches": 11.9,
+   "train_flushed": 6947.3
+  },
+  {
+   "rollout": 160,
+   "steps": 3840,
+   "excess": 20.295043196864253,
+   "per_dist": [
+    {
+     "dist": "gaming-heavy",
+     "excess": 25.473160497239988,
+     "penalty": 70.88129675798774,
+     "switches": 36,
+     "flushed": 25461
+    },
+    {
+     "dist": "video-heavy",
+     "excess": 18.370191128246674,
+     "penalty": 50.85827990023659,
+     "switches": 17,
+     "flushed": 8539
+    },
+    {
+     "dist": "balanced",
+     "excess": 17.0417779651061,
+     "penalty": 51.8387903613084,
+     "switches": 14,
+     "flushed": 5682
+    }
+   ],
+   "fit_s": 3.099569082260132,
+   "eval_s": 38.79388999938965,
+   "train_switches": 13.2,
+   "train_flushed": 9398.7
+  },
+  {
+   "rollout": 170,
+   "steps": 4080,
+   "excess": 17.626898119252555,
+   "per_dist": [
+    {
+     "dist": "gaming-heavy",
+     "excess": 15.839427290777003,
+     "penalty": 61.247563551524756,
+     "switches": 4,
+     "flushed": 2023
+    },
+    {
+     "dist": "video-heavy",
+     "excess": 19.495439628902954,
+     "penalty": 51.98352840089287,
+     "switches": 12,
+     "flushed": 11359
+    },
+    {
+     "dist": "balanced",
+     "excess": 17.545827438077705,
+     "penalty": 52.34283983428,
+     "switches": 11,
+     "flushed": 8526
+    }
+   ],
+   "fit_s": 3.4118921756744385,
+   "eval_s": 32.21739912033081,
+   "train_switches": 9.7,
+   "train_flushed": 7030.8
+  },
+  {
+   "rollout": 180,
+   "steps": 4320,
+   "excess": 19.03309545407092,
+   "per_dist": [
+    {
+     "dist": "gaming-heavy",
+     "excess": 17.085172907159425,
+     "penalty": 62.493309167907185,
+     "switches": 30,
+     "flushed": 15836
+    },
+    {
+     "dist": "video-heavy",
+     "excess": 22.20392813700467,
+     "penalty": 54.69201690899458,
+     "switches": 40,
+     "flushed": 20862
+    },
+    {
+     "dist": "balanced",
+     "excess": 17.81018531804866,
+     "penalty": 52.60719771425095,
+     "switches": 18,
+     "flushed": 8854
+    }
+   ],
+   "fit_s": 4.563651084899902,
+   "eval_s": 39.81490159034729,
+   "train_switches": 11.0,
+   "train_flushed": 5131.8
+  },
+  {
+   "rollout": 190,
+   "steps": 4560,
+   "excess": 21.21990791647372,
+   "per_dist": [
+    {
+     "dist": "gaming-heavy",
+     "excess": 20.929982367484005,
+     "penalty": 66.33811862823175,
+     "switches": 11,
+     "flushed": 5609
+    },
+    {
+     "dist": "video-heavy",
+     "excess": 25.42836752962829,
+     "penalty": 57.9164563016182,
+     "switches": 40,
+     "flushed": 19413
+    },
+    {
+     "dist": "balanced",
+     "excess": 17.301373852308863,
+     "penalty": 52.098386248511154,
+     "switches": 21,
+     "flushed": 8159
+    }
+   ],
+   "fit_s": 5.225957870483398,
+   "eval_s": 53.72420287132263,
+   "train_switches": 8.7,
+   "train_flushed": 6465.3
+  },
+  {
+   "rollout": 200,
+   "steps": 4800,
+   "excess": 19.383612072508885,
+   "per_dist": [
+    {
+     "dist": "gaming-heavy",
+     "excess": 18.18254427248699,
+     "penalty": 63.590680533234746,
+     "switches": 22,
+     "flushed": 11536
+    },
+    {
+     "dist": "video-heavy",
+     "excess": 24.581641560762357,
+     "penalty": 57.06973033275228,
+     "switches": 26,
+     "flushed": 12991
+    },
+    {
+     "dist": "balanced",
+     "excess": 15.386650384277317,
+     "penalty": 50.18366278047961,
+     "switches": 13,
+     "flushed": 4752
+    }
+   ],
+   "fit_s": 4.934420347213745,
+   "eval_s": 46.002771615982056,
+   "train_switches": 8.8,
+   "train_flushed": 4535.3
+  }
+ ],
+ "cap": 200,
+ "batch": 10,
+ "iters": 10,
+ "eps": 0.1,
+ "final_excess": 19.31587839057652,
+ "rollouts_to_converge": 200,
+ "hours_to_converge": 13.333333333333334,
+ "converged": true,
+ "total_s": 1618.927449464798
+}

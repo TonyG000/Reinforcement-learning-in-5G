@@ -1,0 +1,1 @@
+{"model": "m2x", "seed": 2, "updates": 100, "timesteps": 6400, "final_cid": "1pf|OHOL|SP|FIFO|tail|flow", "converged": true, "stable_updates": 51, "seconds": 1004.4496562480927}

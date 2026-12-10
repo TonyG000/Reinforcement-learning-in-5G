@@ -1,0 +1,18 @@
+start: 132 configurations x 10 seeds x ['g0.70', 'g0.90', 'g1.10', 'm2x', 'm4x', 'mix-gaming-heavy-1.1', 'mix-be-heavy-1.1', 'mix-voice-heavy-1.1']
+g0.70: 1/40 jobs, 8 s
+g0.70: 40/40 jobs, 119 s
+g0.90: 1/40 jobs, 5 s
+g0.90: 40/40 jobs, 118 s
+g1.10: 1/40 jobs, 5 s
+g1.10: 40/40 jobs, 114 s
+m2x: 1/40 jobs, 5 s
+m2x: 40/40 jobs, 102 s
+m4x: 1/40 jobs, 6 s
+m4x: 40/40 jobs, 101 s
+mix-gaming-heavy-1.1: 1/40 jobs, 9 s
+mix-gaming-heavy-1.1: 40/40 jobs, 108 s
+mix-be-heavy-1.1: 1/40 jobs, 6 s
+mix-be-heavy-1.1: 40/40 jobs, 96 s
+mix-voice-heavy-1.1: 1/40 jobs, 5 s
+mix-voice-heavy-1.1: 40/40 jobs, 64 s
+done

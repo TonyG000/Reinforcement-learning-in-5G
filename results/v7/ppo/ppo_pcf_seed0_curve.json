@@ -1,0 +1,92 @@
+{
+ "agent": "pcf",
+ "seed": 0,
+ "gamma": 0.9,
+ "n_envs": 6,
+ "curve": [
+  {
+   "steps": 12288,
+   "hours_of_traffic": 34.13333333333333,
+   "reward": 0.8030155956447311,
+   "penalty": 62.05008737190969,
+   "switches": 0.0,
+   "wall_s": 831.4664433002472
+  },
+  {
+   "steps": 24576,
+   "hours_of_traffic": 68.26666666666667,
+   "reward": 0.7933833163696363,
+   "penalty": 65.08425534356451,
+   "switches": 13.625,
+   "wall_s": 1790.5251536369324
+  },
+  {
+   "steps": 36864,
+   "hours_of_traffic": 102.4,
+   "reward": 0.7831749625252348,
+   "penalty": 68.29988680455102,
+   "switches": 5.5,
+   "wall_s": 8908.875806570053
+  },
+  {
+   "steps": 49152,
+   "hours_of_traffic": 136.53333333333333,
+   "reward": 0.7906908703451979,
+   "penalty": 65.93237584126263,
+   "switches": 4.625,
+   "wall_s": 9993.625926494598
+  },
+  {
+   "steps": 61440,
+   "hours_of_traffic": 170.66666666666666,
+   "reward": 0.7910063354130031,
+   "penalty": 65.83300434490398,
+   "switches": 4.375,
+   "wall_s": 11112.983425617218
+  },
+  {
+   "steps": 73728,
+   "hours_of_traffic": 204.8,
+   "reward": 0.800059818517008,
+   "penalty": 62.98115716714245,
+   "switches": 7.0,
+   "wall_s": 12219.456850290298
+  },
+  {
+   "steps": 86016,
+   "hours_of_traffic": 238.93333333333334,
+   "reward": 0.8030155956447311,
+   "penalty": 62.05008737190969,
+   "switches": 0.0,
+   "wall_s": 14322.336034059525,
+   "extended": true
+  },
+  {
+   "steps": 98304,
+   "hours_of_traffic": 273.06666666666666,
+   "reward": 0.8030155956447311,
+   "penalty": 62.05008737190969,
+   "switches": 0.0,
+   "wall_s": 18309.181681871414,
+   "extended": true
+  },
+  {
+   "steps": 110592,
+   "hours_of_traffic": 307.2,
+   "reward": 0.8030155956447311,
+   "penalty": 62.05008737190969,
+   "switches": 0.0,
+   "wall_s": 25097.513377428055,
+   "extended": true
+  },
+  {
+   "steps": 122880,
+   "hours_of_traffic": 341.3333333333333,
+   "reward": 0.8030155956447311,
+   "penalty": 62.05008737190969,
+   "switches": 0.0,
+   "wall_s": 34631.40914773941,
+   "extended": true
+  }
+ ]
+}

@@ -1,0 +1,269 @@
+{
+  "label": "A_1",
+  "policy": "static",
+  "policy_def": "PCF never acts: best-effort reduction 1.0 (provisioned MBR)",
+  "model": null,
+  "mix": {
+    "voice": 1,
+    "gaming": 2,
+    "nongbr": 2
+  },
+  "tx_per_ue_mbps": {
+    "voice": 0.12,
+    "gaming": 12.0,
+    "nongbr": 20.0
+  },
+  "capacity_mbps": 64.12,
+  "rho": 1.0,
+  "gbr_share": 0.31291328758577663,
+  "nominal_rho": 1.0,
+  "sweep": "A",
+  "value": 1.0,
+  "plan_section": "1.5",
+  "point": {
+    "sweep": "A",
+    "value": 1.0,
+    "mix": [
+      1,
+      2,
+      2
+    ],
+    "tx": {
+      "voice": 0.12,
+      "gaming": 12.0,
+      "nongbr": 20.0
+    },
+    "capacity_mbps": 64.12,
+    "rho": 1.0,
+    "gbr_share": 0.31291328758577663,
+    "label": "A_1",
+    "plan_section": "1.5",
+    "duty": {
+      "voice": 1.0,
+      "gaming": 1.0,
+      "nongbr": 1.0
+    },
+    "bursty_gaming_flows": 0,
+    "on_rate": {},
+    "note": "",
+    "aggregate_tx_mbps": 64.12,
+    "gbr_sum_mbps": 20.064,
+    "feasible": true,
+    "mbr_mbps": {
+      "voice": 0.128,
+      "gaming": 20.0,
+      "nongbr": 20.0
+    },
+    "heuristic_can_bind": true,
+    "baseline_mix": [
+      1,
+      2,
+      2
+    ],
+    "gbr_mbps": {
+      "voice": 0.064,
+      "gaming": 10.0,
+      "nongbr": 0.0
+    },
+    "tx_baseline_mbps": {
+      "voice": 0.12,
+      "gaming": 12.0,
+      "nongbr": 20.0
+    },
+    "pdb_ms": {
+      "voice": 100.0,
+      "gaming": 50.0
+    },
+    "fiveqi": {
+      "voice": 1,
+      "gaming": 3,
+      "nongbr": 9
+    },
+    "anchor_rho": 1.2,
+    "anchor_capacity_mbps": 53.433
+  },
+  "dur_s": 60,
+  "tail_s": 0,
+  "reps_good": 5,
+  "reps_attempted": 5,
+  "tc_verified": true,
+  "tunnels": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "qfi_map": {
+    "1": "default",
+    "2": "voice",
+    "3": "gaming",
+    "4": "nongbr"
+  },
+  "images": {
+    "mlflow": "fatemehshafieiardestani/my-fastapi-mlflow-app:latest",
+    "nwdaf-database": "mongo:latest",
+    "nwdaf-engine-bot-detection": "fatemehshafieiardestani/nwdaf-engine-bot-detection:latest",
+    "nwdaf-engine-congestion": "fatemehshafieiardestani/nwdaf-engine-congestion:latest",
+    "nwdaf-nbi-events": "fatemehshafieiardestani/oai-nwdaf-nbi-events:latest",
+    "nwdaf-sbi": "fatemehshafieiardestani/oai-nwdaf-sbi:upf_qos_1",
+    "oai-nwdaf-nbi-gateway": "kong:latest",
+    "open5gs-amf": "ghcr.io/niloysh/open5gs:v2.7.0",
+    "open5gs-ausf": "ghcr.io/niloysh/open5gs:v2.7.0",
+    "open5gs-bsf": "ghcr.io/niloysh/open5gs:v2.7.0",
+    "open5gs-nrf": "ghcr.io/niloysh/open5gs:v2.7.0",
+    "open5gs-nssf": "ghcr.io/niloysh/open5gs:v2.7.0",
+    "open5gs-pcf": "ghcr.io/alyelaswad/open5gs:pcf_policy_rl_v15",
+    "open5gs-scp": "ghcr.io/niloysh/open5gs:v2.7.0",
+    "open5gs-smf2": "ghcr.io/alyelaswad/open5gs:pcf_policy_rl_v14",
+    "open5gs-udm": "ghcr.io/niloysh/open5gs:v2.7.0",
+    "open5gs-udr": "ghcr.io/niloysh/open5gs:v2.7.0",
+    "open5gs-upf2": "ghcr.io/alyelaswad/open5gs:pcf_policy_rl_v14",
+    "postgresql": "postgres:13",
+    "rl-policy-server": "ghcr.io/alyelaswad/rl-policy-server:v2",
+    "ueransim-gnb": "ghcr.io/niloysh/ueransim:v3.2.6",
+    "ueransim-ue1": "ghcr.io/fatemeshafiee/ueransim:v3.2.6",
+    "upf-subscriber": "fatemehshafieiardestani/test_upf:qos_flow_3"
+  },
+  "git_rev": "7503f81",
+  "pdb_ms": {
+    "voice": 100.0,
+    "gaming": 50.0
+  },
+  "gbr_mbps": {
+    "voice": 0.064,
+    "gaming": 10.0
+  },
+  "be_mbr_mbps": 20.0,
+  "queue": {
+    "design": "rr3",
+    "weights": {
+      "voice": 1.0,
+      "gaming": 1.0,
+      "be": 1.0
+    },
+    "limits_total_pkts": {
+      "voice": 128,
+      "gaming": 128,
+      "be": 1500
+    },
+    "flows": {
+      "voice": 1,
+      "gaming": 2,
+      "be": 2
+    }
+  },
+  "tx_per_ue_list_mbps": {
+    "voice": [
+      0.12
+    ],
+    "gaming": [
+      12.0,
+      12.0
+    ],
+    "nongbr": [
+      20.0,
+      20.0
+    ]
+  },
+  "heuristic_can_bind": true,
+  "nwdaf_inputs": {
+    "cong_mean": {
+      "mean": NaN,
+      "std": NaN,
+      "ci95": NaN,
+      "n": 0
+    },
+    "conf_mean": {
+      "mean": NaN,
+      "std": NaN,
+      "ci95": NaN,
+      "n": 0
+    },
+    "frac_conf_gt40": {
+      "mean": NaN,
+      "std": NaN,
+      "ci95": NaN,
+      "n": 0
+    },
+    "per_rep": [
+      {
+        "cong": {
+          "mean": NaN,
+          "std": NaN,
+          "ci95": NaN,
+          "n": 0
+        },
+        "conf": {
+          "mean": NaN,
+          "std": NaN,
+          "ci95": NaN,
+          "n": 0
+        },
+        "frac_conf_gt40": NaN
+      },
+      {
+        "cong": {
+          "mean": NaN,
+          "std": NaN,
+          "ci95": NaN,
+          "n": 0
+        },
+        "conf": {
+          "mean": NaN,
+          "std": NaN,
+          "ci95": NaN,
+          "n": 0
+        },
+        "frac_conf_gt40": NaN
+      },
+      {
+        "cong": {
+          "mean": NaN,
+          "std": NaN,
+          "ci95": NaN,
+          "n": 0
+        },
+        "conf": {
+          "mean": NaN,
+          "std": NaN,
+          "ci95": NaN,
+          "n": 0
+        },
+        "frac_conf_gt40": NaN
+      },
+      {
+        "cong": {
+          "mean": NaN,
+          "std": NaN,
+          "ci95": NaN,
+          "n": 0
+        },
+        "conf": {
+          "mean": NaN,
+          "std": NaN,
+          "ci95": NaN,
+          "n": 0
+        },
+        "frac_conf_gt40": NaN
+      },
+      {
+        "cong": {
+          "mean": NaN,
+          "std": NaN,
+          "ci95": NaN,
+          "n": 0
+        },
+        "conf": {
+          "mean": NaN,
+          "std": NaN,
+          "ci95": NaN,
+          "n": 0
+        },
+        "frac_conf_gt40": NaN
+      }
+    ]
+  },
+  "margin": "delivered / min(transmission rate, target) (plan \u00a73.3); *_old = delivered / target",
+  "timestamp_utc": "2026-09-16T13:20:07Z"
+}

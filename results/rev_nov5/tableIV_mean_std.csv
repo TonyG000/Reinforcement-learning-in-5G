@@ -1,0 +1,11 @@
+algorithm,distribution,RL-UPF mean,RL-UPF std (n-1),RL-PCF mean,RL-PCF std (n-1)
+PPO,balanced,63.6,11.7,60.1,17.6
+PPO,gaming-heavy,53.4,2.0,65.4,5.2
+PPO,video-heavy,35.7,0.8,50.9,0.6
+PPO,voice-video,34.2,3.0,40.8,2.8
+PPO,mean of four,46.7,3.9,54.3,6.5
+DQN,balanced,63.2,22.3,61.9,8.0
+DQN,gaming-heavy,56.1,9.3,65.9,3.8
+DQN,video-heavy,40.0,5.0,55.9,2.8
+DQN,voice-video,35.5,5.0,44.7,1.2
+DQN,mean of four,48.7,9.2,57.1,2.3

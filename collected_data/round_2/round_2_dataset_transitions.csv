@@ -1,0 +1,7 @@
+action_timestamp_utc,action_rel_second,action_index,reduction_rate,new_mbr_dl_mbps,pre_nongbr_mbr_dl_mbps,pre_voice_rtt_avg_ms,post_voice_rtt_avg_ms,pre_voice_rtt_p99_ms,post_voice_rtt_p99_ms,pre_voice_jitter_ms,post_voice_jitter_ms,pre_voice_loss_pct,post_voice_loss_pct,pre_voice_mos,post_voice_mos,pre_gaming_rtt_avg_ms,post_gaming_rtt_avg_ms,pre_gaming_rtt_p99_ms,post_gaming_rtt_p99_ms,pre_gaming_jitter_ms,post_gaming_jitter_ms,pre_gaming_loss_pct,post_gaming_loss_pct,pre_nongbr_throughput_mbps,post_nongbr_throughput_mbps,pre_nongbr_jitter_ms,post_nongbr_jitter_ms,pre_nongbr_loss_pct,post_nongbr_loss_pct,pre_nongbr_active_ue_cnt,post_nongbr_active_ue_cnt,pre_nongbr_thr_std_mbps,post_nongbr_thr_std_mbps,pre_nongbr_thr_min_mbps,post_nongbr_thr_min_mbps,pre_congestion_level,post_congestion_level,pre_improvement_count,post_improvement_count,pre_reward,post_reward,delta_reward
+2026-05-13 17:46:16,20,2,0.9,13.5,15.0,,,,,,,100.0,100.0,,,,,,,,,100.0,100.0,,,,,,,,,,,,,6.8,11.8,0.8,0.0,,,
+2026-05-13 17:46:21,25,3,0.8,12.0,13.5,,,,,,,100.0,100.0,,,,,,,,,100.0,100.0,,,,,,,,,,,,,12.6,26.2,0.2,0.0,,,
+2026-05-13 17:46:26,30,4,0.7,10.5,12.0,,,,,,,100.0,100.0,,,,,,,,,100.0,100.0,,,,,,,,,,,,,11.8,26.8,0.0,0.0,,,
+2026-05-13 17:46:31,35,5,0.6,9.0,10.5,,,,,,,100.0,100.0,,,,,,,,,100.0,100.0,,,,,,,,,,,,,26.2,26.0,0.0,0.0,,,
+2026-05-13 17:46:36,40,6,0.5,7.5,9.0,,,,,,,100.0,100.0,,,,,,,,,100.0,100.0,,,,,,,,,,,,,26.8,10.8,0.0,0.8,,,
+2026-05-13 17:46:47,51,7,0.4,6.0,7.5,,,,,,,100.0,100.0,,,,,,,,,100.0,100.0,,,,,,,,,,,,,7.0,15.0,1.0,0.0,,,

@@ -1,0 +1,36 @@
+{
+ "rows": 63360,
+ "held_out_mixes": [
+  "train000",
+  "train006",
+  "train014",
+  "train015",
+  "train024",
+  "train031",
+  "train033",
+  "train056",
+  "train057",
+  "train060",
+  "train063",
+  "train070",
+  "train082",
+  "train089",
+  "train093",
+  "train094",
+  "train095",
+  "train097",
+  "train103",
+  "train115"
+ ],
+ "accuracy": 0.9409090909090909,
+ "miss_rate": 0.046644116076197256,
+ "false_block_rate": 0.07323487760469351,
+ "base_rate": 0.5760890245437622,
+ "allowed_per_held_out_mix": {
+  "min": 0,
+  "median": 116.0,
+  "max": 528
+ },
+ "mask_p": 0.5,
+ "min_allowed": 8
+}

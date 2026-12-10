@@ -1,0 +1,40 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: oai-nwdaf-nbi-ml
+  namespace: open5gs
+  labels:
+    app: oai-nwdaf-nbi-ml
+spec:
+  selector:
+    matchLabels:
+      app: oai-nwdaf-nbi-ml
+  template:
+    metadata:
+      labels:
+        app: oai-nwdaf-nbi-ml
+    spec:
+      initContainers:
+        - name: wait-for-mlflow
+          image: busybox:1.32.0
+          command:
+            - sh
+            - -c
+            - |
+              until nc -z mlflow-svc 5000; do
+                echo "waiting for mlflow tracking at mlflow-svc:5000";
+                sleep 5;
+              done;
+              until nc -z modelprov-svc 8000; do
+                echo "waiting for model provisioning API at modelprov-svc:8000";
+                sleep 5;
+              done;
+      containers:
+        - name: oai-nwdaf-nbi-ml
+          image: fatemehshafieiardestani/oai-nwdaf-nbi-ml:latest
+          imagePullPolicy: Always
+          ports:
+            - containerPort: 8080
+          env:
+            - name: SERVER_ADDR
+              value: 0.0.0.0:8080 

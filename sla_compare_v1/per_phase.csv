@@ -1,0 +1,8 @@
+phase,flow,pct_seconds_violated.agent,pct_seconds_violated.heuristic,pct_seconds_violated.static,pct_sla_met.agent,pct_sla_met.heuristic,pct_sla_met.static,sat_mean.agent,sat_mean.heuristic,sat_mean.static,violation_severity_mean.agent,violation_severity_mean.heuristic,violation_severity_mean.static,sat_mean.delta_vs_heuristic,sat_mean.delta_vs_static,pct_sla_met.delta_vs_heuristic,pct_sla_met.delta_vs_static,pct_seconds_violated.delta_vs_heuristic,pct_seconds_violated.delta_vs_static,violation_severity_mean.delta_vs_heuristic,violation_severity_mean.delta_vs_static
+balanced,gaming,100.0,100.0,100.0,0.0,0.0,0.0,-998001.0,-998001.0,-998001.0,998001.0,998001.0,998001.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+balanced,nongbr,100.0,100.0,100.0,50.0,50.0,50.0,-810.9896889522701,-813.1424486321315,-821.7246958785526,810.9896889522701,813.1424486321315,821.7246958785526,2.152759679861447,10.735006926282495,0.0,0.0,0.0,0.0,-2.152759679861447,-10.735006926282495
+balanced,overall,100.0,100.0,100.0,,,,-423224.4638438122,-423224.55610494135,-423224.92391553766,423224.4638438122,423224.55610494135,423224.92391553766,0.09226112917531282,0.4600717254797928,,,0.0,0.0,-0.09226112917531282,-0.4600717254797928
+balanced,voice,100.0,100.0,100.0,0.0,0.0,0.0,-9801.0,-9801.0,-9801.0,9801.0,9801.0,9801.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pre_experiment,gaming,100.0,100.0,100.0,0.0,0.0,0.0,-998001.0,-998001.0,-998001.0,998001.0,998001.0,998001.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pre_experiment,overall,100.0,100.0,100.0,,,,-442138.4999999999,-442138.4999999999,-442138.4999999999,442138.4999999999,442138.4999999999,442138.4999999999,0.0,0.0,,,0.0,0.0,0.0,0.0
+pre_experiment,voice,100.0,100.0,100.0,0.0,0.0,0.0,-9801.0,-9801.0,-9801.0,9801.0,9801.0,9801.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0

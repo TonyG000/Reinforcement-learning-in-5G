@@ -1,0 +1,33 @@
+set,controller,n_over_50ms,n,config_hash
+seen,fixed winner (ADM-0|Q1/scaled|O-SP),16,39,db41b007413c
+seen,no-starvation fixed (ADM-0|Q1/scaled|O-SPF),34,39,db41b007413c
+seen,"simple rule (tuned: th=0.4, floor=0.05)",28,39,db41b007413c
+seen,"simple rule (spec default: th=0.2, floor=0.1)",34,39,db41b007413c
+seen,RL agent ppo_chooser_s0,15,39,db41b007413c
+seen,RL agent ppo_chooser_s1,15,39,db41b007413c
+seen,RL agent ppo_chooser_s2,16,39,db41b007413c
+seen,RL agent ppo_chooser_s3,2,39,db41b007413c
+seen,RL agent ppo_chooser_s4,17,39,db41b007413c
+seen,fixed ADM-0|Q2/full|O-SP,15,39,db41b007413c
+seen,fixed ADM-0|Q2/full|O-SPF,27,39,db41b007413c
+seen,toggle rule on Q2/full (th=0.4),26,39,db41b007413c
+seen,toggle rule on fixed winner (th=0.4),33,39,db41b007413c
+seen,"RL, model-selected (ppo_chooser_s2)",16,39,db41b007413c
+seen,oracle (best fixed menu design per scenario),0,39,db41b007413c
+seen,best fixed: ADM-0|Q2/split|O-SP,0,39,db41b007413c
+unseen,fixed winner (ADM-0|Q1/scaled|O-SP),16,39,db41b007413c
+unseen,no-starvation fixed (ADM-0|Q1/scaled|O-SPF),32,39,db41b007413c
+unseen,"simple rule (tuned: th=0.4, floor=0.05)",28,39,db41b007413c
+unseen,"simple rule (spec default: th=0.2, floor=0.1)",32,39,db41b007413c
+unseen,RL agent ppo_chooser_s0,15,39,db41b007413c
+unseen,RL agent ppo_chooser_s1,15,39,db41b007413c
+unseen,RL agent ppo_chooser_s2,18,39,db41b007413c
+unseen,RL agent ppo_chooser_s3,3,39,db41b007413c
+unseen,RL agent ppo_chooser_s4,18,39,db41b007413c
+unseen,fixed ADM-0|Q2/full|O-SP,15,39,db41b007413c
+unseen,fixed ADM-0|Q2/full|O-SPF,26,39,db41b007413c
+unseen,toggle rule on Q2/full (th=0.4),25,39,db41b007413c
+unseen,toggle rule on fixed winner (th=0.4),31,39,db41b007413c
+unseen,"RL, model-selected (ppo_chooser_s2)",18,39,db41b007413c
+unseen,oracle (best fixed menu design per scenario),1,39,db41b007413c
+unseen,best fixed: ADM-0|Q2/split|O-SP,0,39,db41b007413c

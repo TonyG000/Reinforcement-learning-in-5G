@@ -1,0 +1,3 @@
+resources:
+- rl-policy-server-deployment.yaml
+- rl-policy-server-service.yaml

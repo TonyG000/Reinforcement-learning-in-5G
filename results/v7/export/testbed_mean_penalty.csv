@@ -1,0 +1,5 @@
+distribution,fixed,rule,DQN RL-PCF,DQN RL-UPF
+balanced,74.37,61.83,51.17,38.18
+gaming-heavy,54.89,56.10,63.07,46.16
+video-heavy,35.40,35.32,59.53,41.64
+voice-video,36.77,37.14,37.98,30.69

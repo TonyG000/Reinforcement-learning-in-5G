@@ -1,0 +1,18 @@
+dqn_pcf_seed0 417792 46.2
+dqn_pcf_seed1 410592 47.9
+dqn_pcf_seed2 410592 48.2
+dqn_upf_seed0 541000 58.3
+dqn_upf_seed1 466944 62.1
+dqn_upf_seed2 466944 48.9
+ppo_pcf_seed0 122880 62.1
+ppo_pcf_seed1 122880 62.1
+ppo_pcf_seed2 110592 61.9
+ppo_upf_seed0_a 73728 47.5
+ppo_upf_seed0 186368 47.0
+ppo_upf_seed1_a 73728 45.2
+ppo_upf_seed1 499712 34.1
+ppo_upf_seed2 573952 33.9
+ppowarm_upf_seed0 73728 35.8
+ppowarm_upf_seed1 8192 35.8
+ppowarm_upf_seed2 4096 35.8
+Thu Nov  5 05:38:13 PM EET 2026

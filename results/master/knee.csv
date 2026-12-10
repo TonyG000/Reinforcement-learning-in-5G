@@ -1,0 +1,8 @@
+cell,vg,oracle,oracle_outer,oracle_drop,oracle_tb,oracle_gaming,best single safe setup (grid),tuned rule R1 (theta 0.91),run 1 rule R0,"PCF-reach (drop-late default, best of 8)","PCF-reach (drop-when-full default, best of 8)",strict priority (vendor default),best strict-priority setup,best WFQ setup
+knee-vg0.70,0.7,1pc|-|SP|FIFO|late|none,SP,late,none,0.0,0.00101,0.0,0.45111,0.0,0.0,0.0,0.0,0.00101
+knee-vg0.76,0.76,1pc|-|SP|FIFO|late|none,SP,late,none,0.0,0.22641,0.0,0.1429,0.0,0.0,0.0,0.0,0.22641
+knee-vg0.82,0.82,1pc|-|SP|FIFO|late|none,SP,late,none,0.14069,1.09343,0.0,0.57752,0.0,2.8036099999999995,4.09552,0.0,1.09343
+knee-vg0.88,0.88,1pf|LQF|SP|FIFO|late|none,SP,late,none,0.71519,2.36589,0.05675000000000008,0.09980999999999995,0.05675000000000008,12.93869,15.259819999999998,0.0,1.00968
+knee-vg0.92,0.92,1pc|-|WFQ-gbr|FIFO|late|none,WFQ-gbr,late,none,4.22002,1.9801699999999993,0.0,3.60764,0.0,31.33652,34.65382,0.34132999999999925,0.0
+knee-vg0.96,0.9600000000000001,1pf|OHOL|WFQ-gbr|FIFO|late|none,WFQ-gbr,late,none,6.77843,2.4780499999999996,0.00032000000000032003,0.3213600000000003,0.00032000000000032003,45.04368000000001,50.79671000000001,0.32300999999999913,0.0
+knee-vg1.00,1.0,4pc.JSQB-flow|RR|WFQ-gbr|FIFO|late|class,WFQ-gbr,late,class,7.25926,2.9923100000000034,0.052910000000002455,0.07337000000000238,0.052910000000002455,66.51069,72.09834000000001,11.974720000000001,0.0

@@ -1,0 +1,65 @@
+{
+ "agent": "upf",
+ "seed": 0,
+ "gamma": 0.9,
+ "warm_start": "bandit_rl (partial feedback)",
+ "bc_episodes": 40,
+ "curve": [
+  {
+   "steps": 0,
+   "hours_of_traffic": 0.0,
+   "reward": 0.8862411569539281,
+   "penalty": 35.83403555951264,
+   "switches": 0.0,
+   "wall_s": 575.8285281658173
+  },
+  {
+   "steps": 12288,
+   "hours_of_traffic": 34.13333333333333,
+   "reward": 0.8862411569539281,
+   "penalty": 35.83403555951264,
+   "switches": 0.0,
+   "wall_s": 1641.6213464736938
+  },
+  {
+   "steps": 24576,
+   "hours_of_traffic": 68.26666666666667,
+   "reward": 0.8862411569539281,
+   "penalty": 35.83403555951264,
+   "switches": 0.0,
+   "wall_s": 8923.304201841354
+  },
+  {
+   "steps": 36864,
+   "hours_of_traffic": 102.4,
+   "reward": 0.8862411569539281,
+   "penalty": 35.83403555951264,
+   "switches": 0.0,
+   "wall_s": 10122.99532008171
+  },
+  {
+   "steps": 49152,
+   "hours_of_traffic": 136.53333333333333,
+   "reward": 0.8862411569539281,
+   "penalty": 35.83403555951264,
+   "switches": 0.0,
+   "wall_s": 11363.180761814117
+  },
+  {
+   "steps": 61440,
+   "hours_of_traffic": 170.66666666666666,
+   "reward": 0.8862411569539281,
+   "penalty": 35.83403555951264,
+   "switches": 0.0,
+   "wall_s": 12592.355546474457
+  },
+  {
+   "steps": 73728,
+   "hours_of_traffic": 204.8,
+   "reward": 0.8862411569539281,
+   "penalty": 35.83403555951264,
+   "switches": 0.0,
+   "wall_s": 13748.635570287704
+  }
+ ]
+}

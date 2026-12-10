@@ -1,0 +1,75 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: open5gs-pcf
+  labels:
+    app: open5gs
+    nf: pcf
+spec:
+  selector:
+    matchLabels:
+      app: open5gs
+      nf: pcf
+  replicas: 1
+  template:
+    metadata:
+      labels:
+        app: open5gs
+        nf: pcf
+    spec:
+      initContainers:
+      - name: wait-smf1
+        image: busybox:1.32.0
+        env:
+        # - name: DEPENDENCIES
+        #   value: smf1-nsmf:80
+        # command: ["sh", "-c", "until nc -z $DEPENDENCIES; do echo waiting for the SMF; sleep 2; done;"]
+      - name: wait-smf2
+        image: busybox:1.32.0
+        env:
+        - name: DEPENDENCIES
+          value: smf2-nsmf:80
+        command: ["sh", "-c", "until nc -z $DEPENDENCIES; do echo waiting for the SMF; sleep 2; done;"]
+      imagePullSecrets:
+        - name: ghcr-secret
+      containers:
+      - image: ghcr.io/alyelaswad/open5gs:pcf_policy_rl_v15
+        imagePullPolicy: IfNotPresent
+        name: pcf
+        ports:
+        - name: sbi
+          containerPort: 80
+        - name: metricss
+          containerPort: 9090
+        # Raise the 1024 soft nofile limit to the hard max: the PCF leaks ~1
+        # inbound fd per NWDAF congestion notification; at 1024 it exhausted in
+        # ~50min under load and refused the AMF's AM-policy SBI connection
+        # (looked like an "SBI mesh break"). 524288 makes that a non-issue.
+        command: ["sh", "-c", "ulimit -n 524288 2>/dev/null || true; exec ./open5gs-pcfd -c /open5gs/config/pcfcfg.yaml"]
+        env:
+          - name: GIN_MODE
+            value: release
+          - name: RL_POLICY_URL
+            value: http://rl-policy-server.open5gs.svc.cluster.local:8090/policy
+          - name: RL_MODE
+            value: live
+          - name: RL_TIMEOUT_MS
+            value: "2000"
+        volumeMounts:
+        - mountPath: /open5gs/config/
+          name: pcf-volume
+        resources:
+          requests:
+            memory: "256Mi"
+            cpu: "200m"
+          limits:
+            memory: "512Mi"
+            cpu: "500m"
+      dnsPolicy: ClusterFirst
+      restartPolicy: Always
+      volumes:
+      - name: pcf-volume
+        projected:
+          sources:
+          - configMap:
+              name: pcf-configmap

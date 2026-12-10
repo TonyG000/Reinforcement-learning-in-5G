@@ -1,0 +1,160 @@
+mix-voice-heavy-1.1_s0: update 10, 640 runs, greedy 4pc.JSQB-flow|OHOL|WFQ-prio|EDFSEND|CODEL|class, entropy 7.80, stable 2, 155 s
+mix-voice-heavy-1.1_s0: update 20, 1280 runs, greedy 4pc.JSQP-flow|OHOL|SP|FIFO|CODEL|flow, entropy 6.67, stable 2, 274 s
+mix-voice-heavy-1.1_s0: update 30, 1920 runs, greedy 4pc.RR-flow|OHOL|SP|FIFO|CODEL|none, entropy 5.88, stable 1, 389 s
+mix-voice-heavy-1.1_s0: update 40, 2560 runs, greedy 4pc.RR-flow|OHOL|SP|FIFO|CODEL|none, entropy 5.95, stable 11, 501 s
+mix-voice-heavy-1.1_s0: update 50, 3200 runs, greedy 4pc.RR-flow|OHOL|SP|FIFO|RED|flow, entropy 4.97, stable 2, 627 s
+mix-voice-heavy-1.1_s0: update 60, 3840 runs, greedy 4pc.RR-flow|OHOL|SP|FIFO|tail|flow, entropy 4.13, stable 6, 765 s
+mix-voice-heavy-1.1_s0: update 70, 4480 runs, greedy 4pc.RR-flow|OHOL|SP|FIFO|tail|flow, entropy 3.90, stable 16, 905 s
+mix-voice-heavy-1.1_s0: update 80, 5120 runs, greedy 4pc.RR-flow|OHOL|SP|FIFO|tail|flow, entropy 2.79, stable 5, 1022 s
+mix-voice-heavy-1.1_s0: update 90, 5760 runs, greedy 4pc.RR-flow|OHOL|SP|FIFO|tail|flow, entropy 3.33, stable 0, 1139 s
+mix-voice-heavy-1.1_s0: update 100, 6400 runs, greedy 4pc.RR-flow|OHOL|SP|FIFO|tail|flow, entropy 3.49, stable 10, 1258 s
+mix-voice-heavy-1.1_s0: finished after 100 updates, final 4pc.RR-flow|OHOL|SP|FIFO|tail|flow, converged=False
+mix-voice-heavy-1.1_s1: update 10, 640 runs, greedy 1pc|-|SP|EDFSEND|CODEL|class, entropy 7.80, stable 2, 146 s
+mix-voice-heavy-1.1_s1: update 20, 1280 runs, greedy 1pc|-|SP|EDFSEND|CODEL|class, entropy 6.58, stable 1, 293 s
+mix-voice-heavy-1.1_s1: update 30, 1920 runs, greedy 1pc|-|SP|FIFO|CODEL|class, entropy 6.38, stable 1, 428 s
+mix-voice-heavy-1.1_s1: update 40, 2560 runs, greedy 4pc.JSQP-pkt|OHOL|SP|FIFO|CODEL|class, entropy 5.87, stable 1, 521 s
+mix-voice-heavy-1.1_s1: update 50, 3200 runs, greedy 4pc.JSQP-pkt|OHOL|SP|FIFO|CODEL|none, entropy 5.42, stable 0, 640 s
+mix-voice-heavy-1.1_s1: update 60, 3840 runs, greedy 1pf|OHOL|SP|FIFO|CODEL|none, entropy 4.79, stable 0, 761 s
+mix-voice-heavy-1.1_s1: update 70, 4480 runs, greedy 4pc.JSQP-pkt|LQF|SP|FIFO|CODEL|none, entropy 4.74, stable 1, 901 s
+mix-voice-heavy-1.1_s1: update 80, 5120 runs, greedy 4pc.JSQP-pkt|RR|SP|FIFO|CODEL|none, entropy 3.71, stable 1, 1045 s
+mix-voice-heavy-1.1_s1: update 90, 5760 runs, greedy 1pf|RR|SP|FIFO|CODEL|none, entropy 3.85, stable 0, 1172 s
+mix-voice-heavy-1.1_s1: update 100, 6400 runs, greedy 4pc.JSQP-pkt|OHOL|SP|FIFO|CODEL|none, entropy 3.61, stable 0, 1287 s
+mix-voice-heavy-1.1_s1: finished after 100 updates, final 4pc.JSQP-pkt|OHOL|SP|FIFO|CODEL|none, converged=False
+mix-voice-heavy-1.1_s2: update 10, 640 runs, greedy 4pc.JSQB-flow|RR|SP|FIFO|CODEL|flow, entropy 7.51, stable 3, 132 s
+mix-voice-heavy-1.1_s2: update 20, 1280 runs, greedy 4pc.JSQP-flow|RR|SP|FIFO|CODEL|class, entropy 6.08, stable 0, 259 s
+mix-voice-heavy-1.1_s2: update 30, 1920 runs, greedy 4pc.JSQP-flow|RR|SP|EDFSEND|CODEL|flow, entropy 5.96, stable 0, 407 s
+mix-voice-heavy-1.1_s2: update 40, 2560 runs, greedy 1pf|RR|SP|EDFSEND|CODEL|flow, entropy 6.27, stable 0, 552 s
+mix-voice-heavy-1.1_s2: update 50, 3200 runs, greedy 4pc.JSQP-pkt|RR|SP|EDFSEND|RED|flow, entropy 5.72, stable 0, 670 s
+mix-voice-heavy-1.1_s2: update 60, 3840 runs, greedy 4pc.RR-pkt|LQF|SP|EDFSEND|RED|flow, entropy 5.17, stable 1, 785 s
+mix-voice-heavy-1.1_s2: update 70, 4480 runs, greedy 4pc.RR-pkt|OHOL|SP|EDFSEND|tail|flow, entropy 4.23, stable 2, 903 s
+mix-voice-heavy-1.1_s2: update 80, 5120 runs, greedy 4pc.RR-pkt|OHOL|SP|EDFSEND|tail|flow, entropy 3.64, stable 12, 1033 s
+mix-voice-heavy-1.1_s2: update 90, 5760 runs, greedy 4pc.RR-pkt|OHOL|SP|EDFSEND|tail|none, entropy 3.79, stable 0, 1173 s
+mix-voice-heavy-1.1_s2: update 100, 6400 runs, greedy 4pc.RR-pkt|RR|SP|EDFSEND|tail|none, entropy 3.18, stable 6, 1303 s
+mix-voice-heavy-1.1_s2: finished after 100 updates, final 4pc.RR-pkt|RR|SP|EDFSEND|tail|none, converged=False
+mix-voice-heavy-1.1_s3: update 10, 640 runs, greedy 4pc.JSQP-flow|RR|WFQ-pdb|EDFSEND|CODEL|flow, entropy 7.51, stable 2, 133 s
+mix-voice-heavy-1.1_s3: update 20, 1280 runs, greedy 4pc.JSQP-flow|LQF|SP|EDFSEND|CODEL|none, entropy 6.66, stable 0, 254 s
+mix-voice-heavy-1.1_s3: update 30, 1920 runs, greedy 4pc.RR-flow|LQF|SP|EDFSEND|CODEL|none, entropy 6.43, stable 0, 371 s
+mix-voice-heavy-1.1_s3: update 40, 2560 runs, greedy 4pc.RR-flow|OHOL|SP|EDFSEND|CODEL|none, entropy 5.82, stable 4, 474 s
+mix-voice-heavy-1.1_s3: update 50, 3200 runs, greedy 4pc.RR-flow|LQF|SP|EDFSEND|CODEL|none, entropy 5.24, stable 3, 615 s
+mix-voice-heavy-1.1_s3: update 60, 3840 runs, greedy 4pc.RR-pkt|RR|SP|EDFSEND|CODEL|none, entropy 5.29, stable 0, 747 s
+mix-voice-heavy-1.1_s3: update 70, 4480 runs, greedy 4pc.JSQB-flow|LQF|SP|EDFSEND|CODEL|none, entropy 4.52, stable 2, 862 s
+mix-voice-heavy-1.1_s3: update 80, 5120 runs, greedy 4pc.JSQB-flow|LQF|SP|EDFSEND|late|none, entropy 5.11, stable 2, 975 s
+mix-voice-heavy-1.1_s3: update 90, 5760 runs, greedy 4pc.RR-pkt|LQF|SP|EDFSEND|late|none, entropy 4.96, stable 1, 1095 s
+mix-voice-heavy-1.1_s3: update 100, 6400 runs, greedy 4pc.RR-pkt|LQF|SP|EDFSEND|late|none, entropy 4.65, stable 2, 1228 s
+mix-voice-heavy-1.1_s3: finished after 100 updates, final 4pc.RR-pkt|LQF|SP|EDFSEND|late|none, converged=False
+mix-voice-heavy-1.1_s4: update 10, 640 runs, greedy 4pc.JSQP-flow|OHOL|SP|EDFSEND|CODEL|class, entropy 7.79, stable 2, 150 s
+mix-voice-heavy-1.1_s4: update 20, 1280 runs, greedy 4pc.JSQB-pkt|RR|SP|EDFSEND|CODEL|flow, entropy 6.36, stable 2, 281 s
+mix-voice-heavy-1.1_s4: update 30, 1920 runs, greedy 4pc.JSQP-flow|OHOL|SP|EDFSEND|CODEL|flow, entropy 5.77, stable 2, 400 s
+mix-voice-heavy-1.1_s4: update 40, 2560 runs, greedy 4pc.RR-flow|OHOL|SP|EDFSEND|CODEL|flow, entropy 4.77, stable 0, 517 s
+mix-voice-heavy-1.1_s4: update 50, 3200 runs, greedy 1pf|OHOL|SP|EDFSEND|CODEL|flow, entropy 4.55, stable 1, 634 s
+mix-voice-heavy-1.1_s4: update 60, 3840 runs, greedy 1pf|OHOL|SP|FIFO|CODEL|flow, entropy 3.97, stable 2, 775 s
+mix-voice-heavy-1.1_s4: update 70, 4480 runs, greedy 1pf|RR|SP|EDFSEND|CODEL|none, entropy 4.30, stable 4, 918 s
+mix-voice-heavy-1.1_s4: update 80, 5120 runs, greedy 1pf|RR|SP|EDFSEND|tail|none, entropy 3.73, stable 1, 1043 s
+mix-voice-heavy-1.1_s4: update 90, 5760 runs, greedy 4pc.RR-flow|RR|SP|EDFSEND|tail|none, entropy 3.56, stable 1, 1151 s
+mix-voice-heavy-1.1_s4: update 100, 6400 runs, greedy 4pc.RR-flow|RR|SP|EDFSEND|tail|flow, entropy 3.88, stable 4, 1267 s
+mix-voice-heavy-1.1_s4: finished after 100 updates, final 4pc.RR-flow|RR|SP|EDFSEND|tail|flow, converged=False
+mix-be-heavy-1.1_s0: update 10, 640 runs, greedy 4pc.JSQP-flow|OHOL|WFQ-gbr|FIFO|CODEL|class, entropy 7.85, stable 1, 186 s
+mix-be-heavy-1.1_s0: update 20, 1280 runs, greedy 4pc.JSQP-flow|OHOL|SP|EDFSEND|CODEL|class, entropy 6.90, stable 5, 358 s
+mix-be-heavy-1.1_s0: update 30, 1920 runs, greedy 1pc|-|WFQ-pdb|EDFSEND|tail|class, entropy 5.95, stable 2, 512 s
+mix-be-heavy-1.1_s0: update 40, 2560 runs, greedy 4pc.RR-pkt|LQF|WFQ-pdb|FIFO|tail|class, entropy 5.25, stable 0, 650 s
+mix-be-heavy-1.1_s0: update 50, 3200 runs, greedy 4pc.RR-pkt|LQF|WFQ-gbr|FIFO|tail|class, entropy 5.07, stable 3, 767 s
+mix-be-heavy-1.1_s0: update 60, 3840 runs, greedy 1pc|-|WFQ-gbr|FIFO|tail|none, entropy 4.89, stable 1, 917 s
+mix-be-heavy-1.1_s0: update 70, 4480 runs, greedy 4pc.RR-pkt|OHOL|WFQ-prio|FIFO|tail|class, entropy 4.44, stable 0, 1084 s
+mix-be-heavy-1.1_s0: update 80, 5120 runs, greedy 1pc|-|WFQ-prio|EDFSEND|tail|flow, entropy 4.17, stable 4, 1245 s
+mix-be-heavy-1.1_s0: update 90, 5760 runs, greedy 1pc|-|WFQ-prio|EDFSEND|tail|flow, entropy 4.23, stable 0, 1380 s
+mix-be-heavy-1.1_s0: update 100, 6400 runs, greedy 1pc|-|WFQ-prio|EDFSEND|tail|flow, entropy 4.51, stable 10, 1513 s
+mix-be-heavy-1.1_s0: finished after 100 updates, final 1pc|-|WFQ-prio|EDFSEND|tail|flow, converged=False
+mix-be-heavy-1.1_s1: update 10, 640 runs, greedy 1pf|LQF|WFQ-prio|EDFSEND|CODEL|none, entropy 7.95, stable 0, 191 s
+mix-be-heavy-1.1_s1: update 20, 1280 runs, greedy 4pc.JSQB-pkt|LQF|WFQ-prio|FIFO|tail|none, entropy 6.52, stable 0, 363 s
+mix-be-heavy-1.1_s1: update 30, 1920 runs, greedy 4pc.JSQP-pkt|LQF|WFQ-gbr|EDFSEND|tail|class, entropy 5.37, stable 0, 517 s
+mix-be-heavy-1.1_s1: update 40, 2560 runs, greedy 4pc.JSQP-pkt|LQF|SP|EDFSEND|tail|class, entropy 3.42, stable 8, 657 s
+mix-be-heavy-1.1_s1: update 50, 3200 runs, greedy 4pc.JSQB-pkt|LQF|SP|EDFSEND|tail|class, entropy 2.91, stable 8, 792 s
+mix-be-heavy-1.1_s1: update 60, 3840 runs, greedy 4pc.JSQB-pkt|LQF|SP|EDFSEND|tail|class, entropy 2.69, stable 18, 952 s
+mix-be-heavy-1.1_s1: update 70, 4480 runs, greedy 4pc.JSQB-pkt|LQF|SP|EDFSEND|tail|class, entropy 2.65, stable 0, 1126 s
+mix-be-heavy-1.1_s1: update 80, 5120 runs, greedy 4pc.JSQB-pkt|LQF|SP|FIFO|tail|class, entropy 2.78, stable 1, 1286 s
+mix-be-heavy-1.1_s1: update 90, 5760 runs, greedy 4pc.JSQB-pkt|LQF|SP|EDFSEND|tail|class, entropy 1.80, stable 1, 1434 s
+mix-be-heavy-1.1_s1: update 100, 6400 runs, greedy 4pc.JSQB-pkt|LQF|SP|EDFVC|tail|class, entropy 1.50, stable 7, 1586 s
+mix-be-heavy-1.1_s1: finished after 100 updates, final 4pc.JSQB-pkt|LQF|SP|EDFVC|tail|class, converged=False
+mix-be-heavy-1.1_s2: update 10, 640 runs, greedy 1pf|RR|WFQ-prio|FIFO|CODEL|flow, entropy 7.68, stable 1, 185 s
+mix-be-heavy-1.1_s2: update 20, 1280 runs, greedy 1pf|RR|WFQ-prio|EDFSEND|RED|flow, entropy 7.14, stable 2, 348 s
+mix-be-heavy-1.1_s2: update 30, 1920 runs, greedy 4pc.RR-pkt|LQF|SP|EDFSEND|tail|flow, entropy 6.00, stable 0, 492 s
+mix-be-heavy-1.1_s2: update 40, 2560 runs, greedy 4pc.RR-pkt|LQF|WFQ-prio|EDFSEND|tail|flow, entropy 4.11, stable 4, 632 s
+mix-be-heavy-1.1_s2: update 50, 3200 runs, greedy 4pc.JSQB-flow|LQF|WFQ-prio|EDFSEND|tail|flow, entropy 4.03, stable 1, 783 s
+mix-be-heavy-1.1_s2: update 60, 3840 runs, greedy 4pc.JSQB-flow|LQF|SP|EDFSEND|tail|flow, entropy 4.54, stable 1, 954 s
+mix-be-heavy-1.1_s2: update 70, 4480 runs, greedy 4pc.JSQB-flow|LQF|SP|EDFVC|tail|flow, entropy 4.12, stable 3, 1107 s
+mix-be-heavy-1.1_s2: update 80, 5120 runs, greedy 4pc.JSQB-flow|LQF|SP|EDFVC|tail|flow, entropy 3.54, stable 13, 1251 s
+mix-be-heavy-1.1_s2: update 90, 5760 runs, greedy 4pc.RR-pkt|LQF|SP|EDFVC|tail|flow, entropy 4.04, stable 2, 1394 s
+mix-be-heavy-1.1_s2: update 100, 6400 runs, greedy 4pc.RR-pkt|LQF|SP|EDFVC|tail|flow, entropy 3.45, stable 12, 1542 s
+mix-be-heavy-1.1_s2: finished after 100 updates, final 4pc.RR-pkt|LQF|SP|EDFVC|tail|flow, converged=False
+mix-be-heavy-1.1_s3: update 10, 640 runs, greedy 4pc.RR-flow|LQF|SP|EDFSEND|CODEL|none, entropy 7.74, stable 0, 205 s
+mix-be-heavy-1.1_s3: update 20, 1280 runs, greedy 1pf|LQF|WFQ-gbr|EDFSEND|tail|none, entropy 6.90, stable 0, 368 s
+mix-be-heavy-1.1_s3: update 30, 1920 runs, greedy 4pc.JSQP-pkt|LQF|WFQ-prio|EDFSEND|tail|none, entropy 5.48, stable 1, 480 s
+mix-be-heavy-1.1_s3: update 40, 2560 runs, greedy 4pc.JSQB-pkt|LQF|WFQ-prio|EDFSEND|late|none, entropy 4.84, stable 1, 570 s
+mix-be-heavy-1.1_s3: update 50, 3200 runs, greedy 4pc.JSQP-pkt|LQF|WFQ-prio|EDFSEND|late|none, entropy 4.35, stable 1, 676 s
+mix-be-heavy-1.1_s3: update 60, 3840 runs, greedy 4pc.JSQP-pkt|LQF|WFQ-prio|EDFSEND|late|none, entropy 4.11, stable 0, 2118 s
+mix-be-heavy-1.1_s3: update 70, 4480 runs, greedy 4pc.JSQB-pkt|LQF|SP|EDFSEND|late|none, entropy 3.11, stable 4, 2212 s
+mix-be-heavy-1.1_s3: update 80, 5120 runs, greedy 4pc.JSQB-pkt|LQF|SP|EDFSEND|late|none, entropy 2.71, stable 14, 2307 s
+mix-be-heavy-1.1_s3: update 90, 5760 runs, greedy 4pc.JSQB-pkt|LQF|WFQ-prio|EDFSEND|late|none, entropy 2.13, stable 1, 2396 s
+mix-be-heavy-1.1_s3: update 100, 6400 runs, greedy 4pc.JSQB-pkt|LQF|SP|EDFSEND|late|none, entropy 1.89, stable 0, 2483 s
+mix-be-heavy-1.1_s3: finished after 100 updates, final 4pc.JSQB-pkt|LQF|SP|EDFSEND|late|none, converged=False
+mix-be-heavy-1.1_s4: update 10, 640 runs, greedy 4pc.JSQP-flow|LQF|WFQ-prio|FIFO|RED|class, entropy 7.51, stable 5, 106 s
+mix-be-heavy-1.1_s4: update 20, 1280 runs, greedy 4pc.JSQP-flow|LQF|WFQ-prio|FIFO|RED|class, entropy 6.91, stable 15, 196 s
+mix-be-heavy-1.1_s4: update 30, 1920 runs, greedy 1pc|-|WFQ-prio|FIFO|tail|class, entropy 5.09, stable 2, 278 s
+mix-be-heavy-1.1_s4: update 40, 2560 runs, greedy 4pc.JSQP-flow|LQF|WFQ-prio|FIFO|tail|none, entropy 4.44, stable 3, 363 s
+mix-be-heavy-1.1_s4: update 50, 3200 runs, greedy 4pc.JSQP-flow|LQF|WFQ-prio|FIFO|tail|class, entropy 3.45, stable 5, 449 s
+mix-be-heavy-1.1_s4: update 60, 3840 runs, greedy 1pf|LQF|WFQ-prio|FIFO|tail|class, entropy 3.49, stable 0, 535 s
+mix-be-heavy-1.1_s4: update 70, 4480 runs, greedy 1pf|LQF|WFQ-prio|FIFO|tail|class, entropy 2.79, stable 4, 618 s
+mix-be-heavy-1.1_s4: update 80, 5120 runs, greedy 1pf|LQF|WFQ-prio|FIFO|tail|none, entropy 2.50, stable 0, 701 s
+mix-be-heavy-1.1_s4: update 90, 5760 runs, greedy 1pc|-|WFQ-prio|FIFO|tail|none, entropy 2.43, stable 2, 780 s
+mix-be-heavy-1.1_s4: update 100, 6400 runs, greedy 1pc|-|WFQ-prio|FIFO|tail|none, entropy 2.19, stable 5, 859 s
+mix-be-heavy-1.1_s4: finished after 100 updates, final 1pc|-|WFQ-prio|FIFO|tail|none, converged=False
+mix-gaming-heavy-1.1_s0: update 10, 640 runs, greedy 4pc.JSQP-flow|OHOL|SP|EDFSEND|CODEL|flow, entropy 7.45, stable 1, 154 s
+mix-gaming-heavy-1.1_s0: update 20, 1280 runs, greedy 1pf|OHOL|SP|EDFSEND|late|flow, entropy 5.29, stable 0, 283 s
+mix-gaming-heavy-1.1_s0: update 30, 1920 runs, greedy 1pf|OHOL|SP|FIFO|late|none, entropy 4.97, stable 1, 401 s
+mix-gaming-heavy-1.1_s0: update 40, 2560 runs, greedy 1pf|RR|SP|FIFO|late|none, entropy 4.51, stable 2, 508 s
+mix-gaming-heavy-1.1_s0: update 50, 3200 runs, greedy 4pc.RR-flow|RR|SP|EDFSEND|late|none, entropy 3.79, stable 7, 604 s
+mix-gaming-heavy-1.1_s0: update 60, 3840 runs, greedy 1pc|-|SP|EDFSEND|late|none, entropy 3.73, stable 4, 698 s
+mix-gaming-heavy-1.1_s0: update 70, 4480 runs, greedy 1pc|-|SP|EDFSEND|tail|none, entropy 3.55, stable 0, 791 s
+mix-gaming-heavy-1.1_s0: update 80, 5120 runs, greedy 1pc|-|SP|EDFSEND|tail|none, entropy 2.54, stable 10, 884 s
+mix-gaming-heavy-1.1_s0: update 90, 5760 runs, greedy 1pc|-|SP|EDFSEND|tail|none, entropy 2.40, stable 20, 987 s
+mix-gaming-heavy-1.1_s0: update 100, 6400 runs, greedy 1pc|-|SP|EDFSEND|tail|none, entropy 1.92, stable 30, 1091 s
+mix-gaming-heavy-1.1_s0: finished after 100 updates, final 1pc|-|SP|EDFSEND|tail|none, converged=True
+mix-gaming-heavy-1.1_s1: update 10, 640 runs, greedy 4pc.JSQB-flow|RR|WFQ-gbr|EDFSEND|CODEL|class, entropy 7.23, stable 2, 166 s
+mix-gaming-heavy-1.1_s1: update 20, 1280 runs, greedy 4pc.JSQP-flow|RR|SP|EDFSEND|CODEL|none, entropy 5.90, stable 3, 272 s
+mix-gaming-heavy-1.1_s1: update 30, 1920 runs, greedy 4pc.JSQP-flow|OHOL|SP|EDFSEND|tail|none, entropy 4.13, stable 2, 365 s
+mix-gaming-heavy-1.1_s1: update 40, 2560 runs, greedy 4pc.JSQP-flow|OHOL|SP|FIFO|tail|none, entropy 3.58, stable 3, 457 s
+mix-gaming-heavy-1.1_s1: update 50, 3200 runs, greedy 1pc|-|SP|FIFO|tail|none, entropy 3.09, stable 1, 546 s
+mix-gaming-heavy-1.1_s1: update 60, 3840 runs, greedy 1pc|-|SP|FIFO|late|none, entropy 2.61, stable 0, 638 s
+mix-gaming-heavy-1.1_s1: update 70, 4480 runs, greedy 1pc|-|SP|FIFO|tail|none, entropy 2.34, stable 5, 738 s
+mix-gaming-heavy-1.1_s1: update 80, 5120 runs, greedy 4pc.JSQP-pkt|OHOL|SP|FIFO|tail|none, entropy 2.77, stable 3, 840 s
+mix-gaming-heavy-1.1_s1: update 90, 5760 runs, greedy 4pc.JSQP-pkt|RR|SP|FIFO|tail|none, entropy 2.44, stable 4, 938 s
+mix-gaming-heavy-1.1_s1: update 100, 6400 runs, greedy 1pc|-|SP|FIFO|tail|none, entropy 2.44, stable 5, 1032 s
+mix-gaming-heavy-1.1_s1: finished after 100 updates, final 1pc|-|SP|FIFO|tail|none, converged=False
+mix-gaming-heavy-1.1_s2: update 10, 640 runs, greedy 1pf|RR|SP|FIFO|CODEL|flow, entropy 7.29, stable 1, 150 s
+mix-gaming-heavy-1.1_s2: update 20, 1280 runs, greedy 1pf|RR|SP|FIFO|CODEL|flow, entropy 5.45, stable 11, 257 s
+mix-gaming-heavy-1.1_s2: update 30, 1920 runs, greedy 4pc.JSQP-flow|RR|SP|EDFSEND|tail|none, entropy 4.97, stable 0, 363 s
+mix-gaming-heavy-1.1_s2: update 40, 2560 runs, greedy 1pc|-|SP|EDFSEND|tail|none, entropy 4.21, stable 4, 468 s
+mix-gaming-heavy-1.1_s2: update 50, 3200 runs, greedy 1pc|-|SP|FIFO|tail|none, entropy 3.05, stable 4, 569 s
+mix-gaming-heavy-1.1_s2: update 60, 3840 runs, greedy 4pc.RR-pkt|OHOL|SP|FIFO|tail|none, entropy 2.42, stable 2, 658 s
+mix-gaming-heavy-1.1_s2: update 70, 4480 runs, greedy 4pc.RR-pkt|OHOL|SP|FIFO|late|none, entropy 2.02, stable 3, 751 s
+mix-gaming-heavy-1.1_s2: update 80, 5120 runs, greedy 4pc.RR-pkt|OHOL|SP|FIFO|tail|none, entropy 2.34, stable 6, 841 s
+mix-gaming-heavy-1.1_s2: update 90, 5760 runs, greedy 4pc.RR-pkt|OHOL|SP|FIFO|late|none, entropy 2.68, stable 1, 932 s
+mix-gaming-heavy-1.1_s2: update 100, 6400 runs, greedy 4pc.RR-pkt|OHOL|SP|FIFO|late|none, entropy 2.92, stable 11, 1024 s
+mix-gaming-heavy-1.1_s2: finished after 100 updates, final 4pc.RR-pkt|OHOL|SP|FIFO|late|none, converged=False
+mix-gaming-heavy-1.1_s3: update 10, 640 runs, greedy 4pc.JSQP-flow|RR|SP|EDFSEND|late|flow, entropy 7.19, stable 2, 165 s
+mix-gaming-heavy-1.1_s3: update 20, 1280 runs, greedy 4pc.JSQP-flow|OHOL|SP|EDFSEND|RED|flow, entropy 5.28, stable 2, 283 s
+mix-gaming-heavy-1.1_s3: update 30, 1920 runs, greedy 4pc.JSQB-pkt|OHOL|SP|FIFO|late|none, entropy 5.00, stable 0, 376 s
+mix-gaming-heavy-1.1_s3: update 40, 2560 runs, greedy 4pc.JSQB-pkt|RR|SP|FIFO|tail|none, entropy 4.30, stable 2, 468 s
+mix-gaming-heavy-1.1_s3: update 50, 3200 runs, greedy 1pc|-|SP|EDFSEND|tail|none, entropy 4.18, stable 2, 555 s
+mix-gaming-heavy-1.1_s3: update 60, 3840 runs, greedy 1pc|-|SP|EDFSEND|tail|none, entropy 3.44, stable 3, 623 s
+mix-gaming-heavy-1.1_s3: update 70, 4480 runs, greedy 1pc|-|SP|EDFSEND|late|none, entropy 3.29, stable 3, 686 s
+mix-gaming-heavy-1.1_s3: update 80, 5120 runs, greedy 1pc|-|SP|EDFSEND|tail|none, entropy 2.88, stable 5, 744 s
+mix-gaming-heavy-1.1_s3: update 90, 5760 runs, greedy 1pc|-|SP|EDFSEND|late|none, entropy 3.09, stable 1, 810 s
+mix-gaming-heavy-1.1_s3: update 100, 6400 runs, greedy 1pc|-|SP|EDFSEND|late|none, entropy 3.03, stable 11, 880 s
+mix-gaming-heavy-1.1_s3: finished after 100 updates, final 1pc|-|SP|EDFSEND|late|none, converged=False
+mix-gaming-heavy-1.1_s4 done or in progress elsewhere, skipped
+m4x_s0 done or in progress elsewhere, skipped
+m4x_s1 done or in progress elsewhere, skipped
+m4x_s2 done or in progress elsewhere, skipped
+m4x_s3 done or in progress elsewhere, skipped
+m4x_s4 done or in progress elsewhere, skipped

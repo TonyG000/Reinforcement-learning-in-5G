@@ -1,0 +1,13 @@
+s2: update 25, reward -19.46, fail 0.03, shield 0.00, entropy 7.71, test picks changed 7, 500 s
+s2: update 50, reward -12.76, fail 0.03, shield 0.00, entropy 6.63, test picks changed 0, 1001 s
+s2: update 75, reward -7.84, fail 0.03, shield 0.00, entropy 5.16, test picks changed 1, 1515 s
+s2: update 100, reward -7.90, fail 0.07, shield 0.00, entropy 3.44, test picks changed 2, 2016 s
+s2: update 125, reward -7.14, fail 0.00, shield 0.00, entropy 1.49, test picks changed 1, 2517 s
+s2: update 150, reward -6.33, fail 0.03, shield 0.00, entropy 2.15, test picks changed 5, 3012 s
+s2: update 175, reward -4.85, fail 0.00, shield 0.00, entropy 0.91, test picks changed 0, 3525 s
+s2: update 200, reward -6.89, fail 0.00, shield 0.00, entropy 0.90, test picks changed 1, 4027 s
+s2: update 225, reward -4.42, fail 0.03, shield 0.00, entropy 0.96, test picks changed 1, 4529 s
+s2: update 250, reward -5.41, fail 0.07, shield 0.00, entropy 1.90, test picks changed 0, 5018 s
+s2: update 275, reward -6.88, fail 0.00, shield 0.00, entropy 1.84, test picks changed 1, 5514 s
+s2: update 300, reward -6.01, fail 0.05, shield 0.00, entropy 1.55, test picks changed 1, 5957 s
+s2: done

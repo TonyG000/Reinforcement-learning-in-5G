@@ -1,0 +1,138 @@
+{
+ "method": "Does the 0.65 ms scoring offset bring the simulator closer to the testbed on the confirm campaign (13 Oct)?\nFor each configuration of confirm_plan.json and seeds 1-3: the simulator's voice + gaming misses with the default\nscoring (offset 0) and with PS_SCORE_OFFSET_MS = 0.65, against the testbed score in confirm_summary.json.\nThe offset changes the simulator's scoring only (late if queueing delay + offset > budget); the scheduler is unchanged.\nOutput results/pktsched/testbed2/confirm_offset.json",
+ "rows": [
+  {
+   "point": "g0.90",
+   "cfg": "1pc|-|SP|FIFO|tail|none",
+   "roles": [
+    "baseline"
+   ],
+   "testbed": 1.9972874956942386,
+   "testbed_fails": 1,
+   "sim_off0": 1.9807957220462384,
+   "sim_off065": 1.9807957220462384,
+   "gap_off0": 0.01649177364800014,
+   "gap_off065": 0.01649177364800014
+  },
+  {
+   "point": "g0.90",
+   "cfg": "1pc|-|WFQ-gbr|FIFO|late|none",
+   "roles": [
+    "exhaustive optimum",
+    "best shield-safe",
+    "agent+shield s0"
+   ],
+   "testbed": 6.981578367883581,
+   "testbed_fails": 0,
+   "sim_off0": 6.0593077627631144,
+   "sim_off065": 6.881371087845937,
+   "gap_off0": 0.9222706051204668,
+   "gap_off065": 0.1002072800376439
+  },
+  {
+   "point": "g0.90",
+   "cfg": "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|tail|none",
+   "roles": [
+    "v3 recommendation"
+   ],
+   "testbed": 6.166469541398389,
+   "testbed_fails": 0,
+   "sim_off0": 6.152480664893804,
+   "sim_off065": 6.152480664893804,
+   "gap_off0": 0.01398887650458569,
+   "gap_off065": 0.01398887650458569
+  },
+  {
+   "point": "g1.10",
+   "cfg": "1pc|-|SP|FIFO|tail|none",
+   "roles": [
+    "baseline"
+   ],
+   "testbed": 11.622842758639434,
+   "testbed_fails": 3,
+   "sim_off0": 11.515517283513788,
+   "sim_off065": 11.515517283513788,
+   "gap_off0": 0.10732547512564672,
+   "gap_off065": 0.10732547512564672
+  },
+  {
+   "point": "g1.10",
+   "cfg": "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|tail|none",
+   "roles": [
+    "v3 recommendation"
+   ],
+   "testbed": 18.58597420426864,
+   "testbed_fails": 0,
+   "sim_off0": 18.63589413485097,
+   "sim_off065": 18.65718529141701,
+   "gap_off0": -0.04991993058233035,
+   "gap_off065": -0.07121108714837021
+  },
+  {
+   "point": "g1.10",
+   "cfg": "4pc.JSQP-pkt|OHOL|WFQ-gbr|FIFO|late|none",
+   "roles": [
+    "agent+shield s0"
+   ],
+   "testbed": 20.233642365903922,
+   "testbed_fails": 0,
+   "sim_off0": 18.396747672119908,
+   "sim_off065": 20.294459662678076,
+   "gap_off0": 1.8368946937840143,
+   "gap_off065": -0.06081729677415382
+  },
+  {
+   "point": "g1.10",
+   "cfg": "4pc.RR-flow|RR|WFQ-gbr|FIFO|late|none",
+   "roles": [
+    "exhaustive optimum",
+    "best shield-safe"
+   ],
+   "testbed": 18.764552253702888,
+   "testbed_fails": 0,
+   "sim_off0": 18.309450706988258,
+   "sim_off065": 18.75500865308884,
+   "gap_off0": 0.45510154671463,
+   "gap_off065": 0.009543600614048131
+  }
+ ],
+ "ranking_low_to_high": {
+  "g0.90": {
+   "testbed": [
+    "1pc|-|SP|FIFO|tail|none",
+    "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|tail|none",
+    "1pc|-|WFQ-gbr|FIFO|late|none"
+   ],
+   "sim_off0": [
+    "1pc|-|SP|FIFO|tail|none",
+    "1pc|-|WFQ-gbr|FIFO|late|none",
+    "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|tail|none"
+   ],
+   "sim_off065": [
+    "1pc|-|SP|FIFO|tail|none",
+    "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|tail|none",
+    "1pc|-|WFQ-gbr|FIFO|late|none"
+   ]
+  },
+  "g1.10": {
+   "testbed": [
+    "1pc|-|SP|FIFO|tail|none",
+    "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|tail|none",
+    "4pc.RR-flow|RR|WFQ-gbr|FIFO|late|none",
+    "4pc.JSQP-pkt|OHOL|WFQ-gbr|FIFO|late|none"
+   ],
+   "sim_off0": [
+    "1pc|-|SP|FIFO|tail|none",
+    "4pc.RR-flow|RR|WFQ-gbr|FIFO|late|none",
+    "4pc.JSQP-pkt|OHOL|WFQ-gbr|FIFO|late|none",
+    "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|tail|none"
+   ],
+   "sim_off065": [
+    "1pc|-|SP|FIFO|tail|none",
+    "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|tail|none",
+    "4pc.RR-flow|RR|WFQ-gbr|FIFO|late|none",
+    "4pc.JSQP-pkt|OHOL|WFQ-gbr|FIFO|late|none"
+   ]
+  }
+ }
+}

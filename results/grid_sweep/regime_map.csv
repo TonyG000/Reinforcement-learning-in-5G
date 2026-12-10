@@ -1,0 +1,13 @@
+cell,rho,split,regime,vg_target,vg_achieved,oracle_setup,oracle_outer,oracle_drop,oracle_queues,oracle_gaming_pct,gap_best_single_safe,gap_pcf_strict,gap_rule,gap_nn,gap_pcf_generous,gap_strict_priority,gap_shared_queue
+grid-r0.6-g55,0.6,5/55/40,light,0.360,0.359,1pc|-|SP|FIFO|late|none,SP,late,1pc,0.000,0.000,0.000,0.347,0.000,0.000,0.000,0.000
+grid-r0.6-g75,0.6,5/75/20,light,0.480,0.469,1pc|-|SP|FIFO|late|none,SP,late,1pc,0.000,0.000,0.000,0.311,0.000,0.000,0.000,0.000
+grid-r0.6-g85,0.6,5/85/10,light,0.540,0.579,1pc|-|WFQ-gbr|FIFO|late|none,WFQ-gbr,late,1pc,0.000,0.000,0.000,0.426,0.000,0.000,0.000,0.000
+grid-r0.8-g55,0.8,5/55/40,light,0.480,0.474,1pc|-|SP|FIFO|late|none,SP,late,1pc,0.000,0.000,0.000,0.311,0.000,0.000,0.000,0.000
+grid-r0.8-g75,0.8,5/75/20,light,0.640,0.584,1pc|-|SP|FIFO|late|none,SP,late,1pc,0.000,0.000,0.000,0.426,0.000,0.000,0.000,0.023
+grid-r0.8-g85,0.8,5/85/10,near capacity,0.720,0.694,1pc|-|SP|FIFO|late|none,SP,late,1pc,0.000,0.012,0.000,0.355,0.000,0.000,0.000,0.175
+grid-r1.0-g55,1.0,5/55/40,light,0.600,0.596,1pc|-|WFQ-pdb|FIFO|late|none,WFQ-pdb,late,1pc,0.000,0.000,0.000,0.426,0.000,0.000,0.000,74.142
+grid-r1.0-g75,1.0,5/75/20,near capacity,0.800,0.816,1pc|-|SP|FIFO|late|none,SP,late,1pc,0.103,2.276,2.182,0.266,0.003,2.182,3.469,74.817
+grid-r1.0-g85,1.0,5/85/10,near capacity,0.900,0.926,1pc|-|WFQ-gbr|FIFO|late|none,WFQ-gbr,late,1pc,4.432,0.369,24.683,-2.496,0.000,24.683,27.283,71.925
+grid-r1.2-g55,1.2,5/55/40,near capacity,0.720,0.711,1pf|RR|SP|FIFO|late|none,SP,late,1pf,0.000,0.174,0.000,0.355,0.000,0.000,0.000,99.649
+grid-r1.2-g75,1.2,5/75/20,overload,0.960,0.931,4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|late|none,WFQ-gbr,late,4pc.JSQB-flow,4.428,4.666,26.991,-2.340,0.000,26.991,29.419,95.572
+grid-r1.2-g85,1.2,5/85/10,overload,1.080,1.041,4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|late|class,WFQ-gbr,late,4pc.JSQB-flow,9.394,6.903,72.223,0.052,6.896,72.223,58.255,90.337

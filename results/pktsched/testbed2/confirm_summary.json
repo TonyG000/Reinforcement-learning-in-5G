@@ -1,0 +1,190 @@
+{
+ "rows": [
+  {
+   "point": "g0.90",
+   "role": "exhaustive optimum",
+   "cfg": "1pc|-|WFQ-gbr|FIFO|late|none",
+   "n": 3,
+   "fails": 0,
+   "score": 6.981578367883581,
+   "sim": 6.0593,
+   "voice": 0.0,
+   "gaming": 6.981578367883581,
+   "be": 2.4154577777777777,
+   "vs_base": [
+    4.984290872189343,
+    4.897203345120612,
+    3
+   ]
+  },
+  {
+   "point": "g0.90",
+   "role": "best shield-safe",
+   "cfg": "1pc|-|WFQ-gbr|FIFO|late|none",
+   "n": 3,
+   "fails": 0,
+   "score": 6.981578367883581,
+   "sim": 6.0593,
+   "voice": 0.0,
+   "gaming": 6.981578367883581,
+   "be": 2.4154577777777777,
+   "vs_base": [
+    4.984290872189343,
+    4.897203345120612,
+    3
+   ]
+  },
+  {
+   "point": "g0.90",
+   "role": "baseline",
+   "cfg": "1pc|-|SP|FIFO|tail|none",
+   "n": 3,
+   "fails": 1,
+   "score": 1.9972874956942386,
+   "sim": 1.9808000000000001,
+   "voice": 0.0,
+   "gaming": 1.9972874956942386,
+   "be": 1.4035377777777776,
+   "vs_base": [
+    NaN,
+    NaN,
+    0
+   ]
+  },
+  {
+   "point": "g0.90",
+   "role": "v3 recommendation",
+   "cfg": "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|tail|none",
+   "n": 3,
+   "fails": 0,
+   "score": 6.166469541398389,
+   "sim": 6.152466666666666,
+   "voice": 0.0,
+   "gaming": 6.166469541398389,
+   "be": 2.4004355555555557,
+   "vs_base": [
+    4.169182045704151,
+    2.732090037701478,
+    3
+   ]
+  },
+  {
+   "point": "g0.90",
+   "role": "agent+shield s0",
+   "cfg": "1pc|-|WFQ-gbr|FIFO|late|none",
+   "n": 3,
+   "fails": 0,
+   "score": 6.981578367883581,
+   "sim": 6.0593,
+   "voice": 0.0,
+   "gaming": 6.981578367883581,
+   "be": 2.4154577777777777,
+   "vs_base": [
+    4.984290872189343,
+    4.897203345120612,
+    3
+   ]
+  },
+  {
+   "point": "g1.10",
+   "role": "exhaustive optimum",
+   "cfg": "4pc.RR-flow|RR|WFQ-gbr|FIFO|late|none",
+   "n": 3,
+   "fails": 0,
+   "score": 18.764552253702888,
+   "sim": 18.309466666666665,
+   "voice": 0.0,
+   "gaming": 18.764552253702888,
+   "be": 1.8291288888888888,
+   "vs_base": [
+    7.141709495063455,
+    1.0944450942916109,
+    3
+   ]
+  },
+  {
+   "point": "g1.10",
+   "role": "best shield-safe",
+   "cfg": "4pc.RR-flow|RR|WFQ-gbr|FIFO|late|none",
+   "n": 3,
+   "fails": 0,
+   "score": 18.764552253702888,
+   "sim": 18.309466666666665,
+   "voice": 0.0,
+   "gaming": 18.764552253702888,
+   "be": 1.8291288888888888,
+   "vs_base": [
+    7.141709495063455,
+    1.0944450942916109,
+    3
+   ]
+  },
+  {
+   "point": "g1.10",
+   "role": "baseline",
+   "cfg": "1pc|-|SP|FIFO|tail|none",
+   "n": 3,
+   "fails": 3,
+   "score": 11.622842758639434,
+   "sim": 11.515499999999998,
+   "voice": 0.0,
+   "gaming": 11.622842758639434,
+   "be": 0.22256,
+   "vs_base": [
+    NaN,
+    NaN,
+    0
+   ]
+  },
+  {
+   "point": "g1.10",
+   "role": "v3 recommendation",
+   "cfg": "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|tail|none",
+   "n": 3,
+   "fails": 0,
+   "score": 18.58597420426864,
+   "sim": 18.63586666666667,
+   "voice": 0.0,
+   "gaming": 18.58597420426864,
+   "be": 1.8575555555555556,
+   "vs_base": [
+    6.9631314456292115,
+    1.4689568956981238,
+    3
+   ]
+  },
+  {
+   "point": "g1.10",
+   "role": "agent+shield s0",
+   "cfg": "4pc.JSQP-pkt|OHOL|WFQ-gbr|FIFO|late|none",
+   "n": 3,
+   "fails": 0,
+   "score": 20.233642365903922,
+   "sim": 18.396733333333334,
+   "voice": 0.0,
+   "gaming": 20.233642365903922,
+   "be": 1.8693422222222222,
+   "vs_base": [
+    8.61079960726449,
+    3.0670967204234314,
+    3
+   ]
+  }
+ ],
+ "plan": {
+  "g0.90": {
+   "exhaustive optimum": "1pc|-|WFQ-gbr|FIFO|late|none",
+   "best shield-safe": "1pc|-|WFQ-gbr|FIFO|late|none",
+   "baseline": "1pc|-|SP|FIFO|tail|none",
+   "v3 recommendation": "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|tail|none",
+   "agent+shield s0": "1pc|-|WFQ-gbr|FIFO|late|none"
+  },
+  "g1.10": {
+   "exhaustive optimum": "4pc.RR-flow|RR|WFQ-gbr|FIFO|late|none",
+   "best shield-safe": "4pc.RR-flow|RR|WFQ-gbr|FIFO|late|none",
+   "baseline": "1pc|-|SP|FIFO|tail|none",
+   "v3 recommendation": "4pc.JSQB-flow|OHOL|WFQ-gbr|FIFO|tail|none",
+   "agent+shield s0": "4pc.JSQP-pkt|OHOL|WFQ-gbr|FIFO|late|none"
+  }
+ }
+}

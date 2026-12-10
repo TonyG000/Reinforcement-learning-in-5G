@@ -1,0 +1,5 @@
+scenario,best_worst_flow_sla,best_unit,best_configuration,best_be,candidates
+"light load, bursty",97.77777777777779,none|Q2|O-SP,no bucket · FIFO per flow · strict priority,44.85145907539491,5
+"colour contention, moderate",100.0,none|Q1|O-SP,no bucket · FIFO per class · strict priority,26.621259250725714,16
+"colour contention, tight",100.0,none|Q1|O-SPF,no bucket · FIFO per class · SP + 10 % BE floor,11.642927408084086,11
+"colour contention, tight, gaming trace",70.0,two|Q1|O-SP,two-colour · FIFO per class · strict priority,6.846119632495237,2
