@@ -205,3 +205,12 @@ bandit-vs-RL and rate-limit summaries from stored results. Key findings: drop-la
 RL-PCF retrained on a drop-late base beats published RL-UPF by 3-6 points on S1-S4 and ~20 % on ramps; Lagrangian RL-UPF closes most of that gap;
 mix-only shifts at 0.8 give no gain (agents worse than holding the default on 2 of 3). Training 3 seeds RL-PCF on 4pc.RR-pkt|RR|tail base
 (launch.log 13:36, paused 14:38-16:05). rev_shift_resume7.sh launched 16:05: C sweep (3 cells) -> oracle -> analysis_C -> stress sweep.
+
+## 11 Dec 2026 00:10
+- PC2 rebooted 2 Dec 19:43 (and 6, 9 Dec); killed the resume driver, trainers and sweep. Found on 10 Dec 20:28.
+- C-set sweep (voice-video 1.2, gaming-heavy 0.8, video-heavy 0.8) restarted 20:29 via overnight7/rev_shift_resumeC_10dec.sh, done 23:58;
+  oracle runs + analysis_C + writeup_C done 00:00. Oracle post-shift: C0 41.4, C1 10.2, C2 1.4, C3 0.1. Report
+  results/rev_nov5/noura_todo_tests_2dec.md updated (TODO 451 table, lookup table, pending section).
+- Not restarted: RL-PCF 4pc tail-drop trainers (12,288/300,000, ~3 days) and stress sweep (~10 h). Tony to decide.
+- Deliverables pushed to github.com/TonyG000/-Reinforcement-learning-in-5G (curated export /home/g6/rl5g_export, 1.8 GB; replay buffers,
+  raw traces, intermediate ckpts, >95 MB files excluded; see DELIVERABLES.md). Alyelaswad invited. gh CLI on PC2 now active as TonyG000.

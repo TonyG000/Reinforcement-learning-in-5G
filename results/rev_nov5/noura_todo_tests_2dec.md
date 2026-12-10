@@ -5,7 +5,7 @@
 | TODO | test | status |
 |---|---|---|
 | l.434 ablation | RL-PCF / +drop-late / +drop-late+multi-queue / RL-UPF / RL-UPF Lagrangian; stationary check; static nested-subset table | done (section 1). Missing cell RL-PCF + multi-queue with TAIL drop: 3 seeds training, resumes after 17:00, ready 3 Dec evening |
-| l.451 composition vs load | C0 load-only, C1-C3 mix-only, same start as T | done; oracle row missing (3-cell sweep resumes after 17:00, ready ~3 Dec 01:00) |
+| l.451 composition vs load | C0 load-only, C1-C3 mix-only, same start as T | done, oracle row added 11 Dec 00:00 |
 | l.420 threshold-rule configs | read from policy7.json | done |
 | l.420 non-learning adaptive baseline | lookup of nearest swept cell, 11 scenarios | done (in-sample caveat stated) |
 | l.378 buffer sizing | 21 configs x 5 conditions, D_k vs PDB buffers | done (fixed configurations; no retraining) |
@@ -116,15 +116,20 @@ Best effort is the sink class: it absorbs the overload under both agents; the ag
 ## TODO l.451 — traffic mix changes at constant load, vs load change alone (set C; results/shift_exp/analysis_C/table.md)
 
 Both agents start on the published default pipeline (1pc|-|WFQ-pdb|FIFO|tail|none) at voice-video 0.8, same as T1-T3. Published checkpoints,
-3 training x 5 traffic seeds, 60 + 60 windows. Post-shift mean penalty [95 % CI]; the "best fixed configuration for the new traffic" row needs the
-528-configuration sweep of the three new conditions, which was stopped for the 17:00 deadline (6,300 of 7,920 runs left; resumable).
+3 training x 5 traffic seeds, 60 + 60 windows. Post-shift mean penalty [95 % CI]. The "best fixed configuration for the new traffic" column
+(oracle) comes from the 528-configuration x 5-seed sweep of the three new conditions, completed 10 Dec 23:58 (sweep best.json / table.md).
 
-| shift from voice-video 0.8 to | default, held | default with drop-late only, held | RL-PCF (published) | RL-UPF | UPF - PCF [CI] |
-|---|---|---|---|---|---|
-| C0 voice-video 1.2 (load only) | 91.6 [90.8, 92.8] | 64.8 [63.9, 65.7] | 60.1 [57.8, 62.5] | 47.9 [45.1, 50.6] | -12.2 [-15.0, -9.5] (+20 %) |
-| C1 balanced 0.8 (mix only) | 50.7 [37.0, 65.7] | 13.8 [7.3, 22.2] | 15.9 [13.2, 18.8] | 14.3 [12.1, 16.8] | -1.6 [-4.0, +0.8] |
-| C2 gaming-heavy 0.8 (mix only) | 5.9 [1.2, 12.8] | 1.4 [0.0, 4.6] | 8.4 [6.0, 11.4] | 7.3 [4.9, 10.5] | -1.0 [-3.0, +0.8] |
-| C3 video-heavy 0.8 (mix only) | 0.2 [0.1, 0.6] | 0.1 [0.1, 0.1] | 6.7 [5.1, 9.3] | 12.6 [11.9, 13.3] | +5.9 [+3.3, +7.8] |
+| shift from voice-video 0.8 to | default, held | default with drop-late only, held | RL-PCF (published) | RL-UPF | best fixed cfg for new traffic (oracle) | UPF - PCF [CI] |
+|---|---|---|---|---|---|---|
+| C0 voice-video 1.2 (load only) | 91.6 [90.8, 92.8] | 64.8 [63.9, 65.7] | 60.1 [57.8, 62.3] | 47.9 [45.0, 50.8] | 41.4 [40.3, 42.4] `4pc.RR-pkt|RR|SP|FIFO|late|none` | -12.2 [-14.9, -9.5] (+20 %) |
+| C1 balanced 0.8 (mix only) | 50.7 [36.9, 65.8] | 13.8 [7.5, 22.4] | 15.9 [13.3, 19.1] | 14.3 [12.1, 16.8] | 10.2 [6.1, 15.0] `4pc.JSQB-flow|RR|WFQ-pdb|FIFO|late|none` | -1.6 [-4.0, +0.8] |
+| C2 gaming-heavy 0.8 (mix only) | 5.9 [1.1, 13.1] | 1.4 [0.0, 4.8] | 8.4 [6.0, 11.1] | 7.3 [4.8, 10.5] | 1.4 [0.0, 4.6] `4pc.JSQB-flow|OHOL|WFQ-pdb|FIFO|late|none` | -1.0 [-3.0, +0.8] |
+| C3 video-heavy 0.8 (mix only) | 0.2 [0.1, 0.6] | 0.1 [0.1, 0.1] | 6.7 [5.1, 9.2] | 12.6 [12.0, 13.3] | 0.1 [0.1, 0.1] `1pc|-|WFQ-pdb|FIFO|late|none` | +5.9 [+3.2, +7.8] |
+
+Oracle reading: on the load-only shift (C0) RL-UPF closes 73 % of the gap from the held default to the best fixed configuration (91.6 -> 47.9
+vs 41.4) and RL-PCF 63 %; the drop-late-only default closes 53 %. On the three mix-only shifts the best fixed configuration is within 0.1 of
+the drop-late-only default on C2 and C3 (the default drop-late pipeline is already optimal there) and 3.6 better on C1; both learned agents
+end above it by 5 to 12 points because they keep switching when nothing needs to change.
 
 Reading: the load change alone reproduces the paper's gain (RL-UPF 20 % better than RL-PCF, CI excludes 0). A mix change alone at load 0.8 does
 not: on balanced the agents tie, and on gaming-heavy and video-heavy both agents are WORSE than holding the default, which is already near zero
@@ -141,10 +146,10 @@ install that condition's best static configuration. No learning. 5 traffic seeds
 | T1 vv 0.8 -> balanced 1.2 | 178.9 | 117.0 | 62.6 [57.8, 67.6] | 81.8 | 66.3 | 61.0 |
 | T2 vv 0.8 -> gaming-heavy 1.2 | 142.8 | 101.7 | 85.9 [77.1, 94.5] | 112.5 | 92.1 | 84.8 |
 | T3 vv 0.8 -> video-heavy 1.2 | 89.8 | 63.4 | 63.4 [62.7, 64.0] | 92.4 | 74.2 | 63.4 |
-| C0 vv 0.8 -> vv 1.2 | 91.6 | 64.8 | 64.8 | 60.1 | 47.9 | (cell not swept) |
-| C1 -> balanced 0.8 | 50.7 | 13.8 | 10.4 | 15.9 | 14.3 | (not swept) |
-| C2 -> gaming-heavy 0.8 | 5.9 | 1.4 | 2.0 | 8.4 | 7.3 | (not swept) |
-| C3 -> video-heavy 0.8 | 0.2 | 0.1 | 0.1 | 6.7 | 12.6 | (not swept) |
+| C0 vv 0.8 -> vv 1.2 | 91.6 | 64.8 | 64.8 | 60.1 | 47.9 | 41.4 |
+| C1 -> balanced 0.8 | 50.7 | 13.8 | 10.4 | 15.9 | 14.3 | 10.2 |
+| C2 -> gaming-heavy 0.8 | 5.9 | 1.4 | 2.0 | 8.4 | 7.3 | 1.4 |
+| C3 -> video-heavy 0.8 | 0.2 | 0.1 | 0.1 | 6.7 | 12.6 | 0.1 |
 | S1-S4 (B*(pre) start) | - | - | 62.6 / 63.4 / 85.9 / 0.0 | 81.8 / 92.4 / 112.5 / 6.5 | 66.2 / 74.4 / 92.1 / 6.4 | 61.0 / 63.4 / 84.8 / 0.0 |
 
 CAVEAT (must be stated if used): the lookup table was built from the 528-configuration sweep ON THE TEST CONDITIONS themselves, so wherever the
@@ -232,11 +237,13 @@ Autocorrelation of the per-window SLA penalty (110 scored windows per run) after
 Dependence is gone by lag 3, so blocks of 3 windows (30 s) cover the serial correlation. Supporting mechanism: results/v7/flush_horizon7.md
 (a reconfiguration costs 0.04 points in its own window, 0.00 +- 0.01 in the next three; testbed install effects fade within ~2 windows).
 
-## Still pending after 17:00 on 2 Dec
-- ablation cell RL-PCF + 4 queues per class, tail drop: 3 seeds training (paused 14:38 for the deadline; resume -> done ~tomorrow evening).
-- "best fixed configuration for the new traffic" row of the C set: 528 x 5-seed sweep of voice-video 1.2, gaming-heavy 0.8, video-heavy 0.8
-  (6,300 of 7,920 runs left, ~7 h).
-- stress-traffic sweep (balanced with a 3x gaming flow, 28-flow balanced, video-heavy 1.4): does any queue layout ever matter? ~7 h.
+## Status of the items left pending at 17:00 on 2 Dec (updated 11 Dec)
+PC2 rebooted on 2 Dec at 19:43 and killed every running job. The C-set sweep was restarted on 10 Dec 20:29 and finished 23:58; the oracle
+column above and in the lookup table is from it. Not finished, and NOT restarted (each needs a decision because of its cost):
+- ablation cell RL-PCF + 4 queues per class, tail drop: 3 seeds stopped at 12,288 of 300,000 decisions (checkpoints
+  results/shift_exp/train/beta0.2_pcfbase-4pc.RR-pkt.RR.tail/ckpt/*_12288.zip); about 3 days of PC2 time to finish. Stated as a limitation:
+  the nested ablation (l.434) has three of its four cells; the tail-drop multi-queue cell is missing.
+- stress-traffic sweep (balanced with a 3x gaming flow, 28-flow balanced, video-heavy 1.4): never started; about 10 h.
 
 ## Mix change in overload, load 1.2 before and after (set M, 2 Dec 16:15; results/shift_exp/analysis_M/table.md)
 
